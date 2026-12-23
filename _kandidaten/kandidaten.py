@@ -2,11 +2,11 @@
 """Tijdkaart: build a review list of candidate items from Wikipedia's Vital articles.
 
 Usage (from the repo root):
-    python3 tijdkaart/_kandidaten/kandidaten.py History
-    python3 tijdkaart/_kandidaten/kandidaten.py "People/Scientists, inventors, and mathematicians"
-    python3 tijdkaart/_kandidaten/kandidaten.py --niveau 3
+    python3 _kandidaten/kandidaten.py History
+    python3 _kandidaten/kandidaten.py "People/Scientists, inventors, and mathematicians"
+    python3 _kandidaten/kandidaten.py --niveau 3
 
-Writes tijdkaart/_kandidaten/<thema>.txt. It only proposes: it never changes
+Writes _kandidaten/<thema>.txt. It only proposes: it never changes
 gebeurtenissen.txt or vertaling-en.txt. Ticked items are added by hand, after review.
 
 Steps:
@@ -298,12 +298,12 @@ def main():
     ap.add_argument('--sectie', default='', help='alleen secties waarvan het kopje dit bevat, bijv. Music (meerdere: komma)')
     ap.add_argument('--zonder', default='', help='alle secties behalve die waarvan het kopje dit bevat (meerdere: komma)')
     ap.add_argument('--extra', action='store_true',
-                    help='schrijf alle veilige kandidaten naar tijdkaart/extra/<thema>.txt (automatische lijst)')
+                    help='schrijf alle veilige kandidaten naar extra/<thema>.txt (automatische lijst)')
     ap.add_argument('--opschonen', action='store_true',
                     help='haal de ID\'s uit weglaten.tsv uit alle extra lijsten (zonder internet)')
     ap.add_argument('--max', type=int, default=150, help='hoeveel kandidaten (meeste taalversies eerst); 0 = alle')
     ap.add_argument('--categorieen', action='store_true',
-                    help='zoek de leden van de categorieën in tijdkaart/categorieen.txt op en schrijf categorie-leden.txt')
+                    help='zoek de leden van de categorieën in categorieen.txt op en schrijf categorie-leden.txt')
     args = ap.parse_args()
     if args.opschonen:
         prune_extra()
@@ -522,7 +522,7 @@ def prune_extra():
 
 
 def write_extra(slug, title, cands, lanes):
-    """Automatic list for the map: tijdkaart/extra/<slug>.txt. Excluded items: _kandidaten/<slug>-uitgesloten.txt."""
+    """Automatic list for the map: extra/<slug>.txt. Excluded items: _kandidaten/<slug>-uitgesloten.txt."""
     extra_dir = os.path.join(MAP, 'extra')
     os.makedirs(extra_dir, exist_ok=True)
     path = os.path.join(extra_dir, f'{slug}.txt')
@@ -548,7 +548,7 @@ def write_extra(slug, title, cands, lanes):
     order = {l: i for i, l in enumerate(lanes)}
     keep.sort(key=lambda x: (order.get(x['lane'], 99), token_year(x['start'])))
     lines = [f'# Tijdkaart: automatische lijst uit {title}, gemaakt op {date.today().isoformat()}',
-             '# met tijdkaart/_kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,',
+             '# met _kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,',
              '# want opnieuw draaien overschrijft dit bestand. Een item houden? Zet het in gebeurtenissen.txt:',
              '# dan wint dat (zelfde Wikidata-ID) en valt het hier vanzelf weg.',
              '# Uitzetten: een # voor de regel in bronnen.txt.',
@@ -615,8 +615,8 @@ def write_list(path, title, stats, cands, skipped):
 
 
 # ------------------------------------------------------------ categories
-# tijdkaart/categorieen.txt (kept by hand) says which items belong together;
-# this writes tijdkaart/categorie-leden.txt (the Wikidata ids of the members that
+# categorieen.txt (kept by hand) says which items belong together;
+# this writes categorie-leden.txt (the Wikidata ids of the members that
 # are on the map) and a review list _kandidaten/categorieen-controle.txt.
 CAT_IN = os.path.join(MAP, 'categorieen.txt')
 CAT_OUT = os.path.join(MAP, 'categorie-leden.txt')

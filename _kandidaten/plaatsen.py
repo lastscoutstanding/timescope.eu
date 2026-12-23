@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Places for the world map, from Wikidata.
 
-    python3 tijdkaart/_kandidaten/plaatsen.py
+    python3 _kandidaten/plaatsen.py
 
 Looks up a place for every item with a Wikidata id (own items and the extra lists that
 are switched on) and writes kaart/plekken.txt. That file is generated: corrections go in
@@ -101,7 +101,7 @@ def main():
             none.append(name)
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('# Tijdkaart: plekken voor de wereldkaart, uit Wikidata, gemaakt op ' + time.strftime('%Y-%m-%d') + '\n'
-                '# met tijdkaart/_kandidaten/plaatsen.py. Niet met de hand bewerken: verbeteringen horen in plaatsen.txt.\n'
+                '# met _kandidaten/plaatsen.py. Niet met de hand bewerken: verbeteringen horen in plaatsen.txt.\n'
                 '# Wikidata-ID | breedte,lengte | soort | plaats | place\n' + '\n'.join(rows) + '\n')
     print(f'{len(rows)} plekken, {len(none)} zonder plek')
     realm_names(cache)

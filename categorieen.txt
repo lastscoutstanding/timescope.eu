@@ -9,7 +9,7 @@
 #                         zuiverder dan een beroep, want Wikidata telt ook bijberoepen mee
 # Met de hand: +Q123 zet een item erbij, -Q456 haalt het eruit.
 #
-# Na een wijziging: python3 tijdkaart/_kandidaten/kandidaten.py --categorieen
+# Na een wijziging: python3 _kandidaten/kandidaten.py --categorieen
 # Dat schrijft categorie-leden.txt (gebruikt door de pagina) en _kandidaten/categorieen-controle.txt.
 
 Amerikaanse presidenten | US presidents | P39=Q11696

@@ -1,0 +1,6 @@
+# Generated candidate lists and the Wikidata cache stay local
+_kandidaten/*.txt
+_kandidaten/.cache/
+.DS_Store
+# Data of the first map trial (2 MB), made by _proef/mkproef.py; stays local
+_proef/wereld-data.json

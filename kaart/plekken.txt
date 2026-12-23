@@ -1,5 +1,5 @@
 # Tijdkaart: plekken voor de wereldkaart, uit Wikidata, gemaakt op 2026-12-23
-# met tijdkaart/_kandidaten/plaatsen.py. Niet met de hand bewerken: verbeteringen horen in plaatsen.txt.
+# met _kandidaten/plaatsen.py. Niet met de hand bewerken: verbeteringen horen in plaatsen.txt.
 # Wikidata-ID | breedte,lengte | soort | plaats | place
 Q55816 | 21.4,-89.517 | zelf |  | 
 Q5451 | 29,84 | zelf |  | 

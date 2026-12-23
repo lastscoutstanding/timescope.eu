@@ -1,5 +1,5 @@
 # Tijdkaart: automatische lijst uit Wikipedia:Vital articles/Level 4/Physical sciences, gemaakt op 2026-12-20
-# met tijdkaart/_kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,
+# met _kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,
 # want opnieuw draaien overschrijft dit bestand. Een item houden? Zet het in gebeurtenissen.txt:
 # dan wint dat (zelfde Wikidata-ID) en valt het hier vanzelf weg.
 # Uitzetten: een # voor de regel in bronnen.txt.

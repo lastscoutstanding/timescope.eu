@@ -10,7 +10,7 @@
     // vertaling-en.txt (EN, falls back to NL). Lane names: lagen.txt.
     const TEKSTEN = {
         nl: {
-            titel: 'Tijdkaart · CrashALot', kop: 'Tijdkaart',
+            titel: 'Tijdkaart · timescope.eu', kop: 'Tijdkaart',
             omschrijving: 'Zoom door de geschiedenis van alles, van de oerknal tot nu, zoals je door een kaart zoomt.',
             sub: 'De geschiedenis van alles, van de oerknal tot nu',
             zoek: 'Zoek, bijvoorbeeld Romeinen, Darwin of Jura', zoekLabel: 'Zoek in de tijdkaart',
@@ -81,7 +81,7 @@
             wSoort: { geboren: 'Geboren', overleden: 'Overleden', gemaakt: 'Gemaakt', gevonden: 'Gevonden', ontstaan: 'Ontstaan', plek: 'Plek', hoofdstad: 'Hoofdstad', zetel: 'Zetel' },
         },
         en: {
-            titel: 'Time map · CrashALot', kop: 'Time map',
+            titel: 'Time map · timescope.eu', kop: 'Time map',
             omschrijving: 'Zoom through the history of everything, from the Big Bang to now, the way you zoom through a map.',
             sub: 'The history of everything, from the Big Bang to now',
             zoek: 'Search, for example Romans, Darwin or Jurassic', zoekLabel: 'Search the time map',
@@ -152,7 +152,7 @@
             wSoort: { geboren: 'Born', overleden: 'Died', gemaakt: 'Made', gevonden: 'Found', ontstaan: 'Formed', plek: 'Place', hoofdstad: 'Capital', zetel: 'Seat' },
         },
     };
-    const TAAL_SLEUTEL = 'crashalot-taal';   // shared with the domains page
+    const TAAL_SLEUTEL = 'tk.taal';
     function beginTaal() {
         const uitUrl = (new URLSearchParams(location.search).get('taal') || '').toLowerCase();
         if (uitUrl === 'nl' || uitUrl === 'en') return uitUrl;

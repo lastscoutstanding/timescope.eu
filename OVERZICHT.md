@@ -121,15 +121,9 @@ Arts-muziek, Arts-rest. Gemaakt maar uit: astronomie en scheikunde.
 - De browser van de bezoeker praat alleen met Wikipedia/Wikidata (paneel) en Google Fonts.
 - Het script stuurt een algemene User-Agent, geen persoonlijke gegevens.
 
-## Eigen domein (voorbereid, niet gedaan)
+## Eigen domein
 
-Domein: **timescope.eu**, gekocht door Bas op 21 december 2026; nog niet gekoppeld. Tijdkaart blijft de
-Nederlandse naam op de pagina.
-
-De kaart gebruikt alleen relatieve paden (`gebeurtenissen.txt`, `extra/…`), dus hij werkt op elk adres.
-Twee routes:
-- **Doorsturen** bij de registrar naar `https://crashalot.com/tijdkaart/`: geen werk, maar de adresbalk toont crashalot.com.
-- **Echt eigen domein**: GitHub Pages geeft één domein per repo, dus de map `tijdkaart/` wordt een eigen repo
-  met een `CNAME`. Aanpassen: de tegel op de homepage,
-  en op `crashalot.com/tijdkaart/` een doorstuurpagina die het `#i=…&j=…`-deel meeneemt, zodat oude links blijven
-  werken. Instellingen in localStorage (taal, lagen, eigen data) horen bij het domein en verhuizen niet mee.
+Domein: **timescope.eu**, gekocht door Bas op 21 december 2026. De kaart heeft sinds 23 december 2026 een eigen repo
+(`timescope.eu`), met behoud van de historie uit crashalot.com. Tijdkaart blijft de Nederlandse naam op de pagina.
+De kaart gebruikt alleen relatieve paden, dus hij werkt op elk adres. Instellingen in localStorage (taal, lagen,
+eigen data) horen bij het domein en verhuizen niet mee.

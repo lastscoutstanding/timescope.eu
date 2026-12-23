@@ -1,7 +1,7 @@
 # Tijdkaart
 
 Zoom door de geschiedenis van alles, van de oerknal tot nu, zoals je door een kaart zoomt.
-Live op crashalot.com/tijdkaart/. Vanilla HTML/CSS/JS, geen build-stap.
+Live op timescope.eu (tot december 2026: crashalot.com/tijdkaart/). Vanilla HTML/CSS/JS, geen build-stap.
 Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md`.
 
 ## Bestanden
@@ -91,10 +91,10 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 
 Data maken (alleen nodig bij nieuwe items of nieuwe brondata):
 
-- Plekken: `python3 tijdkaart/_kandidaten/plaatsen.py`. Vraagt Wikidata naar plekken van alle items met een ID,
+- Plekken: `python3 _kandidaten/plaatsen.py`. Vraagt Wikidata naar plekken van alle items met een ID,
   schrijft `kaart/plekken.txt` en `kaart/namen-nl.txt`, en de lokale lijst `_kandidaten/controle-plekken.txt`.
 - Kust, grenzen, oude kustlijnen: `_kaart/mkkaart.py`; bronnen en gebruik staan bovenin.
-- Vindplaatsen in de oertijd: `python3 tijdkaart/_kaart/mkkaart.py oerplekken` (na een nieuw item ouder dan 3 miljoen jaar).
+- Vindplaatsen in de oertijd: `python3 _kaart/mkkaart.py oerplekken` (na een nieuw item ouder dan 3 miljoen jaar).
 
 Bronnen (staan ook onder ⋯ op de kaart): Cliopatria (Seshat) en PaleoMAP PaleoCoastlines (Kocsis & Scotese), beide
 CC BY 4.0 en vereenvoudigd; Natural Earth; Wikidata; GPlates.
@@ -116,7 +116,7 @@ en als melding op de pagina; de rest laadt gewoon.
 
 ## Taal (NL/EN)
 
-- Schuifknop NL/EN in de kop. Keuze in localStorage `crashalot-taal` (gedeeld met de domeinenpagina),
+- Schuifknop NL/EN in de kop. Keuze in localStorage `tk.taal`,
   ook via `?taal=nl` / `?taal=en`; anders de browsertaal.
 - Vaste teksten: `TEKSTEN` in `app.js`. Datums, as en duur: `WORDS` in `tijd.js`.
   Laagnamen: kolom `naam-en` in `lagen.txt`. Tijdsprongen: `en` in `PRESETS`.
@@ -211,7 +211,7 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
   `P27=… & P106=Q1028181` voor Nederlandse schilders) of een kopje van Vital articles (`va=People:Explorers`).
   Beroepen liever via Vital articles: Wikidata's P106 telt bijberoepen mee (Goethe en Leonardo als componist).
   `+Q…` en `-Q…` aan het eind zetten een item erbij of eraf.
-- `python3 tijdkaart/_kandidaten/kandidaten.py --categorieen` zoekt de leden op en schrijft `categorie-leden.txt`
+- `python3 _kandidaten/kandidaten.py --categorieen` zoekt de leden op en schrijft `categorie-leden.txt`
   (leden met de meeste Wikipedia-taalversies eerst) plus een leesbare controlelijst
   `_kandidaten/categorieen-controle.txt` (lokaal). Cache in `_kandidaten/.cache/`, 30 dagen.
 - De pagina leest alleen die twee bestanden; geen Wikidata tijdens het gebruik. Een categorie telt de items die nu
@@ -229,7 +229,7 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - Versleepbaar aan de kop, met muis of vinger, en altijd helemaal binnen de kaart; wat je het laatst pakt ligt
   bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag. De plek geldt zolang de pagina open is; niet bewaard.
 
-localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.extra` (extra lijsten aan/uit), `crashalot-taal` (taal).
+localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.extra` (extra lijsten aan/uit), `tk.taal` (taal).
 
 ## Extra lijsten (`extra/`)
 
@@ -257,19 +257,19 @@ vondstjaar, verkeerde laag); dat gaat voor `toestaan.tsv`. Na een wijziging haal
 uit alle bestaande lijsten. Alleen standaardbibliotheek, Python 3.9+.
 
 ```
-python3 tijdkaart/_kandidaten/kandidaten.py History --extra
-python3 tijdkaart/_kandidaten/kandidaten.py Arts --sectie Music --extra     # alleen muziek → arts-music.txt
-python3 tijdkaart/_kandidaten/kandidaten.py Arts --zonder Music --extra     # de rest → arts-zonder-music.txt
+python3 _kandidaten/kandidaten.py History --extra
+python3 _kandidaten/kandidaten.py Arts --sectie Music --extra     # alleen muziek → arts-music.txt
+python3 _kandidaten/kandidaten.py Arts --zonder Music --extra     # de rest → arts-zonder-music.txt
 ```
 
 `--sectie` / `--zonder` filteren op het kopje van de sectie op de Wikipedia-pagina, zodat een deel een eigen,
 los uit te zetten lijst krijgt. Een item dat al in een andere extra lijst staat, komt niet nog eens.
 
 ```
-python3 tijdkaart/_kandidaten/kandidaten.py History
-python3 tijdkaart/_kandidaten/kandidaten.py "People/Scientists, inventors, and mathematicians"
-python3 tijdkaart/_kandidaten/kandidaten.py --niveau 3          # de 1000 kernonderwerpen
-python3 tijdkaart/_kandidaten/kandidaten.py History --max 0     # alle kandidaten, niet alleen de top 150
+python3 _kandidaten/kandidaten.py History
+python3 _kandidaten/kandidaten.py "People/Scientists, inventors, and mathematicians"
+python3 _kandidaten/kandidaten.py --niveau 3          # de 1000 kernonderwerpen
+python3 _kandidaten/kandidaten.py History --max 0     # alle kandidaten, niet alleen de top 150
 ```
 
 - Thema = deelpagina van `Wikipedia:Vital articles/Level/4/…` (History, Technology, Arts, People/…).
