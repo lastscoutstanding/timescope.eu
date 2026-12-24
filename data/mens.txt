@@ -69,7 +69,7 @@ ca.-801 | -146 | mens | 3 | Carthago | Voorstad van Tunis, vroeger een belangrij
 -800 |  | mens | 3 | Petra | In rots gehouwen stad in Jordanië | Q5788 | Petra | Ancient rock-cut historical city in Jordan
 -753 | -509 | mens | 2 | Romeins Koninkrijk | Koninkrijk rond de stad Rome en de voorloper van het Romeinse Rijk | Q201038 | Roman Kingdom | Period of Roman history when the city and its territory were ruled by kings (c.753–c.509 BC)
 -753 |  | mens | 3 | Oude Rome | Rond 8e eeuw v.Chr. ontstane stadstaat in Latium, die het Middellandse Zeegebied zou gaan domineren | Q1747689 | Ancient Rome | Country that began growing on the Italian Peninsula from the 8th century BC
-ca.-700 | 1521 | mens | 2 | Zapotec civilization |  | Q844750 | Zapotec civilization | Mesoamerican civilization that flourished in the Valley of Oaxaca in Mesoamerica
+ca.-700 | 1521 | mens | 2 | Zapoteken |  | Q844750 | Zapotec civilization | Mesoamerican civilization that flourished in the Valley of Oaxaca in Mesoamerica
 ca.-678 | ca.-550 | mens | 2 | Meden | Historisch volk uit Iran | Q8735 | Medes | Ancient Iranian People
 ca.-600 |  | mens | 3 | Pompeï | Antieke stad bij Napels, Italië | Q43332 | Pompeii | Ancient Roman city near modern Naples, Italy
 ca.-590 | ca.350 | mens | 2 | Meroë | Archeologische vindplaats in Soedan | Q5780 | Meroë | Ancient city from Nubia along the eastern bank of the Nile River in Northern Sudan
@@ -124,7 +124,7 @@ ca.100 | ca.960 | mens | 2 | Koninkrijk Aksum | Historisch land | Q139377 | King
 235 | 284 | mens | 2 | Crisis van de derde eeuw |  | Q329838 | Crisis of the Third Century | Roman Imperial government crisis (235–284)
 266 | 420 | mens | 2 | Jin-dynastie | 265-420 | Q7352 | Jin dynasty | Chinese dynasty (266–420)
 ca.320 | ca.550 | mens | 2 | Guptarijk |  | Q11774 | Gupta Empire
-330 | 1922 | mens | 3 | Constantinopel | Stad in het Romeinse en Ottomaanse Rijk, vroegere naam van Instanbul | Q16869 | Constantinople | Capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turkey
+330 | 1922 | mens | 3 | Constantinopel | Hoofdstad van het Oost-Romeinse en later het Ottomaanse Rijk; nu Istanbul. | Q16869 | Constantinople | Capital of the Eastern Roman and later the Ottoman Empire; now Istanbul.
 330 | 1453 | mens | 4 | Byzantijnse Rijk | Het Oost-Romeinse Rijk, met Constantinopel als hoofdstad. | Q12544 | Byzantine Empire | The Eastern Roman Empire, with Constantinople as its capital.
 395 | 476 | mens | 3 | West-Romeinse Rijk | Onafhankelijk bestuurde westelijke provincies van het Romeinse Rijk | Q42834 | Western Roman Empire | Independently administered western provinces of the Roman Empire
 400 | 900 | mens | 2 | Tiwanaku | Archeologische vindplaats in Bolivia | Q61750 | Tiwanaku | Archaeological site in Bolivia
@@ -142,7 +142,7 @@ ca.601 | 1240 | mens | 2 | Wolga-Bulgarije | Historisch land | Q185488 | Volga B
 618 | 1048 | mens | 3 | Chazaren |  | Q173282 | Khazars | Historical semi-nomadic Turkic ethnic group
 618 | 907 | mens | 3 | Tang-dynastie |  | Q9683 | Tang dynasty
 618 | 842 | mens | 2 | Tibetaans rijk | Historisch land | Q2431480 | Tibetan Empire | Former empire (618–842) centered on the Tibetan Plateau
-622 | 750 | mens | 2 | Islamitisch kalifaat | Historisch proces vanaf de 7e eeuw | Q275918 | Early Muslim conquests | Historical process in 7th–8th centuries CE
+622 | 750 | mens | 2 | Vroege islamitische veroveringen | Historisch proces vanaf de 7e eeuw | Q275918 | Early Muslim conquests | Historical process in 7th–8th centuries CE
 629 | ca.1050 | mens | 2 | Byzantijns-Arabische oorlogen | Reeks van militaire conflicten tussen het uitbreidende Arabische Rijk en Byzantine Empire | Q29100 | Arab–Byzantine wars | Series of wars between the 7th and 11th centuries
 632 | 661 | mens | 2 | Rashidun-kalifaat |  | Q12490507 | Rashidun Caliphate
 633 | 654 | mens | 2 | Arabische verovering van Perzië |  | Q887684 | Muslim conquest of Persia | Historical event (633–651) during which the Rashidun caliphate conquered the Sasanian empire
@@ -158,12 +158,12 @@ ca.700 |  | mens | 3 | Normandiërs | Middeleeuwse volk in Europa | Q83418 | Nor
 754 | 1870 | mens | 3 | Kerkelijke Staat | Historisch land (756–1870) | Q170174 | Papal States | Territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870
 755 | 763 | mens | 2 | An Lushan-opstand |  | Q253774 | An Lushan rebellion | Rebellion against the Tang dynasty of China in 755 C.E
 756 | 929 | mens | 2 | Emiraat Córdoba | (756-929) | Q1337854 | Umayyad state of Córdoba | Independent emirate in the Iberian Peninsula (756–929)
-800 | 1600 | mens | 2 | Mississippian culture | Etnische groep | Q1052095 | Mississippian period | Mound-building Native American culture in Midwestern, Eastern, and Southeastern United States
+800 | 1600 | mens | 2 | Mississippicultuur | Etnische groep | Q1052095 | Mississippian period | Mound-building Native American culture in Midwestern, Eastern, and Southeastern United States
 800 | 888 | mens | 3 | Karolingische Rijk | Karel de Grote wordt in 800 tot keizer gekroond. | Q31929 | Carolingian Empire | Charlemagne is crowned emperor in 800.
 ca.801 |  | mens | 2 | Mamelukken | Niet-Arabische slaaf-soldaten | Q947784 | Mamluk | Slave soldiers, mercenaries, or warriors of the Islamic world (9th-19th centuries)
 802 | 1431 | mens | 2 | Khmer-rijk |  | Q201705 | Khmer Empire | 802–1431 empire in Southeast Asia
 833 | 907 | mens | 2 | Groot-Moravische Rijk | Voormalige Slavische staat in Midden-Europa | Q193152 | Great Moravia | 9th-century Slavic state
-843 | 1806 | mens | 2 | Kingdom of Germany | Historisch land | Q175211 | Kingdom of Germany | 10th-century kingdom of Germany
+843 | 1806 | mens | 2 | Koninkrijk Duitsland | Historisch land | Q175211 | Kingdom of Germany | 10th-century kingdom of Germany
 849 | 1297 | mens | 2 | Pagan | Historisch koninkrijk in Myanmar | Q888574 | Pagan Kingdom | Burmese kingdom (849–1297)
 862 | 1598 | mens | 2 | Ruriken | Adellijke familie | Q210398 | Rurikids | Ruling dynasty in Kievan Rus
 880 | 1477 | mens | 2 | Hertogdom Bourgondië |  | Q4712 | Duchy of Burgundy | Vassal territory of France, 918–1482
@@ -175,7 +175,7 @@ ca.901 |  | mens | 2 | Bojaren | Feodale aristocratie | Q203563 | Boyar | Highes
 916 | 1125 | mens | 2 | Liao-dynastie |  | Q4958 | Liao dynasty | Khitan imperial dynasty in East Asia (916-1125), controlling northern and northeastern China, Mongolia, Russian Far East and North Korea
 918 | 1392 | mens | 2 | Goryeo | Historisch land | Q28208 | Goryeo | Ancient kingdom in the Korean peninsula (918–1392)
 927 | 1707 | mens | 3 | Koninkrijk Engeland | Historisch soeverein land op de Britse Eilanden (927–1649; 1660–1707) | Q179876 | Kingdom of England | Historic kingdom on the British Isles (927–1649; 1660–1707)
-ca.951 | 1826 | mens | 2 | Tuʻi Tonga Empire | Historisch land | Q842390 | Tuʻi Tonga Empire | Former country
+ca.951 | 1826 | mens | 2 | Rijk van Tonga | Historisch land | Q842390 | Tuʻi Tonga Empire | Former country
 960 | 1279 | mens | 2 | Song-dynastie |  | Q7462 | Song dynasty
 962 | 1806 | mens | 3 | Heilige Roomse Rijk |  | Q12548 | Holy Roman Empire
 987 | 1791 | mens | 3 | Koninkrijk Frankrijk | Koninkrijk in West-Europa, van 987 tot 1791 | Q70972 | Kingdom of France | Monarchical state that ruled France from 987 to 1792, and again from 1814 to 1848 (except during the Hundred Days in 1815)
@@ -185,15 +185,15 @@ ca.1020 | 1918 | mens | 3 | Habsburg | Europees geslacht | Q65968 | House of Hab
 1035 | 1707 | mens | 2 | Koninkrijk Aragón | Historisch land (1035-1707) | Q199442 | Kingdom of Aragon | Medieval and early modern state in the Iberian Peninsula (1035-1707)
 1037 | 1194 | mens | 2 | Seltsjoekenrijk | Historisch land | Q3708094 | Seljuk Empire | Turco-Persian Sunni Muslim empire (1037–1194)
 1040 | 1147 | mens | 2 | Almoraviden |  | Q75613 | Almoravid dynasty | Berber dynasty that once ruled over Al-Andalus and Maghreb
-1050 |  | mens | 2 | Cahokia | Museum in Illinois | Q333661 | Cahokia | Archaeological site near East St. Louis, Illinois, USA
+1050 |  | mens | 2 | Cahokia | Grote stad van de Mississippicultuur met aarden heuvels, in het huidige Illinois. | Q333661 | Cahokia | Large city of the Mississippian culture with earthen mounds, in present-day Illinois.
 1054 |  | mens | 3 | Oosters Schisma | Scheuring binnen de christelijke kerk | Q51648 | East–West Schism | Division of Christianity into two large parts in 1054
 1065 | 1833 | mens | 2 | Koninkrijk Castilië | Europese soevereine staat van 1065 tot 1230. Van 1230 tot 1833 was het de territoriale jurisdictie van de Kroon van Castilië | Q179293 | Kingdom of Castile | European sovereign state (1065–1230)
 1066 | 1075 | mens | 2 | Normandische verovering van Engeland |  | Q200485 | Norman Conquest | 1066 invasion and conquest of England by Normans
 1075 | 1124 | mens | 2 | Investituurstrijd | Machtsstrijd tussen de Rooms-Duitse keizer en de paus van Rome tijdens de 11e en 12e eeuw | Q154764 | Investiture Controversy | Conflict between church and state in medieval Europe over the ability to appoint local church officials
 1077 | 1307 | mens | 2 | Sultanaat van Rûm | Historisch sultanaat in Anatolië | Q975405 | Sultanate of Rum | Former sultanate in Anatolia
-1077 | 1231 | mens | 2 | Khwarazmian Empire |  | Q63134381 | Khwarazmian Empire | Former empire in Central Asia
+1077 | 1231 | mens | 2 | Rijk van Chorasmië |  | Q63134381 | Khwarazmian Empire | Former empire in Central Asia
 1096 | 1291 | mens | 3 | Kruistochten |  | Q12546 | Crusades
-ca.1100 | 1900 | mens | 2 | Kanem-Bornu Empire | Historisch land | Q1139762 | Kanem–Bornu Empire | Former country in Africa
+ca.1100 | 1900 | mens | 2 | Kanem-Bornu | Historisch land | Q1139762 | Kanem–Bornu Empire | Former country in Africa
 1115 | 1234 | mens | 2 | Jin-dynastie | 1115-1234 | Q5066 | Jin dynasty | Jurchen dynasty that ruled in northern China 1115–1234 and its eponymous empire
 1118 | 1312 | mens | 3 | Tempeliers | Kruisridderorde | Q41300 | Knights Templar | Medieval Christian military order, 1118–1312
 ca.1120 | ca.1390 | mens | 2 | Ghibellijnen |  | Q187742 | Guelphs and Ghibellines | Rival political factions in medieval Italy
@@ -251,9 +251,9 @@ ca.1450 | 1572 | mens | 3 | Machu Picchu | Archeologische vindplaats in Peru | Q
 1453 |  | mens | 3 | Val van Constantinopel |  | Q160077 | Fall of Constantinople
 1455 | 1487 | mens | 2 | Rozenoorlogen | Oorlog in middeleeuws Engeland | Q127751 | Wars of the Roses | Dynastic civil war in England from 1455 to 1487
 1464 | 1591 | mens | 2 | Songhai-rijk | Historisch land | Q202687 | Songhai Empire | Former state located in western Africa
-1465 | 1847 | mens | 2 | Kazakh Khanate | Historisch land | Q1433867 | Kazakh Khanate | Former Islamic monarchy in Central Asia, a successor to the Golden Horde
+1465 | 1847 | mens | 2 | Kazachse Kanaat | Historisch land | Q1433867 | Kazakh Khanate | Former Islamic monarchy in Central Asia, a successor to the Golden Horde
 1478 | 1834 | mens | 2 | Spaanse inquisitie | Kerkelijk rechtssysteem onder controle van de koningen van Spanje (1478-1834) | Q184725 | Spanish Inquisition | Ecclesiastical court system under the control of the kings of Spain (1478-1834)
-1485 | 1752 | mens | 2 | Taungoo Dynasty | Historisch land | Q519718 | Toungoo dynasty | Ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752
+1485 | 1752 | mens | 2 | Taungoo-dynastie | Historisch land | Q519718 | Toungoo dynasty | Ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752
 1492 |  | mens | 5 | Columbus bereikt Amerika |  | Q18578423 | Columbus reaches the Americas
 1492 |  | mens | 2 | Europese kolonisatie van Amerika |  | Q184716 | European colonization of the Americas | European colonization of the Americas between 1492 and c.1800
 1492 | 1976 | mens | 3 | Spaanse Rijk | Historisch land | Q80702 | Spanish Empire | Colonial empire governed by Spain between 1492 and 1976
@@ -261,16 +261,16 @@ ca.1450 | 1572 | mens | 3 | Machu Picchu | Archeologische vindplaats in Peru | Q
 1494 | 1559 | mens | 2 | Italiaanse Oorlogen |  | Q273348 | Italian Wars | Wars in Italy from the 15th to 16th centuries
 1494 |  | mens | 2 | Verdrag van Tordesillas |  | Q180897 | Treaty of Tordesillas | Treaty dividing territory between Portugal and Spain
 1498 |  | mens | 2 | Vasco da Gama bereikt India | Over zee, rond Afrika. | Q951383 | Vasco da Gama reaches India | By sea, around Africa.
-ca.1500 | 1785 | mens | 2 | Khanate of Bukhara | Historisch land | Q577668 | Khanate of Bukhara | Former state (16th–18th century) in Central Asia, centered on Bukhara
+ca.1500 | 1785 | mens | 2 | Kanaat van Buchara | Historisch land | Q577668 | Khanate of Bukhara | Former state (16th–18th century) in Central Asia, centered on Bukhara
 1501 | 1736 | mens | 2 | Safawiden |  | Q161205 | Safavid dynasty | Dynasty from Safi-ad-din Ardabili generation and ruler of Safavid Iran (1501–1736)
-1505 | 1821 | mens | 2 | Sennar Sultanate |  | Q1475713 | Funj Sultanate | Funj sultanate in Sudan (1505–1821)
+1505 | 1821 | mens | 2 | Sultanaat Sennar |  | Q1475713 | Funj Sultanate | Funj sultanate in Sudan (1505–1821)
 1519 | 1522 | mens | 2 | Eerste reis rond de wereld | De expeditie van Magellaan. | Q1225170 | First voyage around the world | The Magellan expedition.
 1519 | 1521 | mens | 2 | Spaanse verovering van het Azteekse Rijk |  | Q828435 | Spanish conquest of the Aztec Empire | 16th-century Spanish invasion of Mesoamerica
 1525 | 1947 | mens | 3 | Pruisen | Voormalig land in Centraal-Europa | Q38872 | Prussia | Polity (duchy, kingdom, free state), 1525–1947
 ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afrikanen worden naar Amerika verscheept. | Q10701282 | Transatlantic slave trade | More than 12 million Africans are shipped to the Americas.
 1526 | 1857 | mens | 3 | Mogolrijk |  | Q33296 | Mughal Empire
 1527 | 1686 | mens | 2 | Sultanaten van de Dekan | Historisch land | Q1183649 | Deccan sultanates | Former country
-1532 | 1572 | mens | 2 | Spanish conquest of the Inca Empire |  | Q636771 | Spanish conquest of the Inca Empire | 1532 period of Spanish conquest in South America
+1532 | 1572 | mens | 2 | Spaanse verovering van het Incarijk |  | Q636771 | Spanish conquest of the Inca Empire | 1532 period of Spanish conquest in South America
 1534 | 1980 | mens | 2 | Franse koloniale rijk |  | Q179023 | French colonial empire | Set of territories that were under French rule primarily from the 17th century to the late 1960s
 1545 | 1648 | mens | 3 | Contrareformatie | Politieke en religieuze reactie van het katholicisme op de protestantse Reformatie | Q128168 | Counter-Reformation | Catholic political and religious response to the Protestant Reformation and earlier reformism
 1547 | 1721 | mens | 2 | Tsaardom Rusland | Historisch land | Q186096 | Tsardom of Russia | Russian state from 1547 to 1721
@@ -290,7 +290,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1613 | 1917 | mens | 2 | Huis Romanov | Keizerlijk huis van Rusland | Q112707 | House of Romanov | Imperial dynasty of Russia
 1618 | 1648 | mens | 2 | Dertigjarige Oorlog |  | Q2487 | Thirty Years' War
 1622 | 1924 | mens | 2 | Amerikaans-indiaanse oorlogen |  | Q849680 | American Indian Wars | Frontier conflicts between American, Canadian and European settlers and Indigenous peoples of the Americas
-1634 | 1758 | mens | 2 | Zunghar Khanate | Historisch land | Q1923401 | Dzungar Khanate | Oirat Mongolian Khanate based in Dzungaria from 1634–1758, referred as the Last great Nomadic empire
+1634 | 1758 | mens | 2 | Dzjoengaarse Kanaat | Historisch land | Q1923401 | Dzungar Khanate | Oirat Mongolian Khanate based in Dzungaria from 1634–1758, referred as the Last great Nomadic empire
 1642 | 1651 | mens | 3 | Engelse Burgeroorlog |  | Q80330 | English Civil War | Series of armed conflicts and political machinations between Parliamentarians and Royalists
 1644 | 1912 | mens | 3 | Qing-dynastie |  | Q8733 | Qing dynasty
 1648 | 1764 | mens | 2 | Kozakken-Hetmanaat | Historisch land | Q212439 | Cossack Hetmanate | 1649–1764 Cossack state in Ukraine
@@ -304,19 +304,19 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1701 | 1714 | mens | 2 | Spaanse Successieoorlog | Europese oorlog (1701-1713) | Q150701 | War of the Spanish Succession | Major European conflict (1700–1714) after the death of Charles II
 1721 | 1917 | mens | 3 | Keizerrijk Rusland | Periode 1721-1917 | Q34266 | Russian Empire | Former empire in Eurasia and North America (1721–1917)
 1740 | 1748 | mens | 2 | Oostenrijkse Successieoorlog | Europese oorlog (1740-1748) | Q32929 | War of the Austrian Succession | 1740–1748 war
-1752 | 1885 | mens | 2 | Konbaung Dynasty |  | Q1062422 | Konbaung dynasty | Last dynasty of Myanmar, that ruled the Third Empire of Myanmar
+1752 | 1885 | mens | 2 | Konbaung-dynastie |  | Q1062422 | Konbaung dynasty | Last dynasty of Myanmar, that ruled the Third Empire of Myanmar
 1754 | 1763 | mens | 2 | Franse en Indiaanse Oorlog |  | Q154697 | French and Indian War | North American theatre of the worldwide Seven Years' War
 1755 |  | mens | 2 | Aardbeving Lissabon 1755 |  | Q191055 | 1755 Lisbon earthquake | Earthquake in 1755
 1756 | 1763 | mens | 3 | Zevenjarige Oorlog | 1756-1763 | Q33143 | Seven Years' War | Global war among European powers (1756–1763)
-1765 | 1769 | mens | 2 | Sino-Burmese War |  | Q3237019 | Sino-Burmese War | 1765 Qing-Konbaung conflict
-1769 | 1770 | mens | 2 | Great Bengal famine of 1770 |  | Q2477522 | Great Bengal famine of 1770 | Famine affecting lower regions of India in 1770
+1765 | 1769 | mens | 2 | Chinees-Birmaanse Oorlog |  | Q3237019 | Sino-Burmese War | 1765 Qing-Konbaung conflict
+1769 | 1770 | mens | 2 | Hongersnood in Bengalen |  | Q2477522 | Great Bengal famine of 1770 | Famine affecting lower regions of India in 1770
 1772 | 1795 | mens | 2 | Poolse Delingen |  | Q152006 | Partitions of Poland | Forced partition of the Polish–Lithuanian Commonwealth
 1775 | 1783 | mens | 2 | Amerikaanse Revolutie | Dertien koloniën maken zich los van Groot-Brittannië. | Q192769 | American Revolution | Thirteen colonies break away from Great Britain.
 1776 |  | mens | 4 | Onafhankelijkheid VS |  | Q127912 | US independence
 1789 | 1799 | mens | 4 | Franse Revolutie |  | Q6534 | French Revolution
 1791 | 1804 | mens | 2 | Haïtiaanse Revolutie | Eerste en enige succesvolle slavenopstand op het Westelijk halfrond | Q689128 | Haitian Revolution | 1791 slave revolt in the French colony of Saint-Domingue
 1792 | 1802 | mens | 2 | Franse revolutionaire oorlogen |  | Q207318 | French Revolutionary Wars | 1792–1802 series of conflicts between the French Republic and several European monarchies
-1799 | 1849 | mens | 2 | Sikh Empire | Historisch land | Q83572 | Sikh Empire | Empire on the Indian subcontinent (1799–1849)
+1799 | 1849 | mens | 2 | Sikhrijk | Historisch land | Q83572 | Sikh Empire | Empire on the Indian subcontinent (1799–1849)
 1800 | 1949 | mens | 3 | Nederlands-Indië | Nederlandse kolonie in Zuidoost-Azië | Q188161 | Dutch East Indies | Dutch colony in Southeast Asia and Oceania (1800–1949)
 1802 | 1945 | mens | 2 | Nguyen-dynastie |  | Q6500483 | Nguyễn dynasty | Imperial Vietnamese dynasty, 1802-1945
 1803 | 1815 | mens | 3 | Napoleontische oorlogen |  | Q15053704 | Napoleonic Wars
@@ -332,13 +332,13 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1815 | 1866 | mens | 2 | Duitse Bond | Duitse statenbond 1815-1866 | Q151624 | German Confederation | Confederation of states in Germany from 1815 to 1866
 1815 |  | mens | 2 | Koninkrijk der Nederlanden |  | Q29999 | Kingdom of the Netherlands
 1819 | 1831 | mens | 2 | Groot-Colombia | Historisch land | Q199821 | Gran Colombia | Republic in South and Central America from 1819 to 1831
-1821 | 1829 | mens | 2 | Griekse onafhankelijkheidsoorlog | Oorlog tussen de Grieken en de Turken (1821-1832) | Q182062 | Greek War of Independence | Greek rebellion against the Ottoman Empire (1821–1829)
+1821 | 1829 | mens | 2 | Griekse onafhankelijkheidsoorlog | Griekenland maakt zich los van het Ottomaanse Rijk. | Q182062 | Greek War of Independence | Greece breaks away from the Ottoman Empire.
 1822 | 1889 | mens | 2 | Keizerrijk Brazilië | Historisch land | Q217230 | Empire of Brazil | Empire in South America between 1822 and 1889
 1823 |  | mens | 2 | Monroedoctrine | Een beginsel in de buitenlandse politiek van de Verenigde Staten voor het eerst gepropageerd door James Monroe | Q181026 | Monroe Doctrine | US foreign policy regarding Latin American countries in 1823
 1830 | 1895 | mens | 2 | The Great Game | Conflict tussen het Britse en het Russische Rijk in Azië tijdens de victoriaanse tijd | Q216702 | Great Game | Political and diplomatic confrontation between Britain and Russia over the Central Asia region from 1830 to 1895
 1830 | 1830 | mens | 2 | Julirevolutie |  | Q214028 | July Revolution | July 1830 revolution in France
 1839 | 1842 | mens | 2 | Eerste Opiumoorlog |  | Q191282 | First Opium War | War between Great Britain and China in the 19th century
-1845 | 1852 | mens | 2 | Ierse hongersnood | 1845-1850 | Q188371 | Great Famine | 1845–1852 famine in Ireland
+1845 | 1852 | mens | 2 | Ierse hongersnood | Aardappelziekte leidt tot massale sterfte en emigratie. | Q188371 | Great Famine | Potato blight leads to mass death and emigration.
 1846 | 1848 | mens | 2 | Mexicaans-Amerikaanse Oorlog |  | Q6683 | Mexican–American War | Military conflict between the United States of America and Mexico from 1846 to 1848
 1848 | 1849 | mens | 2 | Revolutiejaar 1848 |  | Q3588 | Revolutions of 1848 | Series of political upheavals throughout Europe in 1848–49
 1851 | 1864 | mens | 2 | Taiping-opstand |  | Q192408 | Taiping Rebellion | Qing Dynasty era rebellion (1851–1864)
@@ -361,10 +361,10 @@ ca.1860 | ca.1890 | mens | 2 | Tweede industriële revolutie |  | Q217200 | Seco
 1878 | 1878 | mens | 2 | Congres van Berlijn | Internationaal congres van de Europese grootmachten in 1878 | Q151423 | Congress of Berlin | Meeting of representatives of the major European powers in 1878
 1879 | 1884 | mens | 2 | Salpeteroorlog | Oorlog Chili tegen Peru en Bolivia | Q152004 | War of the Pacific | War between Chile and a Bolivian-Peruvian alliance, 1879-1884
 1879 | 1879 | mens | 2 | Zoeloe-oorlog |  | Q228911 | Anglo-Zulu War | War between the British Empire and the Zulu Kingdom fought in the Zulu lands in South Africa in 1879
-ca.1880 | ca.1920 | mens | 2 | New Imperialism |  | Q304121 | New Imperialism | Period of colonial expansion by European powers, the United States and the Empire of Japan during the late 19th and early 20th centuries
+ca.1880 | ca.1920 | mens | 2 | Modern imperialisme |  | Q304121 | New Imperialism | Period of colonial expansion by European powers, the United States and the Empire of Japan during the late 19th and early 20th centuries
 1885 | 1914 | mens | 2 | Wedloop om Afrika | Europese mogendheden verdelen Afrika. | Q179848 | Scramble for Africa | European powers divide Africa among themselves.
 1885 | 1908 | mens | 2 | Kongo-Vrijstaat | Historisch land | Q76048 | Congo Free State | Area in Central Africa controlled by Leopold II of Belgium (1885–1908)
-1885 | 1947 | mens | 2 | Indiaase onafhankelijkheids beweging |  | Q12444025 | Indian independence movement | Indian national movement seeking to end British rule
+1885 | 1947 | mens | 2 | Indiase onafhankelijkheidsbeweging |  | Q12444025 | Indian independence movement | Indian national movement seeking to end British rule
 1887 | 1954 | mens | 2 | Unie van Indochina |  | Q185682 | French Indochina | Federal state in Southeast Asia
 1894 | 1906 | mens | 2 | Dreyfusaffaire | Frans gerechtelijk schandaal rond 1900 | Q173457 | Dreyfus affair | 1894–1906 political scandal in France
 1894 | 1895 | mens | 2 | Eerste Chinees-Japanse Oorlog | Oorlog tussen China en Japan over Korea (1894-1895) | Q178687 | First Sino-Japanese War | 1894–1895 war between the Qing dynasty and the Empire of Japan over influence in Joseon, fought chiefly in Joseon
@@ -374,12 +374,12 @@ ca.1880 | ca.1920 | mens | 2 | New Imperialism |  | Q304121 | New Imperialism | 
 1899 | 1902 | mens | 2 | Tweede Boerenoorlog | Oorlog tussen de Nederlandstalige Boeren van de Zuid-Afrikaansche Republiek (Transvaal) en de Oranje Vrijstaat enerzijds, en het Britse Rijk | Q215112 | Second Boer War | War between two Boer Republics (South African Republic and Orange Free State) and the United Kingdom
 1899 | 1901 | mens | 2 | Bokseropstand |  | Q150229 | Boxer Rebellion | Anti-imperialist uprising which took place in China 1899-1901
 1904 | 1905 | mens | 3 | Russisch-Japanse Oorlog |  | Q159950 | Russo-Japanese War | Conflict between the Russian and Japanese empires from 1904 to 1905
-1905 | 1911 | mens | 2 | Persian Constitutional Revolution |  | Q1368440 | Persian Constitutional Revolution | A movement for the Constitution of Iran monarchy in 1905 to 1911
+1905 | 1911 | mens | 2 | Perzische Constitutionele Revolutie |  | Q1368440 | Persian Constitutional Revolution | A movement for the Constitution of Iran monarchy in 1905 to 1911
 1905 | 1907 | mens | 2 | Revolutie van 1905 | Mislukte opstand in Rusland | Q184928 | Russian Revolution of 1905 | Wave of mass political and social unrest that spread through vast areas of the Russian Empire
 1910 | 1920 | mens | 2 | Mexicaanse Revolutie | Revolutie in Mexico (1910) | Q214426 | Mexican Revolution | Nationwide armed struggle in Mexico (1910–1920)
 1911 | 1912 | mens | 2 | Xinhai-revolutie |  | Q190517 | 1911 Revolution | Revolution in China that overthrew the Qing dynasty and established the Republic of China
 1912 | 1913 | mens | 2 | Balkanoorlogen | Militaire conflicten op de Balkan, in de jaren 1912-1913 | Q165725 | Balkan Wars | Two consecutive wars in 1912 and 1913
-1912 | 1912 | mens | 2 | Sinking of the Titanic |  | Q2577588 | Sinking of the Titanic | Maritime disaster in the North Atlantic Ocean on the night of 14–15 April 1912
+1912 | 1912 | mens | 2 | Ondergang van de Titanic |  | Q2577588 | Sinking of the Titanic | Maritime disaster in the North Atlantic Ocean on the night of 14–15 April 1912
 1914 | 1918 | mens | 5 | Eerste Wereldoorlog |  | Q361 | First World War
 1914 | 1918 | mens | 2 | Balkanfront |  | Q789406 | Balkan Front | 1914 campaign of World War I
 1914 | 1918 | mens | 2 | Oostfront | Eerste Wereldoorlog | Q154573 | Eastern Front | Theatre of World War I
@@ -407,7 +407,7 @@ ca.1880 | ca.1920 | mens | 2 | New Imperialism |  | Q304121 | New Imperialism | 
 1933 | 1945 | mens | 3 | Holocaust | Systematische Jodenvervolging en genocide door de nazi's | Q2763 | The Holocaust | Genocide of around 6 million Jews by Nazi Germany, other Axis powers and local collaborators in occupied territories
 1933 | 1945 | mens | 3 | Nazi-Duitsland | Duitse Rijk van 1933 tot 1945 | Q7318 | Nazi Germany | Germany from 1933 to 1945 while under control of the Nazi Party
 1933 | ca.1939 | mens | 2 | New Deal | VS | Q186356 | New Deal | Economic programs of U.S. president Franklin D. Roosevelt
-1935 | 1937 | mens | 2 | Tweede Italiaans-Ethiopische Oorlog |  | Q94916 | Second Italo-Ethiopian War | 1935-1936 war between Italy and Ethiopia
+1935 | 1937 | mens | 2 | Tweede Italiaans-Ethiopische Oorlog | Italië onder Mussolini verovert Ethiopië. | Q94916 | Second Italo-Ethiopian War | Italy under Mussolini conquers Ethiopia.
 1936 | 1939 | mens | 3 | Spaanse Burgeroorlog | Conflict in Spanje van 17 juli 1936 tot 1 april 1939 | Q10859 | Spanish Civil War | War between the Republicans and the Nationalists in Spain from 1936 to 1939
 1936 | 1938 | mens | 2 | Grote Zuivering |  | Q187650 | Great Purge | Soviet campaign of political repression, imprisonment, and execution (August 1936 - March 1938)
 1937 | 1945 | mens | 3 | Tweede Chinees-Japanse Oorlog | Oorlog tussen China en Japan van 1937 tot 1945 | Q170314 | Second Sino-Japanese War | Japanese invasion of China (1937–1945)
@@ -416,15 +416,15 @@ ca.1880 | ca.1920 | mens | 2 | New Imperialism |  | Q304121 | New Imperialism | 
 1939 | 1945 | mens | 2 | Slag om de Atlantische Oceaan |  | Q157627 | Battle of the Atlantic | 1939 longest continuous military campaign in World War II
 1939 | 1945 | mens | 2 | Westfront | Tweede Wereldoorlog | Q216184 | Western Front | Military theatre of World War II encompassing Denmark, Norway, Luxembourg, Belgium, the Netherlands, the United Kingdom, France, Italy, and Germany
 ca.1940 | ca.1960 | mens | 2 | Groene revolutie |  | Q186050 | Green Revolution | Period of high agricultural technology transfer in the 1950s and 1960s
-1940 | 1945 | mens | 2 | Mediterranean and Middle East theatre of World War II |  | Q696817 | Mediterranean and Middle East theatre of World War II | Major theatre of operations during the Second World War
+1940 | 1945 | mens | 2 | Oorlog rond de Middellandse Zee |  | Q696817 | Mediterranean and Middle East theatre of World War II | Major theatre of operations during the Second World War
 1941 | 1945 | mens | 3 | Oostfront | Tweede Wereldoorlog | Q189266 | Eastern Front | 1941–1945 World War II theater
-1941 | 1945 | mens | 2 | Azië in de Tweede Wereldoorlog |  | Q184425 | Pacific War | Theater of World War II fought in the Pacific and Asia
+1941 | 1945 | mens | 2 | Oorlog in de Stille Oceaan |  | Q184425 | Pacific War | Theater of World War II fought in the Pacific and Asia
 1941 |  | mens | 3 | Aanval op Pearl Harbor | Verrassingsaanval door de Japanse Keizerlijke Marine in 1941 | Q52418 | Attack on Pearl Harbor | 1941 Japanese surprise attack on the U.S
 1942 | 1943 | mens | 3 | Slag om Stalingrad | Gebeurtenis tijdens de Tweede Wereldoorlog | Q38789 | Battle of Stalingrad | 1942 major battle of World War II
 1942 | 1946 | mens | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
 1944 | 1990 | mens | 2 | Oostblok |  | Q170541 | Eastern Bloc | Group of socialist states of Central and Eastern Europe
 1945 | ca.1975 | mens | 3 | Dekolonisatie |  | Q230533 | Decolonisation
-1945 | 1973 | mens | 1 | Post–World War II economic expansion |  | Q2634334 | Post–World War II economic expansion | Long period of worldwide economic growth following World War II
+1945 | 1973 | mens | 1 | Naoorlogse economische groei |  | Q2634334 | Post–World War II economic expansion | Long period of worldwide economic growth following World War II
 1945 | 1949 | mens | 2 | Indonesische onafhankelijkheidsstrijd | Gewapend en diplomatiek conflict tussen Indonesië en Nederland | Q1332160 | Indonesian National Revolution | Armed conflict and diplomatic struggle between Indonesia and the Dutch Empire
 1945 |  | mens | 3 | Verenigde Naties |  | Q1065 | United Nations
 1945 | 1945 | mens | 3 | Conferentie van Jalta | Conferentie van de geallieerden, februari 1945 | Q161227 | Yalta Conference | 1945 WWII Allied discussion of post-war reorganization
@@ -438,7 +438,7 @@ ca.1940 | ca.1960 | mens | 2 | Groene revolutie |  | Q186050 | Green Revolution 
 1950 | 1953 | mens | 3 | Koreaanse Oorlog | Oorlog tussen Noord-Korea en Zuid-Korea van 1950 tot 1953 | Q8663 | Korean War | War between North and South Korea, 1950–1953
 1953 |  | mens | 2 | Watersnoodramp | 1836 doden in Zeeland, Zuid-Holland en Noord-Brabant. | Q504934 | North Sea flood of 1953 | 1,836 dead in Zeeland, South Holland and North Brabant.
 1953 | 1959 | mens | 3 | Cubaanse Revolutie |  | Q11264 | Cuban Revolution | Revolution in Cuba starting in 1953 culminating in 1959
-1954 | 1968 | mens | 2 | African-American Civil Rights Movement |  | Q48537 | Civil rights movement | 1954–1968 U.S. nonviolent social movement
+1954 | 1968 | mens | 2 | Amerikaanse burgerrechtenbeweging |  | Q48537 | Civil rights movement | 1954–1968 U.S. nonviolent social movement
 1954 | 1962 | mens | 2 | Algerijnse oorlog |  | Q200790 | Algerian War | War between France and the Algerian independence movement from 1954 to 1962
 1955 | 1991 | mens | 3 | Warschaupact | Historisch militair bondgenootschap | Q41644 | Warsaw Pact | European Eastern Military Alliance (1954 – 1991)
 1955 | 1975 | mens | 3 | Vietnamoorlog | Gewapend conflict in Zuidoost-Azië | Q8740 | Vietnam War | Armed conflict in Vietnam, Laos and Cambodia, from 1955 to 1975
@@ -454,14 +454,14 @@ ca.1960 | ca.1975 | mens | 2 | Seksuele revolutie | Maatschappelijke revolutie |
 1970 | 1970 | mens | 2 | Cycloon Bhola |  | Q245551 | 1970 Bhola cyclone | North Indian cyclone in 1970
 1971 | 1971 | mens | 2 | Bengaalse vrijheidsoorlog |  | Q371394 | Bangladesh Liberation War | Conflict that led to the independence of the majority-Bengali country
 1973 | 1974 | mens | 2 | Oliecrisis van 1973 | Wereldwijd opzettelijk gecreëerd tekort aan aardolie | Q316817 | 1973 oil crisis | 1973 petroleum shortage
-1974 | 1991 | mens | 2 | Ethiopian Civil War |  | Q257724 | Ethiopian Civil War | Civil war in Ethiopia between 1974 and 1991
+1974 | 1991 | mens | 2 | Ethiopische Burgeroorlog |  | Q257724 | Ethiopian Civil War | Civil war in Ethiopia between 1974 and 1991
 1975 | 2002 | mens | 2 | Angolese burgeroorlog |  | Q12055176 | Angolan Civil War | Armed conflict in Angola between 1975 and 2002
 1975 | 1979 | mens | 2 | Cambodjaanse genocide | Genocide gepleegd door de Rode Khmer (1975-1979) | Q2885072 | Cambodian genocide | Genocide of as many as 3,000,000 Cambodians by communist Khmer Rogue in 1975–79
 1975 | 1983 | mens | 2 | Operatie Condor |  | Q156017 | Operation Condor | Series of anti-communist, anti-dissent campaigns in South America
 1976 |  | mens | 2 | Aardbeving Tangshan 1976 |  | Q462195 | 1976 Tangshan earthquake | Earthquake that occurred in 1976 Tangshan, Hebei, China
 1978 | 1979 | mens | 3 | Iraanse Revolutie | Revolutie in Iran die in 1978 begon en leidde tot de Islamitische Republiek Iran | Q126065 | Iranian Revolution | 1978–1979 revolution that overthrew the Iranian monarchy
 1978 |  | mens | 2 | Oorlog in Afghanistaan |  | Q1519107 | Afghan conflict | Armed conflicts in Afghanistan since 1978
-1978 |  | mens | 2 | Reform and opening up |  | Q1205521 | Reform and opening up | Reforms allowing more free markets in China since Deng Xiaoping
+1978 |  | mens | 2 | Economische hervormingen in China |  | Q1205521 | Reform and opening up | Reforms allowing more free markets in China since Deng Xiaoping
 1980 | 1988 | mens | 3 | Irak-Iranoorlog |  | Q82664 | Iran–Iraq War | 1980-1988 war between Iran and Iraq
 1983 | 2009 | mens | 2 | Sri Lankaanse Burgeroorlog | Gewapend conflict in Sri Lanka (1983-2009) | Q213394 | Sri Lankan civil war | Armed conflict in Sri Lanka (1983–2009) between the government and the separatist organization Liberation Tigers of Tamil Eelam
 1986 |  | mens | 3 | Kernramp van Tsjernobyl | Ongeluk in april 1986 met de kerncentrale V.I. Lenin in Oekraïne, destijds Sovjet-Unie | Q486 | Chernobyl disaster | 1986 nuclear accident in the Soviet Union
@@ -473,7 +473,7 @@ ca.1960 | ca.1975 | mens | 2 | Seksuele revolutie | Maatschappelijke revolutie |
 1991 |  | mens | 3 | Uiteenvallen van de Sovjet-Unie | Aspect van geschiedenis | Q5167679 | Dissolution of the Soviet Union | Process leading to the late-1991 breakup of the USSR
 1993 |  | mens | 2 | Europese Unie | Het Verdrag van Maastricht treedt in werking. | Q458 | European Union | The Maastricht Treaty comes into force.
 1994 | 1994 | mens | 3 | Rwandese genocide | Volkerenmoord in Rwanda uit 1994 | Q131297 | Rwandan genocide | 1994 genocide against the Tutsi in Rwanda in which 800,000 were killed
-1998 | 2003 | mens | 2 | Congolese Burgeroorlog |  | Q75756 | Second Congo War | War in Africa
+1998 | 2003 | mens | 2 | Tweede Congolese Oorlog |  | Q75756 | Second Congo War | War in Africa
 2001 |  | mens | 2 | Aanslagen van 11 september |  | Q10806 | September 11 attacks
 2001 |  | mens | 2 | Strijd tegen terrorisme | Militaire acties na 11 september 2001 | Q185729 | War on terror | Military campaign started after September 11 attacks
 2003 | 2011 | mens | 3 | Irakoorlog |  | Q545449 | Iraq War | 2003–2011 war after an American-led invasion
