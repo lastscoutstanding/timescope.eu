@@ -311,7 +311,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1765 | 1769 | mens | 2 | Chinees-Birmaanse Oorlog |  | Q3237019 | Sino-Burmese War | 1765 Qing-Konbaung conflict
 1769 | 1770 | mens | 2 | Hongersnood in Bengalen |  | Q2477522 | Great Bengal famine of 1770 | Famine affecting lower regions of India in 1770
 1772 | 1795 | mens | 2 | Poolse Delingen |  | Q152006 | Partitions of Poland | Forced partition of the Polish–Lithuanian Commonwealth
-1775 | 1783 | mens | 2 | Amerikaanse Revolutie | Dertien koloniën maken zich los van Groot-Brittannië. | Q192769 | American Revolution | Thirteen colonies break away from Great Britain.
+1775 | 1783 | mens | 3 | Amerikaanse Revolutie | Dertien koloniën maken zich los van Groot-Brittannië. | Q192769 | American Revolution | Thirteen colonies break away from Great Britain.
 1776 |  | mens | 4 | Onafhankelijkheid VS |  | Q127912 | US independence
 1789 | 1799 | mens | 4 | Franse Revolutie |  | Q6534 | French Revolution
 1791 | 1804 | mens | 2 | Haïtiaanse Revolutie | Eerste en enige succesvolle slavenopstand op het Westelijk halfrond | Q689128 | Haitian Revolution | 1791 slave revolt in the French colony of Saint-Domingue

@@ -22,7 +22,7 @@ ca.-2100 |  | cultuur | 1 | Ziggoerat van Ur | Archeologische vindplaats in Irak
 ca.-1500 | ca.-1200 | cultuur | 2 | Rigveda | Oudste heilige teksten van het hindoeïsme. | Q727413 | Rigveda | The oldest sacred texts of Hinduism.
 -1500 |  | cultuur | 3 | Zoroastrisme | Iraanse monotheïstische en dualistische religie gesticht door de profeet Zarathustra | Q9601 | Zoroastrianism | Iranian religion founded by Zoroaster
 -776 |  | cultuur | 2 | Eerste Olympische Spelen | Volgens de overlevering. | Q188468 | First Olympic Games | According to tradition.
-ca.-750 |  | cultuur | 2 | Ilias en Odyssee | Toegeschreven aan Homerus. | Q8275 | Iliad and Odyssey | Attributed to Homer.
+ca.-750 |  | cultuur | 3 | Ilias en Odyssee | Toegeschreven aan Homerus. | Q8275 | Iliad and Odyssey | Attributed to Homer.
 ca.-700 |  | cultuur | 3 | Chinese Muur | Verdedigingsmuren langs de historische noordgrens van China | Q12501 | Great Wall of China | Series of fortifications built along the historical border of China
 ca.-500 |  | cultuur | 3 | Begin van het boeddhisme |  | Q748 | Beginning of Buddhism
 ca.-500 |  | cultuur | 2 | Sofisten | Term voor een Oud-Griekse leraar | Q3750514 | Sophist | Teachers of 5th century BC Greece
