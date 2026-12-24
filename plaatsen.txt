@@ -170,3 +170,11 @@ Dinosauriërs | -30.1,-67.9
 De Grote Sterfte | 66,95
 Massa-extinctie Trias-Jura | 32,-6
 Walvissen terug naar zee | 33.6,72.5
+
+# ---- farao's zonder bekende geboorteplaats: hun hoofdstad of machtsbasis
+Psusennes I | 30.98,31.88
+Sjosjenq I | 30.57,31.51
+Piye | 18.54,31.83
+Taharqa | 18.54,31.83
+Psammetichus I | 30.96,30.77
+Amasis | 30.96,30.77

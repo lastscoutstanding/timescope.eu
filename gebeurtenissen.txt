@@ -11,6 +11,7 @@
 #   4.54Ga      4,54 miljard jaar geleden
 #   nu          (alleen als eind) loopt door tot vandaag
 #   ca. ervoor  datum is onzeker, bijvoorbeeld ca.-3100 of ca.1.9Ma
+#   reg. ervoor begin van een regering, voor personen zonder bekend geboortejaar: reg.-690 of reg.ca.-943
 #   Eind leeg = een moment in plaats van een periode.
 #
 # laag:   een id uit lagen.txt: kosmos, tijdvak (geologisch), periode (historisch), leven,
@@ -332,6 +333,12 @@ ca.1954 |  | cultuur | 1 | Rock-'n-roll | | Q7749
 ca.-1810 | -1750 | personen | 2 | Hammurabi | Koning van Babylon, bekend van zijn wetten. | Q36359
 ca.-1341 | -1323 | personen | 2 | Toetanchamon | | Q12154
 ca.-1303 | -1213 | personen | 2 | Ramses II | | Q1523
+reg.ca.-1047 | ca.-998 | personen | 1 | Psusennes I | Farao van de 21ste dynastie; zijn graf in Tanis werd vrijwel ongeschonden gevonden. | Q380676
+reg.ca.-943 | ca.-922 | personen | 1 | Sjosjenq I | Farao van Libische afkomst, stichter van de 22ste dynastie. | Q311811
+reg.ca.-744 | ca.-714 | personen | 1 | Piye | Ook Pianchi. Koning van Koesj (Nubië) die Egypte veroverde; 25ste dynastie. | Q315695
+reg.-690 | -664 | personen | 1 | Taharqa | Nubische farao van de 25ste dynastie; verloor Egypte aan de Assyriërs. | Q315714
+reg.-664 | -610 | personen | 1 | Psammetichus I | Stichter van de 26ste dynastie; verenigde Egypte vanuit Saïs. | Q328763
+reg.-570 | -526 | personen | 1 | Amasis | Farao van de 26ste dynastie, kort voor de Perzische verovering in 525 v.Chr. | Q312045
 ca.-604 | ca.-500 | personen | 3 | Laozi | Legendarische grondlegger van het taoïsme. | Q9333
 ca.-563 | ca.-483 | personen | 4 | Boeddha | Jaartallen onzeker; mogelijk leefde hij een eeuw later. | Q9441
 -551 | -479 | personen | 3 | Confucius | | Q4604
