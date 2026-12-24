@@ -6,7 +6,7 @@
 
 ca.7Ma |  | mens | 3 | Sahelanthropus | Mogelijk de oudste bekende mensachtige. | Q192383 | Sahelanthropus | Possibly the oldest known hominin.
 ca.3.2Ma |  | mens | 3 | 'Lucy' | Australopithecus afarensis: liep al rechtop. | Q245388 | 'Lucy' | Australopithecus afarensis: already walked upright.
-ca.2.4Ma | ca.1.4Ma | mens | 2 | Homo habilis | 'Handige mens': vroege mensachtige uit Oost-Afrika, met stenen werktuigen. | Q101373 | Homo habilis | 'Handy man': an early hominin from East Africa, with stone tools.
+ca.2.4Ma | ca.1.4Ma | mens | 2 | Homo habilis | 'Handige mens': vroege mensachtige uit het oosten en zuiden van Afrika, met stenen werktuigen. | Q101373 | Homo habilis | 'Handy man': an early hominin from eastern and southern Africa, with stone tools.
 ca.1.9Ma | ca.110ka | mens | 4 | Homo erectus | De eerste mensachtige die Afrika verliet. | Q101362 | Homo erectus | The first hominin to leave Africa.
 ca.400ka | ca.40ka | mens | 4 | Neanderthalers | Leefden in Europa en West-Azië. | Q40171 | Neanderthals | Lived in Europe and Western Asia.
 ca.300ka | nu | mens | 5 | Homo sapiens | De oudste fossielen komen uit Jebel Irhoud, Marokko. | Q5 | Homo sapiens | The oldest fossils come from Jebel Irhoud, Morocco.
@@ -182,7 +182,7 @@ ca.951 | 1826 | mens | 2 | Rijk van Tonga | Zeerijk in Polynesië, geleid door d
 1000 | 1946 | mens | 2 | Koninkrijk Hongarije | Gesticht door koning Stefanus; lange tijd verbonden met de Habsburgers. | Q171150 | Kingdom of Hungary | Central European monarchy (1000–1946)
 1005 | 1797 | mens | 2 | Republiek Genua | Handelsstad en zeemacht, grote rivaal van Venetië. | Q174306 | Republic of Genoa | Medieval and early modern maritime republic from (1005-1797)
 ca.1020 | 1918 | mens | 3 | Habsburg | Vorstenhuis dat onder meer over Oostenrijk, Spanje en de Nederlanden regeerde. | Q65968 | House of Habsburg | European imperial dynasty
-1035 | 1707 | mens | 2 | Koninkrijk Aragón | Koninkrijk in het noordoosten van Spanje, met Barcelona en bezittingen tot in Italië. | Q199442 | Kingdom of Aragon | Medieval and early modern state in the Iberian Peninsula (1035-1707)
+1035 | 1707 | mens | 2 | Koninkrijk Aragón | Koninkrijk in het noordoosten van Spanje; de koning regeerde ook over Catalonië en later Sicilië en Napels. | Q199442 | Kingdom of Aragon | Medieval and early modern state in the Iberian Peninsula (1035-1707)
 1037 | 1194 | mens | 2 | Seltsjoekenrijk | Turks rijk van Centraal-Azië tot Anatolië; zijn opmars leidde tot de kruistochten. | Q3708094 | Seljuk Empire | Turco-Persian Sunni Muslim empire (1037–1194)
 1040 | 1147 | mens | 2 | Almoraviden | Berberdynastie in Marokko en Al-Andalus; stichtte Marrakesh. | Q75613 | Almoravid dynasty | Berber dynasty that once ruled over Al-Andalus and Maghreb
 1050 |  | mens | 2 | Cahokia | Grote stad van de Mississippicultuur met aarden heuvels, in het huidige Illinois. | Q333661 | Cahokia | Large city of the Mississippian culture with earthen mounds, in present-day Illinois.
@@ -207,7 +207,7 @@ ca.1150 | ca.1300 | mens | 2 | Oostkolonisatie | Duitse kolonisten trekken naar 
 1190 |  | mens | 2 | Duitse Orde | Ridderorde die een eigen staat stichtte aan de Oostzee, in Pruisen. | Q48189 | Teutonic Order | Medieval military order founded c. 1190
 1198 | 1918 | mens | 2 | Koninkrijk Bohemen | Voorloper van Tsjechië, met Praag als hoofdstad. | Q42585 | Kingdom of Bohemia | Monarchy in Central Europe, predecessor of modern Czechia
 1199 | 1349 | mens | 2 | Galicië-Wolynië | Vorstendom in het westen van Oekraïne, opvolger van het Kievse Rijk. | Q239502 | Kingdom of Galicia–Volhynia | Principality in Central Europe
-ca.1201 | ca.1700 | mens | 2 | Ajuuraan state | Somalisch sultanaat dat de handel op de Indische Oceaan beheerste. | Q862532 | Ajuran Sultanate | Somali Muslim empire (13th-late 17th century)
+ca.1201 | ca.1700 | mens | 2 | Ajuuraan state | Somalisch sultanaat, actief in de handel op de Indische Oceaan. | Q862532 | Ajuran Sultanate | Somali Muslim empire (13th-late 17th century)
 1206 | 1526 | mens | 2 | Sultanaat van Delhi | Moslimsultans regeren over Noord-India, tot de komst van de Mogols. | Q229411 | Delhi Sultanate | 1206–1526 empire in the Indian subcontinent
 1206 | 1368 | mens | 4 | Mongoolse Rijk | Het grootste aaneengesloten landrijk ooit. | Q12557 | Mongol Empire | The largest contiguous land empire ever.
 1226 | 1400 | mens | 2 | Tran-dynastie | Vietnamese dynastie die drie Mongoolse invasies afsloeg. | Q3111454 | Trần dynasty | Imperial Vietnamese dynasty (1225–1400)
@@ -250,7 +250,7 @@ ca.1438 | 1533 | mens | 3 | Incarijk | Grootste rijk van het oude Amerika, langs
 ca.1450 | 1572 | mens | 3 | Machu Picchu | Incastad hoog in de Andes, waarschijnlijk een buitenverblijf van de keizer. | Q676203 | Machu Picchu | 15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site
 1453 |  | mens | 3 | Val van Constantinopel | Sultan Mehmet II neemt de stad in; einde van het Byzantijnse Rijk. | Q160077 | Fall of Constantinople | Sultan Mehmed II takes the city; end of the Byzantine Empire.
 1455 | 1487 | mens | 2 | Rozenoorlogen | De huizen Lancaster en York strijden om de Engelse troon; de Tudors winnen. | Q127751 | Wars of the Roses | Dynastic civil war in England from 1455 to 1487
-1464 | 1591 | mens | 2 | Songhai-rijk | Grootste rijk van West-Afrika, met de steden Gao en Timboektoe. | Q202687 | Songhai Empire | Former state located in western Africa
+1464 | 1591 | mens | 2 | Songhai-rijk | Een van de grootste rijken uit de Afrikaanse geschiedenis, met de steden Gao en Timboektoe. | Q202687 | Songhai Empire | Former state located in western Africa
 1465 | 1847 | mens | 2 | Kazachse Kanaat | Nomadenrijk op de steppe, voorloper van Kazachstan. | Q1433867 | Kazakh Khanate | Former Islamic monarchy in Central Asia, a successor to the Golden Horde
 1478 | 1834 | mens | 2 | Spaanse inquisitie | Kerkelijk rechtssysteem onder controle van de koningen van Spanje (1478-1834) | Q184725 | Spanish Inquisition | Ecclesiastical court system under the control of the kings of Spain (1478-1834)
 1485 | 1752 | mens | 2 | Taungoo-dynastie | Birmaanse dynastie met een tijd lang het grootste rijk van Zuidoost-Azië. | Q519718 | Toungoo dynasty | Ruling dynasty of Burma (Myanmar) from the mid-16th century to 1752
@@ -268,13 +268,13 @@ ca.1500 | 1785 | mens | 2 | Kanaat van Buchara | Oezbeeks rijk in Centraal-Azië
 1519 | 1521 | mens | 2 | Spaanse verovering van het Azteekse Rijk | Hernán Cortés neemt met inheemse bondgenoten Tenochtitlan in. | Q828435 | Spanish conquest of the Aztec Empire | 16th-century Spanish invasion of Mesoamerica
 1525 | 1947 | mens | 3 | Pruisen | Van hertogdom tot koninkrijk en grootmacht; de kern van het Duitse Keizerrijk. | Q38872 | Prussia | Polity (duchy, kingdom, free state), 1525–1947
 ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afrikanen worden naar Amerika verscheept. | Q10701282 | Transatlantic slave trade | More than 12 million Africans are shipped to the Americas.
-1526 | 1857 | mens | 3 | Mogolrijk | Islamitisch rijk in India, van Babur tot de bouwer van de Taj Mahal. | Q33296 | Mughal Empire | Islamic empire in India, from Babur to the builder of the Taj Mahal.
+1526 | 1857 | mens | 3 | Mogolrijk | Islamitisch rijk in India, gesticht door Babur; keizer Shah Jahan bouwde de Taj Mahal. | Q33296 | Mughal Empire | Islamic empire in India, founded by Babur; emperor Shah Jahan built the Taj Mahal.
 1527 | 1686 | mens | 2 | Sultanaten van de Dekan | Vijf sultanaten in het midden van India, veroverd door de Mogols. | Q1183649 | Deccan sultanates | Former country
 1532 | 1572 | mens | 2 | Spaanse verovering van het Incarijk | Francisco Pizarro neemt keizer Atahualpa gevangen; het verzet duurt tot 1572. | Q636771 | Spanish conquest of the Inca Empire | 1532 period of Spanish conquest in South America
 1534 | 1980 | mens | 2 | Franse koloniale rijk | Koloniën in Amerika en Azië, later vooral in Afrika. | Q179023 | French colonial empire | Set of territories that were under French rule primarily from the 17th century to the late 1960s
 1545 | 1648 | mens | 3 | Contrareformatie | Politieke en religieuze reactie van het katholicisme op de protestantse Reformatie | Q128168 | Counter-Reformation | Catholic political and religious response to the Protestant Reformation and earlier reformism
 1547 | 1721 | mens | 2 | Tsaardom Rusland | Van Ivan de Verschrikkelijke tot Peter de Grote; Rusland bereikt de Grote Oceaan. | Q186096 | Tsardom of Russia | Russian state from 1547 to 1721
-1556 |  | mens | 2 | Aardbeving Shaanxi 1556 | Vermoedelijk de dodelijkste aardbeving ooit, met naar schatting 830.000 doden. | Q191293 | 1556 Shaanxi earthquake | Magnitude 8 Earthquake (23 Janaury 1556) in Shaanxi, China; regarded as deadliest earthquake in recorded history
+1556 |  | mens | 2 | Aardbeving Shaanxi 1556 | Een van de dodelijkste aardbevingen ooit: zo'n 100.000 directe doden, en veel meer door honger en ziekte. | Q191293 | 1556 Shaanxi earthquake | One of the deadliest earthquakes ever: about 100,000 killed directly, and many more by famine and disease.
 1558 | 1583 | mens | 2 | Lijflandse Oorlog | Rusland, Zweden, Denemarken en Polen-Litouwen strijden om de Baltische kust. | Q246863 | Livonian War | War in the Baltic region (1558-1583)
 1562 | 1598 | mens | 2 | Hugenotenoorlogen | Katholieken en protestanten strijden in Frankrijk, tot het Edict van Nantes. | Q673175 | French Wars of Religion | Religious and military conflicts between Protestants and Catholics in France from 1562 to 1598
 1568 | 1648 | mens | 4 | Tachtigjarige Oorlog | Opstand van de Nederlanden tegen Spanje. | Q164432 | Eighty Years' War | The revolt of the Low Countries against Spain.
@@ -283,7 +283,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1588 | 1795 | mens | 4 | Republiek der Zeven Verenigde Nederlanden | Zeven gewesten zonder koning; een wereldmacht in handel en scheepvaart. | Q170072 | Dutch Republic | Seven provinces without a king; a world power in trade and shipping.
 1592 | 1598 | mens | 2 | Japanse invasies van Korea | Toyotomi Hideyoshi valt twee keer aan; Korea en China houden stand. | Q576338 | Imjin War | 1592-1598 campaigns against Joseon by Toyotomi Hideyoshi
 1600 | 1874 | mens | 3 | Britse Oost-Indische Compagnie | Handelsbedrijf dat met een eigen leger grote delen van India ging besturen. | Q83164 | East India Company | British trading company (1600–1874)
-1602 | 1799 | mens | 4 | VOC | Handelsbedrijf met het Nederlandse monopolie op Azië; de eerste onderneming met vrij verhandelde aandelen. | Q159766 | Dutch East India Company (VOC) | Trading company with the Dutch monopoly on Asia; the first with freely traded shares.
+1602 | 1799 | mens | 4 | VOC | Handelsbedrijf met het Nederlandse monopolie op Azië; om de handel in zijn aandelen ontstond de Amsterdamse beurs. | Q159766 | Dutch East India Company (VOC) | Trading company with the Dutch monopoly on Asia; trade in its shares gave rise to the Amsterdam stock exchange.
 1603 | 1867 | mens | 2 | Tokugawa-shogunaat | Militaire regering in Japan (1603-1868) | Q205662 | Tokugawa shogunate | 1603–1868 Japanese military government
 1604 |  | mens | 2 | Enclosure | Wet om een stuk grond te voorzien van markeringen voor een eigendomsgrens | Q792164 | Enclosure | Legal process in England of consolidating (enclosing) small landholdings into larger farms
 1605 | 1618 | mens | 2 | Pools-Moskovitische Oorlog | Polen-Litouwen grijpt in tijdens de Russische Tijd der Troebelen en bezet Moskou. | Q1044829 | Polish–Russian War | 1605–1618 sequence of military conflicts and eastward invasions
@@ -295,7 +295,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1644 | 1912 | mens | 3 | Qing-dynastie | Laatste Chinese keizerlijke dynastie, van de Mantsjoes. | Q8733 | Qing dynasty | Last Chinese imperial dynasty, of the Manchus.
 1648 | 1764 | mens | 2 | Kozakken-Hetmanaat | Kozakkenstaat in Oekraïne, gesticht door Bohdan Chmelnytsky. | Q212439 | Cossack Hetmanate | 1649–1764 Cossack state in Ukraine
 1648 |  | mens | 2 | Vrede van Westfalen | Spanje erkent de Republiek; begin van de moderne statenwereld. | Q150995 | Peace of Westphalia | Spain recognises the Dutch Republic; the start of the modern system of states.
-1652 | 1784 | mens | 2 | Engels-Nederlandse oorlogen | Vier zeeoorlogen om de handel, met admiraal Michiel de Ruyter. | Q755170 | Anglo-Dutch wars | Series of wars during the 17th and 18 century
+1652 | 1784 | mens | 2 | Engels-Nederlandse oorlogen | Vier zeeoorlogen om handel en macht; Michiel de Ruyter vocht in de eerste drie. | Q755170 | Anglo-Dutch wars | Series of wars during the 17th and 18 century
 1670 | 1902 | mens | 2 | Ashanti | Rijk van de Akan in Ghana, bekend om goud en de Gouden Stoel. | Q722071 | Asante Empire | Former Akan empire centered around modern day Ghana
 1674 | 1818 | mens | 2 | Maratharijk | Hindoerijk in India dat de macht van de Mogols brak. | Q83618 | Maratha Empire | 1674–1818 empire in the Indian subcontinent
 1683 | 1699 | mens | 2 | Grote Turkse oorlog | Een christelijk verbond verdrijft de Ottomanen uit Hongarije. | Q74623 | Great Turkish War | Series of conflicts (1683–1699) between the Ottoman Empire and the Holy League (Habsburg Empire, Poland-Lithuania, Venice, Russia), ending with the latter's victory

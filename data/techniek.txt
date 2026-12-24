@@ -10,14 +10,14 @@ ca.402ka |  | techniek | 3 | Speer | Een van de oudste jachtwapens. | Q44475 | S
 ca.-29000 |  | techniek | 3 | Oven | Apparaat waarmee voedsel of (grond)stoffen tot een hoge temperatuur kunnen worden verhit | Q36539 | Oven | Enclosed chamber for heating other objects, often used to prepare food, finish ceramics, and purify substances
 ca.20ka |  | techniek | 2 | Aardewerk | De oudste potten komen uit China. | Q1377111 | Pottery | The oldest pots come from China.
 ca.-9000 |  | techniek | 2 | Graanopslag | Voorraadschuren uit het begin van de landbouw. | Q114768 | Granary | Storage building for grain
-ca.-5000 |  | techniek | 2 | Koper smelten | Het eerste metaal dat uit erts werd gewonnen. | Q130253 | Copper smelting | The first metal extracted from ore.
+ca.-5000 |  | techniek | 2 | Koper smelten | Een van de eerste metalen die uit erts werden gewonnen. | Q130253 | Copper smelting | One of the first metals extracted from ore.
 ca.-3500 |  | techniek | 3 | Het wiel | Eerst als pottenbakkersschijf en onder karren. | Q446 | The wheel | First as a potter's wheel and under carts.
 ca.-3300 |  | techniek | 3 | Brons | Koper met tin: harder dan koper alleen. | Q34095 | Bronze | Copper with tin: harder than copper alone.
 ca.-3200 |  | techniek | 5 | Schrift | Spijkerschrift in Mesopotamië; kort daarna hiërogliefen in Egypte. | Q8192 | Writing | Cuneiform in Mesopotamia; hieroglyphs in Egypt shortly after.
 ca.-1300 |  | techniek | 3 | Sikkel | Gebogen mes om graan te oogsten. | Q42233 | Sickle | Agricultural tool used for harvesting or cutting grass, consisting of a curved steel plate and a small handle
-ca.-1200 |  | techniek | 3 | IJzerbewerking | IJzer is sterker en makkelijker te vinden dan koper en tin. | Q964257 | Ironworking | Iron is stronger and easier to find than copper and tin.
+ca.-1200 |  | techniek | 3 | IJzerbewerking | IJzererts is op veel meer plekken te vinden dan koper en tin; met koolstof wordt het staal, harder dan brons. | Q964257 | Ironworking | Iron ore is far more widespread than copper and tin; with carbon it becomes steel, harder than bronze.
 ca.-1050 |  | techniek | 3 | Fenicisch alfabet | Voorloper van het Griekse en Latijnse alfabet. | Q26752 | Phoenician alphabet | Forerunner of the Greek and Latin alphabets.
-ca.-400 |  | techniek | 2 | Katapult | Werptuig voor stenen en pijlen, uitgevonden door de Grieken. | Q184393 | Catapult | Ballistic device
+ca.-400 |  | techniek | 2 | Katapult | Werptuig voor stenen en pijlen; de Griekse versie dateert van rond 400 v.Chr. | Q184393 | Catapult | Ballistic device
 ca.-300 |  | techniek | 2 | Elementen van Euclides | Leerboek meetkunde dat ruim 2000 jaar gebruikt wordt. | Q172891 | Euclid's Elements | A geometry textbook used for more than 2,000 years.
 ca.-100 |  | techniek | 2 | Mechanisme van Antikythera | Griekse 'analoge computer' voor de stand van zon en maan. | Q182324 | Antikythera mechanism | A Greek 'analogue computer' for the positions of the Sun and Moon.
 -45 |  | techniek | 3 | Juliaanse kalender | Van oorsprong Romeinse kalender | Q11184 | Julian calendar | Calendar introduced by Julius Caesar in 45 BC
@@ -159,7 +159,7 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1983 |  | techniek | 2 | W- en Z-bosonen | Dragers van de zwakke kernkracht, ontdekt bij CERN. | Q211922 | W and Z bosons | Massive gauge bosons that mediate the weak nuclear interaction
 1984 |  | techniek | 2 | Itaipudam | Stuwdam in de rivier de Paraná tussen Brazilië en Paraguay | Q244169 | Itaipu Dam | Hydroelectric power plant in Hernandarias District, Alto Paraná Department, Brazil
 1985 |  | techniek | 3 | Windows | Een serie besturingssystemen van Microsoft voor de personal computer | Q1406 | Microsoft Windows | Family of computer operating systems developed by Microsoft
-1986 | 2001 | techniek | 2 | Mir | Russisch ruimtestation, het eerste dat in modules werd gebouwd. | Q48604 | Mir | 1986–2001 modular space station in low Earth orbit
+1986 | 2001 | techniek | 2 | Mir | Ruimtestation van de Sovjet-Unie, later Rusland; het eerste dat in modules werd gebouwd. | Q48604 | Mir | 1986–2001 modular space station in low Earth orbit
 1989 |  | techniek | 3 | Hypertext Transfer Protocol | Belangrijkste internetprotocol | Q8777 | HTTP | Application-layer protocol for transferring web resources
 1989 |  | techniek | 3 | HyperText Markup Language | Opmaaktaal van World Wide Web Consortium | Q8811 | HTML | Family of markup languages for displaying content in a web browser
 1990 |  | techniek | 3 | Webbrowser | Computerprogramma om webpagina's te bekijken | Q6368 | Web browser | Software application for retrieving, presenting, and traversing information resources on the World Wide Web
