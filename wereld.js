@@ -228,6 +228,7 @@
         }
         let flight = 0;
         function fly(to) {
+            if (!main.k) return;     // the map is still loading: there is no view to leave from
             const from = { x: main.x, y: main.y, k: main.k }, t0 = performance.now(), mine = ++flight;
             const ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 500;
             const step = () => {
