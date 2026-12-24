@@ -62,6 +62,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - Elke laag (swimlane) heeft een lichte tint van de laagkleur, de titelstrook een sterkere
   (`--baan-tint`, `--baan-kop-tint`, `--baan-lijn` in `theme.css`).
 - `ca.`-datums: gestippelde rand (periodes) of open rondje (momenten).
+- `reg.` voor de begindatum (`reg.-690`, `reg.ca.-943`): een regering in plaats van een leven, voor personen zonder
+  bekend geboortejaar. Toont "regeerde 26 jaar" en telt niet mee voor leeftijden in de vergelijking.
 
 ## Wereldkaart
 

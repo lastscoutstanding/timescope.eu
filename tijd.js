@@ -28,14 +28,14 @@
             agoBn: 'miljard jaar geleden', agoM: 'miljoen jaar geleden', agoY: 'jaar geleden', agoD: 'dagen geleden',
             bn: 'miljard jaar', m: 'miljoen jaar', y: 'jaar', d: 'dagen',
             shortBn: 'mld jaar', shortM: 'mln jaar', era: 'jaartelling',
-            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, age: (n) => `${n} jaar`,
+            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, reg: 'reg. ', reigned: (n) => `regeerde ${n} jaar`, age: (n) => `${n} jaar`,
         },
         en: {
             locale: 'en-GB', bc: 'BC', ad: 'AD', ca: 'c. ', now: 'now', bigBang: 'Big Bang',
             agoBn: 'billion years ago', agoM: 'million years ago', agoY: 'years ago', agoD: 'days ago',
             bn: 'billion years', m: 'million years', y: 'years', d: 'days',
             shortBn: 'billion yrs', shortM: 'million yrs', era: 'AD 1',
-            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, age: (n) => `aged ${n}`,
+            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, reg: 'r. ', reigned: (n) => `reigned ${n} years`, age: (n) => `aged ${n}`,
         },
     };
     let W = WORDS.nl;
@@ -68,7 +68,7 @@
     function label(p) {
         if (!p) return '';
         if (p.now) return W.now;
-        const ca = p.ca ? W.ca : '';
+        const ca = (p.reign ? W.reg : '') + (p.ca ? W.ca : '');
         return ca + (p.year !== undefined ? formatYear(p.year) : formatAgo(p.t));
     }
     // "123 jaar geleden" for an item date, '' below one year.
@@ -78,7 +78,14 @@
     }
 
     // Parse one date token from gebeurtenissen.txt.
+    // "reg." in front: the start of a reign, for a person whose birth is unknown.
     function parseToken(raw) {
+        const s = (raw || '').trim();
+        if (!/^reg\./i.test(s)) return parseDate(s);
+        const p = parseDate(s.slice(4));
+        return p && { ...p, reign: true };
+    }
+    function parseDate(raw) {
         let s = (raw || '').trim();
         if (!s) return null;
         let ca = false;
@@ -365,6 +372,7 @@
         if (!item.end) return null;
         const d = item.start.t - (item.end.now ? 0 : item.end.t);
         if (d < 1.5) return null;
+        if (item.start.reign) return W.reigned(fmtInt.format(Math.round(d)));
         // People: "lived to" once dead, plain age while still alive (end "nu").
         if (item.laag === 'personen') { const n = fmtInt.format(Math.round(d)); return item.end.now ? W.age(n) : W.aged(n); }
         // Own (family) people: completed years, "aged" while still alive.
@@ -618,9 +626,9 @@
         pairs.sort((x, y) => y.years - x.years);
         const ages = [];
         for (const p of s) {
-            if (!isPerson(p.it)) continue;
+            if (!isPerson(p.it) || p.it.start.reign) continue;   // a reign says nothing about age
             for (const q of s) {
-                if (q === p || q.a > p.a || q.a < p.b) continue;
+                if (q === p || q.it.start.reign || q.a > p.a || q.a < p.b) continue;
                 // Calendar years only: ages in deep time mean nothing.
                 const exact = p.it.fam && q.it.fam;
                 if (!exact && (p.it.start.year === undefined || q.it.start.year === undefined)) continue;
