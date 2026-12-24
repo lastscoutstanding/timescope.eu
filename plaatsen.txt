@@ -48,7 +48,6 @@ Mauryarijk | 25.6,85.1
 Han-dynastie | 34.3,108.9
 Romeinse Keizerrijk | 41.9,12.5
 Sassanidische Rijk | 33.1,44.6
-Klassieke Maya | 17.2,-89.6
 Guptarijk | 25.6,85.1
 Byzantijnse Rijk | 41,29
 Tang-dynastie | 34.3,108.9
@@ -58,7 +57,6 @@ Omajjaden | gebied Q8575586
 Abbasiden | 33.3,44.4
 Karolingische Rijk | 50.8,6.1
 Karolingische Rijk | gebied Q146246
-Vikingtijd | 60,10
 Heilige Roomse Rijk | 50,10.5
 Song-dynastie | 34.8,114.3
 Mongoolse Rijk | 47,103
@@ -139,7 +137,6 @@ Hunebedden | 52.93,6.8
 Gilgamesj-epos | 31.32,45.64
 Rigveda | 30.5,74
 Begin van het christendom | 31.78,35.22
-Renaissance | 43.77,11.26
 Reformatie | 51.87,12.65
 Don Quichot | 40.42,-3.7
 Impressionisme | 48.86,2.35
@@ -178,3 +175,46 @@ Piye | 18.54,31.83
 Taharqa | 18.54,31.83
 Psammetichus I | 30.96,30.77
 Amasis | 30.96,30.77
+
+# ---- historische perioden: ruwe cirkels. Een periode telt mee in elk deel van de kaart dat haar gebied raakt;
+# ---- zonder regel hier (en zonder plek in Wikidata) blijft ze overal staan.
+Oude Rijk | 29.85,31.25,250; 26,32.6,300
+Eerste Tussenperiode | 27.2,31.2,450
+Middenrijk | 25.72,32.61,300; 29.85,31.25,250
+Tweede Tussenperiode | 30.79,31.82,250; 26,32.6,300
+Nieuwe Rijk | 25.72,32.61,300; 29.85,31.25,250; 32.5,35.5,250; 20,31,300
+Derde Tussenperiode | 30.98,31.88,250; 26,32.6,300
+Late Periode van Egypte | 30.96,30.77,250; 26,32.6,300
+Vedische beschaving | 29.5,76.5,800
+Griekse Duistere Eeuwen | 38.5,23,350
+Archaïsche periode | 37.98,23.73,400; 38.4,27.1,250; 37.5,15,300
+Klassiek Griekenland | 37.98,23.73,400; 38.4,27.1,250
+Klassieke oudheid | 41.89,12.49,1000; 38.5,23,700; 33,36,500; 31,30,400; 36,8,600; 47,3,750; 40,-4,600
+Hellenistische periode | 31.2,29.9,500; 38.5,23,500; 33.5,40,900; 36.5,66,700
+Pax Romana | 41.89,12.49,1000; 38.5,23,700; 33,36,500; 31,30,400; 36,8,600; 47,3,750; 40,-4,600
+Late oudheid | 41.01,28.98,900; 41.89,12.49,900; 32,35,600; 36,8,500; 47,3,750
+Grote Volksverhuizing | 48,16,1000; 47,3,800; 41,-4,600; 42,13,600
+Vikingtijd | 60,10,900; 54,-3,600; 49,2,300; 52.5,5.5,200; 59,32,700; 64.5,-18.5,300
+Islamitische Gouden Eeuw | 33.32,44.37,1200; 30,31,700; 39,64,700; 35,-3,900
+Periode van Lente en Herfst | 34.7,112.4,700
+Periode van de Strijdende Staten | 34.3,108.9,800; 35,115,700
+Drie Koninkrijken | 34.7,112.4,700; 30.66,104.06,500; 32.06,118.8,500
+Periode van de Zestien Koninkrijken | 36,110,900
+Zuidelijke en Noordelijke Dynastieën | 32.06,118.8,800; 40.1,113.3,600
+Vijf Dynastieën en Tien Koninkrijken | 34.8,114.35,900; 28,113,700
+Jomonperiode | 36,138,700
+Naraperiode | 34.69,135.8,500
+Heianperiode | 35.01,135.77,600
+Kamakuraperiode | 35.32,139.55,700
+Muromachiperiode | 35.03,135.76,700
+Edoperiode | 35.69,139.7,800
+Meijiperiode | 35.69,139.75,900
+Preklassiek Meso-Amerika | 18,-94.5,700
+Klassieke Maya | 17.2,-89.6,350
+Postklassiek Meso-Amerika | 19.43,-99.13,500; 19.5,-89.5,450
+Renaissance | 43.77,11.26,600; 50,4,700; 48.5,12,500; 40.4,-3.7,500; 52,-1,400
+Nederlandse Gouden Eeuw | 52.37,4.9,200
+Verlichting | 48.86,2.35,900; 52,-1,500; 55.9,-3.2,300; 51,13,700
+Franse tijd in Nederland | 52.1,5.3,200
+Victoriaanse tijd | 51.5,-0.13,350; 54.5,-3,450
+Belle Époque | 48.86,2.35,900; 48.2,16.4,500

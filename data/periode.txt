@@ -5,14 +5,60 @@
 # start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
 
 3.3Ma | ca.11.7ka | periode | 3 | Oude Steentijd | Paleolithicum: jagers en verzamelaars met stenen werktuigen. | Q40203 | Old Stone Age | Palaeolithic: hunter-gatherers with stone tools.
+ca.3.3Ma | ca.300ka | periode | 2 | Vroegpaleolithicum | De eerste stenen werktuigen, van vroege mensachtigen. | Q7463501 | Lower Paleolithic | The first stone tools, made by early hominins.
+ca.300ka | ca.50ka | periode | 2 | Middenpaleolithicum | De tijd van de neanderthalers en de eerste moderne mensen. | Q626270 | Middle Paleolithic | The time of the Neanderthals and the first modern humans.
+ca.50ka | ca.11.7ka | periode | 2 | Laatpaleolithicum | Moderne mensen, grotkunst en verfijnde werktuigen, tot het einde van de laatste ijstijd. | Q479505 | Upper Palaeolithic | Modern humans, cave art and refined tools, until the end of the last ice age.
+ca.-14000 | ca.-300 | periode | 2 | Jomonperiode | Jagers en verzamelaars in Japan maken al heel vroeg aardewerk. | Q52824 | Jomon period | Hunter-gatherers in Japan make pottery at a very early date.
 ca.11.7ka | ca.-5300 | periode | 2 | Midden-Steentijd | Mesolithicum in de Lage Landen: jagers in een opwarmend landschap. | Q44155 | Middle Stone Age | Mesolithic in the Low Countries: hunters in a warming landscape.
 ca.-5300 | ca.-2000 | periode | 2 | Nieuwe Steentijd | Neolithicum in de Lage Landen: de eerste boeren. | Q36422 | New Stone Age | Neolithic in the Low Countries: the first farmers.
 ca.-3000 | 476 | periode | 4 | Oudheid | Van het ontstaan van het schrift tot de val van West-Rome. | Q41493 | Antiquity | From the invention of writing to the fall of Western Rome.
+ca.-2700 | ca.-2181 | periode | 2 | Oude Rijk | De tijd van de grote piramiden in Egypte. | Q177819 | Old Kingdom of Egypt | The time of the great pyramids in Egypt.
+ca.-2181 | ca.-2055 | periode | 2 | Eerste Tussenperiode | Egypte valt uiteen; plaatselijke heersers strijden om de macht. | Q232211 | First Intermediate Period | Egypt falls apart; local rulers compete for power.
+ca.-2055 | ca.-1782 | periode | 2 | Middenrijk | Egypte opnieuw verenigd; bloei van literatuur en kunst. | Q191324 | Middle Kingdom of Egypt | Egypt reunited; literature and art flourish.
+ca.-2000 | ca.250 | periode | 2 | Preklassiek Meso-Amerika | Eerste steden, tempels en schrift, onder meer bij de Olmeken. |  | Preclassic Mesoamerica | First cities, temples and writing, among the Olmecs and others.
 ca.-2000 | ca.-800 | periode | 2 | Bronstijd | In de Lage Landen. | Q11761 | Bronze Age | In the Low Countries.
+ca.-1782 | ca.-1550 | periode | 2 | Tweede Tussenperiode | De Hyksos heersen over het noorden van Egypte. | Q206715 | Second Intermediate Period | The Hyksos rule the north of Egypt.
+ca.-1550 | -1070 | periode | 2 | Nieuwe Rijk | Egypte als grootmacht, met Hatsjepsoet, Toetanchamon en Ramses II. | Q180568 | New Kingdom of Egypt | Egypt as a great power, with Hatshepsut, Tutankhamun and Ramesses II.
+ca.-1500 | ca.-500 | periode | 2 | Vedische beschaving | In India ontstaan de Veda's, de oudste heilige teksten van het hindoeïsme. | Q215262 | Vedic period | The Vedas, the oldest sacred texts of Hinduism, take shape in India.
+ca.-1100 | ca.-800 | periode | 2 | Griekse Duistere Eeuwen | Na de val van de paleizen verdwijnt het schrift uit Griekenland. | Q210443 | Greek Dark Ages | After the fall of the palaces, writing disappears from Greece.
+ca.-1070 | -664 | periode | 2 | Derde Tussenperiode | Verdeeld Egypte, met farao's uit Libië en Koesj. | Q212728 | Third Intermediate Period | A divided Egypt, with pharaohs from Libya and Kush.
+ca.-800 | 476 | periode | 3 | Klassieke oudheid | De wereld van Grieken en Romeinen. | Q486761 | Classical antiquity | The world of the Greeks and Romans.
 ca.-800 | -12 | periode | 2 | IJzertijd | In de Lage Landen, tot de komst van de Romeinen. | Q11764 | Iron Age | In the Low Countries, until the arrival of the Romans.
+ca.-800 | -480 | periode | 2 | Archaïsche periode | Stadstaten, kolonies en het Griekse alfabet. | Q271834 | Archaic Greece | City-states, colonies and the Greek alphabet.
+-771 | -476 | periode | 2 | Periode van Lente en Herfst | China valt uiteen in vorstendommen; de tijd van Confucius. | Q185047 | Spring and Autumn period | China breaks up into principalities; the time of Confucius.
+-664 | -332 | periode | 2 | Late Periode van Egypte | De laatste Egyptische dynastieën, onderbroken door Perzisch bestuur, tot Alexander de Grote. | Q621917 | Late Period of Egypt | The last Egyptian dynasties, interrupted by Persian rule, until Alexander the Great.
+-480 | -323 | periode | 3 | Klassiek Griekenland | Atheense democratie, filosofie en theater, tot de dood van Alexander de Grote. | Q843745 | Classical Greece | Athenian democracy, philosophy and theatre, until the death of Alexander the Great.
+ca.-476 | -221 | periode | 2 | Periode van de Strijdende Staten | Zeven Chinese staten vechten om de macht, tot de eenwording onder Qin. | Q185063 | Warring States period | Seven Chinese states fight for power, until unification under Qin.
+-323 | -30 | periode | 3 | Hellenistische periode | Griekse cultuur van Egypte tot Centraal-Azië, van Alexander tot Cleopatra. | Q428995 | Hellenistic period | Greek culture from Egypt to Central Asia, from Alexander to Cleopatra.
+-27 | 180 | periode | 3 | Pax Romana | Twee eeuwen van betrekkelijke rust in het Romeinse Rijk. | Q75207 | Pax Romana | Two centuries of relative peace in the Roman Empire.
+220 | 280 | periode | 2 | Drie Koninkrijken | China verdeeld in Wei, Shu en Wu, na de val van de Han. | Q185043 | Three Kingdoms | China divided into Wei, Shu and Wu after the fall of the Han.
+ca.250 | ca.900 | periode | 3 | Klassieke Maya | Bloeitijd van Mayasteden zoals Tikal en Palenque. | Q28567 | Classic Maya | Heyday of Maya cities such as Tikal and Palenque.
+ca.284 | ca.650 | periode | 2 | Late oudheid | De Romeinse wereld wordt christelijk en gaat over in de middeleeuwen. | Q217050 | Late antiquity | The Roman world turns Christian and passes into the Middle Ages.
+304 | 439 | periode | 2 | Periode van de Zestien Koninkrijken | Kortstondige rijken wisselen elkaar af in Noord-China. | Q683551 | Sixteen Kingdoms | Short-lived states succeed one another in northern China.
+375 | 568 | periode | 3 | Grote Volksverhuizing | Germaanse en andere volken trekken door Europa terwijl West-Rome valt. | Q131192 | Migration Period | Germanic and other peoples move across Europe while Western Rome falls.
+420 | 589 | periode | 2 | Zuidelijke en Noordelijke Dynastieën | China verdeeld in noord en zuid; het boeddhisme verspreidt zich. | Q49696 | Northern and Southern dynasties | China divided into north and south; Buddhism spreads.
 476 | 1492 | periode | 4 | Middeleeuwen | Europese indeling: van de val van West-Rome tot Columbus. | Q12554 | Middle Ages | European division: from the fall of Western Rome to Columbus.
 476 | 1050 | periode | 2 | Vroege middeleeuwen | Volksverhuizingen, Franken en Vikingen. | Q202763 | Early Middle Ages | Migrations, Franks and Vikings.
+710 | 794 | periode | 2 | Naraperiode | Eerste vaste hoofdstad van Japan; het boeddhisme bloeit. | Q189178 | Nara period | Japan's first permanent capital; Buddhism flourishes.
+793 | 1066 | periode | 3 | Vikingtijd | Scandinaviërs plunderen, handelen en vestigen zich van Rusland tot Noord-Amerika. | Q213649 | Viking Age | Scandinavians raid, trade and settle from Russia to North America.
+794 | 1185 | periode | 2 | Heianperiode | Hofcultuur in Kyoto; de tijd van het Verhaal van Genji. | Q193292 | Heian period | Court culture in Kyoto; the time of The Tale of Genji.
+ca.800 | 1258 | periode | 3 | Islamitische Gouden Eeuw | Bagdad als centrum van wetenschap. | Q745799 | Islamic Golden Age | Baghdad as a centre of learning.
+ca.900 | 1521 | periode | 2 | Postklassiek Meso-Amerika | Van de val van de grote Mayasteden tot de Spaanse verovering van het Aztekenrijk. |  | Postclassic Mesoamerica | From the fall of the great Maya cities to the Spanish conquest of the Aztec Empire.
+907 | 960 | periode | 2 | Vijf Dynastieën en Tien Koninkrijken | China versnipperd tussen de Tang en de Song. | Q242115 | Five Dynasties and Ten Kingdoms period | China fragmented between the Tang and the Song.
 1050 | 1250 | periode | 2 | Hoge middeleeuwen | Groei van steden, handel en kathedralen. | Q212685 | High Middle Ages | Growth of towns, trade and cathedrals.
+1185 | 1333 | periode | 2 | Kamakuraperiode | Japan krijgt zijn eerste shogunaat: de samoerai nemen de macht. | Q236205 | Kamakura period | Japan's first shogunate: the samurai take power.
 1250 | 1492 | periode | 2 | Late middeleeuwen | Pest, crises en het begin van de renaissance. | Q212976 | Late Middle Ages | Plague, crises and the beginning of the Renaissance.
+1336 | 1573 | periode | 2 | Muromachiperiode | Het Ashikaga-shogunaat, uitlopend op een eeuw burgeroorlog. | Q334845 | Muromachi period | The Ashikaga shogunate, ending in a century of civil war.
+ca.1400 | ca.1600 | periode | 4 | Renaissance | Herontdekking van de oudheid; vernieuwing van kunst en wetenschap. | Q4692 | Renaissance | Rediscovery of antiquity; renewal of art and science.
+1418 | 1620 | periode | 2 | Ontdekkingsreizen | Europese zeevaarders brengen de wereld in kaart. | Q133641 | Age of Discovery | European seafarers map the world.
 1492 | 1789 | periode | 4 | Vroegmoderne tijd | Ontdekkingsreizen, Reformatie en Verlichting. | Q5308718 | Early modern period | Voyages of discovery, Reformation and Enlightenment.
+1588 | 1672 | periode | 3 | Nederlandse Gouden Eeuw | Handel, kunst en wetenschap bloeien in de Republiek, tot het Rampjaar. | Q661566 | Dutch Golden Age | Trade, art and science flourish in the Dutch Republic, until the Disaster Year 1672.
+1603 | 1868 | periode | 2 | Edoperiode | Ruim 250 jaar vrede in een grotendeels gesloten Japan. | Q184963 | Edo period | More than 250 years of peace in a largely closed Japan.
+ca.1685 | ca.1815 | periode | 3 | Verlichting | Rede en wetenschap tegenover traditie en geloofsgezag. | Q12539 | Enlightenment | Reason and science against tradition and religious authority.
 1789 | nu | periode | 4 | Moderne tijd | Revoluties, industrialisatie en wereldoorlogen. | Q6495391 | Modern era | Revolutions, industrialisation and world wars.
+1795 | 1813 | periode | 2 | Franse tijd in Nederland | Bataafse Republiek, koning Lodewijk Napoleon en inlijving bij Frankrijk. | Q132154062 | French period in the Netherlands | Batavian Republic, King Louis Bonaparte and annexation by France.
+1837 | 1901 | periode | 2 | Victoriaanse tijd | Groot-Brittannië onder koningin Victoria: industrie, spoorwegen en wereldrijk. | Q182688 | Victorian era | Britain under Queen Victoria: industry, railways and empire.
+1868 | 1912 | periode | 3 | Meijiperiode | Japan moderniseert in hoog tempo en wordt een wereldmacht. | Q3125096 | Meiji era | Japan modernises at high speed and becomes a world power.
+1871 | 1914 | periode | 2 | Belle Époque | Vrede, vooruitgang en kunst in Europa, tot de Eerste Wereldoorlog. | Q466887 | Belle Époque | Peace, progress and art in Europe, until the First World War.
+1918 | 1939 | periode | 3 | Interbellum | Tussen de wereldoorlogen: crisis en opkomst van dictaturen. | Q154611 | Interwar period | Between the world wars: economic crisis and the rise of dictatorships.
+1947 | nu | periode | 2 | Informatietijdperk | Computers en internet veranderen de samenleving. | Q956129 | Information Age | Computers and the internet change society.

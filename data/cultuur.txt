@@ -107,7 +107,6 @@ ca.1300 |  | cultuur | 2 | Sonnet | Veertienregelig metrisch gedicht | Q80056 | 
 ca.1350 |  | cultuur | 2 | Roman van de Drie Koninkrijken | Boek van Luo Guanzhong | Q70806 | Romance of the Three Kingdoms | One of China's Four Great Classical Novels
 1387 |  | cultuur | 2 | The Canterbury Tales | Boek van Geoffrey Chaucer | Q191663 | The Canterbury Tales | Collection of stories written in Middle English by Geoffrey Chaucer
 1397 |  | cultuur | 2 | Kinkaku-ji | Japanse tuin in Kioto, Japan | Q270983 | Kinkaku-ji | Zen Buddhist temple in Kyoto, Japan
-ca.1400 | ca.1600 | cultuur | 4 | Renaissance |  | Q4692 | Renaissance
 ca.1400 |  | cultuur | 2 | Contrabas | Snaarinstrument uit de strijkinstrumentenfamilie | Q80019 | Double bass | Acoustic stringed instrument of the violin family
 1400 |  | cultuur | 2 | Renaissancemuziek | Muziekgenre | Q201405 | Renaissance music | Musical period between the 15th and 17th centuries
 ca.1400 |  | cultuur | 2 | Verhaal van de wateroever | Boek van Shi Nai'an | Q70827 | Water Margin | 14th century Chinese novel, attributed to Shi Nai’an, one of China's Four Great Classical Novels
@@ -139,7 +138,6 @@ ca.1503 | ca.1519 | cultuur | 2 | Mona Lisa |  | Q12418 | Mona Lisa
 1543 |  | cultuur | 1 | De revolutionibus orbium coelestium | Boek van Nicolaas Copernicus | Q845981 | De revolutionibus orbium coelestium | Book by Copernicus
 1554 |  | cultuur | 2 | Popol Vuh | Historisch-mythologische tekst van de Maya s | Q220264 | Popol Vuh | Sacred text of the Maya
 1560 |  | cultuur | 2 | Uffizi | Paleis en kunstmuseum in Florence | Q51252 | Uffizi | Palace and art museum in Florence, Italy
-1588 | 1672 | cultuur | 3 | Nederlandse Gouden Eeuw |  | Q661566 | Dutch Golden Age
 1589 |  | cultuur | 2 | Harmandir Sahib | Bouwwerk in India | Q180422 | Golden Temple | Sikh religious site in Amritsar, Punjab, India
 ca.1590 |  | cultuur | 3 | Romeo en Julia | Toneelstuk van William Shakespeare | Q83186 | Romeo and Juliet | Tragedy by William Shakespeare
 1592 |  | cultuur | 2 | De reis naar het westen | Boek van Wu Cheng'en | Q70784 | Journey to the West | One of China's Four Great Classical Novels
@@ -167,7 +165,6 @@ ca.1600 |  | cultuur | 2 | Barokarchitectuur | Bouwstijl uit de Barokke periode 
 1661 |  | cultuur | 2 | Kasteel van Versailles | Kasteel in Versailles, Frankrijk | Q2946 | Palace of Versailles | Palace in Versailles, France and location of the Museum of the History of France
 1664 |  | cultuur | 2 | Tartuffe | Werk van Molière | Q205875 | Tartuffe | Comedy play by Molière
 1667 |  | cultuur | 2 | Paradise Lost | Episch gedicht van de 17e-eeuwse Engelse dichter John Milton | Q28754 | Paradise Lost | Epic poem by John Milton
-ca.1685 | ca.1815 | cultuur | 3 | Verlichting |  | Q12539 | Enlightenment
 ca.1700 |  | cultuur | 2 | Ukiyo-e | Kunststroming | Q185905 | Ukiyo-e | Japanese art genre, fl. 17th–19th c., consisting of woodblock prints and paintings of such subjects as female beauties, kabuki actors, sumo wrestlers, scenes from history and folk tales, travel scenes, landscapes, flora, fauna, and erotica
 ca.1701 |  | cultuur | 2 | Droom van de rode kamer | Boek van Cao Xueqin | Q8265 | Dream of the Red Chamber | One of China's Four Great Classical Novels
 1717 |  | cultuur | 2 | Vrijmetselarij | Internationaal verbreide en regionaal gestructureerde broederschap | Q41726 | Freemasonry | Fraternal organization
