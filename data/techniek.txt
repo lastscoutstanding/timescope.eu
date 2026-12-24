@@ -7,7 +7,6 @@
 ca.3.3Ma |  | techniek | 4 | Eerste stenen werktuigen | Gevonden bij Lomekwi in Kenia. | Q19833854 | First stone tools | Found at Lomekwi in Kenya.
 ca.1Ma |  | techniek | 3 | Beheersing van vuur |  | Q912205 | Control of fire
 ca.402ka |  | techniek | 3 | Speer | Wapen | Q44475 | Spear | Weapon or tool consisting of a shaft, usually of wood, with a pointed head that is used for thrusting or throwing
-ca.-29000 |  | techniek | 3 | Keramiek | Soort materiaal dat metaal noch polymeer is | Q45621 | Ceramic | Inorganic, nonmetallic solid prepared by the action of heat
 ca.-29000 |  | techniek | 3 | Oven | Apparaat waarmee voedsel of (grond)stoffen tot een hoge temperatuur kunnen worden verhit | Q36539 | Oven | Enclosed chamber for heating other objects, often used to prepare food, finish ceramics, and purify substances
 ca.20ka |  | techniek | 2 | Aardewerk | De oudste potten komen uit China. | Q1377111 | Pottery | The oldest pots come from China.
 ca.-9000 |  | techniek | 2 | Graanopslag | Graanopslagplaats | Q114768 | Granary | Storage building for grain
@@ -40,7 +39,6 @@ ca.1450 |  | techniek | 5 | Boekdrukkunst | Johannes Gutenberg drukt met losse l
 1643 |  | techniek | 2 | Barometer | Instrument om luchtdruk te meten | Q79757 | Barometer | Scientific instrument used to measure atmospheric pressure
 1676 |  | techniek | 2 | Micro-organismen ontdekt | Antoni van Leeuwenhoek ziet 'diertjes' in een waterdruppel. | Q39833 | Microorganisms discovered | Antoni van Leeuwenhoek sees 'little animals' in a drop of water.
 1687 |  | techniek | 4 | Principia van Newton | Zwaartekracht en bewegingswetten. | Q205921 | Newton's Principia | Gravity and the laws of motion.
-1687 |  | techniek | 3 | Wetten van Newton | Krachtenwetten van Isaac Newton | Q38433 | Newton's laws of motion | Classical formulation of Mechanics by Isaac Newton
 ca.1700 |  | techniek | 2 | Bajonet | Mes- of dolkvormig gevechtswapen | Q173366 | Bayonet | Bladed weapon designed for attachment to a firearm
 1755 |  | techniek | 2 | Koeltechniek |  | Q747713 | Refrigeration | Process of moving heat energy from one location to another in controlled conditions
 1757 |  | techniek | 2 | Sextant | Nautisch navigatie-instrument | Q179430 | Sextant | Angle measurement navigational instrument
@@ -55,7 +53,6 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1825 |  | techniek | 2 | Eerste openbare spoorlijn | Stockton-Darlington in Engeland. | Q375044 | First public railway | Stockton and Darlington in England.
 1825 |  | techniek | 2 | Elektromagneet |  | Q178032 | Electromagnet | Type of magnet in which the magnetic field is produced by the flow of electric current
 1830 |  | techniek | 2 | Grasmaaier |  | Q260521 | Lawn mower | Machine that uses one or more revolving blades to cut a lawn to an even height.
-1831 |  | techniek | 3 | Inductor | Passieve elektronische component | Q5325 | Inductor | Passive two-terminal electrical component that stores energy in its magnetic field
 1831 |  | techniek | 3 | Transformator | Apparaat voor het omzetten van elektrische energie door middel van elektromagnetische inductie | Q11658 | Transformer | Electrical device that transfers energy through electromagnetic induction from one circuit to another circuit
 1831 |  | techniek | 2 | Inductie | Opwekken van een elektrische spanning door een veranderd magnetisch veld | Q988780 | Electromagnetic induction | Production of voltage by a varying magnetic field
 1834 |  | techniek | 2 | Elektromotor |  | Q72313 | Electric motor
@@ -96,13 +93,10 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1901 |  | techniek | 3 | Diode | Stroomrichtingsgevoelige halfgeleider | Q11656 | Diode | Abstract electronic component with two terminals that allows current to flow in one direction
 1901 |  | techniek | 3 | Stofzuiger | Apparaat dat stof en kleine deeltjes opzuigt | Q101674 | Vacuum cleaner | Device that uses air to suck up dirt and other substances
 1903 |  | techniek | 4 | Eerste gemotoriseerde vlucht | De gebroeders Wright. | Q688605 | First powered flight | The Wright brothers.
-1903 |  | techniek | 3 | Vliegtuig | Luchtvaartuig dat een hogere dichtheid heeft dan lucht en in staat is een gecontroleerde vlucht te maken. | Q197 | Airplane | Powered fixed-wing aircraft
 1904 |  | techniek | 2 | Elektronenbuis | Actief elektronisch component | Q3574371 | Vacuum tube | Device that controls electric current between electrodes in an evacuated container
 1904 |  | techniek | 2 | Metro van New York |  | Q7733 | New York City Subway | Rapid transit system in New York City
 1905 |  | techniek | 3 | Relativiteitstheorie | Einstein publiceert de speciale relativiteitstheorie; de algemene volgt in 1915. | Q43514 | Theory of relativity | Einstein publishes special relativity; general relativity follows in 1915.
 1905 |  | techniek | 2 | Kettingzaag | Draagbare gemotoriseerde machine om mee te zagen | Q208040 | Chainsaw | High-powered handheld saw with a rotating chain
-1905 |  | techniek | 2 | Massa-energierelatie | Verband tussen massa en energie E = mc² gevonden door Henri Poincaré (1900, 1905/1906) en Albert Einstein (1905) | Q35875 | Mass–energy equivalence | Physical law relating mass to energy
-1905 |  | techniek | 3 | Speciale relativiteitstheorie | Theorie van Albert Einstein | Q11455 | Special relativity | Physical theory of measurement in an inertial frame of reference proposed in 1905 by Albert Einstein
 1908 | 1913 | techniek | 2 | Rutherford scattering experiments |  | Q1648751 | Rutherford scattering experiments | Series of experiments (1908–1913) by Hans Geiger and Ernest Marsden, directed by Ernest Rutherford, at the University of Manchester, proving the existence of the atomic nucleus through alpha particle scattering on gold foil
 1911 |  | techniek | 2 | Nevelvat | Wetenschappelijk instrument waarmee sporen van kleine deeltjes zichtbaar kunnen worden gemaakt | Q214634 | Cloud chamber | Scientific device
 1913 |  | techniek | 2 | Atoommodel van Bohr | Beschrijving van een atoom volgens Bohr | Q172948 | Bohr model | Atomic model introduced by Niels Bohr in 1913
@@ -137,7 +131,6 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1956 |  | techniek | 3 | Harde schijf | Computeronderdeel waarop gegevens bewaard kunnen worden | Q4439 | Hard disk drive | Data storage device using magnetized rigid platters
 1957 |  | techniek | 3 | Spoetnik | De eerste kunstmaan. | Q80811 | Sputnik | The first artificial satellite.
 1957 |  | techniek | 3 | Personal computer | Een computer voor individueel gebruik | Q16338 | Personal computer | Computer intended for use by an individual person
-1957 |  | techniek | 3 | Kunstmaan | Door mensen gemaakte satelliet | Q26540 | Satellite | Human-made object put into an orbit
 1958 |  | techniek | 3 | Geïntegreerde schakeling | Samenstel van elektronische onderdelen op een enkel stuk halfgeleidermateriaal | Q80831 | Integrated circuit | Electronic circuit formed on a small, flat piece of semiconductor material
 1958 |  | techniek | 3 | National Aeronautics and Space Administration | Amerikaanse ruimtevaartorganisatie | Q23548 | NASA | American space and aeronautics agency
 1960 |  | techniek | 2 | Laser |  | Q38867 | Laser
@@ -147,8 +140,6 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1961 | 1963 | techniek | 2 | Vostokprogramma | Ruimtevaartprogramma | Q623873 | Vostok programme | Soviet human spaceflight project
 1962 |  | techniek | 2 | Hadron | Subatomair deeltje | Q101667 | Hadron | Quantum particle: bound system of quark(s) and/or antiquark(s)
 1963 |  | techniek | 3 | Muis | Onderdeel van een computer waarmee men een punt op een computerscherm kan bewegen | Q7987 | Computer mouse | Hand-held device used to move a pointer on a computer display
-1964 |  | techniek | 2 | Computerarchitectuur | Concept van Gene Amdahl | Q173212 | Computer architecture | Set of rules and methods that describe the functionality, organization and implementation of computer systems
-1964 |  | techniek | 2 | Hogesnelheidstreinverkeer |  | Q211382 | High-speed rail | Type of rail network utilizing trains that run significantly faster than those of traditional rail
 1964 |  | techniek | 2 | Shinkansen | Treinsoort in Japan | Q164338 | Shinkansen | Japanese high-speed railway network inaugurated with the Tokaido Shinkansen in 1964
 1968 |  | techniek | 2 | Mauna Kea-observatorium | Bouwwerk in Hawaï | Q831790 | Maunakea Observatories | Collaboration of astronomical observatories in Hawaii
 1969 |  | techniek | 5 | Maanlanding | Apollo 11. | Q43653 | Moon landing | Apollo 11.
@@ -172,7 +163,6 @@ ca.1970 |  | techniek | 2 | Itaipudam | Stuwdam in de rivier de Paraná tussen B
 1989 |  | techniek | 3 | Hypertext Transfer Protocol | Belangrijkste internetprotocol | Q8777 | HTTP | Application-layer protocol for transferring web resources
 1989 |  | techniek | 3 | HyperText Markup Language | Opmaaktaal van World Wide Web Consortium | Q8811 | HTML | Family of markup languages for displaying content in a web browser
 1990 |  | techniek | 3 | Webbrowser | Computerprogramma om webpagina's te bekijken | Q6368 | Web browser | Software application for retrieving, presenting, and traversing information resources on the World Wide Web
-1990 |  | techniek | 3 | Website | Verzameling samenhangende webpagina's met gegevens op het internet | Q35127 | Website | Set of related web pages served from a single web domain
 1991 |  | techniek | 4 | World Wide Web | Tim Berners-Lee (CERN) maakt het web openbaar. | Q466 | World Wide Web | Tim Berners-Lee (CERN) makes the web public.
 1991 |  | techniek | 3 | Linux | Familie van Unix-achtige besturingssystemen die de Linux-kernel gebruiken en open source zijn | Q388 | Linux | Family of Unix-like operating systems
 1992 |  | techniek | 2 | Roskosmos |  | Q190795 | Roscosmos | Space agency of Russia

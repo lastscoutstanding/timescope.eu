@@ -20,9 +20,7 @@ ca.-2100 |  | cultuur | 2 | Gilgamesj-epos | De oudste verhalen; een van de vroe
 ca.-2100 |  | cultuur | 1 | Ziggoerat van Ur | Archeologische vindplaats in Irak | Q202927 | Ziggurat of Ur | Early Bronze Age ziggurat in present-day Iraq
 -2000 |  | cultuur | 2 | Mantra | Woord of geluid gebruikt bij meditatie, vaak herhaald | Q131510 | Mantra | Sacred utterance or sound used in meditation, often repeated
 ca.-1500 | ca.-1200 | cultuur | 2 | Rigveda | Oudste heilige teksten van het hindoeïsme. | Q727413 | Rigveda | The oldest sacred texts of Hinduism.
-ca.-1500 |  | cultuur | 2 | Veda's |  | Q39950 | Vedas | Ancient sacred scriptures revealed in Sanskrit to Richi sages and on which Brahmanism, Hinduism, Buddhism and Jainism were based
 -1500 |  | cultuur | 3 | Zoroastrisme | Iraanse monotheïstische en dualistische religie gesticht door de profeet Zarathustra | Q9601 | Zoroastrianism | Iranian religion founded by Zoroaster
-ca.-800 |  | cultuur | 3 | Odyssee | Epos van Homerus | Q35160 | Odyssey | Epic poem attributed to Homer
 -776 |  | cultuur | 2 | Eerste Olympische Spelen | Volgens de overlevering. | Q188468 | First Olympic Games | According to tradition.
 ca.-750 |  | cultuur | 2 | Ilias en Odyssee | Toegeschreven aan Homerus. | Q8275 | Iliad and Odyssey | Attributed to Homer.
 ca.-700 |  | cultuur | 3 | Chinese Muur | Verdedigingsmuren langs de historische noordgrens van China | Q12501 | Great Wall of China | Series of fortifications built along the historical border of China
@@ -55,7 +53,6 @@ ca.-50 |  | cultuur | 2 | Aeneis | Epos van Vergilius | Q60220 | Aeneid | Epic p
 ca.1 |  | cultuur | 3 | Rooms-Katholieke Kerk | Grootste christelijke geloofsgemeenschap geleid door de paus vanuit Rome | Q9592 | Catholic Church | Largest Christian Church, made up of 24 autonomous Churches in communion with the Pope, part of the Latin Church aka Latin Christianity a.k.a. western Christianity
 ca.1 |  | cultuur | 2 | Metamorfosen | Mythologisch epos van Ovidius | Q184742 | Metamorphoses | Narrative poem by Ovid
 ca.30 |  | cultuur | 4 | Begin van het christendom |  | Q51644 | Beginning of Christianity
-ca.33 |  | cultuur | 3 | Christendom | Monotheïstische religie | Q5043 | Christianity | Abrahamic monotheistic religion
 33 |  | cultuur | 3 | Paus | Hoofd van de Rooms-Katholieke Kerk en staatshoofd van Vaticaanstad | Q19546 | Pope | Bishop of Rome and head of the Roman Catholic church
 42 |  | cultuur | 2 | Koptisch-Orthodoxe Kerk | Oriëntaals-orthodoxe kerk | Q198998 | Coptic Orthodox Church | International Oriental Orthodox Christian church led by the Patriarch of Alexandria on the Holy See of St. Mark
 82 |  | cultuur | 3 | Colosseum | Amfitheater in Rome, Italië | Q10285 | Colosseum | Ancient Roman amphitheatre, a landmark of Rome, Italy
@@ -69,7 +66,6 @@ ca.500 |  | cultuur | 2 | Middeleeuwse muziek | Westerse muziek gemaakt in de mi
 537 |  | cultuur | 2 | Hagia Sophia |  | Q12506 | Hagia Sophia
 ca.601 |  | cultuur | 3 | Soennisme | De stroming binnen de islam met de meeste aanhangers en het grootste verspreidingsgebied | Q483654 | Sunni Islam | Largest branch of Islam
 610 |  | cultuur | 4 | Begin van de islam | Volgens de overlevering ontvangt Mohammed de eerste openbaring. | Q4115424 | Beginning of Islam | According to tradition, Muhammad receives the first revelation.
-631 |  | cultuur | 3 | Islam | Monotheïstische godsdienst | Q432 | Islam | Monotheistic Abrahamic religion founded by Muhammad
 631 |  | cultuur | 3 | Koran | Centrale religieuze tekst van de islam | Q428 | Quran | Foundational Islamic religious text
 631 |  | cultuur | 2 | Vijf zuilen van de islam | Vijf basisregels van de Islam | Q176770 | Five Pillars of Islam | Five basic acts in Islam
 ca.680 |  | cultuur | 2 | Ka'aba | Het centrale heiligdom van de islam, in Mekka, Saoedi-Arabië | Q29466 | Kaaba | Cubical shrine in Mecca, Saudi Arabia; direction of prayer for Muslims
@@ -132,10 +128,8 @@ ca.1503 | ca.1519 | cultuur | 2 | Mona Lisa |  | Q12418 | Mona Lisa
 1517 |  | cultuur | 4 | Reformatie | Luther publiceert zijn 95 stellingen. | Q12562 | Reformation | Luther publishes his 95 Theses.
 1517 |  | cultuur | 3 | Protestantisme | Stroming binnen het christendom | Q23540 | Protestantism | Branch of Christianity that emerged following the Protestant Reformation of the 16th century in opposition to the Roman Catholic Church and rejects papal supremacy
 1517 |  | cultuur | 2 | Lutheranisme | Stroming binnen het protestantse christendom | Q75809 | Lutheranism | Form of Protestantism commonly associated with the teachings of Martin Luther
-1517 |  | cultuur | 2 | 95 stellingen | Document van Maarten Luther | Q157506 | Ninety-five Theses | Disputation by Martin Luther on indulgences
 1519 |  | cultuur | 2 | Gereformeerd protestantisme | Stroming binnen het protestantisme | Q101849 | Reformed Christianity | Branch of Protestantism
 1520 | 1600 | cultuur | 2 | Maniërisme | Kunststijl die volgde op de hoogrenaissance | Q131808 | Mannerism | Style of European art
-1543 |  | cultuur | 1 | De revolutionibus orbium coelestium | Boek van Nicolaas Copernicus | Q845981 | De revolutionibus orbium coelestium | Book by Copernicus
 1554 |  | cultuur | 2 | Popol Vuh | Historisch-mythologische tekst van de Maya s | Q220264 | Popol Vuh | Sacred text of the Maya
 1560 |  | cultuur | 2 | Uffizi | Paleis en kunstmuseum in Florence | Q51252 | Uffizi | Palace and art museum in Florence, Italy
 1589 |  | cultuur | 2 | Harmandir Sahib | Bouwwerk in India | Q180422 | Golden Temple | Sikh religious site in Amritsar, Punjab, India
@@ -147,7 +141,6 @@ ca.1600 |  | cultuur | 3 | Opera | Genre van muziek en theater | Q1344 | Opera |
 ca.1600 |  | cultuur | 2 | Sonate | Muziekstuk met meestal een vaste opbouw uit meerdere delen | Q131269 | Sonata | Type of musical composition, usually for a solo instrument or a small instrumental ensemble
 ca.1600 |  | cultuur | 2 | Symfonie | Uitgebreide muziekcompositie | Q9734 | Symphony | Extended musical composition
 1600 |  | cultuur | 2 | Barokmuziek | Muziekperiode tussen ca. 1600 en 1750 | Q8361 | Baroque music | Style of Western classical music
-ca.1600 |  | cultuur | 2 | Barokarchitectuur | Bouwstijl uit de Barokke periode | Q840829 | Baroque architecture | Building style of the Baroque era
 1602 |  | cultuur | 3 | Hamlet | Tragedie van William Shakespeare | Q41567 | Hamlet | Tragedy by William Shakespeare
 1603 |  | cultuur | 2 | Kabuki | Traditionele Japanse vorm van theater die is ontstaan tijdens de Edoperiode | Q199701 | Kabuki | Classical Japanese dance-drama
 1604 |  | cultuur | 2 | Othello | Toneelstuk van Shakespeare | Q26833 | Othello | Theatrical play by William Shakespeare
@@ -229,7 +222,6 @@ ca.1830 |  | cultuur | 2 | De grote golf bij Kanagawa | Houtsnede van Katsushika
 1856 |  | cultuur | 2 | Madame Bovary | Boek van Gustave Flaubert | Q193417 | Madame Bovary | Novel by Gustave Flaubert (1857)
 1857 |  | cultuur | 2 | Tristan und Isolde | Opera | Q1324254 | Tristan und Isolde | Opera by Richard Wagner
 1857 |  | cultuur | 2 | Symbolisme | Kunststroming uit de late negentiende eeuw, van Franse, Russische en Belgische oorsprong, die ernaar streefde absolute waarheden op symbolische wijze tot uitdrukking te brengen door middel van taal en metaforische beelden | Q164800 | Symbolism | Late nineteenth-century art movement of French, Russian and Belgian origin seeking to represent absolute truths symbolically through language and metaphorical images
-1859 |  | cultuur | 2 | Het ontstaan der soorten | Werk van Darwin | Q20124 | On the Origin of Species | Treatise on natural selection, written by Charles Darwin
 ca.1860 | ca.1970 | cultuur | 2 | Moderne kunst | Kunststroming | Q38166 | Modern art | Artistic works produced during the period extending roughly from the 1860s to the 1970s
 1862 |  | cultuur | 2 | Alice's Adventures in Wonderland | Boek van Lewis Carroll | Q92640 | Alice's Adventures in Wonderland | 1865 children's novel by Lewis Carroll
 1863 |  | cultuur | 3 | Bahai | Monotheïstisch geloof gesticht door Bahá'u'lláh | Q22679 | Baháʼí Faith | Monotheistic religion revealed by Bahá’u’lláh

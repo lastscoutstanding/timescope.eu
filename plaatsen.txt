@@ -52,8 +52,8 @@ Guptarijk | 25.6,85.1
 Byzantijnse Rijk | 41,29
 Tang-dynastie | 34.3,108.9
 Rashidun-kalifaat | 24.5,39.6
-Omajjaden | 33.5,36.3
-Omajjaden | gebied Q8575586
+Kalifaat van de Omajjaden | 33.5,36.3
+Kalifaat van de Omajjaden | gebied Q8575586
 Abbasiden | 33.3,44.4
 Karolingische Rijk | 50.8,6.1
 Karolingische Rijk | gebied Q146246

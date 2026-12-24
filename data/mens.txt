@@ -6,7 +6,6 @@
 
 ca.7Ma |  | mens | 3 | Sahelanthropus | Mogelijk de oudste bekende mensachtige. | Q192383 | Sahelanthropus | Possibly the oldest known hominin.
 ca.3.2Ma |  | mens | 3 | 'Lucy' | Australopithecus afarensis: liep al rechtop. | Q245388 | 'Lucy' | Australopithecus afarensis: already walked upright.
-ca.2.6Ma |  | mens | 3 | Geschiedenis van de wereld | Geschiedenis van de mensheid | Q200325 | Human history | Narrative of humanity's past
 ca.2.4Ma | ca.1.4Ma | mens | 2 | Homo habilis |  | Q101373 | Homo habilis
 ca.1.9Ma | ca.110ka | mens | 4 | Homo erectus | De eerste mensachtige die Afrika verliet. | Q101362 | Homo erectus | The first hominin to leave Africa.
 ca.400ka | ca.40ka | mens | 4 | Neanderthalers | Leefden in Europa en West-Azië. | Q40171 | Neanderthals | Lived in Europe and Western Asia.
@@ -67,7 +66,6 @@ ca.-1000 | ca.-650 | mens | 2 | Chaldeeën | Historisch land | Q200969 | Chaldea
 -911 | -609 | mens | 2 | Nieuw-Assyrische Rijk |  | Q10914393 | Neo-Assyrian Empire
 ca.-900 | -192 | mens | 3 | Sparta | Antieke stad in Griekenland | Q5690 | Sparta | City and city-state in ancient Greece
 ca.-860 | -590 | mens | 2 | Urartu | Historisch land | Q185068 | Urartu | Iron Age kingdom located in a large region around Lake Van
--814 | -146 | mens | 2 | Oud-Carthage | Historisch land | Q2429397 | Ancient Carthage | Phoenician city-state and empire
 -808 | -167 | mens | 3 | Macedonië | Historische landstreek op het Balkanschiereiland | Q83958 | Macedonia | Ancient Hellenic kingdom
 ca.-801 | -146 | mens | 3 | Carthago | Voorstad van Tunis, vroeger een belangrijke Fenicische handelsstad | Q6343 | Carthage | Historical city in Tunisia
 -800 |  | mens | 3 | Petra | In rots gehouwen stad in Jordanië | Q5788 | Petra | Ancient rock-cut historical city in Jordan
@@ -77,7 +75,6 @@ ca.-678 |  | mens | 2 | Meden | Historisch volk uit Iran | Q8735 | Medes | Ancie
 ca.-600 |  | mens | 3 | Pompeï | Antieke stad bij Napels, Italië | Q43332 | Pompeii | Ancient Roman city near modern Naples, Italy
 -553 | 428 | mens | 2 | Koninkrijk Armenië | Historisch land | Q208404 | Greater Armenia | Ancient state of Armenia
 -550 | -330 | mens | 4 | Perzische Rijk | Het rijk van de Achaemeniden. | Q83311 | Persian Empire | The empire of the Achaemenids.
--550 | -330 | mens | 3 | Achaemenidrijk | Perzisch koningshuis | Q389688 | Achaemenid Empire | Iranian (Persian) empire (550–330 BC)
 ca.-510 | -330 | mens | 3 | Persepolis | Historisch monument, Achaemenidisch paleis, Nationaal erfgoed van Iran, UNESCO Werelderfgoed | Q129072 | Persepolis | Ancient city in Marvdasht County, Iranian national heritage site and World heritage site
 -509 | -27 | mens | 4 | Romeinse Republiek |  | Q17167 | Roman Republic
 -508 |  | mens | 3 | Democratie in Athene | Hervormingen van Kleisthenes. | Q223767 | Athenian democracy | The reforms of Cleisthenes.
@@ -150,15 +147,13 @@ ca.601 | 1240 | mens | 2 | Wolga-Bulgarije | Historisch land | Q185488 | Volga B
 632 | 661 | mens | 2 | Rashidun-kalifaat |  | Q12490507 | Rashidun Caliphate
 633 | 654 | mens | 2 | Arabische verovering van Perzië |  | Q887684 | Muslim conquest of Persia | Historical event (633–651) during which the Rashidun caliphate conquered the Sasanian empire
 650 | 1377 | mens | 2 | Koninkrijk Srivijaya | Historisch land | Q234197 | Srivijaya | Empire based on the island of Sumatra from 650 to around 1025
-661 | 750 | mens | 2 | Omajjaden | Kalifaat van Spanje tot Centraal-Azië. | Q45646 | Umayyads | A caliphate stretching from Spain to Central Asia.
-661 | 750 | mens | 3 | Kalifaat van de Omajjaden |  | Q8575586 | Umayyad Caliphate | Second Islamic caliphate (661–750 CE)
+661 | 750 | mens | 3 | Kalifaat van de Omajjaden | Kalifaat van Spanje tot Centraal-Azië. | Q8575586 | Umayyad Caliphate | Second Islamic caliphate (661–750 CE)
 681 | 1018 | mens | 2 | Eerste Bulgaarse Rijk |  | Q203817 | First Bulgarian Empire | Medieval Bulgar-Slavic and later Bulgarian state that existed in Southeastern Europe between the 7th and 11th centuries AD.
 697 | 1797 | mens | 3 | Republiek Venetië | Historisch land | Q4948 | Republic of Venice | Former state (697–1797) controlling, at various times, parts of northeastern Italy, the Balkans, and Mediterranean islands
 ca.700 |  | mens | 3 | Normandiërs | Middeleeuwse volk in Europa | Q83418 | Normans | Historical ethnical group of Northwestern Europe
 711 | 1492 | mens | 3 | Al-Andalus | In historiografie, de gebieden van het Iberische schiereiland onder moslimoverheersing tussen 711 en 1492 | Q123559 | Al-Andalus | Muslim-ruled territories of the Iberian Peninsula (711–1492), encompassing various Islamic states; at its greatest extent occupied most of the peninsula before shrinking through the Reconquista to the Emirate of Granada
 722 | 1492 | mens | 3 | Reconquista | Spanje en Portugal | Q79791 | Reconquista | Period in the history of the Iberian Peninsula
 744 | 840 | mens | 2 | Oeigoerse Rijk | Historisch land | Q831218 | Uyghur Khaganate | Former country
-745 |  | mens | 3 | Vikingen | Germaanse bewoners van Scandinavië (historisch) | Q12567 | Vikings | Norse people, farmers, merchants, explorers, raiders and pirates
 750 | 1258 | mens | 3 | Abbasiden | Bagdad als centrum van wetenschap. | Q12536 | Abbasids | Baghdad as a centre of science.
 754 | 1870 | mens | 3 | Kerkelijke Staat | Historisch land (756–1870) | Q170174 | Papal States | Territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870
 755 | 763 | mens | 2 | An Lushan-opstand |  | Q253774 | An Lushan rebellion | Rebellion against the Tang dynasty of China in 755 C.E
@@ -215,7 +210,6 @@ ca.1120 | ca.1390 | mens | 2 | Ghibellijnen |  | Q187742 | Guelphs and Ghibellin
 ca.1201 | ca.1700 | mens | 2 | Ajuuraan state |  | Q862532 | Ajuran Sultanate | Somali Muslim empire (13th-late 17th century)
 1206 | 1526 | mens | 2 | Sultanaat van Delhi |  | Q229411 | Delhi Sultanate | 1206–1526 empire in the Indian subcontinent
 1206 | 1368 | mens | 4 | Mongoolse Rijk | Het grootste aaneengesloten landrijk ooit. | Q12557 | Mongol Empire | The largest contiguous land empire ever.
-1206 | 1337 | mens | 2 | Mongol conquests |  | Q2092093 | Mongol conquests | Series of Mongol invasions and conquests (1206–1405)
 1226 | 1400 | mens | 2 | Tran-dynastie |  | Q3111454 | Trần dynasty | Imperial Vietnamese dynasty (1225–1400)
 ca.1235 | ca.1670 | mens | 3 | Malirijk | Rijk aan goud, met Timboektoe als leercentrum. | Q184536 | Mali Empire | Rich in gold, with Timbuktu as a centre of learning.
 1236 | 1795 | mens | 2 | Grootvorstendom Litouwen | Oost-Europese staat van de 13e tot 18e eeuw | Q49683 | Grand Duchy of Lithuania | Eastern European monarchical state that existed from 1236 to 1795
@@ -320,7 +314,6 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1767 | 1773 | mens | 2 | Great Bengal famine of 1770 |  | Q2477522 | Great Bengal famine of 1770 | Famine affecting lower regions of India in 1770
 1772 |  | mens | 2 | Poolse Delingen |  | Q152006 | Partitions of Poland | Forced partition of the Polish–Lithuanian Commonwealth
 1775 | 1783 | mens | 2 | Amerikaanse Revolutie | Dertien koloniën maken zich los van Groot-Brittannië. | Q192769 | American Revolution | Thirteen colonies break away from Great Britain.
-1775 | 1783 | mens | 3 | Amerikaanse Onafhankelijkheidsoorlog | Amerikaanse revolutie | Q40949 | American Revolutionary War | 1775–1783 war between Great Britain and the Thirteen Colonies, which won independence as the United States of America
 1776 |  | mens | 4 | Onafhankelijkheid VS |  | Q127912 | US independence
 1789 | 1799 | mens | 4 | Franse Revolutie |  | Q6534 | French Revolution
 1791 | 1804 | mens | 2 | Haïtiaanse Revolutie | Eerste en enige succesvolle slavenopstand op het Westelijk halfrond | Q689128 | Haitian Revolution | 1791 slave revolt in the French colony of Saint-Domingue
@@ -439,7 +432,6 @@ ca.1940 | ca.1960 | mens | 2 | Groene revolutie |  | Q186050 | Green Revolution 
 1946 | 1989 | mens | 3 | IJzeren Gordijn | Scheidingslijn tussen het communistische 'Oostblok' en het kapitalistische 'Westen' | Q124425 | Iron Curtain | Term symbolizing the ideological-political conflict and physical boundary dividing Europe during the Cold War
 1946 | 1954 | mens | 2 | Eerste Indochinese Oorlog |  | Q748780 | First Indochina War | 1946–1954 French colonial war in Vietnam
 1947 | 1991 | mens | 4 | Koude Oorlog |  | Q8683 | Cold War
-1947 |  | mens | 2 | Geschiedenis van de Republiek India |  | Q1294296 | History of India | History of India post transition to democracy
 1947 |  | mens | 3 | Deling van Brits-Indië | Historisch land | Q129053 | Partition of India | 1947 Partition of British India
 1948 | 1991 | mens | 3 | Apartheid | Systeem van rassensegregatie en overheersing en onderdrukking dat tussen 1948 en 1990 in Zuid-Afrika in werking was | Q11409 | Apartheid | System of racial segregation in South Africa
 1948 |  | mens | 3 | Israëlisch-Palestijns conflict | Gewapend conflict van sociale, politieke, en militaire aard tussen Israël en Palestina | Q151622 | Israeli–Palestinian conflict | Ongoing military and political conflict in the Levant
