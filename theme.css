@@ -139,6 +139,7 @@ kbd { background: var(--paneel); border: 1px solid var(--paneel-rand); color: va
 .w-item { color: var(--tekst); }
 .w-item:hover .w-item-naam, .w-item.aan .w-item-naam { text-decoration: underline; text-underline-offset: 2px; }
 .deler { background: var(--paneel); border-top: 1px solid var(--paneel-rand); border-bottom: 1px solid var(--paneel-rand); }
+.werk.staand .deler { border: solid var(--paneel-rand); border-width: 0 1px; }
 .deler::before { background: #3a3f4a; }
 .deler:hover::before, .deler.sleept::before { background: var(--tekst-zacht); }
 .deler.dicht::before { background: var(--accent); }

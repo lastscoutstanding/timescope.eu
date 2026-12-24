@@ -18,7 +18,7 @@ localStorage-keys:
 - `tk.lagen`: verborgen lagen.
 - `tk.eigen`: eigen data / familielaag; blijft lokaal.
 - `tk.extra`: extra lijsten aan/uit, standaard aan.
-- `tk.kaart`: wereldkaart open/dicht, verhouding, links/rechts, grenzen, tijdlijn volgt kaart, lijst open/dicht, hele tijdvak.
+- `tk.kaart`: wereldkaart open/dicht, staand/liggend, verhouding (`deel` liggend, `deelStaand` staand), links/rechts, grenzen, tijdlijn volgt kaart, lijst open/dicht, hele tijdvak.
 
 ## Tijdkaart
 
@@ -33,6 +33,7 @@ localStorage-keys:
 - Vergelijken: laag Selectie (`s=` en `c=<categorie>` in de link, veiligheidsgrens 300), kaartje `#vergelijking`, band met duur van de overlap, haaklijnen met de afstand tussen buren die niet overlappen (`drawGaps`). De Selectie-baan krijgt altijd een rij per item en scrolt.
 - Scrollen en gebaren (21 december 2026, ontwerp van Bas): elke laag scrolt apart, ook een laag met één zichtbare rij (minimum van 4 rijen weggehaald op verzoek van Bas). Wiel/twee vingers op en neer = laag onder de muis, opzij of Shift = tijd, Ctrl+wiel of knijpen = zoomen; slepen opzij = tijd, op en neer = laag. Richting vast vanaf het begin van de beweging. Schuifbalk rechts in de laag: met de muis breder bij hover en versleepbaar (22 december 2026), niet bij aanraken. Safari-knijpen via `gesture`-events. Getest door Bas in Safari (Mac) en op de iPhone, ook één-vinger-vegen na de fix tegen schokken: werkt.
 - Wereldkaart (23 december 2026, indeling A gekozen door Bas): `wereld.js` + `kaart/` (gegenereerd) + `plaatsen.txt` (met de hand, gaat voor Wikidata). Zie "Wereldkaart" in de README. Bij het eerste bezoek dicht; eigen data nooit op de kaart; personen op hun geboorteplaats. De peiljaar-lijn is bewust dun en grijs (`--peillijn`), op verzoek van Bas. Rustiger gemaakt op 23 december 2026 (akkoord Bas op mockup): alleen items rond het peiljaar (knop "Hele tijdvak" voor alles), geen cirkels met getallen, geen tweede kaartje maar de lijst "In deze tijd", één plek voor lijst/info/vergelijking. Generators: `_kaart/mkkaart.py` en `_kandidaten/plaatsen.py`. Grenzen komen uit de GitHub-versie van Cliopatria; de Zenodo-versie mist Wikidata-ID's.
+- Indeling (24 december 2026, idee van Bas): staand is standaard vanaf 900 px (`layoutTall` in `wereld.js`), liggend via ⋯. In staand geen inklapknop voor de lijst (geeft geen ruimte aan iets anders). Regiomenu blijft, op verzoek van Bas: handig om te browsen; "Hele wereld" is een aparte knop, alleen zichtbaar bij inzoomen. Nog te testen door Bas in Safari en op de iPhone.
 - Categorieën (21 december 2026): `categorieen.txt` (Bas, regels als `P39=Q11696` of `va=People:Explorers`) → `kandidaten.py --categorieen` → `categorie-leden.txt` (gegenereerd, niet met de hand). Pagina vraagt niets aan Wikidata. Te vinden via zoeken en "Hoort bij" in het infopaneel; meer dan 300 leden (veiligheidsgrens): belang, dan taalversies. Beroepen via Vital articles, niet P106 (ruis).
 - Infopaneel en vergelijkingskaartje: versleepbaar aan de kop (vaste kop en knoppen, midden scrolt), op ≤ 700 px alleen verticaal; plek niet bewaard.
 

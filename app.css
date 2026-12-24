@@ -255,6 +255,20 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 .w-rond { flex: none; width: 32px; height: 32px; padding: 0; border-radius: 50%; font-size: 11px; line-height: 1; }
 .deler { flex: none; height: 13px; display: grid; place-items: center; cursor: ns-resize; touch-action: none; }
 .deler::before { content: ""; width: 40px; height: 3px; border-radius: 2px; }
+/* Upright: map with the list or panels below it in one column, the time line beside it over the full height. */
+.werk.staand { flex-direction: row; }
+.werk.staand.rechts { flex-direction: row-reverse; }
+.werk.staand .wereld { flex-direction: column; }
+.werk.staand .kaart-wrap { min-width: 0; }
+.werk.staand .w-zij { min-height: 0; padding-top: 8px; }
+/* Two panels stacked in a low column: they keep their text, the column scrolls and the second one peeks out. */
+.werk.staand .w-zij.stapel { overflow-y: auto; }
+.werk.staand .w-zij.stapel > .paneel { flex: none; max-height: 75%; }
+.werk.staand .deler { width: 13px; height: auto; cursor: ew-resize; }
+.werk.staand .deler::before { width: 3px; height: 40px; }
+.w-lijst #w-alles { margin-left: auto; }
+.werk.staand #w-lijst-dicht { display: none; }
+@media (max-width: 899px) { .w-menu #w-naast { display: none; } }
 .info-plek { margin: -4px 0 8px; font-size: 13px; }
 .info-plek[hidden] { display: none; }
 #werk > .w-paneel, .kaart-wrap > .w-paneel { z-index: 12; }

@@ -13,6 +13,7 @@
         ['azie', -5, 60, 55, 146], ['afrika', -36, -20, 38, 53], ['amerika', -56, -130, 60, -32], ['nederland', 50.6, 2.8, 53.7, 7.5]];
     const DEEP = 3e6;        // years ago: from here the past coastlines
     const DEEPEST = 545e6;   // no map before this
+    const STAND_NAAST = 0.4; // default share of the map in the width, beside the time line
     const STAND = 0.46;      // default share of the map in the height
     const ZIJ_MIN = 900;     // px: from this width there is a side panel
     const LIST_MAX = 80;     // items listed at most
@@ -97,10 +98,12 @@
         const main = { c: $('#w-kaart'), x: 0, y: 0, k: 0, whole: true };
         const saved = host.load('tk.kaart', null) || {};
         let open = !!saved.open, share = saved.deel > 0.1 && saved.deel < 0.95 ? saved.deel : STAND, right = saved.kant === 'rechts';
+        // Upright: the map beside the time line (wide screens). Otherwise above it. Each has its own share.
+        let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 ? saved.deelStaand : STAND_NAAST;
         let borders = saved.grenzen !== false, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
-        const store = () => host.save('tk.kaart', { open, deel: share, kant: right ? 'rechts' : 'links', grenzen: borders, volg: follow, lijst: listOpen, alles: whole });
+        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, volg: follow, lijst: listOpen, alles: whole });
 
         // ------------------------------------------------------------ data
         const get = async (f, fresh) => {
@@ -405,7 +408,42 @@
         // The map keeps the shape of the world; the width that is left is the side panel, for the list
         // or, in the same place, the info and comparison panels. Too narrow: no side panel, the panels float as before.
         let shapeKey = '';
+        // "Hele tijdvak" belongs to the list; without a list it sits on the map.
+        function placeWhole(withList) {
+            const b = $('#w-alles'), next = $(withList ? '#w-lijst-dicht' : '#w-lijstknop');
+            if (b.nextElementSibling !== next) next.before(b);
+        }
+        const isTall = () => tall && werk.clientWidth >= ZIJ_MIN;
+        const columnWidth = (W) => Math.round(Math.max(340, Math.min(W - 380, shareTall * W)));
+        // Map on top in its own shape, the list or the panels below it, over the full height beside the time line.
+        function layoutTall() {
+            const W = werk.clientWidth - 13, H = werk.clientHeight, col = columnWidth(W);
+            const panels = open ? host.panels.concat(card).filter((p) => !p.hidden).length : 0;
+            const height = Math.round(Math.min(H - 170, col / (2 * Math.PI) * (NOW_EDGE[1] - NOW_EDGE[0])));
+            const key = ['staand', open, col, height, H, panels, right].join();
+            if (key === shapeKey) return open;
+            shapeKey = key;
+            placeWhole(true);
+            box.hidden = !open; divider.hidden = !open;
+            werk.classList.toggle('met-kaart', open);
+            box.style.height = ''; box.style.width = `${col}px`;
+            box.classList.remove('rechts');
+            $('#w-vak').style.width = `${col}px`; $('#w-vak').style.height = `${height}px`;
+            side.hidden = !open;
+            listBox.hidden = panels > 0;      // cannot be folded: that would free no useful room
+            $('#w-lijstknop').hidden = true;
+            side.classList.toggle('stapel', panels > 1 && col < panels * 270);
+            const home = open ? side : host.home;
+            for (const p of [...host.panels, card]) if (p.parentElement !== home) home.append(p);
+            host.layoutChanged();
+            return open;
+        }
         function layout() {
+            const beside = isTall();
+            werk.classList.toggle('staand', open && beside); werk.classList.toggle('rechts', right);
+            divider.setAttribute('aria-orientation', beside ? 'vertical' : 'horizontal');
+            if (beside) return layoutTall();
+            box.style.width = '';
             const W = werk.clientWidth, H = werk.clientHeight - 13;
             const height = Math.round(Math.max(120, Math.min(H - 130, share * H)));
             const panels = open && W >= ZIJ_MIN ? host.panels.concat(card).filter((p) => !p.hidden).length : 0;
@@ -417,12 +455,13 @@
             shapeKey = key;
             box.hidden = !open; divider.hidden = !open;
             werk.classList.toggle('met-kaart', open);
-            box.style.height = `${height}px`;
+            box.style.height = `${height}px`; $('#w-vak').style.height = '';
             box.classList.toggle('rechts', right);
             $('#w-vak').style.width = `${width}px`;
             side.hidden = !withSide;
             listBox.hidden = !listOpen || panels > 0;
             $('#w-lijstknop').hidden = listOpen || W < ZIJ_MIN;
+            placeWhole(listOpen && W >= ZIJ_MIN);
             side.classList.toggle('stapel', panels > 1 && room < panels * 270);
             const home = withSide ? side : open ? werk : host.home;
             for (const p of [...host.panels, card]) if (p.parentElement !== home) home.append(p);
@@ -449,6 +488,7 @@
             if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && inView(o, now)).map((o) => o.it));
             $('#w-bron').textContent = now.note;
             $('#w-regioknop').hidden = now.deep; if (now.deep) $('#w-regios').hidden = true;
+            $('#w-heel').hidden = main.whole;
             $('#w-volg').hidden = !zoomed();
         }
         function update() { if (!dirty) { dirty = true; requestAnimationFrame(() => { dirty = false; render(); }); } }
@@ -607,13 +647,20 @@
         main.c.addEventListener('gesturestart', (e) => { e.preventDefault(); if (!fingers.size) pinch = { s: 1 }; });
         main.c.addEventListener('gesturechange', (e) => { e.preventDefault(); if (pinch && !fingers.size) { zoom(...at(e, main.c), pinch.s / (e.scale || 1)); pinch.s = e.scale || 1; } });
         main.c.addEventListener('gestureend', (e) => { e.preventDefault(); pinch = null; });
-        // Divider: drag, arrow keys, double-click for the default; dragged to the top the map closes.
+        // Divider: drag, arrow keys, double-click for the default; dragged to the edge the map closes.
         let drag = null;
-        divider.addEventListener('pointerdown', (e) => { drag = { share, y: e.clientY }; divider.setPointerCapture(e.pointerId); divider.classList.add('sleept'); });
+        divider.addEventListener('pointerdown', (e) => { drag = { share, shareTall, y: e.clientY, x: e.clientX }; divider.setPointerCapture(e.pointerId); divider.classList.add('sleept'); });
         divider.addEventListener('pointermove', (e) => {
-            if (!drag || Math.abs(e.clientY - drag.y) < 3 && !drag.on) return;
+            if (!drag || Math.abs(isTall() ? e.clientX - drag.x : e.clientY - drag.y) < 3 && !drag.on) return;
             drag.on = true;
             const b = werk.getBoundingClientRect(), y = e.clientY - b.top;
+            if (isTall()) {
+                const x = (right ? b.right - e.clientX : e.clientX - b.left) - 6;
+                drag.close = x < 150;
+                divider.classList.toggle('dicht', drag.close);
+                shareTall = Math.max(340, Math.min(b.width - 393, x)) / (b.width - 13);
+                update(); return;
+            }
             drag.close = y < 70;
             divider.classList.toggle('dicht', drag.close);
             share = Math.max(120, Math.min(b.height - 143, y)) / (b.height - 13);
@@ -621,13 +668,16 @@
         });
         const dropped = () => {
             if (!drag) return;
-            const { close, share: was } = drag;
+            const { close, share: was, shareTall: wasTall } = drag;
             drag = null; divider.classList.remove('sleept', 'dicht');
-            if (close) { share = was; setOpen(false); } else store();
+            if (close) { share = was; shareTall = wasTall; setOpen(false); } else store();
         };
         divider.addEventListener('pointerup', dropped); divider.addEventListener('pointercancel', dropped);
-        divider.addEventListener('dblclick', () => { share = STAND; store(); update(); });
+        divider.addEventListener('dblclick', () => { if (isTall()) shareTall = STAND_NAAST; else share = STAND; store(); update(); });
         divider.addEventListener('keydown', (e) => {
+            const s = isTall() && { ArrowLeft: -0.04, ArrowRight: 0.04 }[e.key];
+            if (s) { e.preventDefault(); e.stopPropagation(); shareTall = Math.max(0.25, Math.min(0.75, shareTall + (right ? -s : s))); store(); update(); return; }
+            if (isTall()) return;
             const d = { ArrowUp: -0.04, ArrowDown: 0.04 }[e.key];
             if (!d) return;
             e.preventDefault(); e.stopPropagation();
@@ -653,6 +703,8 @@
         $('#w-grens').addEventListener('click', () => { borders = !borders; realm = null; toggle('#w-grens', borders); store(); update(); });
         $('#w-volg').addEventListener('click', () => { follow = !follow; toggle('#w-volg', follow); store(); moved(); });
         $('#w-kant').addEventListener('click', () => { right = !right; store(); update(); });
+        $('#w-heel').addEventListener('click', () => fly({ ...regionView(main, REGIOS[0]), y: main.y }));
+        $('#w-naast').addEventListener('click', () => { tall = !tall; toggle('#w-naast', tall); store(); update(); });
         $('#w-bronnen').addEventListener('click', () => { menu('#w-opties', false); showSources(); });
         // Two small menus instead of rows of buttons.
         const MENUS = { '#w-regios': '#w-regioknop', '#w-opties': '#w-optieknop' };
@@ -696,7 +748,7 @@
 
         new ResizeObserver(update).observe(main.c);
         new ResizeObserver(update).observe(werk);
-        toggle('#w-grens', borders); toggle('#w-volg', follow); toggle('#w-alles', whole);
+        toggle('#w-grens', borders); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
 
         return {
             start() { texts(); if (open) setOpen(true); else { toggle('#kaartknop', false); layout(); } },

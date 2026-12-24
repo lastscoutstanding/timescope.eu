@@ -66,7 +66,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 ## Wereldkaart
 
 - Knop "Wereldkaart"; bij het eerste bezoek dicht, daarna onthoudt `tk.kaart` (localStorage) open/dicht, de
-  verhouding, links/rechts, grenzen, "Tijdlijn volgt kaart", lijst open/dicht en "Hele tijdvak". Pas bij openen wordt kaartdata geladen.
+  indeling (staand of liggend), verhouding per indeling, links/rechts, grenzen, "Tijdlijn volgt kaart", lijst open/dicht en "Hele tijdvak". Pas bij openen wordt kaartdata geladen.
 - De dunne verticale lijn op de tijdlijn is het peiljaar: de kaart toont dat moment. Hij staat op een vaste plek
   (fractie van de breedte) en is te verslepen aan zijn jaartal; de tijd schuift eronderdoor. Een gekozen item
   haalt de lijn naar zijn eigen tijd. De afspeelknop zit in het jaartal; afspelen schuift de tijdlijn onder de lijn door.
@@ -81,9 +81,14 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   Een rijk hoort bij een item via het Wikidata-ID of `gebied` in `plaatsen.txt`.
 - Vanaf 3 miljoen jaar terug: kustlijnen van toen (tot 545 miljoen jaar), en vindplaatsen die met het continent
   meeschuiven (`kaart/oer-plekken.txt`). Tussen 3 miljoen jaar en nu altijd de kust van nu; ijstijdkusten ontbreken.
-- Vanaf 900 px breed staat naast de kaart de lijst "In deze tijd": de 10 belangrijkste items rond het peiljaar, ook
+- Twee indelingen vanaf 900 px breed, te kiezen onder ⋯ ("Kaart naast de tijdlijn"). Staand (standaard): kaart met de lijst
+  eronder in een kolom, de tijdlijn ernaast over de volle hoogte; de scheiding maakt de kaart groter en de lijst lager.
+  Liggend: kaart en lijst boven de tijdlijn. Smaller dan 900 px altijd liggend.
+- "Regio" springt naar een werelddeel; "Hele wereld" staat er alleen als de kaart is ingezoomd.
+- "Hele tijdvak" staat in de kop van de lijst; is er geen lijst (smal scherm, ingeklapt), dan op de kaart.
+- Vanaf 900 px breed staat bij de kaart de lijst "In deze tijd": de 10 belangrijkste items rond het peiljaar, ook
   die zonder plek ("Toon meer": tot 80); ingezoomd alleen wat op de kaart in beeld is. Info en Vergelijking komen op
-  dezelfde plek, sluiten brengt de lijst terug. Inklappen geeft de kaart de hele breedte. Smaller dan 900 px: geen
+  dezelfde plek, sluiten brengt de lijst terug. Inklappen kan alleen liggend en geeft de kaart de hele breedte. Smaller dan 900 px: geen
   lijst, en de panelen zweven zoals zonder kaart.
 - Past niet elke laag onder de kaart, dan vallen eerst lege lagen weg en daarna de dunste, met een melding.
 - Eigen data (familielaag) komt nooit op de kaart en er wordt niets voor opgezocht.
