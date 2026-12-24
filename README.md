@@ -78,8 +78,10 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - De 25 belangrijkste in beeld (12 op een smal scherm) zijn een stip met naam, als daar plek voor is; de rest is een
   klein vaag stipje. Volgorde: belang, met aftrek voor wat veel langer duurt dan de band. Een klik op een plek met
   meer items geeft een lijst. Routes en ruwe gebieden alleen bij het item dat je aanwijst of kiest.
-- Ingezoomd op de kaart toont de tijdlijn alleen de items in dat gebied (uit te zetten). Tijdvakken, historische
-  perioden, eigen data en het gekozen item blijven altijd staan. Bepalend is het punt van het item, niet zijn gebied.
+- Ingezoomd op de kaart toont de tijdlijn alleen de items in dat gebied (uit te zetten). Geologische tijd,
+  eigen data en het gekozen item blijven altijd staan. Bepalend is het punt van het item, niet zijn gebied. Uitzondering:
+  een historische periode telt mee zodra haar ruwe gebied (cirkels in `plaatsen.txt`) het beeld raakt, en een periode
+  zonder plek geldt overal. Perioden met een plek staan ook in de lijst "In deze tijd".
 - Grenzen: per jaar, 3400 v.Chr. tot 2024, uit `kaart/grenzen/<beginjaar>.txt`; één bestand per tijdvak wordt geladen.
   Een rijk hoort bij een item via het Wikidata-ID of `gebied` in `plaatsen.txt`.
 - Vanaf 3 miljoen jaar terug: kustlijnen van toen (tot 545 miljoen jaar), en vindplaatsen die met het continent

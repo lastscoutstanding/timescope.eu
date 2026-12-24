@@ -19,7 +19,7 @@
     const LIST_MAX = 80;     // items listed at most
     const LIST_TOP = 10;     // items listed before "more"
     const BAND = 0.03;       // "around the line": this fraction of the time line on either side
-    const NO_PLACE = new Set(['periode', 'tijdvak', 'familie']);
+    const NO_PLACE = new Set(['tijdvak', 'familie']);
     const FONT = '"Instrument Sans", "Helvetica Neue", Arial, sans-serif';
 
     // Circle on the globe (lat, lon, km) as a projected ring
@@ -259,9 +259,26 @@
             }
             return out.sort((p, q) => q.score - p.score);
         }
+        // A historical period counts wherever its rough area touches the map view, not just at its point.
+        const isPeriod = (it) => it.laag === 'periode';
+        function areaInView(e) {
+            if (!e.area) return false;
+            const { w, h } = size(main);
+            return e.area.some((ring) => {
+                const pts = ring.map((p) => toPx(main, p));
+                let around = false;     // the middle of the view lies within the ring
+                for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+                    const [x, y] = pts[i], [x2, y2] = pts[j];
+                    if (x > 0 && x < w && y > 0 && y < h) return true;
+                    if ((y > h / 2) !== (y2 > h / 2) && w / 2 < (x2 - x) * (h / 2 - y) / (y2 - y) + x) around = !around;
+                }
+                return around;
+            });
+        }
         // The list follows the map: zoomed in, only what lies in view.
         function inView(o, m) {
             if (!zoomed()) return true;
+            if (o.e && isPeriod(o.it) && areaInView(o.e)) return true;
             const { w, h } = size(main), inside = (p) => { const [x, y] = toPx(main, p); return x > 0 && x < w && y > 0 && y < h; };
             const p = o.e && spot(o.e, m);
             return !!(p && inside(p));
@@ -279,8 +296,10 @@
             region = new Set();
             for (const e of placed) {
                 const p = spot(e, now);
-                if ((p && inside(p)) || (!now.deep && e.route && e.route.some((d) => d.some(inside)))) region.add(e.it);
+                if ((p && inside(p)) || (!now.deep && e.route && e.route.some((d) => d.some(inside))) || (isPeriod(e.it) && areaInView(e))) region.add(e.it);
             }
+            // Periods without a place hold everywhere.
+            for (const it of host.items()) if (isPeriod(it) && !hasPlace.has(it)) region.add(it);
         }
 
         // ------------------------------------------------------------ drawing
@@ -484,7 +503,7 @@
             const focus = host.hover(), list = cur.map((o) => o.e).filter(Boolean);
             if (focus && hasPlace.has(focus) && !list.includes(hasPlace.get(focus))) list.push(hasPlace.get(focus));
             groups = draw(main, list, now, true);
-            if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && inView(o, now)).map((o) => o.it));
+            if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && (o.e || !isPeriod(o.it)) && inView(o, now)).map((o) => o.it));
             $('#w-bron').textContent = now.note;
             $('#w-regioknop').hidden = now.deep; if (now.deep) $('#w-regios').hidden = true;
             $('#w-heel').hidden = main.whole;

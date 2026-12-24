@@ -238,7 +238,7 @@
     // World map (wereld.js); null until the page has started. Zoomed in on the map, the lanes only
     // show what lies in that area. Lanes that are not about places, and own data, stay whole.
     let wereld = null;
-    const NO_PLACE = new Set(['periode', 'tijdvak', 'familie']);
+    const NO_PLACE = new Set(['tijdvak', 'familie']);
     let regional = {};       // lane id -> its items within the map's area
     function laneItems(id) {
         if (id === SEL.id) return picks;
