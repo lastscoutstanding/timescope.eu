@@ -1,7 +1,7 @@
 # Tijdkaart: plekken op de wereldkaart, met de hand
 #
 # Dit bestand gaat altijd voor de plekken die automatisch uit Wikidata komen (kaart/plekken.txt).
-# Een regel per item: naam | plek. De naam is precies die uit gebeurtenissen.txt (of een extra lijst).
+# Een regel per item: naam | plek. De naam is precies de Nederlandse naam uit data/.
 #   Hunebedden | 52.93,6.8                 breedte,lengte (noord en oost positief)
 #   Zwarte Dood | route 45,35.4; 41,29     een lijn langs punten; / begint een nieuw stuk
 #   Kruistochten | 45,20,300; 36,36,200    een of meer cirkels met een straal in km (globaal gebied)

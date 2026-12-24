@@ -1,0 +1,13 @@
+# Tijdkaart: zelf toegevoegd door Bas. Alle lagen mogen hier door elkaar.
+#
+# Kort mag (alleen de eerste vijf velden zijn verplicht):
+#   1998 | 2025 | techniek | 2 | Naam | Beschrijving
+#   1998 | 2025 | techniek | 2 | Naam | Beschrijving | Q123 of een webadres
+# Alles invullen kan ook, met Engels en een eigen link:
+#   start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+#
+# start/eind: 1453, -44 (v.Chr.), 12ka, 66Ma of 4.54Ga; ca. ervoor = onzeker; eind leeg = een moment; nu = loopt door.
+# laag: kosmos, tijdvak, periode, leven, mens, techniek, cultuur of personen (zie lagen.txt).
+# belang: 1 t/m 5, 5 komt het eerst in beeld.
+
+1998 | 2025 | techniek | 2 | K2 Electronics | K2 Electronics ontwikkelt een moderne versie van de VETAG transponder voor openbaar vervoer. |  | K2 Electronics | K2 Electronics develops a modern version of the VETAG transponder for public transport. | k2electronics.nl

@@ -1,0 +1,39 @@
+# Tijdkaart: laag Leven. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
+#
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+
+ca.3.7Ga |  | leven | 5 | Eerste leven | De oudste (omstreden) sporen van eencellig leven. | Q29572919 | First life | The oldest (disputed) traces of single-celled life.
+3.48Ga |  | leven | 2 | Oudste stromatolieten | Gelaagde bacteriekolonies, gevonden in West-Australië. | Q176739 | Oldest stromatolites | Layered colonies of bacteria, found in Western Australia.
+ca.2.7Ga |  | leven | 3 | Zuurstofproducerende fotosynthese | Cyanobacteriën maken zuurstof uit zonlicht en water. | Q17012783 | Oxygen-producing photosynthesis | Cyanobacteria make oxygen from sunlight and water.
+ca.2.0Ga |  | leven | 3 | Eerste complexe cellen | Eukaryoten: cellen met een celkern. | Q8843724 | First complex cells | Eukaryotes: cells with a nucleus.
+ca.1.0Ga |  | leven | 2 | Meercellige organismen | Roodwieren behoren tot de oudste bekende. | Q36458 | Multicellular organisms | Red algae are among the oldest known.
+575Ma | 538.8Ma | leven | 3 | Ediacara-fauna | De eerste grote, zachte meercellige dieren. | Q723846 | Ediacaran biota | The first large, soft-bodied multicellular animals.
+538.8Ma | ca.515Ma | leven | 5 | Cambrische explosie | Vrijwel alle diergroepen verschijnen in korte tijd. | Q32919 | Cambrian explosion | Nearly all animal groups appear within a short time.
+ca.518Ma |  | leven | 2 | Eerste gewervelden | Kleine visachtige dieren zoals Haikouichthys. | Q25241 | First vertebrates | Small fish-like animals such as Haikouichthys.
+ca.470Ma |  | leven | 4 | Planten op het land | Mosachtige planten veroveren het land. | Q1369634 | Plants on land | Moss-like plants conquer the land.
+445Ma | 443Ma | leven | 3 | Massa-extinctie Ordovicium-Siluur | Zo'n 85% van de soorten sterft uit. | Q1065985 | Ordovician–Silurian extinction | About 85% of species die out.
+ca.400Ma |  | leven | 2 | Eerste insecten |  | Q2337235 | First insects
+ca.385Ma |  | leven | 2 | Eerste bossen | Bomen zoals Archaeopteris vormen de eerste bossen. | Q134691 | First forests | Trees such as Archaeopteris form the first forests.
+375Ma |  | leven | 3 | Tiktaalik | Overgangsvorm tussen vis en viervoetig landdier. | Q131481 | Tiktaalik | A transitional form between fish and four-legged land animals.
+ca.372Ma |  | leven | 3 | Massa-extinctie Laat-Devoon | Vooral riffen en zeeleven worden getroffen. | Q678023 | Late Devonian extinction | Reefs and marine life are hit hardest.
+ca.312Ma |  | leven | 3 | Eerste reptielen | Zoals Hylonomus; eieren met een schaal maken leven ver van water mogelijk. | Q10811 | First reptiles | Such as Hylonomus; shelled eggs make life far from water possible.
+251.9Ma |  | leven | 5 | De Grote Sterfte | Perm-Trias-extinctie: ongeveer 90% van het zeeleven verdwijnt. | Q141118 | The Great Dying | Permian–Triassic extinction: about 90% of marine life disappears.
+ca.233Ma | 66Ma | leven | 5 | Dinosauriërs | Van de eerste dinosauriërs tot hun uitsterven (vogels uitgezonderd). | Q430 | Dinosaurs | From the first dinosaurs to their extinction (birds excepted).
+ca.225Ma |  | leven | 3 | Eerste zoogdieren | Kleine, spitsmuisachtige dieren. | Q785301 | First mammals | Small, shrew-like animals.
+201.4Ma |  | leven | 3 | Massa-extinctie Trias-Jura | Ruimt baan voor de grote dinosauriërs. | Q835034 | Triassic–Jurassic extinction | Clears the way for the large dinosaurs.
+ca.150Ma |  | leven | 3 | Archaeopteryx | Vroege vogel met veren én tanden. | Q100196 | Archaeopteryx | An early bird with feathers and teeth.
+ca.130Ma |  | leven | 3 | Eerste bloemplanten |  | Q25314 | First flowering plants
+68Ma | 66Ma | leven | 2 | Tyrannosaurus rex |  | Q14332 | Tyrannosaurus rex
+66Ma |  | leven | 5 | Einde van de dinosauriërs | Na de inslag sterft ongeveer 75% van alle soorten uit. | Q55811 | End of the dinosaurs | After the impact, about 75% of all species die out.
+ca.55Ma |  | leven | 2 | Vroege primaten |  | Q3138136 | Early primates
+ca.50Ma |  | leven | 2 | Walvissen terug naar zee | Landdieren zoals Pakicetus zijn de voorouders van walvissen. | Q464493 | Whales return to the sea | Land animals such as Pakicetus are the ancestors of whales.
+ca.25Ma |  | leven | 2 | Mensapen splitsen af | De lijnen van mensapen en andere apen gaan uiteen. | Q5099441 | Great apes split off | The lineages of great apes and other apes diverge.
+ca.400ka | ca.4ka | leven | 2 | Wolharige mammoet | De laatste populatie leeft nog op Wrangeleiland. | Q3699044 | Woolly mammoth | The last population survives on Wrangel Island.
+ca.50ka | ca.10ka | leven | 3 | Uitsterven megafauna | Mammoeten, reuzenluiaards en sabeltandtijgers verdwijnen. | Q1759232 | Megafauna extinction | Mammoths, giant sloths and sabre-toothed cats disappear.
+ca.20ka |  | leven | 3 | Hond gedomesticeerd | Wolven worden honden: het eerste huisdier. | Q39110 | Dog domesticated | Wolves become dogs: the first domestic animal.
+1662 |  | leven | 2 | Dodo uitgestorven | Laatste betrouwbare waarneming op Mauritius. | Q43502 | Dodo extinct | Last reliable sighting on Mauritius.
+1914 |  | leven | 1 | Laatste trekduif | 'Martha' sterft in de dierentuin van Cincinnati. | Q1536726 | Last passenger pigeon | 'Martha' dies in Cincinnati Zoo.
+1936 |  | leven | 1 | Buidelwolf uitgestorven | Het laatste bekende exemplaar sterft in een dierentuin in Tasmanië. | Q123102 | Thylacine extinct | The last known animal dies in a zoo in Tasmania.
+1970 | nu | leven | 2 | Biodiversiteitsverlies | Populaties wilde dieren nemen wereldwijd sterk af. | Q18466271 | Biodiversity loss | Wildlife populations decline sharply worldwide.

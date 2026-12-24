@@ -1,0 +1,29 @@
+# Tijdkaart: laag Kosmos & aarde. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
+#
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+
+13.8Ga |  | kosmos | 5 | Oerknal | Begin van ruimte, tijd en materie. | Q323 | Big Bang | The beginning of space, time and matter.
+ca.13.6Ga |  | kosmos | 3 | Eerste sterren | De eerste sterren ontbranden en maken de zwaardere elementen. |  | First stars | The first stars ignite and forge the heavier elements.
+ca.13.5Ga |  | kosmos | 2 | Melkweg ontstaat | De oudste sterren van onze Melkweg vormen zich. | Q321 | Milky Way forms | The oldest stars of our Milky Way take shape.
+4.57Ga |  | kosmos | 4 | Zon ontstaat | Het zonnestelsel vormt zich uit een wolk van gas en stof. | Q3535 | Sun forms | The Solar System forms from a cloud of gas and dust.
+4.54Ga |  | kosmos | 5 | Aarde ontstaat | De aarde klontert samen uit stof en brokstukken rond de jonge zon. | Q156312 | Earth forms | Earth clumps together from dust and debris around the young Sun.
+ca.4.5Ga |  | kosmos | 3 | Maan ontstaat | Waarschijnlijk na een botsing van de jonge aarde met het hemellichaam Theia. | Q723219 | Moon forms | Probably after a collision between the young Earth and the body Theia.
+ca.4.4Ga |  | kosmos | 2 | Eerste oceanen | De oudste zirkoonkristallen wijzen al op vloeibaar water. | Q1610127 | First oceans | The oldest zircon crystals already point to liquid water.
+ca.4.1Ga | ca.3.8Ga | kosmos | 2 | Laat Groot Bombardement | Mogelijk een periode met veel inslagen op aarde en maan; nog omstreden. | Q591571 | Late Heavy Bombardment | Possibly a period of many impacts on Earth and Moon; still disputed.
+2.4Ga | 2.0Ga | kosmos | 4 | Grote Oxidatie | Zuurstof uit fotosynthese hoopt zich op in de atmosfeer. | Q837561 | Great Oxidation | Oxygen from photosynthesis builds up in the atmosphere.
+720Ma | 635Ma | kosmos | 3 | Sneeuwbalaarde | De aarde is bijna volledig bevroren. | Q214689 | Snowball Earth | Earth is almost entirely frozen.
+ca.335Ma | ca.175Ma | kosmos | 3 | Supercontinent Pangea | Vrijwel al het land vormt één groot continent. | Q4398 | Supercontinent Pangaea | Nearly all land forms one large continent.
+ca.180Ma |  | kosmos | 2 | Atlantische Oceaan opent | Pangea breekt open; Amerika en Afrika drijven uit elkaar. |  | Atlantic Ocean opens | Pangaea breaks apart; the Americas and Africa drift away from each other.
+66Ma |  | kosmos | 5 | Inslag Chicxulub | Een planetoïde van ongeveer 10 km slaat in bij Yucatán, Mexico. | Q55816 | Chicxulub impact | An asteroid about 10 km across strikes near Yucatán, Mexico.
+ca.50Ma |  | kosmos | 2 | Himalaya begint te rijzen | India botst op Azië. | Q5451 | Himalayas begin to rise | India collides with Asia.
+2.58Ma | nu | kosmos | 3 | IJstijden | Koude en warmere periodes wisselen elkaar af. | Q1040770 | Ice ages | Cold and warmer periods alternate.
+ca.74ka |  | kosmos | 2 | Uitbarsting Toba | Supervulkaan op Sumatra; een van de grootste uitbarstingen van de laatste miljoenen jaren. | Q65159662 | Toba eruption | Supervolcano on Sumatra; one of the largest eruptions of the last few million years.
+ca.26ka | ca.19ka | kosmos | 3 | Laatste Glaciale Maximum | IJskappen op hun grootst; de zeespiegel staat zo'n 120 meter lager. | Q1979625 | Last Glacial Maximum | Ice sheets at their largest; sea level is about 120 metres lower.
+ca.12.9ka | ca.11.7ka | kosmos | 1 | Jonge Dryas | Plotselinge terugkeer van de kou aan het eind van de laatste ijstijd. | Q944279 | Younger Dryas | A sudden return of the cold at the end of the last ice age.
+ca.8.2ka |  | kosmos | 2 | Doggerland verdwijnt | Het land tussen Nederland en Engeland loopt onder water. | Q1138308 | Doggerland disappears | The land between the Netherlands and England is flooded.
+79 |  | kosmos | 2 | Vesuvius begraaft Pompeii | De uitbarsting bedekt Pompeii en Herculaneum onder as. | Q2411998 | Vesuvius buries Pompeii | The eruption covers Pompeii and Herculaneum in ash.
+1815 |  | kosmos | 2 | Uitbarsting Tambora | Gevolg: 1816 wordt 'het jaar zonder zomer'. | Q3591483 | Tambora eruption | As a result, 1816 becomes 'the year without a summer'.
+1883 |  | kosmos | 1 | Uitbarsting Krakatau | De knal is duizenden kilometers ver te horen. | Q8094772 | Krakatoa eruption | The blast is heard thousands of kilometres away.
+1950 | nu | kosmos | 3 | Grote Versnelling | Snelle stijging van CO2, bevolking en grondstoffengebruik. | Q26841 | Great Acceleration | Rapid rise in CO2, population and resource use.

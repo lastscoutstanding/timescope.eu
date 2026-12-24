@@ -6,8 +6,8 @@ Usage (from the repo root):
     python3 _kandidaten/kandidaten.py "People/Scientists, inventors, and mathematicians"
     python3 _kandidaten/kandidaten.py --niveau 3
 
-Writes _kandidaten/<thema>.txt. It only proposes: it never changes
-gebeurtenissen.txt or vertaling-en.txt. Ticked items are added by hand, after review.
+Writes _kandidaten/<thema>.txt. It only proposes: it never writes
+in data/. Ticked items are added there by hand, after review.
 
 Steps:
 1. Read the Vital articles page (level 4 is split by theme; level 3 is one page).
@@ -19,7 +19,7 @@ Steps:
 
 Standard library only. Wikidata entities are cached in .cache/ for 30 days.
 """
-import argparse, difflib, json, os, re, sys, time, unicodedata
+import argparse, difflib, glob, json, os, re, sys, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
 from datetime import date
 
@@ -217,25 +217,25 @@ def share(ws, target):
     return sum(1 for t in target if any(same_word(w, t) for w in ws)) / len(target) if target else 0
 
 
+def data_rows():
+    """All items on the map: the fields of every line in data/*.txt, padded to 10."""
+    for path in sorted(glob.glob(os.path.join(MAP, 'data', '*.txt'))):
+        for line in open(path, encoding='utf-8'):
+            f = [x.strip() for x in line.split('|')]
+            if line.startswith('#') or len(f) < 5:
+                continue
+            if len(f) == 7 and f[6] and not re.fullmatch(r'Q\d+', f[6]):   # short form: link instead of an id
+                f[6:] = ['', '', '', f[6]]
+            yield f + [''] * (10 - len(f))
+
+
 def read_map():
     lanes = []
     for line in open(os.path.join(MAP, 'lagen.txt'), encoding='utf-8'):
         if line.strip() and not line.startswith('#'):
             lanes.append(line.split('|')[0].strip())
-    en = {}
-    for line in open(os.path.join(MAP, 'vertaling-en.txt'), encoding='utf-8'):
-        f = [x.strip() for x in line.split('|')]
-        if len(f) >= 2 and not line.startswith('#'):
-            en[f[0]] = (f[1], f[2] if len(f) > 2 else '')
-    items = []
-    for line in open(os.path.join(MAP, 'gebeurtenissen.txt'), encoding='utf-8'):
-        f = [x.strip() for x in line.split('|')]
-        if line.startswith('#') or len(f) < 5:
-            continue
-        naam = f[4]
-        items.append({'start': f[0], 'laag': f[2], 'belang': int(f[3]) if f[3].isdigit() else 2, 'naam': naam,
-                      'besch': f[5] if len(f) > 5 else '', 'qid': f[6] if len(f) > 6 else '',
-                      'en': en.get(naam, ('', ''))[0], 'den': en.get(naam, ('', ''))[1]})
+    items = [{'start': f[0], 'laag': f[2], 'belang': int(f[3]) if f[3].isdigit() else 2, 'naam': f[4],
+              'besch': f[5], 'qid': f[6], 'en': f[7], 'den': f[8]} for f in data_rows()]
     return lanes, items
 
 
@@ -255,7 +255,7 @@ def first_time(claims, p):
 
 
 def token(y, prec, ca):
-    """Year -> gebeurtenissen.txt date token (jaartal, of ka/Ma/Ga voor lang geleden)."""
+    """Year -> date token for data/ (jaartal, of ka/Ma/Ga voor lang geleden)."""
     ago = NOW - y
     circa = 'ca.' if ca or prec < 9 else ''
     if ago >= 1e9:
@@ -297,17 +297,10 @@ def main():
     ap.add_argument('--niveau', type=int, default=4, choices=(3, 4, 5))
     ap.add_argument('--sectie', default='', help='alleen secties waarvan het kopje dit bevat, bijv. Music (meerdere: komma)')
     ap.add_argument('--zonder', default='', help='alle secties behalve die waarvan het kopje dit bevat (meerdere: komma)')
-    ap.add_argument('--extra', action='store_true',
-                    help='schrijf alle veilige kandidaten naar extra/<thema>.txt (automatische lijst)')
-    ap.add_argument('--opschonen', action='store_true',
-                    help='haal de ID\'s uit weglaten.tsv uit alle extra lijsten (zonder internet)')
     ap.add_argument('--max', type=int, default=150, help='hoeveel kandidaten (meeste taalversies eerst); 0 = alle')
     ap.add_argument('--categorieen', action='store_true',
                     help='zoek de leden van de categorieën in categorieen.txt op en schrijf categorie-leden.txt')
     args = ap.parse_args()
-    if args.opschonen:
-        prune_extra()
-        return
     if args.categorieen:
         categories()
         return
@@ -458,9 +451,6 @@ def main():
     if args.zonder:
         naam += f' zonder {args.zonder}'
     slug = re.sub(r'[^a-z0-9]+', '-', norm(naam)).strip('-')
-    if args.extra:
-        write_extra(slug, title, cands, lanes)
-        return
     drop = read_ids('weglaten.tsv')
     cands = [c for c in cands if c['q'] not in drop]
     total = len(cands)
@@ -474,102 +464,12 @@ def main():
     print(f'{len(cands)} kandidaten → {os.path.relpath(out_path)}', file=sys.stderr)
 
 
-# Flags that keep a candidate out of an automatic list (it goes to the exclusion list instead).
-EXCLUDE = [('lijkt op:', 'mogelijk dubbel'), ('hetzelfde als', 'volgens Wikidata hetzelfde als een item op de kaart'),
-           ('jaar; klopt dat?', 'onwaarschijnlijke levensduur'), ('legendarisch', 'legendarisch'),
-           ('datum zeer onzeker', 'datum zeer onzeker'), ('laag onbekend', 'laag onbekend')]
-EXTRA_MAX_BELANG = 3   # own items keep the top
-
-
-def token_year(tok):
-    """Date token back to a year, for sorting: '1356', 'ca.-600', '66Ma'."""
-    m = re.fullmatch(r'(?:ca\.)?(-?[\d.]+)(ka|Ma|Ga)?', tok)
-    if not m:
-        return 0
-    v = float(m.group(1))
-    return NOW - v * {'ka': 1e3, 'Ma': 1e6, 'Ga': 1e9}[m.group(2)] if m.group(2) else v
-
-
-def clean(s):
-    s = re.sub(r'\s+', ' ', (s or '').replace('|', '/')).strip()
-    return s[:1].upper() + s[1:]
-
-
 def read_ids(name):
-    """Wikidata ids at the start of the lines of a hand-kept list (toestaan.tsv, weglaten.tsv)."""
+    """Wikidata ids at the start of the lines of a hand-kept list (weglaten.tsv)."""
     path = os.path.join(HERE, name)
     if not os.path.exists(path):
         return set()
     return set(re.findall(r'^(Q\d+)', open(path, encoding='utf-8').read(), re.M))
-
-
-def prune_extra():
-    """Remove the ids in weglaten.tsv from every extra list, without asking Wikipedia anything."""
-    drop = read_ids('weglaten.tsv')
-    extra_dir = os.path.join(MAP, 'extra')
-    total = 0
-    for f in sorted(os.listdir(extra_dir)):
-        if not f.endswith('.txt') or f == 'bronnen.txt':
-            continue
-        path = os.path.join(extra_dir, f)
-        lines = open(path, encoding='utf-8').read().split('\n')
-        keep = [l for l in lines if l.startswith('#') or not any(f'| {q} |' in l for q in drop)]
-        if len(keep) < len(lines):
-            open(path, 'w', encoding='utf-8').write('\n'.join(keep))
-            print(f'{len(lines) - len(keep)} weg uit extra/{f}', file=sys.stderr)
-            total += len(lines) - len(keep)
-    print(f'{total} items weggelaten ({len(drop)} ID\'s in weglaten.tsv)', file=sys.stderr)
-
-
-def write_extra(slug, title, cands, lanes):
-    """Automatic list for the map: extra/<slug>.txt. Excluded items: _kandidaten/<slug>-uitgesloten.txt."""
-    extra_dir = os.path.join(MAP, 'extra')
-    os.makedirs(extra_dir, exist_ok=True)
-    path = os.path.join(extra_dir, f'{slug}.txt')
-    # Items already in another extra list stay there.
-    elsewhere = set()
-    for f in os.listdir(extra_dir):
-        if f.endswith('.txt') and f not in (f'{slug}.txt', 'bronnen.txt'):
-            elsewhere |= set(re.findall(r'\|\s*(Q\d+)\s*\|', open(os.path.join(extra_dir, f), encoding='utf-8').read()))
-    # toestaan.tsv: ids that may go in despite a warning; weglaten.tsv: ids that never go in.
-    # Both checked by hand; weglaten wins.
-    allow = read_ids('toestaan.tsv')
-    drop = read_ids('weglaten.tsv')
-    keep, out = [], []
-    for c in cands:
-        if c['q'] in drop:
-            why = 'weggelaten (weglaten.tsv)'
-        else:
-            why = None if c['q'] in allow else next((label for key, label in EXCLUDE for f in c['flags'] if key in f), None)
-        if why:
-            out.append((why, c))
-        elif c['q'] not in elsewhere:
-            keep.append(c)
-    order = {l: i for i, l in enumerate(lanes)}
-    keep.sort(key=lambda x: (order.get(x['lane'], 99), token_year(x['start'])))
-    lines = [f'# Tijdkaart: automatische lijst uit {title}, gemaakt op {date.today().isoformat()}',
-             '# met _kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,',
-             '# want opnieuw draaien overschrijft dit bestand. Een item houden? Zet het in gebeurtenissen.txt:',
-             '# dan wint dat (zelfde Wikidata-ID) en valt het hier vanzelf weg.',
-             '# Uitzetten: een # voor de regel in bronnen.txt.',
-             '#',
-             '# start | eind | laag | belang | naam | beschrijving | wikidata | name-en | description-en', '']
-    for c in keep:
-        b = min(c['belang'], EXTRA_MAX_BELANG)
-        lines.append(' | '.join([c['start'], c['eind'], c['lane'], str(b), clean(c['nl']), clean(c['dnl']), c['q'],
-                                 clean(c['en']), clean(c['den'])]))
-    with open(path, 'w', encoding='utf-8') as f:
-        f.write('\n'.join(lines) + '\n')
-    excl = os.path.join(HERE, f'{slug}-uitgesloten.txt')
-    with open(excl, 'w', encoding='utf-8') as f:
-        f.write(f'# Niet in extra/{slug}.txt gezet ({len(out)}), met de reden. Ter controle; verandert niets.\n\n')
-        for why, c in sorted(out, key=lambda x: (x[0], -x[1]['sl'])):
-            f.write(f"{why:<28} {c['nl']} ({c['start']}) {c['q']}\n")
-            for fl in c['flags']:
-                f.write(f'{"":<28}   ! {fl}\n')
-    print(f'{len(keep)} items → {os.path.relpath(path)}; {len(out)} uitgesloten → {os.path.relpath(excl)}'
-          + (f'; {len([c for c in cands if c["q"] in elsewhere])} staan al in een andere extra lijst' if elsewhere else ''),
-          file=sys.stderr)
 
 
 def write_list(path, title, stats, cands, skipped):
@@ -626,21 +526,11 @@ VA_CACHE = os.path.join(HERE, '.cache', 'vital-secties.json')
 
 
 def map_qids():
-    # Wikidata id -> name, for the own items and the extra lists that are switched on.
-    files = ['gebeurtenissen.txt']
-    for line in open(os.path.join(MAP, 'extra', 'bronnen.txt'), encoding='utf-8'):
-        line = line.strip()
-        if line and not line.startswith('#'):
-            files.append(os.path.join('extra', line))
+    # Wikidata id -> name of every item on the map.
     out = {}
-    for f in files:
-        path = os.path.join(MAP, f)
-        if not os.path.exists(path):
-            continue
-        for line in open(path, encoding='utf-8'):
-            c = [x.strip() for x in line.split('|')]
-            if not line.startswith('#') and len(c) > 6 and re.fullmatch(r'Q\d+', c[6]) and c[6] not in out:
-                out[c[6]] = c[4]
+    for f in data_rows():
+        if f[6]:
+            out.setdefault(f[6], f[4])
     return out
 
 

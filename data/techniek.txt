@@ -1,103 +1,179 @@
-# Tijdkaart: automatische lijst uit Wikipedia:Vital articles/Level 4/Technology, gemaakt op 2026-12-20
-# met _kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,
-# want opnieuw draaien overschrijft dit bestand. Een item houden? Zet het in gebeurtenissen.txt:
-# dan wint dat (zelfde Wikidata-ID) en valt het hier vanzelf weg.
-# Uitzetten: een # voor de regel in bronnen.txt.
+# Tijdkaart: laag Wetenschap & techniek. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
 #
-# start | eind | laag | belang | naam | beschrijving | wikidata | name-en | description-en
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
 
+ca.3.3Ma |  | techniek | 4 | Eerste stenen werktuigen | Gevonden bij Lomekwi in Kenia. | Q19833854 | First stone tools | Found at Lomekwi in Kenya.
+ca.1Ma |  | techniek | 3 | Beheersing van vuur |  | Q912205 | Control of fire
 ca.402ka |  | techniek | 3 | Speer | Wapen | Q44475 | Spear | Weapon or tool consisting of a shaft, usually of wood, with a pointed head that is used for thrusting or throwing
 ca.-29000 |  | techniek | 3 | Keramiek | Soort materiaal dat metaal noch polymeer is | Q45621 | Ceramic | Inorganic, nonmetallic solid prepared by the action of heat
 ca.-29000 |  | techniek | 3 | Oven | Apparaat waarmee voedsel of (grond)stoffen tot een hoge temperatuur kunnen worden verhit | Q36539 | Oven | Enclosed chamber for heating other objects, often used to prepare food, finish ceramics, and purify substances
+ca.20ka |  | techniek | 2 | Aardewerk | De oudste potten komen uit China. | Q1377111 | Pottery | The oldest pots come from China.
 ca.-9000 |  | techniek | 2 | Graanopslag | Graanopslagplaats | Q114768 | Granary | Storage building for grain
+ca.-5000 |  | techniek | 2 | Koper smelten |  | Q130253 | Copper smelting
+ca.-3500 |  | techniek | 3 | Het wiel |  | Q446 | The wheel
+ca.-3300 |  | techniek | 3 | Brons |  | Q34095 | Bronze
+ca.-3200 |  | techniek | 5 | Schrift | Spijkerschrift in Mesopotamië; kort daarna hiërogliefen in Egypte. | Q8192 | Writing | Cuneiform in Mesopotamia; hieroglyphs in Egypt shortly after.
 ca.-1300 |  | techniek | 3 | Sikkel | Landbouwwerktuig | Q42233 | Sickle | Agricultural tool used for harvesting or cutting grass, consisting of a curved steel plate and a small handle
+ca.-1200 |  | techniek | 3 | IJzerbewerking |  | Q964257 | Ironworking
+ca.-1050 |  | techniek | 3 | Fenicisch alfabet | Voorloper van het Griekse en Latijnse alfabet. | Q26752 | Phoenician alphabet | Forerunner of the Greek and Latin alphabets.
 ca.-400 |  | techniek | 2 | Katapult | Artilleriewapen | Q184393 | Catapult | Ballistic device
+ca.-300 |  | techniek | 2 | Elementen van Euclides | Leerboek meetkunde dat ruim 2000 jaar gebruikt wordt. | Q172891 | Euclid's Elements | A geometry textbook used for more than 2,000 years.
+ca.-100 |  | techniek | 2 | Mechanisme van Antikythera | Griekse 'analoge computer' voor de stand van zon en maan. | Q182324 | Antikythera mechanism | A Greek 'analogue computer' for the positions of the Sun and Moon.
 -45 |  | techniek | 3 | Juliaanse kalender | Van oorsprong Romeinse kalender | Q11184 | Julian calendar | Calendar introduced by Julius Caesar in 45 BC
+105 |  | techniek | 3 | Papier | Traditioneel toegeschreven aan Cai Lun in China. | Q11472 | Paper | Traditionally attributed to Cai Lun in China.
+628 |  | techniek | 2 | Nul als getal | De Indiase wiskundige Brahmagupta rekent met nul. | Q204 | Zero as a number | The Indian mathematician Brahmagupta calculates with zero.
+ca.850 |  | techniek | 2 | Buskruit | Uitgevonden in China. | Q12861 | Gunpowder | Invented in China.
 1221 |  | techniek | 3 | Bom | Wapen | Q127197 | Bomb | Explosive weapon
 1270 |  | techniek | 3 | Bril | Optisch instrument ter verbetering van het gezichtsvermogen of ter bescherming van de ogen, bestaande uit een of meer lenzen die men voor de ogen plaatst | Q37501 | Glasses | Accessories that improve human vision
 1277 |  | techniek | 2 | Landmijn | Explosief | Q178795 | Land mine | Explosive weapon, concealed under or on the ground
 1326 |  | techniek | 3 | Kanon | Geschut | Q81103 | Cannon | Class of artillery which fires at a low or flat trajectory
 ca.1400 | ca.1700 | techniek | 2 | Plaatharnas |  | Q3391846 | Plate armour | Armour consisting of anatomically shaped metal plates
 1410 |  | techniek | 3 | Geweer | Vuurwapen met een lange loop | Q124072 | Rifle | Firearm designed to be fired from the shoulder, and with a rifled barrel
+ca.1450 |  | techniek | 5 | Boekdrukkunst | Johannes Gutenberg drukt met losse letters. | Q11034 | Printing press | Johannes Gutenberg prints with movable type.
+1543 | 1687 | techniek | 2 | Wetenschappelijke revolutie | Van Copernicus tot Newton. | Q214078 | Scientific Revolution | From Copernicus to Newton.
+1543 |  | techniek | 3 | De zon in het midden | Copernicus publiceert zijn heliocentrische wereldbeeld. | Q3984081 | The Sun at the centre | Copernicus publishes his heliocentric model.
 1582 |  | techniek | 3 | Gregoriaanse kalender | De in bijna alle landen officiële kalender, genoemd naar paus Gregorius XIII | Q12138 | Gregorian calendar | Internationally accepted civil calendar, first used in 1582
 1595 |  | techniek | 2 | Optische microscoop |  | Q912313 | Optical microscope | Microscope that uses visible light
+1608 |  | techniek | 3 | Telescoop | Hans Lipperhey uit Middelburg vraagt octrooi aan. | Q2530956 | Telescope | Hans Lipperhey of Middelburg applies for a patent.
 1643 |  | techniek | 2 | Barometer | Instrument om luchtdruk te meten | Q79757 | Barometer | Scientific instrument used to measure atmospheric pressure
+1676 |  | techniek | 2 | Micro-organismen ontdekt | Antoni van Leeuwenhoek ziet 'diertjes' in een waterdruppel. | Q39833 | Microorganisms discovered | Antoni van Leeuwenhoek sees 'little animals' in a drop of water.
+1687 |  | techniek | 4 | Principia van Newton | Zwaartekracht en bewegingswetten. | Q205921 | Newton's Principia | Gravity and the laws of motion.
+1687 |  | techniek | 3 | Wetten van Newton | Krachtenwetten van Isaac Newton | Q38433 | Newton's laws of motion | Classical formulation of Mechanics by Isaac Newton
 ca.1700 |  | techniek | 2 | Bajonet | Mes- of dolkvormig gevechtswapen | Q173366 | Bayonet | Bladed weapon designed for attachment to a firearm
 1755 |  | techniek | 2 | Koeltechniek |  | Q747713 | Refrigeration | Process of moving heat energy from one location to another in controlled conditions
 1757 |  | techniek | 2 | Sextant | Nautisch navigatie-instrument | Q179430 | Sextant | Angle measurement navigational instrument
+ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken en steenkool veranderen de wereld. | Q2269 | Industrial Revolution | Machines, factories and coal change the world.
+1769 |  | techniek | 3 | Stoommachine van Watt |  | Q3099902 | Watt's steam engine
 1790 |  | techniek | 3 | Naaimachine | Apparaat waarmee het naaien van stoffen half-geautomatiseerd kan plaatsvinden | Q49013 | Sewing machine | A machine used to sew fabric and materials together with thread
 1791 |  | techniek | 2 | Gasturbine |  | Q193470 | Gas-turbine engine | Type of internal combustion engine
 1793 |  | techniek | 2 | Cotton gin | Machine voor katoenverwerking | Q1136790 | Cotton gin | Machine that separates cotton fibers from seeds
+1796 |  | techniek | 2 | Eerste vaccin | Edward Jenner vaccineert tegen pokken. | Q1037810 | First vaccine | Edward Jenner vaccinates against smallpox.
+1800 |  | techniek | 2 | Batterij | Alessandro Volta. | Q663273 | Battery | Alessandro Volta.
 1814 |  | techniek | 2 | Stoomlocomotief |  | Q171043 | Steam locomotive | Railway locomotive which generates its tractive power from a steam engine
+1825 |  | techniek | 2 | Eerste openbare spoorlijn | Stockton-Darlington in Engeland. | Q375044 | First public railway | Stockton and Darlington in England.
+1825 |  | techniek | 2 | Elektromagneet |  | Q178032 | Electromagnet | Type of magnet in which the magnetic field is produced by the flow of electric current
 1830 |  | techniek | 2 | Grasmaaier |  | Q260521 | Lawn mower | Machine that uses one or more revolving blades to cut a lawn to an even height.
 1831 |  | techniek | 3 | Inductor | Passieve elektronische component | Q5325 | Inductor | Passive two-terminal electrical component that stores energy in its magnetic field
 1831 |  | techniek | 3 | Transformator | Apparaat voor het omzetten van elektrische energie door middel van elektromagnetische inductie | Q11658 | Transformer | Electrical device that transfers energy through electromagnetic induction from one circuit to another circuit
+1831 |  | techniek | 2 | Inductie | Opwekken van een elektrische spanning door een veranderd magnetisch veld | Q988780 | Electromagnetic induction | Production of voltage by a varying magnetic field
+1834 |  | techniek | 2 | Elektromotor |  | Q72313 | Electric motor
 1835 |  | techniek | 2 | Relais | Pulsrelais | Q174053 | Relay | Electrically operated switch
+1835 |  | techniek | 2 | Corioliseffect | Afbuiging van de baan van een voorwerp dat beweegt in een roterend systeem | Q169973 | Coriolis force | Apparent or fictitious force on objects moving within a reference frame that rotates with respect to an inertial frame
+1839 |  | techniek | 2 | Fotografie | De daguerreotypie wordt openbaar gemaakt. | Q11633 | Photography | The daguerreotype is made public.
+1839 |  | techniek | 1 | Eerste trein in Nederland | Amsterdam-Haarlem. | Q801843 | First train in the Netherlands | Amsterdam–Haarlem.
 1839 |  | techniek | 2 | Zonnecel | Component die lichtenergie direct omzet in elektriciteit | Q58803 | Solar cell | Electrical device that converts the energy of light directly into electricity by the photovoltaic effect
+1842 |  | techniek | 2 | Dopplereffect |  | Q76436 | Doppler effect | Frequency change of a wave for observer relative to its source
 1852 |  | techniek | 2 | Gyroscoop |  | Q483400 | Gyroscope | Device for measuring or maintaining orientation and direction
 1852 |  | techniek | 2 | Luchtschip |  | Q133585 | Airship | Powered lighter-than-air aircraft
 1856 |  | techniek | 3 | Koelkast | Apparaat voor het gekoeld bewaren van etenswaren | Q37828 | Refrigerator | Household or industrial appliance for preserving food at a low temperature
+1859 |  | techniek | 4 | Evolutietheorie | Darwin publiceert On the Origin of Species. | Q11640129 | Theory of evolution | Darwin publishes On the Origin of Species.
+1861 |  | techniek | 2 | Wetten van Maxwell | Vier samenhangende wetten in de fysica | Q51501 | Maxwell's equations | Set of partial differential equations that describe how electric and magnetic fields are generated and altered by each other and by charges and currents
 1864 |  | techniek | 2 | Pasteuriseren | Korte verhitting ter doding van ziekteverwekkers | Q58148 | Pasteurization | Process in which certain foods are treated with mild heat in order to eliminate pathogens and extend shelf life
 1867 |  | techniek | 3 | Dynamiet | Explosief gebaseerd op nitroglycerine | Q80728 | Dynamite | Explosive preparation of stabilized nitroglycerin
+1869 |  | techniek | 2 | Periodiek systeem | Dmitri Mendelejev. | Q10693 | Periodic table | Dmitri Mendeleev.
 1873 |  | techniek | 2 | Elektrische generator | Apparaat dat elektrische energie opwekt uit andere energie | Q131502 | Electric generator | Device that converts mechanical energy to electrical energy
+1875 |  | techniek | 2 | Wet van Coulomb | Kracht tussen elektrische ladingen | Q83152 | Coulomb's law | A physical law that states the electric force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them.
+1876 |  | techniek | 3 | Telefoon |  | Q13443401 | Telephone
 1876 |  | techniek | 2 | Viertaktmotor | Zuigermotor met één arbeidsslag per twee omwentelingen van de krukas | Q191801 | Four-stroke engine | Internal combustion engine type
+1879 |  | techniek | 2 | Gloeilamp | Edison maakt een praktisch bruikbare gloeilamp. | Q47616 | Light bulb | Edison makes a practical light bulb.
 1884 |  | techniek | 2 | Stoomturbine | Type motor | Q189859 | Steam turbine | Type of turbine device which uses steam from a boiler to rotate the turbine blades
 1885 |  | techniek | 3 | Fiets | Tweewielig voertuig met trapaandrijving | Q11442 | Bicycle | Pedal-driven two-wheel vehicle
+1886 |  | techniek | 3 | Automobiel | Carl Benz. | Q1420 | Automobile | Carl Benz.
 1886 |  | techniek | 2 | Tower Bridge | Brug in Londen | Q83125 | Tower Bridge | Bascule and suspension bridge in London
+1886 |  | techniek | 3 | Elektromagnetische straling | Elektrische en magnetische trillingen | Q12969754 | Electromagnetic radiation | Form of energy emitted and absorbed by particles which are charged which shows wave-like behavior as it travels through space
 1887 |  | techniek | 2 | Windturbine | Installatie die windenergie omzet in elektrische energie | Q49833 | Wind turbine | Device that converts wind energy into electrical energy
+1887 |  | techniek | 2 | Michelson-Morley-experiment |  | Q154844 | Michelson–Morley experiment | Attempt to detect the relative motion of matter through the stationary luminiferous aether
 1890 |  | techniek | 2 | Metro van Londen | Metronetwerk in Groot-Londen, Verenigd Koninkrijk | Q20075 | London Underground | Public rapid transit system in London, UK
 1893 |  | techniek | 2 | Dieselmotor | Verbrandingsmotor volgens het principe van zelfontbranding | Q174174 | Diesel engine | Internal combustion engine with quality rotational frequency governing, internal mixture formation, lean air-fuel-ratio, diffusion flame and compression ignition
+1894 |  | techniek | 2 | Radio | Eerste proeven met draadloze telegrafie; Marconi volgt in 1895. | Q872 | Radio | First experiments with wireless telegraphy; Marconi follows in 1895.
+1895 |  | techniek | 2 | Röntgenstraling | Wilhelm Röntgen. | Q34777 | X-rays | Wilhelm Röntgen.
 1895 |  | techniek | 2 | Radiouitzending |  | Q273623 | Radio broadcasting | Distribution of audio content to a dispersed audience via any audio mass communications medium
 1897 |  | techniek | 2 | Kathodestraalbuis | Elektronenbuis voor het weergeven van bewegende beelden | Q83913 | Cathode ray tube | Vacuum tube that can show moving pictures, vector graphics, or lines
+1897 |  | techniek | 3 | Elektron | Negatief geladen elementair deeltje | Q2225 | Electron | Subatomic particle with negative charge
+1900 |  | techniek | 3 | Kwantummechanica | Wetenschap die de mechanische wetten, inzake atomen en moleculen, bestudeert en onderzoekt | Q944 | Quantum mechanics | Fundamental theory in physics describing the properties of nature on an atomic scale
 1901 |  | techniek | 3 | Diode | Stroomrichtingsgevoelige halfgeleider | Q11656 | Diode | Abstract electronic component with two terminals that allows current to flow in one direction
 1901 |  | techniek | 3 | Stofzuiger | Apparaat dat stof en kleine deeltjes opzuigt | Q101674 | Vacuum cleaner | Device that uses air to suck up dirt and other substances
+1903 |  | techniek | 4 | Eerste gemotoriseerde vlucht | De gebroeders Wright. | Q688605 | First powered flight | The Wright brothers.
 1903 |  | techniek | 3 | Vliegtuig | Luchtvaartuig dat een hogere dichtheid heeft dan lucht en in staat is een gecontroleerde vlucht te maken. | Q197 | Airplane | Powered fixed-wing aircraft
 1904 |  | techniek | 2 | Elektronenbuis | Actief elektronisch component | Q3574371 | Vacuum tube | Device that controls electric current between electrodes in an evacuated container
 1904 |  | techniek | 2 | Metro van New York |  | Q7733 | New York City Subway | Rapid transit system in New York City
+1905 |  | techniek | 3 | Relativiteitstheorie | Einstein publiceert de speciale relativiteitstheorie; de algemene volgt in 1915. | Q43514 | Theory of relativity | Einstein publishes special relativity; general relativity follows in 1915.
 1905 |  | techniek | 2 | Kettingzaag | Draagbare gemotoriseerde machine om mee te zagen | Q208040 | Chainsaw | High-powered handheld saw with a rotating chain
+1905 |  | techniek | 2 | Massa-energierelatie | Verband tussen massa en energie E = mc² gevonden door Henri Poincaré (1900, 1905/1906) en Albert Einstein (1905) | Q35875 | Mass–energy equivalence | Physical law relating mass to energy
+1905 |  | techniek | 3 | Speciale relativiteitstheorie | Theorie van Albert Einstein | Q11455 | Special relativity | Physical theory of measurement in an inertial frame of reference proposed in 1905 by Albert Einstein
+1908 | 1913 | techniek | 2 | Rutherford scattering experiments |  | Q1648751 | Rutherford scattering experiments | Series of experiments (1908–1913) by Hans Geiger and Ernest Marsden, directed by Ernest Rutherford, at the University of Manchester, proving the existence of the atomic nucleus through alpha particle scattering on gold foil
+1911 |  | techniek | 2 | Nevelvat | Wetenschappelijk instrument waarmee sporen van kleine deeltjes zichtbaar kunnen worden gemaakt | Q214634 | Cloud chamber | Scientific device
+1913 |  | techniek | 2 | Atoommodel van Bohr | Beschrijving van een atoom volgens Bohr | Q172948 | Bohr model | Atomic model introduced by Niels Bohr in 1913
 1916 |  | techniek | 3 | Tank | Gepantserd militair gevechtsvoertuig | Q12876 | Tank | Armored fighting vehicle intended as a primary killing machine in front-line ground combat
+1916 |  | techniek | 3 | Algemene relativiteitstheorie | Theorie van Albert Einstein | Q11452 | General relativity | Standard and classical physics theory of gravity and space
+1920 |  | techniek | 3 | Proton | Deeltje in atoomkern met positieve elektrische lading | Q2294 | Proton | Subatomic particle with positive charge
+1923 |  | techniek | 2 | Schrödingervergelijking | Beschrijving van een kwantummechanisch systeem | Q165498 | Schrödinger equation | Partial differential equation describing how the quantum state of a non-relativistic physical system changes with time
+1923 |  | techniek | 3 | Foton | Elementair deeltje | Q3198 | Photon | Elementary particle, the carrier and quantum of electromagnetism
+1927 |  | techniek | 2 | Kwantumelektrodynamica |  | Q234881 | Quantum electrodynamics | Abelian gauge theory describing quantum interactions of the electromagnetic field with matter
+1927 |  | techniek | 2 | Onzekerheidsrelatie van Heisenberg | Fundamenteel principe in de kwantummechanica | Q44746 | Uncertainty principle | Fundamental principle in quantum physics
+1928 |  | techniek | 3 | Penicilline | Alexander Fleming. | Q12190 | Penicillin | Alexander Fleming.
 1931 |  | techniek | 2 | Hoover Dam | Stuwdam in Arizona | Q172822 | Hoover Dam | Hydroelectric dam on the Colorado River, United States
 1931 |  | techniek | 2 | Elektronenmicroscoop | Type microscoop | Q132560 | Electron microscope | A magnifying system capable of showing the interior or surface of a microscopic object by means of directed electron beams
+1932 |  | techniek | 3 | Neutron | Ongeladen subatomair deeltje | Q2348 | Neutron | Nucleon (constituent of the nucleus of the atom) that has neutral electric charge (no charge); symbol n
+1932 |  | techniek | 2 | Positron | Antideeltje van het elektron | Q3229 | Positron | Subatomic particle with positive charge
 1937 |  | techniek | 3 | Golden Gate Bridge | Brug in Californië | Q44440 | Golden Gate Bridge | Suspension bridge on the San Francisco Bay
+1937 |  | techniek | 2 | Muon | Negatief geladen elementair deeltje | Q3151 | Muon | Elementary subatomic particle with negative electric charge
+1938 |  | techniek | 2 | Kernsplijting | Ontdekt door Hahn en Strassmann, verklaard door Meitner en Frisch. | Q11429 | Nuclear fission | Discovered by Hahn and Strassmann, explained by Meitner and Frisch.
 1940 |  | techniek | 2 | Magnetron | Elektronenbuis | Q194154 | Cavity magnetron | Device for generating microwaves
+1945 |  | techniek | 3 | Atoombom | Hiroshima en Nagasaki. | Q488 | Atomic bomb | Hiroshima and Nagasaki.
+1945 |  | techniek | 2 | ENIAC | Een van de eerste elektronische computers. | Q169399 | ENIAC | One of the first electronic computers.
 1945 |  | techniek | 3 | Computer | Apparaat waarmee gegevens volgens formele procedures (algoritmen) kunnen worden verwerkt | Q68 | Computer | General-purpose device for performing arithmetic or logical operations
 1945 |  | techniek | 2 | Magnetron | Oven op basis van microgolfstraling | Q127956 | Microwave oven | Kitchen cooking appliance
+1947 |  | techniek | 3 | Transistor |  | Q5339 | Transistor
 1947 |  | techniek | 3 | AK-47 | Vuurwapen | Q37116 | AK-47 | 1949 Soviet 7.62×39mm assault rifle
 1947 |  | techniek | 2 | Holografie | Techniek om een driedimensionale afbeelding van een object te maken | Q527628 | Holography | Photographic technique using diffraction to produce three-dimensional images
 1949 |  | techniek | 2 | Assembleertaal | Programmeertaal | Q165436 | Assembly language | Any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions
 1952 |  | techniek | 2 | Waterstofbom | Type atoombom | Q625107 | Thermonuclear weapon | 2-stage nuclear fission/fusion weapon
+1953 |  | techniek | 4 | DNA-dubbele helix | Watson, Crick, Franklin en Wilkins. | Q60535862 | DNA double helix | Watson, Crick, Franklin and Wilkins.
 1955 |  | techniek | 2 | Atoomklok |  | Q227467 | Atomic clock | Extremely accurate reference clock used as a standard for timekeeping
 1955 |  | techniek | 2 | Hovercraft | Luchtkussenvoertuig dat zich zowel over land als water kan voortbewegen | Q185757 | Hovercraft | Vehicle capable of movement within ground effect at speed or stationary over all surfaces without contact
 1956 |  | techniek | 3 | Harde schijf | Computeronderdeel waarop gegevens bewaard kunnen worden | Q4439 | Hard disk drive | Data storage device using magnetized rigid platters
+1957 |  | techniek | 3 | Spoetnik | De eerste kunstmaan. | Q80811 | Sputnik | The first artificial satellite.
 1957 |  | techniek | 3 | Personal computer | Een computer voor individueel gebruik | Q16338 | Personal computer | Computer intended for use by an individual person
 1957 |  | techniek | 3 | Kunstmaan | Door mensen gemaakte satelliet | Q26540 | Satellite | Human-made object put into an orbit
 1958 |  | techniek | 3 | Geïntegreerde schakeling | Samenstel van elektronische onderdelen op een enkel stuk halfgeleidermateriaal | Q80831 | Integrated circuit | Electronic circuit formed on a small, flat piece of semiconductor material
 1958 |  | techniek | 3 | National Aeronautics and Space Administration | Amerikaanse ruimtevaartorganisatie | Q23548 | NASA | American space and aeronautics agency
+1960 |  | techniek | 2 | Laser |  | Q38867 | Laser
 ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 | Calculator | Electronic device used for calculations
 1960 |  | techniek | 3 | Aswandam | Zwaartekrachtdam in Aswan, Egypte | Q38891 | Aswan High Dam | Dam in Aswan, Egypt
 1961 | 1972 | techniek | 3 | Apolloprogramma | Amerikaans ruimtevaartprogramma | Q46611 | Apollo program | 1961–1972 American human spaceflight program
 1961 | 1963 | techniek | 2 | Vostokprogramma | Ruimtevaartprogramma | Q623873 | Vostok programme | Soviet human spaceflight project
+1962 |  | techniek | 2 | Hadron | Subatomair deeltje | Q101667 | Hadron | Quantum particle: bound system of quark(s) and/or antiquark(s)
 1963 |  | techniek | 3 | Muis | Onderdeel van een computer waarmee men een punt op een computerscherm kan bewegen | Q7987 | Computer mouse | Hand-held device used to move a pointer on a computer display
 1964 |  | techniek | 2 | Computerarchitectuur | Concept van Gene Amdahl | Q173212 | Computer architecture | Set of rules and methods that describe the functionality, organization and implementation of computer systems
 1964 |  | techniek | 2 | Hogesnelheidstreinverkeer |  | Q211382 | High-speed rail | Type of rail network utilizing trains that run significantly faster than those of traditional rail
 1964 |  | techniek | 2 | Shinkansen | Treinsoort in Japan | Q164338 | Shinkansen | Japanese high-speed railway network inaugurated with the Tokaido Shinkansen in 1964
 1968 |  | techniek | 2 | Mauna Kea-observatorium | Bouwwerk in Hawaï | Q831790 | Maunakea Observatories | Collaboration of astronomical observatories in Hawaii
+1969 |  | techniek | 5 | Maanlanding | Apollo 11. | Q43653 | Moon landing | Apollo 11.
+1969 |  | techniek | 2 | ARPANET | Voorloper van het internet. | Q177524 | ARPANET | Forerunner of the internet.
 1969 |  | techniek | 3 | Unix | Familie van besturingssystemen met multitasking- en multiuser-mogelijkheden voor zeer uiteenlopende typen computers | Q11368 | Unix | Family of computer operating systems that derive from the original AT&T Unix from 1969
 1969 |  | techniek | 3 | Internet | Wereldwijd computernetwerk | Q75 | Internet | Global system of connected computer networks based on IP addressing and routing protocols
 1969 |  | techniek | 2 | Charge-coupled device |  | Q189880 | Charge-coupled device | Device for the movement of electrical charge
 ca.1970 |  | techniek | 2 | Itaipudam | Stuwdam in de rivier de Paraná tussen Brazilië en Paraguay | Q244169 | Itaipu Dam | Hydroelectric power plant in Hernandarias District, Alto Paraná Department, Brazil
+1971 |  | techniek | 2 | Microprocessor | Intel 4004. | Q5297 | Microprocessor | Intel 4004.
 1971 |  | techniek | 3 | E-mail | Techniek voor elektronische verzending van berichten | Q9158 | Email | Electronic changing digital messages between a network
 1972 |  | techniek | 3 | C | Programmeertaal van Bell Labs | Q15777 | C | General-purpose programming language
+1973 |  | techniek | 2 | Mobiele telefoon | Eerste gesprek met een draagbare telefoon. | Q17517 | Mobile phone | First call on a handheld phone.
 1975 |  | techniek | 2 | TCP/IP | Internet netwerkprotocol | Q81414 | Internet protocol suite | Framework for communication protocols used in IP networking
 1975 |  | techniek | 3 | Europese Ruimtevaartorganisatie | Ruimtevaartorganisatie | Q42262 | European Space Agency | European organisation dedicated to space exploration
 1977 |  | techniek | 2 | Voyagerprogramma | Amerikaans ruimtevaartprogramma | Q155311 | Voyager program | American scientific program consisting of the probes Voyager 1 and Voyager 2
+1981 |  | techniek | 2 | IBM PC |  | Q202712 | IBM PC
 1981 |  | techniek | 3 | MS-DOS | Één van de eerste besturingssystemen voor personal computers, ontwikkeld door Microsoft | Q47604 | MS-DOS | Microsoft operating system
+1983 |  | techniek | 2 | W and Z bosons |  | Q211922 | W and Z bosons | Massive gauge bosons that mediate the weak nuclear interaction
 1985 |  | techniek | 3 | Windows | Een serie besturingssystemen van Microsoft voor de personal computer | Q1406 | Microsoft Windows | Family of computer operating systems developed by Microsoft
 1986 |  | techniek | 2 | Mir | Ruimtestation | Q48604 | Mir | 1986–2001 modular space station in low Earth orbit
 1989 |  | techniek | 3 | Hypertext Transfer Protocol | Belangrijkste internetprotocol | Q8777 | HTTP | Application-layer protocol for transferring web resources
 1989 |  | techniek | 3 | HyperText Markup Language | Opmaaktaal van World Wide Web Consortium | Q8811 | HTML | Family of markup languages for displaying content in a web browser
 1990 |  | techniek | 3 | Webbrowser | Computerprogramma om webpagina's te bekijken | Q6368 | Web browser | Software application for retrieving, presenting, and traversing information resources on the World Wide Web
 1990 |  | techniek | 3 | Website | Verzameling samenhangende webpagina's met gegevens op het internet | Q35127 | Website | Set of related web pages served from a single web domain
+1991 |  | techniek | 4 | World Wide Web | Tim Berners-Lee (CERN) maakt het web openbaar. | Q466 | World Wide Web | Tim Berners-Lee (CERN) makes the web public.
 1991 |  | techniek | 3 | Linux | Familie van Unix-achtige besturingssystemen die de Linux-kernel gebruiken en open source zijn | Q388 | Linux | Family of Unix-like operating systems
 1992 |  | techniek | 2 | Roskosmos |  | Q190795 | Roscosmos | Space agency of Russia
 1993 |  | techniek | 2 | Kanaaltunnel | Spoorwegtunnel tussen Frankrijk en het Verenigd Koninkrijk | Q10257 | Channel Tunnel | Rail tunnel beneath the English Channel between France and Great Britain
@@ -109,4 +185,11 @@ ca.1970 |  | techniek | 2 | Itaipudam | Stuwdam in de rivier de Paraná tussen B
 1997 |  | techniek | 3 | Wi-Fi | Draadloos lokaal netwerk gebaseerd op de IEEE 802.11 standaarden | Q29643 | Wi-Fi | Family of wireless network protocols
 1998 |  | techniek | 2 | Open source | Vrije toegang tot software, informatie en materialen | Q39162 | Open source | Practice of publishing digital resources publicly alongside their source code or source files
 1998 |  | techniek | 3 | Internationaal ruimtestation ISS | Ruimtestation | Q25271 | International Space Station | Modular space station in low Earth orbit
+2003 |  | techniek | 2 | Menselijk genoom | Het menselijk DNA is in kaart gebracht. | Q192446 | Human genome | Human DNA is mapped.
+2007 |  | techniek | 3 | Smartphone | De iPhone komt uit. | Q621427 | Smartphone | The iPhone is released.
 2008 |  | techniek | 3 | Android | Besturingssysteem voor mobiele apparaten van Google | Q94 | Android | Operating system created by Google for use on mobile devices
+2012 |  | techniek | 2 | Higgs-deeltje | Ontdekt bij CERN. | Q402 | Higgs boson | Discovered at CERN.
+2012 |  | techniek | 2 | CRISPR | De 'genetische schaar' wordt beschreven. | Q17310682 | CRISPR | The 'genetic scissors' are described.
+2015 |  | techniek | 2 | Zwaartekrachtgolf | Fluctuatie in de kromming van de ruimtetijd | Q190035 | Gravitational wave | Propagating spacetime ripple
+2021 |  | techniek | 2 | James Webb-telescoop | Gelanceerd op eerste kerstdag. | Q186447 | James Webb Space Telescope | Launched on Christmas Day.
+2022 |  | techniek | 3 | ChatGPT | Generatieve AI breekt door bij het grote publiek. | Q115564437 | ChatGPT | Generative AI breaks through to the general public.

@@ -3,7 +3,7 @@
 # Eén laag per regel, velden gescheiden door |
 #   id | naam | naam-en | gewicht | opties
 #
-# id:      zoals in de kolom laag van gebeurtenissen.txt; kleine letters, cijfers en -.
+# id:      zoals in de kolom laag van de bestanden in data/; kleine letters, cijfers en -. De items staan in data/<id>.txt.
 # naam:    Nederlandse naam (chip en laagkop).
 # naam-en: Engelse naam, voor de taalkeuze later. Mag leeg.
 # gewicht: hoeveel hoogte de laag krijgt als er veel in beeld is (1 = normaal). Leeg = 1.
@@ -12,7 +12,7 @@
 #
 # Kleur: in theme.css als --laag-<id>. Zonder eigen kleur krijgt een laag een
 # reservekleur (--laag-reserve-1, -2, ...), op volgorde.
-# Een laag toevoegen = een regel toevoegen, geen codewijziging.
+# Een laag toevoegen = een regel hier plus een bestand data/<id>.txt, geen codewijziging.
 # Regels die met # beginnen worden overgeslagen.
 
 kosmos   | Kosmos & aarde         | Cosmos & Earth         | 0.9 |

@@ -1,51 +1,97 @@
-# Tijdkaart: automatische lijst uit Wikipedia:Vital articles/Level 4/Arts, gemaakt op 2026-12-20
-# met _kandidaten/kandidaten.py --extra. Niet nagekeken; niet met de hand bewerken,
-# want opnieuw draaien overschrijft dit bestand. Een item houden? Zet het in gebeurtenissen.txt:
-# dan wint dat (zelfde Wikidata-ID) en valt het hier vanzelf weg.
-# Uitzetten: een # voor de regel in bronnen.txt.
+# Tijdkaart: laag Cultuur & religie. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
 #
-# start | eind | laag | belang | naam | beschrijving | wikidata | name-en | description-en
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
 
+ca.102ka |  | cultuur | 2 | Graflegging | Rituele handeling, waarbij een dode de aarde wordt toevertrouwd | Q331055 | Burial | Ritual act of placing a dead person into the ground
+ca.73ka |  | cultuur | 2 | Oudste tekening | Kruisarcering op een steen in de Blombosgrot, Zuid-Afrika. | Q884971 | Oldest drawing | Cross-hatching on a stone in Blombos Cave, South Africa.
+ca.40ka |  | cultuur | 3 | Venus van Hohle Fels | Een van de oudste beeldjes van een mens. | Q312522 | Venus of Hohle Fels | One of the oldest figurines of a human.
 ca.-35000 |  | cultuur | 2 | Prehistorische kunst | Kunststroming | Q1842924 | Prehistoric art | Art produced in preliterate cultures
+ca.36ka |  | cultuur | 3 | Grot van Chauvet | Schilderingen van paarden, leeuwen en neushoorns. | Q374096 | Chauvet Cave | Paintings of horses, lions and rhinoceroses.
+ca.17ka |  | cultuur | 2 | Grot van Lascaux |  | Q172125 | Lascaux Cave
+ca.-9500 |  | cultuur | 3 | Göbekli Tepe | Monumentale stenen pijlers, ouder dan de eerste steden. | Q214944 | Göbekli Tepe | Monumental stone pillars, older than the first cities.
+ca.-3400 |  | cultuur | 2 | Hunebedden | Gebouwd door de eerste boeren in Drenthe. | Q101659 | Dolmens of Drenthe | Built by the first farmers in Drenthe.
+ca.-3200 |  | cultuur | 2 | Lier | Muziekinstrument | Q201129 | Lyre | String instrument from Greek classical antiquity, origin attributed to the god Hermes
+ca.-3000 | ca.-2000 | cultuur | 3 | Stonehenge |  | Q39671 | Stonehenge
+ca.-2560 |  | cultuur | 4 | Piramide van Cheops |  | Q37200 | Great Pyramid of Giza
 ca.-2559 |  | cultuur | 2 | Sfinx van Gizeh | Bouwwerk in Caïro | Q130958 | Great Sphinx of Giza | Ancient Egyptian monumental sculpture
+ca.-2100 |  | cultuur | 2 | Gilgamesj-epos | De oudste verhalen; een van de vroegste literaire werken. | Q8272 | Epic of Gilgamesh | The oldest stories; one of the earliest works of literature.
 ca.-2100 |  | cultuur | 1 | Ziggoerat van Ur | Archeologische vindplaats in Irak | Q202927 | Ziggurat of Ur | Early Bronze Age ziggurat in present-day Iraq
+-2000 |  | cultuur | 2 | Mantra | Woord of geluid gebruikt bij meditatie, vaak herhaald | Q131510 | Mantra | Sacred utterance or sound used in meditation, often repeated
+ca.-1500 | ca.-1200 | cultuur | 2 | Rigveda | Oudste heilige teksten van het hindoeïsme. | Q727413 | Rigveda | The oldest sacred texts of Hinduism.
+ca.-1500 |  | cultuur | 2 | Veda's |  | Q39950 | Vedas | Ancient sacred scriptures revealed in Sanskrit to Richi sages and on which Brahmanism, Hinduism, Buddhism and Jainism were based
+-1500 |  | cultuur | 3 | Zoroastrisme | Iraanse monotheïstische en dualistische religie gesticht door de profeet Zarathustra | Q9601 | Zoroastrianism | Iranian religion founded by Zoroaster
 ca.-800 |  | cultuur | 3 | Odyssee | Epos van Homerus | Q35160 | Odyssey | Epic poem attributed to Homer
+-776 |  | cultuur | 2 | Eerste Olympische Spelen | Volgens de overlevering. | Q188468 | First Olympic Games | According to tradition.
+ca.-750 |  | cultuur | 2 | Ilias en Odyssee | Toegeschreven aan Homerus. | Q8275 | Iliad and Odyssey | Attributed to Homer.
 ca.-700 |  | cultuur | 3 | Chinese Muur | Verdedigingsmuren langs de historische noordgrens van China | Q12501 | Great Wall of China | Series of fortifications built along the historical border of China
+ca.-500 |  | cultuur | 3 | Begin van het boeddhisme |  | Q748 | Beginning of Buddhism
+ca.-500 |  | cultuur | 2 | Sofisten | Term voor een Oud-Griekse leraar | Q3750514 | Sophist | Teachers of 5th century BC Greece
+-500 |  | cultuur | 2 | Dialectiek | Manier om tot begrip te komen door zaken met behulp van tegenstellingen uit te leggen | Q9453 | Dialectic | Method of argument for resolving disagreement
+ca.-500 |  | cultuur | 3 | Jodendom | Abrahamistische en monotheïstische religie van het Joodse volk | Q9268 | Judaism | Abrahamic monotheistic ethnic religion of the Jews
+ca.-500 |  | cultuur | 3 | Jaïnisme | Indiase religie | Q9232 | Jainism | Indian religion
 ca.-500 |  | cultuur | 2 | Akropolis van Athene | Bouwwerk in Athene | Q131013 | Acropolis of Athens | Ancient citadel above the city of Athens
 ca.-500 |  | cultuur | 2 | Geschiedenis van de Peloponnesische Oorlogen | Boek van Thucydides | Q639493 | History of the Peloponnesian War | 5th century BC history book by Thucydides
 ca.-480 |  | cultuur | 2 | Gesprekken van Confucius | Literair werk | Q276015 | Analects | Ancient Confucian text collecting sayings and reminescences about Confucius
 ca.-458 |  | cultuur | 1 | Orestie | Trilogie van Aischylos | Q249769 | Oresteia | Trilogy of Greek tragedies written by Aeschylus
+-447 | -432 | cultuur | 2 | Parthenon |  | Q10288 | Parthenon
 ca.-440 |  | cultuur | 2 | Historiën | Boek van Herodotus | Q746583 | Histories | Work by Herodotus, c. 440 BC
 -412 |  | cultuur | 2 | Lysistrata | Komedie van Aristophanes | Q753907 | Lysistrata | Comedy by Aristophanes
+ca.-400 |  | cultuur | 2 | Legalisme | Chinese filosofie | Q238344 | Legalism | One of the six classical schools of thought in Chinese philosophy
 ca.-400 |  | cultuur | 2 | Metafysica | Werk van Aristoteles | Q661655 | Metaphysics | Work by Aristotle
 ca.-395 |  | cultuur | 2 | Apologie van Socrates | Apologie van Plato | Q273668 | Apology | Work by Plato
 ca.-379 |  | cultuur | 2 | Staat | Plato | Q123397 | Republic | Philosophical work written by Plato
+ca.-300 |  | cultuur | 2 | Stoa | Filosofische stroming | Q48235 | Stoicism | School of Hellenistic philosophy who held that the practice of virtue suffices to attain eudaimonia
+ca.-300 |  | cultuur | 1 | Zhuangzi | Boek van Zhuangzi | Q1074987 | Zhuangzi | Ancient Chinese Taoist text from the Warring States period traditionally attributed to Zhuang Zhou
+ca.-300 |  | cultuur | 2 | Muzieknotatie | Schrijfwijze van muziekstukken | Q233861 | Musical notation | Graphic writing of musical parameters
+ca.-300 |  | cultuur | 2 | Toetsinstrument | Type muziekinstrument dat bespeeld wordt met toetsen | Q52954 | Keyboard instrument | Class of musical instrument which is played using a musical keyboard
 ca.-300 |  | cultuur | 2 | Pañcatantra | Boek van Vishnu Sharma | Q233780 | Panchatantra | Ancient Sanskrit text of animal fables from India
 ca.-300 |  | cultuur | 2 | Arthashastra | Literair werk van Chanakya | Q323133 | Arthashastra | Ancient Indian treatise by Kautilya
 -248 |  | cultuur | 2 | Terracottaleger | Museum in China | Q47672 | Terracotta Army | Collection of ancient Chinese military statues
 ca.-200 | ca.400 | cultuur | 2 | Romeinse kunst |  | Q3354732 | Roman art | Art made in antiquity in the territories of Rome during the kingdom, republic, or empire
 ca.-140 |  | cultuur | 2 | Venus van Milo | Sculptuur van Alexandros van Antiochië | Q151952 | Venus de Milo | Ancient Greek marble statue of a woman
 ca.-50 |  | cultuur | 2 | Aeneis | Epos van Vergilius | Q60220 | Aeneid | Epic poem by Virgil
+ca.1 |  | cultuur | 3 | Rooms-Katholieke Kerk | Grootste christelijke geloofsgemeenschap geleid door de paus vanuit Rome | Q9592 | Catholic Church | Largest Christian Church, made up of 24 autonomous Churches in communion with the Pope, part of the Latin Church aka Latin Christianity a.k.a. western Christianity
 ca.1 |  | cultuur | 2 | Metamorfosen | Mythologisch epos van Ovidius | Q184742 | Metamorphoses | Narrative poem by Ovid
+ca.30 |  | cultuur | 4 | Begin van het christendom |  | Q51644 | Beginning of Christianity
+ca.33 |  | cultuur | 3 | Christendom | Monotheïstische religie | Q5043 | Christianity | Abrahamic monotheistic religion
+33 |  | cultuur | 3 | Paus | Hoofd van de Rooms-Katholieke Kerk en staatshoofd van Vaticaanstad | Q19546 | Pope | Bishop of Rome and head of the Roman Catholic church
+42 |  | cultuur | 2 | Koptisch-Orthodoxe Kerk | Oriëntaals-orthodoxe kerk | Q198998 | Coptic Orthodox Church | International Oriental Orthodox Christian church led by the Patriarch of Alexandria on the Holy See of St. Mark
 82 |  | cultuur | 3 | Colosseum | Amfitheater in Rome, Italië | Q10285 | Colosseum | Ancient Roman amphitheatre, a landmark of Rome, Italy
+ca.100 |  | cultuur | 3 | Nieuwe Testament | Tweede gedeelte van de Bijbel | Q18813 | New Testament | Second division of the Christian biblical canon
 ca.101 |  | cultuur | 2 | De gouden ezel | Boek van Lucius Apuleius Madaurensis (2e eeuw) | Q1044767 | The Golden Ass | Ancient Roman novel by Apuleius
 ca.128 |  | cultuur | 2 | Pantheon | Antieke tempel in Rome, Italië | Q99309 | Pantheon, Rome | Ancient Roman temple in Rome, Italy
+341 |  | cultuur | 2 | Ethiopisch-orthodoxe Kerk |  | Q179829 | Ethiopian Orthodox Tewahedo Church | Oriental Orthodox Church denomination of Ethiopia
 ca.400 |  | cultuur | 2 | Vulgaat | 4e eeuwse Bijbelvertaling in het Latijn door Hiëronymus | Q131175 | Vulgate | 4th-century Latin translation of the Bible mainly by Jerome
+ca.500 |  | cultuur | 2 | Middeleeuwse muziek | Westerse muziek gemaakt in de middeleeuwen | Q163775 | Medieval music | Western music written during the Middle Ages
 524 |  | cultuur | 1 | Over de vertroosting der wijsbegeerte | Literair werk van Boëthius | Q861927 | On the Consolation of Philosophy | Philosophical work by Boethius
+537 |  | cultuur | 2 | Hagia Sophia |  | Q12506 | Hagia Sophia
+ca.601 |  | cultuur | 3 | Soennisme | De stroming binnen de islam met de meeste aanhangers en het grootste verspreidingsgebied | Q483654 | Sunni Islam | Largest branch of Islam
+610 |  | cultuur | 4 | Begin van de islam | Volgens de overlevering ontvangt Mohammed de eerste openbaring. | Q4115424 | Beginning of Islam | According to tradition, Muhammad receives the first revelation.
+631 |  | cultuur | 3 | Islam | Monotheïstische godsdienst | Q432 | Islam | Monotheistic Abrahamic religion founded by Muhammad
+631 |  | cultuur | 3 | Koran | Centrale religieuze tekst van de islam | Q428 | Quran | Foundational Islamic religious text
+631 |  | cultuur | 2 | Vijf zuilen van de islam | Vijf basisregels van de Islam | Q176770 | Five Pillars of Islam | Five basic acts in Islam
 ca.680 |  | cultuur | 2 | Ka'aba | Het centrale heiligdom van de islam, in Mekka, Saoedi-Arabië | Q29466 | Kaaba | Cubical shrine in Mecca, Saudi Arabia; direction of prayer for Muslims
+712 |  | cultuur | 2 | Kojiki | Boek van Hieda no Are | Q813031 | Kojiki | 8th-century Japanese chronicle
 ca.800 |  | cultuur | 2 | Borobudur | Boeddhistische tempel in Magelang, Indonesië | Q42798 | Borobudur | Buddhist temple in Java, Indonesia
 ca.800 |  | cultuur | 2 | Book of Kells | Codex van anonimiteit | Q204221 | Book of Kells | 8th-century illuminated manuscript Gospel book, held in Trinity College, Dublin
 820 |  | cultuur | 1 | Het beknopte boek over berekening door restauratie en balancering | Boek van Al-Chwarizmi | Q8369 | Al-Jabr | Arabic mathematical treatise of algebra
-1000 |  | cultuur | 2 | Sjahnama | Perzisch epos van Ferdowsi | Q8279 | Shahnameh | Epic poem written by the Persian poet Ferdowsi
+868 |  | cultuur | 2 | Diamantsoetra | Boeddhistische tekst | Q494235 | Diamond Sutra | Mahayana sutra
+ca.900 |  | cultuur | 2 | Gregoriaans gezang | Liturgisch gezang in het Latijn van de rooms-katholieke kerk | Q26473 | Gregorian chant | Form of song
 1000 | ca.1200 | cultuur | 2 | Romaanse kunst | Kunststroming | Q46805 | Romanesque art | Artistic style of Europe from approximately 1000 AD to the 13th century
+1000 |  | cultuur | 2 | Sjahnama | Perzisch epos van Ferdowsi | Q8279 | Shahnameh | Epic poem written by the Persian poet Ferdowsi
 ca.1002 |  | cultuur | 1 | Makura no soshi | Boek van Sei Shonagon | Q615137 | The Pillow Book | 1002 book of observations and musings recorded by Sei Shōnagon
 ca.1010 |  | cultuur | 2 | Genji monogatari | Boek van Murasaki Shikibu | Q8269 | The Tale of Genji | Classic work of Japanese literature
 1014 |  | cultuur | 1 | The Book of Healing | Boek van Avicenna | Q1030940 | The Book of Healing | Book by Avicenna
 1025 |  | cultuur | 2 | Canon van de geneeskunde | Literair werk van Avicenna | Q466060 | The Canon of Medicine | ~1020 encyclopedia of medicine compiled by Ibn Sīnā/Avicenna
+1054 |  | cultuur | 3 | Oosters-orthodoxe Kerk | Gemeenschap van autocefale christelijke kerken die het orthodoxe christendom volgen | Q35032 | Eastern Orthodox Church | Second-largest Christian church
 1085 |  | cultuur | 1 | Langs de rivier tijdens het Qingmingfestival | Panorama van Zhang Zeduan | Q714802 | Along the River During the Qingming Festival | Painting attributed to Zhang Zeduan
 1095 |  | cultuur | 1 | The Incoherence of the Philosophers | Boek van Al-Ghazali | Q2736005 | The Incoherence of the Philosophers | 1095 CE book by Al-Ghazali
+ca.1100 |  | cultuur | 1 | Carnatische muziek | Muziekgenre | Q956883 | Carnatic music | Music genre originating in southern India
 ca.1100 |  | cultuur | 1 | Rubáiyát of Omar Khayyám | Boek van Omar Khayyám | Q1059358 | Rubaiyat of Omar Khayyam | Persian poetry. Omar Khayyam’s robāʿiyyāt (“quatrains”). Also Persian-English quatrains translations by Edward Fitzgerald.
 ca.1100 |  | cultuur | 2 | Tapijt van Bayeux | Borduurwerk van 70 meter lang en 50 cm hoog, dat de geschiedenis uitbeeldt van de slag bij Hastings in 1066 | Q187483 | Bayeux Tapestry | Embroidered wall-hanging art depicting the Norman invasion of England
+ca.1113 | ca.1150 | cultuur | 2 | Angkor Wat |  | Q43473 | Angkor Wat
 1140 | ca.1530 | cultuur | 2 | Gotiek | Kunststijl | Q46825 | Gothic art | Style of Medieval art developed in Northern France
 1163 |  | cultuur | 2 | Notre-Dame van Parijs | Kathedraal in Parijs, Frankrijk | Q2981 | Notre-Dame de Paris | Cathedral in Paris
 1173 |  | cultuur | 2 | Toren van Pisa | Bouwwerk in Toscane | Q39054 | Leaning Tower of Pisa | Cathedral bell tower in Pisa, Italy
@@ -61,52 +107,79 @@ ca.1300 |  | cultuur | 2 | Sonnet | Veertienregelig metrisch gedicht | Q80056 | 
 ca.1350 |  | cultuur | 2 | Roman van de Drie Koninkrijken | Boek van Luo Guanzhong | Q70806 | Romance of the Three Kingdoms | One of China's Four Great Classical Novels
 1387 |  | cultuur | 2 | The Canterbury Tales | Boek van Geoffrey Chaucer | Q191663 | The Canterbury Tales | Collection of stories written in Middle English by Geoffrey Chaucer
 1397 |  | cultuur | 2 | Kinkaku-ji | Japanse tuin in Kioto, Japan | Q270983 | Kinkaku-ji | Zen Buddhist temple in Kyoto, Japan
+ca.1400 | ca.1600 | cultuur | 4 | Renaissance |  | Q4692 | Renaissance
+ca.1400 |  | cultuur | 2 | Contrabas | Snaarinstrument uit de strijkinstrumentenfamilie | Q80019 | Double bass | Acoustic stringed instrument of the violin family
+1400 |  | cultuur | 2 | Renaissancemuziek | Muziekgenre | Q201405 | Renaissance music | Musical period between the 15th and 17th centuries
 ca.1400 |  | cultuur | 2 | Verhaal van de wateroever | Boek van Shi Nai'an | Q70827 | Water Margin | 14th century Chinese novel, attributed to Shi Nai’an, one of China's Four Great Classical Novels
 1420 |  | cultuur | 2 | Verboden Stad | Bouwwerk in Peking | Q80290 | Forbidden City | Chinese imperial palace in Beijing
 1420 |  | cultuur | 2 | Kremlin | Kremlin in Rusland | Q133274 | Kremlin | Fortified complex in Moscow, Russia
 1434 |  | cultuur | 1 | Portret van Giovanni Arnolfini en zijn vrouw | Werk van Jan van Eyck uit 1434 | Q220859 | Arnolfini Portrait | 1434 painting by Jan van Eyck
+1448 |  | cultuur | 2 | Russisch-orthodoxe Kerk |  | Q60995 | Russian Orthodox Church | Autocephalous Eastern Orthodox church
 ca.1450 |  | cultuur | 2 | Gutenbergbijbel | Eerste met losse letters gedrukte boek van enige omvang in Europa | Q158075 | Gutenberg Bible | Early book printed with movable type
 1473 |  | cultuur | 2 | Sixtijnse Kapel | Bekendste kapel in het Apostolisch Paleis en onderdeel van de Vaticaanse Musea | Q2943 | Sistine Chapel | Chapel in the Apostolic Palace, Vatican City
 ca.1485 |  | cultuur | 2 | De Geboorte van Venus | Werk van Botticelli, Uffizi | Q151047 | The Birth of Venus | Painting by Sandro Botticelli, Uffizi
 ca.1490 |  | cultuur | 2 | De tuin der lusten | Schilderij van Jheronimus Bosch, Prado | Q321303 | The Garden of Earthly Delights | Medieval triptych by Hieronymus Bosch, Prado
 ca.1490 |  | cultuur | 2 | Het Laatste Avondmaal | Muurschildering van Leonardo da Vinci uit 1495 - 1498 | Q128910 | The Last Supper | Mural painting by Leonardo da Vinci
+ca.1500 |  | cultuur | 2 | Sikhisme | Gesticht door Goeroe Nanak in de Punjab. | Q9316 | Sikhism | Founded by Guru Nanak in the Punjab.
+ca.1500 |  | cultuur | 2 | Klavecimbel | Snaarinstrument dat met toetsen bespeeld wordt | Q81982 | Harpsichord | Plucked-string keyboard instrument
 ca.1500 |  | cultuur | 2 | David | Sculptuur van Michelangelo, Galleria dell'Accademia | Q179900 | David | Marble sculpture by Michelangelo, Galleria dell'Accademia
+ca.1503 | ca.1519 | cultuur | 2 | Mona Lisa |  | Q12418 | Mona Lisa
 1506 |  | cultuur | 2 | Sint-Pietersbasiliek | Kerkgebouw in Vaticaanstad ontworpen door Bernardo Rossellino | Q12512 | St. Peter's Basilica | Church in Vatican City
 1506 |  | cultuur | 2 | Vaticaanse Musea | Groep musea in Vaticaanstad | Q182955 | Vatican Museums | Museums of the Vatican City
+1508 | 1512 | cultuur | 1 | Plafond van de Sixtijnse Kapel |  | Q844675 | Sistine Chapel ceiling
 1512 |  | cultuur | 2 | School van Athene | Fresco in het Vaticaan gemaakt door Rafaël tussen 1509 en 1511 | Q186953 | The School of Athens | Fresco by Raphael
 1513 |  | cultuur | 2 | De vorst | Werk van Machiavelli | Q131719 | The Prince | Political treatise by Niccolò Machiavelli
 1516 |  | cultuur | 2 | Utopia | Boek van Thomas More uit 1516 | Q404158 | Utopia | 1516 book by Thomas More
+1517 |  | cultuur | 4 | Reformatie | Luther publiceert zijn 95 stellingen. | Q12562 | Reformation | Luther publishes his 95 Theses.
+1517 |  | cultuur | 3 | Protestantisme | Stroming binnen het christendom | Q23540 | Protestantism | Branch of Christianity that emerged following the Protestant Reformation of the 16th century in opposition to the Roman Catholic Church and rejects papal supremacy
+1517 |  | cultuur | 2 | Lutheranisme | Stroming binnen het protestantse christendom | Q75809 | Lutheranism | Form of Protestantism commonly associated with the teachings of Martin Luther
 1517 |  | cultuur | 2 | 95 stellingen | Document van Maarten Luther | Q157506 | Ninety-five Theses | Disputation by Martin Luther on indulgences
+1519 |  | cultuur | 2 | Gereformeerd protestantisme | Stroming binnen het protestantisme | Q101849 | Reformed Christianity | Branch of Protestantism
 1520 | 1600 | cultuur | 2 | Maniërisme | Kunststijl die volgde op de hoogrenaissance | Q131808 | Mannerism | Style of European art
 1543 |  | cultuur | 1 | De revolutionibus orbium coelestium | Boek van Nicolaas Copernicus | Q845981 | De revolutionibus orbium coelestium | Book by Copernicus
 1554 |  | cultuur | 2 | Popol Vuh | Historisch-mythologische tekst van de Maya s | Q220264 | Popol Vuh | Sacred text of the Maya
 1560 |  | cultuur | 2 | Uffizi | Paleis en kunstmuseum in Florence | Q51252 | Uffizi | Palace and art museum in Florence, Italy
+1588 | 1672 | cultuur | 3 | Nederlandse Gouden Eeuw |  | Q661566 | Dutch Golden Age
 1589 |  | cultuur | 2 | Harmandir Sahib | Bouwwerk in India | Q180422 | Golden Temple | Sikh religious site in Amritsar, Punjab, India
 ca.1590 |  | cultuur | 3 | Romeo en Julia | Toneelstuk van William Shakespeare | Q83186 | Romeo and Juliet | Tragedy by William Shakespeare
 1592 |  | cultuur | 2 | De reis naar het westen | Boek van Wu Cheng'en | Q70784 | Journey to the West | One of China's Four Great Classical Novels
 1595 |  | cultuur | 2 | A Midsummer Night's Dream | Romantische komedie van William Shakespeare | Q104871 | A Midsummer Night's Dream | Play by William Shakespeare
+ca.1600 | ca.1750 | cultuur | 2 | Barok |  | Q37853 | Baroque
+ca.1600 |  | cultuur | 3 | Opera | Genre van muziek en theater | Q1344 | Opera | Artform combining sung text and musical score in a theatrical setting
+ca.1600 |  | cultuur | 2 | Sonate | Muziekstuk met meestal een vaste opbouw uit meerdere delen | Q131269 | Sonata | Type of musical composition, usually for a solo instrument or a small instrumental ensemble
+ca.1600 |  | cultuur | 2 | Symfonie | Uitgebreide muziekcompositie | Q9734 | Symphony | Extended musical composition
+1600 |  | cultuur | 2 | Barokmuziek | Muziekperiode tussen ca. 1600 en 1750 | Q8361 | Baroque music | Style of Western classical music
 ca.1600 |  | cultuur | 2 | Barokarchitectuur | Bouwstijl uit de Barokke periode | Q840829 | Baroque architecture | Building style of the Baroque era
 1602 |  | cultuur | 3 | Hamlet | Tragedie van William Shakespeare | Q41567 | Hamlet | Tragedy by William Shakespeare
 1603 |  | cultuur | 2 | Kabuki | Traditionele Japanse vorm van theater die is ontstaan tijdens de Edoperiode | Q199701 | Kabuki | Classical Japanese dance-drama
 1604 |  | cultuur | 2 | Othello | Toneelstuk van Shakespeare | Q26833 | Othello | Theatrical play by William Shakespeare
+1605 |  | cultuur | 1 | Don Quichot |  | Q480 | Don Quixote
 1606 |  | cultuur | 2 | King Lear | Toneelstuk van William Shakespeare | Q181598 | King Lear | Tragedy by William Shakespeare
 1606 |  | cultuur | 2 | Macbeth | Toneelstuk van William Shakespeare | Q130283 | Macbeth | Tragic play by William Shakespeare from the early 1600s
 1609 |  | cultuur | 2 | Sonnetten van Shakespeare | Boek van William Shakespeare | Q662550 | Shakespeare's sonnets | Collection of 154 sonnets by William Shakespeare, which covers themes such as the passage of time, love, beauty and mortality
 1611 |  | cultuur | 2 | The Tempest | Toneelstuk van William Shakespeare | Q86440 | The Tempest | Play by William Shakespeare
 1631 |  | cultuur | 3 | Taj Mahal | Gebouw in Uttar Pradesh, India | Q9141 | Taj Mahal | Marble mausoleum in Agra, India
 1637 |  | cultuur | 1 | Verhandeling over de methode | Werk van Descartes | Q731224 | Discourse on the Method | Work by Descartes
+1642 |  | cultuur | 3 | De Nachtwacht |  | Q219831 | The Night Watch
 1648 |  | cultuur | 2 | Rode Fort | Delhi | Q45957 | Red Fort | Historic fortress in Delhi, India
 1651 |  | cultuur | 2 | Leviathan | Boek van Thomas Hobbes | Q193034 | Leviathan | Book by Thomas Hobbes
 1656 |  | cultuur | 2 | Las Meninas | Schilderij van Diego Velázquez | Q208758 | Las Meninas | 1656 painting by Diego Velázquez
-1660 | 1725 | cultuur | 2 | Classicisme | Kunststroming; architecturale stijl | Q170292 | Classicism | Art movement; architectural style
 1661 |  | cultuur | 2 | Kasteel van Versailles | Kasteel in Versailles, Frankrijk | Q2946 | Palace of Versailles | Palace in Versailles, France and location of the Museum of the History of France
 1664 |  | cultuur | 2 | Tartuffe | Werk van Molière | Q205875 | Tartuffe | Comedy play by Molière
 1667 |  | cultuur | 2 | Paradise Lost | Episch gedicht van de 17e-eeuwse Engelse dichter John Milton | Q28754 | Paradise Lost | Epic poem by John Milton
+ca.1685 | ca.1815 | cultuur | 3 | Verlichting |  | Q12539 | Enlightenment
 ca.1700 |  | cultuur | 2 | Ukiyo-e | Kunststroming | Q185905 | Ukiyo-e | Japanese art genre, fl. 17th–19th c., consisting of woodblock prints and paintings of such subjects as female beauties, kabuki actors, sumo wrestlers, scenes from history and folk tales, travel scenes, landscapes, flora, fauna, and erotica
 ca.1701 |  | cultuur | 2 | Droom van de rode kamer | Boek van Cao Xueqin | Q8265 | Dream of the Red Chamber | One of China's Four Great Classical Novels
+1717 |  | cultuur | 2 | Vrijmetselarij | Internationaal verbreide en regionaal gestructureerde broederschap | Q41726 | Freemasonry | Fraternal organization
 1719 |  | cultuur | 2 | Robinson Crusoe | Boek van Daniel Defoe | Q483034 | Robinson Crusoe | 1719 novel by Daniel Defoe
+1720 |  | cultuur | 3 | Piano | Instrument, zowel huiskamerpiano als vleugel | Q5994 | Piano | Musical keyboard instrument
+1725 |  | cultuur | 2 | De vier jaargetijden | Vioolconcert van Antonio Vivaldi | Q12016 | The Four Seasons | Set of four violin concertos by Antonio Vivaldi
 1726 |  | cultuur | 2 | Gullivers reizen | Boek van Jonathan Swift | Q181488 | Gulliver's Travels | 1726 novel by Jonathan Swift
 ca.1730 | ca.1780 | cultuur | 2 | Rococo | Stijlperiode in de 18e eeuw | Q122960 | Rococo | 18th-century artistic movement and style
+ca.1730 |  | cultuur | 2 | Classicisme | Muziekgenre | Q17723 | Classical period | Genre of Western music (c. 1730–1820)
+1660 | 1725 | cultuur | 2 | Classicisme | Kunststroming; architecturale stijl | Q170292 | Classicism | Art movement; architectural style
+1741 |  | cultuur | 1 | Messiah | Oratorium van Georg Friedrich Händel | Q207732 | Messiah | 1741 sacred oratorio by Handel
+1744 |  | cultuur | 1 | Das wohltemperierte Klavier | Compositie van Johann Sebastian Bach | Q211971 | The Well-Tempered Clavier | Collection of solo keyboard music by J.S. Bach
 ca.1750 |  | cultuur | 2 | Neoclassicistische architectuur | Laat 18e- en 19e-eeuwse kunst en architectuur die de beginselen van het classicisme volgt, architectuur en ornamentatie van het eind van de 18e tot het begin van de 20e eeuw, die vrij sterk is gebaseerd op oude klassieke vormen | Q54111 | Neoclassical architecture | 18th–19th-century European classical revivalist architectural style
 1751 |  | cultuur | 2 | Encyclopédie | Boek van Denis Diderot | Q447 | Encyclopédie | General encyclopedia published in Paris, France between 1751 and 1772
 1753 |  | cultuur | 2 | British Museum | Museum in Londen | Q6373 | British Museum | National museum in London, United Kingdom
@@ -119,34 +192,51 @@ ca.1750 |  | cultuur | 2 | Neoclassicistische architectuur | Laat 18e- en 19e-ee
 1776 |  | cultuur | 1 | De geschiedenis van de neergang en val van het Romeinse Rijk | Boek van Edward Gibbon | Q313030 | The History of the Decline and Fall of the Roman Empire | 1776–89 book by English historian Edward Gibbon
 1776 |  | cultuur | 2 | The Wealth of Nations | Boek van Adam Smith | Q233562 | The Wealth of Nations | 1776 work on economics by Adam Smith
 1781 |  | cultuur | 2 | Critique of Pure Reason | Werk van Kant | Q220002 | Critique of Pure Reason | 1781 philosophical work by Immanuel Kant
+1785 |  | cultuur | 2 | Le nozze di Figaro | Opera buffa van Wolfgang Amadeus Mozart | Q201873 | The Marriage of Figaro | Opera by Wolfgang Amadeus Mozart
+1787 |  | cultuur | 2 | Don Giovanni | Opera van Wolfgang Amadeus Mozart | Q192039 | Don Giovanni | Opera by Wolfgang Amadeus Mozart
+1788 |  | cultuur | 1 | Symfonie nr. 41 | Mozart | Q232367 | Symphony No. 41 | Musical work; symphony in four movements composed by Wolfgang Amadeus Mozart
 1790 |  | cultuur | 2 | Jing-opera | Operagenre | Q335101 | Peking opera | Form of Chinese opera originating in Beijing during the Qing dynasty
+1791 |  | cultuur | 2 | Die Zauberflöte | Singspiel van Wolfgang Amadeus Mozart | Q5064 | The Magic Flute | 1791 opera by Wolfgang Amadeus Mozart
 1792 |  | cultuur | 1 | A Vindication of the Rights of Woman | Boek van Mary Wollstonecraft | Q300646 | A Vindication of the Rights of Woman | Work by Mary Wollstonecraft
 1793 |  | cultuur | 3 | Louvre | Kunstmuseum in Parijs | Q19675 | Louvre | Art and archeology museum in Paris, France
 1797 |  | cultuur | 1 | The Rime of the Ancient Mariner | Literair werk van Samuel Taylor Coleridge | Q708177 | The Rime of the Ancient Mariner | 1798 poem by Samuel Taylor Coleridge
+ca.1800 | ca.1900 | cultuur | 2 | Romantiek | Gevoel en natuur boven de rede. | Q37068 | Romanticism | Feeling and nature above reason.
+ca.1800 |  | cultuur | 1 | Vodou |  | Q302729 | Haitian Vodou | Syncretic religion practiced chiefly in Haiti and the Haitian diaspora
+1803 |  | cultuur | 1 | Symfonie nr. 3 | Symfonie van Ludwig van Beethoven | Q157489 | Symphony No. 3 | Symphony by Ludwig van Beethoven
 1806 |  | cultuur | 2 | Kinder- und Hausmärchen | Boek van Jacob Grimm | Q163027 | Grimms' Fairy Tales | Collection of German fairy tales first published 1812–15 by the Grimm brothers
+1807 |  | cultuur | 2 | Symfonie nr. 5 | Symfonie van Ludwig van Beethoven (±1806) | Q188709 | Symphony No. 5 | Symphony by Ludwig van Beethoven
 1816 |  | cultuur | 2 | Frankenstein | Roman van Mary Shelley | Q150827 | Frankenstein | 1818 novel by Mary Shelley
 1819 |  | cultuur | 2 | Museo Nacional del Prado | Museum in Madrid | Q160112 | Museo del Prado | Spanish national art museum in Madrid, Spain
+1821 |  | cultuur | 2 | Mondharmonica | Muziekinstrument | Q51290 | Harmonica | Free reed wind musical instrument
 1823 |  | cultuur | 2 | Jevgeni Onegin | Roman | Q50948 | Eugene Onegin | Novel in verse by Alexander Pushkin
+1824 |  | cultuur | 1 | Negende symfonie | Beethoven. | Q11989 | Ninth Symphony | Beethoven.
 1824 |  | cultuur | 2 | National Gallery | Museum voor schilderkunst | Q180788 | National Gallery | Art museum in London, England, UK
+1829 |  | cultuur | 2 | Accordeon | Muziekinstrument | Q79838 | Accordion | Musical instrument
 1830 |  | cultuur | 2 | De Vrijheid leidt het volk | Schilderij van Eugène Delacroix, Louvre | Q29530 | Liberty Leading the People | Painting by Eugène Delacroix, Louvre
 ca.1830 |  | cultuur | 2 | De grote golf bij Kanagawa | Houtsnede van Katsushika Hokusai | Q252485 | The Great Wave off Kanagawa | Woodblock print by Hokusai
 1831 |  | cultuur | 2 | De klokkenluider van de Notre Dame | Roman door Victor Hugo | Q191380 | The Hunchback of Notre-Dame | Novel by Victor Hugo
+1840 |  | cultuur | 2 | Saxofoon | Blaasinstrument | Q9798 | Saxophone | Single-reed woodwind instrument
 1843 |  | cultuur | 2 | A Christmas Carol | Boek van Charles Dickens | Q62879 | A Christmas Carol | Novella by the English author Charles Dickens, first published in 1843
 1844 |  | cultuur | 2 | De drie musketiers | Roman van Alexandre Dumas | Q140527 | The Three Musketeers | 1844 novel by Alexandre Dumas
 1845 |  | cultuur | 2 | The Raven | Werk van Edgar Allan Poe | Q22726 | The Raven | Narrative poem by Edgar Allan Poe
 1846 |  | cultuur | 2 | Smithsonian-instituut | Organisatie uit Verenigde Staten van Amerika | Q131626 | Smithsonian Institution | Group of museums and research centers administered by the United States government
 1847 |  | cultuur | 2 | Jane Eyre | Novelle door de Engelse schrijfster Charlotte Brontë | Q182961 | Jane Eyre | 1847 novel by Charlotte Brontë
 1847 |  | cultuur | 2 | Woeste hoogten | Roman van Emily Brontë | Q202975 | Wuthering Heights | 1847 novel by Emily Brontë
+1848 |  | cultuur | 2 | Der Ring des Nibelungen |  | Q190237 | Der Ring des Nibelungen | Cycle of four operas by Richard Wagner
 1848 |  | cultuur | 3 | Manifest van de Communistische Partij | Werk van Marx en Engels | Q40591 | The Communist Manifesto | 1848 publication written by Karl Marx and Friedrich Engels
 1848 |  | cultuur | 2 | Prerafaëlieten | Engelse kunstenaars in het victoriaanse tijdperk, die zich afzetten tegen de academische kunst | Q184814 | Pre-Raphaelite Brotherhood | Group of English painters, poets, and critics, founded in 1848
 1850 |  | cultuur | 2 | Moby-Dick | Roman van Herman Melville uit 1851 | Q174596 | Moby-Dick | Novel by Herman Melville
+1852 |  | cultuur | 2 | La traviata | Opera van Giuseppe Verdi | Q186162 | La traviata | Opera by Giuseppe Verdi
 1852 |  | cultuur | 2 | De negerhut van Oom Tom | Boek van Harriet Beecher Stowe | Q2222 | Uncle Tom's Cabin | 1852 novel by Harriet Beecher Stowe
 1855 |  | cultuur | 1 | Leaves of Grass | Dichtbundel van Walt Whitman | Q132042 | Leaves of Grass | Expansive Walt Whitman poetry collection
 1856 |  | cultuur | 2 | Madame Bovary | Boek van Gustave Flaubert | Q193417 | Madame Bovary | Novel by Gustave Flaubert (1857)
+1857 |  | cultuur | 2 | Tristan und Isolde | Opera | Q1324254 | Tristan und Isolde | Opera by Richard Wagner
 1857 |  | cultuur | 2 | Symbolisme | Kunststroming uit de late negentiende eeuw, van Franse, Russische en Belgische oorsprong, die ernaar streefde absolute waarheden op symbolische wijze tot uitdrukking te brengen door middel van taal en metaforische beelden | Q164800 | Symbolism | Late nineteenth-century art movement of French, Russian and Belgian origin seeking to represent absolute truths symbolically through language and metaphorical images
 1859 |  | cultuur | 2 | Het ontstaan der soorten | Werk van Darwin | Q20124 | On the Origin of Species | Treatise on natural selection, written by Charles Darwin
 ca.1860 | ca.1970 | cultuur | 2 | Moderne kunst | Kunststroming | Q38166 | Modern art | Artistic works produced during the period extending roughly from the 1860s to the 1970s
 1862 |  | cultuur | 2 | Alice's Adventures in Wonderland | Boek van Lewis Carroll | Q92640 | Alice's Adventures in Wonderland | 1865 children's novel by Lewis Carroll
+1863 |  | cultuur | 3 | Bahai | Monotheïstisch geloof gesticht door Bahá'u'lláh | Q22679 | Baháʼí Faith | Monotheistic religion revealed by Bahá’u’lláh
+1863 |  | cultuur | 2 | Zevendedagsadventisten | Internationaal christelijk kerkgenootschap | Q104319 | Seventh-day Adventist Church | Christian denomination
 1863 |  | cultuur | 2 | Oorlog en vrede | Boek van Leo Tolstoj uit 1869 | Q161531 | War and Peace | 1869 novel by Leo Tolstoy
 1865 |  | cultuur | 2 | Misdaad en straf | Werk van Fjodor Dostojevski | Q165318 | Crime and Punishment | 1866 Russian-language novel by Dostoyevsky
 1867 |  | cultuur | 2 | Het Kapitaal | Werk van Marx en Engels | Q58784 | Das Kapital | Foundational theoretical text of Karl Marx
@@ -155,6 +245,8 @@ ca.1860 | ca.1970 | cultuur | 2 | Moderne kunst | Kunststroming | Q38166 | Moder
 1870 |  | cultuur | 2 | Metropolitan Museum of Art | Kunstmuseum in New York, Verenigde Staten | Q160236 | Metropolitan Museum of Art | Art museum in New York City, United States
 1871 |  | cultuur | 1 | Middlemarch | Roman van George Eliot | Q313129 | Middlemarch | Novel by George Eliot
 1873 |  | cultuur | 2 | Anna Karenina | Werk van Leo Tolstoj | Q147787 | Anna Karenina | 1877 novel by Leo Tolstoy
+1874 |  | cultuur | 2 | Impressionisme | Eerste tentoonstelling in Parijs. | Q40415 | Impressionism | First exhibition in Paris.
+1875 |  | cultuur | 2 | Carmen | Opera van Georges Bizet | Q185968 | Carmen | Opera in four acts by French composer Georges Bizet
 1878 |  | cultuur | 2 | De gebroeders Karamazov | Werk van Fjodor Dostojevski | Q183157 | The Brothers Karamazov | 1879 novel by Fyodor Dostoyevsky
 1879 |  | cultuur | 2 | Een poppenhuis | Toneelstuk | Q669694 | A Doll's House | 1879 play by Henrik Ibsen
 ca.1880 | ca.1910 | cultuur | 2 | Art nouveau | Artistieke beweging van de late negentiende en vroege twintigste eeuw | Q34636 | Art Nouveau | International philosophy and style of art, architecture and applied art
@@ -169,11 +261,21 @@ ca.1880 | ca.1910 | cultuur | 2 | Art nouveau | Artistieke beweging van de late 
 1887 |  | cultuur | 3 | Eiffeltoren | Bouwwerk in Parijs | Q243 | Eiffel Tower | Tower located on the Champ de Mars in Paris, France
 1888 |  | cultuur | 3 | Animatie | Beweging suggereren door het na elkaar afspelen van stilstaande beelden | Q11425 | Animation | Method of creating moving pictures
 1889 |  | cultuur | 2 | De sterrennacht | Schilderij van Vincent van Gogh uit 1889 | Q45585 | The Starry Night | Painting by Vincent van Gogh
+ca.1890 |  | cultuur | 2 | Ragtime | Muziekgenre | Q185652 | Ragtime | Music genre
+ca.1890 |  | cultuur | 3 | Blues | Muziekgenre | Q9759 | Blues | Vocal and instrumental music form
 ca.1890 |  | cultuur | 2 | Dracula | Roman | Q41542 | Dracula | 1897 novel by Bram Stoker
 1890 |  | cultuur | 2 | Het portret van Dorian Gray | Werk van Oscar Wilde | Q82464 | The Picture of Dorian Gray | 1890–1891 novel by Oscar Wilde
+1892 |  | cultuur | 2 | Notenkraker | Ballet van Tsjaikovski | Q193705 | The Nutcracker | Tchaikovsky ballet
 1893 |  | cultuur | 2 | De Schreeuw | Schilderij van Edvard Munch uit 1893 | Q471379 | The Scream | Group of paintings by Edvard Munch
+1895 |  | cultuur | 3 | Eerste filmvoorstelling | De gebroeders Lumière. | Q55965 | First film screening | The Lumière brothers.
+1895 |  | cultuur | 1 | Symfonie nr. 2 | Mahler | Q210549 | Symphony No. 2 | Symphony by Gustav Mahler
+1896 |  | cultuur | 2 | Eerste moderne Olympische Spelen | In Athene. | Q8080 | First modern Olympic Games | In Athens.
+1896 |  | cultuur | 2 | La bohème | Opera van Giacomo Puccini | Q188621 | La bohème | 1896 opera by Giacomo Puccini
 1897 |  | cultuur | 2 | The War of the Worlds | Boek van Herbert George Wells | Q213019 | The War of the Worlds | 1897 serialized novel by H. G. Wells
 1899 |  | cultuur | 2 | Heart of Darkness | Roman van Joseph Conrad | Q129778 | Heart of Darkness | 1899 novella by Joseph Conrad
+ca.1900 |  | cultuur | 1 | Conservatief jodendom |  | Q205644 | Conservative Judaism | One of the three major Judaism movements
+ca.1900 |  | cultuur | 2 | Reformjodendom | Religieuze stroming binnen jodendom | Q1133485 | Reform Judaism | Denomination of Judaism
+1900 |  | cultuur | 1 | Klassieke muziek uit de 20e eeuw | Kunstbeweging van Theodor Adorno | Q1338153 | 20th-century classical music | Art movement
 ca.1900 |  | cultuur | 1 | Moderne dans | Dansvoorstellingen die rond 1900 ontstonden en waarvan het bewegingsidioom niet was gebaseerd op de academische ballettechniek | Q850130 | Modern dance | Genre of western concert or theatrical dance
 ca.1900 |  | cultuur | 2 | Expressionisme | Kunstbeweging | Q80113 | Expressionism | Modernist art movement
 ca.1900 |  | cultuur | 2 | Modernisme | Stroming in kunst en filosofie | Q878985 | Modernism | Movement of art, culture, philosophy and architecture
@@ -186,16 +288,24 @@ ca.1900 |  | cultuur | 2 | Modernisme | Stroming in kunst en filosofie | Q878985
 ca.1910 |  | cultuur | 2 | Art deco | Invloedrijke stijlbeweging uit de jaren 1920, ontstaan in Frankrijk | Q173782 | Art Deco | Influential visual arts design style which first appeared in France during the 1920s
 ca.1910 |  | cultuur | 2 | Dadaïsme | Kunststroming | Q6034 | Dada | Avant-garde art movement in the early 20th century
 1912 |  | cultuur | 2 | De Gedaanteverwisseling | Werk van Franz Kafka | Q184222 | The Metamorphosis | Novella by Franz Kafka
+1913 |  | cultuur | 1 | Le Sacre du printemps | Compositie van Igor Stravinsky | Q206015 | The Rite of Spring | Ballet music by Igor Stravinsky, composed for the ballet of the same title by Vaslav Nijinsky
+1914 |  | cultuur | 2 | Samba | Braziliaans muziekgenre | Q11403 | Samba | Brazilian music genre
 1914 |  | cultuur | 2 | Ulysses | Boek van James Joyce | Q6511 | Ulysses | 1922 novel by James Joyce
 1914 |  | cultuur | 1 | Waterlelies | Monet | Q1189907 | Water Lilies | Series of approximately 250 paintings by Claude Monet
 1915 |  | cultuur | 2 | The Birth of a Nation | Film van D.W. Griffith | Q220394 | The Birth of a Nation | 1915 film directed by D. W. Griffith
+ca.1917 |  | cultuur | 2 | Jazz | Ontstaat in New Orleans. | Q8341 | Jazz | Emerges in New Orleans.
 1917 |  | cultuur | 1 | Fountain | Kunstwerk van Elsa von Freytag-Loringhoven | Q1206847 | Fountain | Readymade sculpture attributed to Marcel Duchamp consisting of a porcelain urinal signed "R. Mutt 1917"
 ca.1920 | ca.1980 | cultuur | 2 | Surrealisme | Stroming in de moderne kunst | Q39427 | Surrealism | International cultural movement that began in the early 1920s
+1920 |  | cultuur | 2 | Countrymuziek | Amerikaanse muziekstijl | Q83440 | Country music | Genre of American popular music
+ca.1920 |  | cultuur | 2 | Elektronische muziek | Muziekgenre | Q9778 | Electronic music | Music that mainly employs electronic musical instruments, digital instruments and circuitry-based music technology
+ca.1920 |  | cultuur | 1 | Salsa | Latijns-Amerikaans muziekgenre | Q208239 | Salsa music | Latin American dance music genre
 1920 |  | cultuur | 2 | Christus de Verlosser | Bouwwerk in Rio de Janeiro | Q79961 | Christ the Redeemer | Colossal statue of Jesus in Rio de Janeiro, Brazil
 1922 |  | cultuur | 1 | The Waste Land | Boek van T.S. Eliot | Q581458 | The Waste Land | Poem by T.S. Eliot
+1924 |  | cultuur | 1 | Rhapsody in Blue | Compositie van George Gershwin | Q722599 | Rhapsody in Blue | 1924 composition by George Gershwin
 1924 |  | cultuur | 2 | Winnie de Poeh | Personage uit gelijknamige boekenreeks | Q188574 | Winnie-the-Pooh | Fictional character created by A. A. Milne
 1925 |  | cultuur | 2 | De grote Gatsby | Boek van F. Scott Fitzgerald | Q214371 | The Great Gatsby | 1925 novel by F. Scott Fitzgerald
 1925 |  | cultuur | 2 | Pantserkruiser Potjomkin | Film van Sergej Eisenstein | Q152350 | Battleship Potemkin | 1925 film directed by Sergei Eisenstein
+1927 |  | cultuur | 2 | The Jazz Singer | Film van Alan Crosland | Q465087 | The Jazz Singer | 1927 film by Alan Crosland
 1927 |  | cultuur | 1 | To the Lighthouse | Werk van Virginia Woolf | Q478016 | To the Lighthouse | 1927 novel by Virginia Woolf
 1927 |  | cultuur | 2 | Metropolis | Film uit 1927 van Fritz Lang | Q151599 | Metropolis | 1927 German science fiction film directed by Fritz Lang
 1928 |  | cultuur | 2 | De Meester en Margarita | Boek van Michail Boelgakov | Q188538 | The Master and Margarita | Novel by Mikhail Bulgakov
@@ -209,10 +319,12 @@ ca.1930 |  | cultuur | 2 | Sneeuwwitje en de zeven dwergen | Film uit 1937 van W
 1931 |  | cultuur | 2 | Empire State Building | Wolkenkrabber in New York | Q9188 | Empire State Building | Skyscraper located in Midtown Manhattan, New York City, USA
 1931 |  | cultuur | 2 | De volharding der herinnering | Schilderij van Salvador Dalí | Q25729 | The Persistence of Memory | Painting by Salvador Dalí
 1931 |  | cultuur | 2 | City Lights | Film uit 1931 van Charlie Chaplin | Q238211 | City Lights | 1931 film directed by Charlie Chaplin
+1932 |  | cultuur | 2 | Elektrische gitaar | Elektrisch snaarinstrument | Q78987 | Electric guitar | Electrified guitar; fretted stringed instrument with a neck and body that uses a pickup to convert the vibration of its strings into electrical signals
 1932 |  | cultuur | 2 | Brave New World | Roman | Q191949 | Brave New World | 1932 novel by Aldous Huxley
 1934 |  | cultuur | 2 | Donald Duck | Personage uit tekenfilmserie en strips | Q6550 | Donald Duck | Disney cartoon character
 1936 |  | cultuur | 1 | The General Theory of Employment, Interest and Money | Boek van John Maynard Keynes | Q1047156 | The General Theory of Employment, Interest and Money | 1936 book by John Maynard Keynes
 1937 |  | cultuur | 2 | Guernica | Schilderij van Pablo Picasso | Q175036 | Guernica | 1937 oil painting by Pablo Picasso
+1938 |  | cultuur | 2 | Rhythm-and-blues | Muziekstijl | Q45981 | Rhythm and blues | Genre of popular music that originated within African-American communities in the 1940s
 1938 |  | cultuur | 2 | Superman | Personage uit Superman | Q79015 | Superman | Superhero appearing in DC Comics publications
 1939 |  | cultuur | 2 | De druiven der gramschap | Werk van John Steinbeck | Q215983 | The Grapes of Wrath | 1939 novel by John Steinbeck
 1939 |  | cultuur | 2 | Gejaagd door de wind | Amerikaanse film uit 1939 | Q2875 | Gone with the Wind | 1939 film directed by Victor Fleming
@@ -225,32 +337,44 @@ ca.1940 |  | cultuur | 2 | Postmodernisme | Stroming in kunst en filosofie | Q47
 1942 |  | cultuur | 2 | Casablanca | Amerikaanse zwart-witfilm uit 1942 | Q132689 | Casablanca | 1942 film directed by Michael Curtiz
 1943 |  | cultuur | 3 | Le Petit Prince | Poëtisch verhaal van Antoine de Saint-Exupéry uit 1943 | Q25338 | The Little Prince | Novel by Antoine de Saint-Exupéry (1943)
 1944 |  | cultuur | 1 | Fantastische verhalen | Borges | Q2483432 | Ficciones | Short story collection by Jorge Luis Borges
+1945 |  | cultuur | 1 | Eigentijdse klassieke muziek | Muziekgenre | Q612024 | Contemporary classical music | Post-1945 period in classical music
 1946 |  | cultuur | 2 | Filmfestival van Cannes |  | Q42369 | Cannes Film Festival | Annual film festival held in Cannes, France
+1948 |  | cultuur | 3 | Rock | Muziekgenre | Q11399 | Rock music | Popular music genre
 1948 |  | cultuur | 3 | 1984 | Boek van George Orwell | Q208460 | Nineteen Eighty-Four | 1949 dystopian social science fiction novel by George Orwell
 1948 |  | cultuur | 2 | Ladri di biciclette | Film van Vittorio de Sica | Q172837 | Bicycle Thieves | 1948 film by Vittorio De Sica
 1949 |  | cultuur | 1 | Dood van een handelsreiziger | Toneelstuk van Arthur Miller | Q820862 | Death of a Salesman | 1949 play by Arthur Miller
 1949 |  | cultuur | 2 | Wachten op Godot | Toneelstuk van Samuel Beckett | Q19871 | Waiting for Godot | Play by Samuel Beckett
+1950 | 2000 | cultuur | 2 | Peanuts | Krantenstrip van Charles M. Schulz | Q7115636 | Peanuts | Comic strip by Charles M. Schulz
+1950 |  | cultuur | 2 | Popmuziek | Muziekstijl | Q37073 | Pop music | Popular music genre originating in the mid-1950s in the US and UK; initially overlapping with rock and roll, later becoming associated with more commercial, accessible, and ephemeral styles distinct from rock
 1950 |  | cultuur | 2 | De Kronieken van Narnia | Kinderboekenserie | Q483412 | The Chronicles of Narnia | Series of children's fantasy novels by C. S. Lewis, 1950–1956
 ca.1950 |  | cultuur | 2 | Lolita | Roman van Vladimir Nabokov | Q127149 | Lolita | 1955 novel by Vladimir Nabokov
-1950 | 2000 | cultuur | 2 | Peanuts | Krantenstrip van Charles M. Schulz | Q7115636 | Peanuts | Comic strip by Charles M. Schulz
 ca.1950 |  | cultuur | 2 | Popart | Kunststroming | Q134147 | Pop art | Art movement
 1951 |  | cultuur | 2 | The Catcher in the Rye | Boek van J.D. Salinger | Q183883 | The Catcher in the Rye | 1951 novel by J. D. Salinger
 1951 |  | cultuur | 2 | De oude man en de zee | Werk van Ernest Hemingway | Q26505 | The Old Man and the Sea | 1952 short novel by Ernest Hemingway, written between December 1950 and February 1951
+1952 |  | cultuur | 2 | Singin' in the Rain | Film uit 1952 van Gene Kelly en Stanley Donen | Q309153 | Singin' in the Rain | 1952 film directed by Gene Kelly and Stanley Donen
 1953 |  | cultuur | 2 | James Bond | Boekenreeks over een fictieve Britse spion | Q844 | James Bond | Series of books about a British spy
 1953 |  | cultuur | 2 | Tokyo Monogatari | Film uit 1953 van Yasujiro Ozu | Q26060 | Tokyo Story | 1953 Japanese film by Yasujiro Ozu
+ca.1954 |  | cultuur | 1 | Rock-'n-roll |  | Q7749 | Rock and roll
+1954 |  | cultuur | 2 | Wicca | Natuurreligie | Q59774 | Wicca | Modern syncretic pagan religion
 1954 |  | cultuur | 3 | In de ban van de ring | Roman van J.R.R. Tolkien | Q15228 | The Lord of the Rings | 1954–1955 fantasy novel trilogy by J. R. R. Tolkien
 1954 |  | cultuur | 2 | De zeven samoerai | Film van Toho | Q189540 | Seven Samurai | 1954 Japanese film by Akira Kurosawa
+1955 |  | cultuur | 2 | Soul | Muziekgenre | Q131272 | Soul music | Genre of popular music
 1955 |  | cultuur | 1 | Apu-trilogie |  | Q622284 | The Apu Trilogy | 1955-1959 Three films produced by Satyajit Ray
 1956 |  | cultuur | 3 | Eurovisiesongfestival | Jaarlijks Europees liedjesfestival | Q276 | Eurovision Song Contest | Annual song competition held among the members of the European Broadcasting Union
 1957 |  | cultuur | 2 | Het zevende zegel | Film uit 1957 van Ingmar Bergman | Q217189 | The Seventh Seal | 1957 film by Ingmar Bergman
+1958 |  | cultuur | 2 | Bossanova | Braziliaanse muziekstijl ontstaan vanuit de samba en door jazz beïnvloed | Q486263 | Bossa nova | Style of Brazilian music
+1958 |  | cultuur | 1 | Johnny B. Goode | Nummer van Chuck Berry | Q931481 | Johnny B. Goode | 1958 song by Chuck Berry
 1958 |  | cultuur | 1 | Things Fall Apart | Boek van Chinua Achebe | Q622400 | Things Fall Apart | 1958 novel by Chinua Achebe
 1958 |  | cultuur | 2 | Vertigho | Film van Paramount Pictures | Q202548 | Vertigo | 1958 film directed by Alfred Hitchcock
+1959 |  | cultuur | 1 | Kind of Blue | Muziekalbum van Miles Davis | Q283221 | Kind of Blue | 1959 studio album by Miles Davis
 1959 |  | cultuur | 2 | Asterix | Stripreeks door René Goscinny en Albert Uderzo | Q42490 | Asterix | Series of French comic books
 ca.1960 |  | cultuur | 2 | Honderd jaar eenzaamheid | Roman van Gabriel García Márquez | Q178869 | One Hundred Years of Solitude | 1967 novel by Gabriel García Márquez
 1960 |  | cultuur | 2 | To Kill a Mockingbird | Boek van Harper Lee | Q212340 | To Kill a Mockingbird | Novel by Harper Lee
 ca.1960 |  | cultuur | 2 | Conceptuele kunst | Kunstvorm waarbij het idee/concept belangrijker is dan esthetische of materiaal-technische afwegingen | Q203209 | Conceptual art | Contemporary art movement
 1960 |  | cultuur | 2 | À bout de souffle | Film van Jean-Luc Godard | Q86427 | Breathless | 1960 French film by Jean-Luc Godard
 1960 |  | cultuur | 2 | Psycho | Film uit 1960 van Alfred Hitchcock | Q163038 | Psycho | 1960 film directed by Alfred Hitchcock
+1961 |  | cultuur | 2 | Reggae | Muziekgenre uit Jamaica | Q9794 | Reggae | Music genre that originated in Jamaica in the late 1960s
+1962 |  | cultuur | 1 | Garota de Ipanema | Lied van Antônio Carlos Jobim | Q830576 | The Girl from Ipanema | Original bossa nova song composed by Antônio Carlos Jobim, lyrics by Vinícius de Moraes
 1962 |  | cultuur | 1 | Silent Spring | Boek van Rachel Carson | Q591623 | Silent Spring | Essay by Rachel Carson
 1962 |  | cultuur | 1 | The Structure of Scientific Revolutions | Boek van Thomas Kuhn | Q951060 | The Structure of Scientific Revolutions | 1962 essay by Thomas Kuhn
 1962 |  | cultuur | 1 | Campbell's Soup Cans | Schilderij van Andy Warhol | Q2697937 | Campbell's Soup Cans | Series of 32 paintings by Andy Warhol
@@ -259,28 +383,46 @@ ca.1960 |  | cultuur | 2 | Conceptuele kunst | Kunstvorm waarbij het idee/concep
 1963 |  | cultuur | 2 | 8½ | Film uit 1963 van Federico Fellini | Q12018 | 8½ | 1963 film directed by Federico Fellini
 1963 |  | cultuur | 2 | Doctor Who | Televisieserie uit Verenigd Koninkrijk | Q34316 | Doctor Who | British science fiction television series
 1964 |  | cultuur | 2 | Citaten van voorzitter Mao Zedong | Boek van Mao Zedong | Q36393 | Quotations from Chairman Mao Tse-tung | Book of selected statements from speeches and writings by Mao Zedong
+1965 |  | cultuur | 2 | Funk | Muziekgenre | Q164444 | Funk | Music genre that emerged in the 1960s, blending soul, jazz, and R&B, known for its syncopated basslines, groovy rhythms, and danceable energy
+1965 |  | cultuur | 1 | Like a Rolling Stone | Nummer van Bob Dylan | Q214430 | Like a Rolling Stone | Original song written, composed, and performed by Bob Dylan
+1965 |  | cultuur | 2 | The Sound of Music | Film uit 1965 van Robert Wise | Q60072 | The Sound of Music | 1965 film by Robert Wise
 1965 |  | cultuur | 2 | Duin | Epische sciencefictionroman van Frank Herbert (1965) | Q190192 | Dune | 1965 science fiction novel by Frank Herbert
 1966 |  | cultuur | 2 | The Good, the Bad and the Ugly | Film uit 1966 van Sergio Leone | Q41483 | The Good, the Bad and the Ugly | 1966 film directed by Sergio Leone
 1966 |  | cultuur | 2 | Star Trek | Mediafranchise van Gene Roddenberry | Q1092 | Star Trek | Science fiction media franchise
+1967 |  | cultuur | 2 | Sgt. Pepper's Lonely Hearts Club Band | Muziekalbum van The Beatles | Q169226 | Sgt. Pepper's Lonely Hearts Club Band | 1967 studio album by The Beatles
 1969 |  | cultuur | 2 | Sesame Street | Televisieserie uit Verenigde Staten van Amerika | Q155629 | Sesame Street | American children's television program
+ca.1970 |  | cultuur | 2 | Rap | Muziekstijl | Q6010 | Rapping | Artistic form of vocal delivery and emotive expression that incorporates "rhyme, rhythmic speech, and [commonly] street vernacular"
+1970 |  | cultuur | 2 | Heavy metal | Muziekgenre | Q38848 | Heavy metal music | Genre of rock music
 ca.1970 |  | cultuur | 1 | Postmodernisme | Architectuurstijl | Q595448 | Postmodern architecture | Architectural style that emerged in the 1960s
+1972 |  | cultuur | 2 | Disco | Muziekgenre | Q58339 | Disco | Genre of dance music and a subculture that emerged in the 1970s from the United States' urban nightlife scene
 1972 |  | cultuur | 2 | Blue marble | Foto van de aarde, genomen door astronauten van de Apollo 17-missie in 1972 | Q202014 | The Blue Marble | Photograph of the Earth, cropped and rotated from one taken by the crew of the Apollo 17 spacecraft
 1972 |  | cultuur | 2 | The Godfather | Amerikaanse misdaadfilm uit 1972 van regisseur Francis Ford Coppola. | Q47703 | The Godfather | 1972 film directed by Francis Ford Coppola
+1973 |  | cultuur | 2 | Hiphop | Muziekstijl | Q11401 | Hip-hop | Rhythmic music accompanied by rhyming speech
 1973 |  | cultuur | 2 | Sydney Opera House | Bouwwerk in Sydney | Q45178 | Sydney Opera House | Multi-venue performing arts centre in Sydney, New South Wales, Australia
 1973 |  | cultuur | 2 | Digitale animatie |  | Q1401416 | Computer animation | Art of creating moving images using computers
+1974 |  | cultuur | 1 | Waterloo | ABBA wint het Eurovisiesongfestival. | Q32503 | Waterloo | ABBA wins the Eurovision Song Contest.
 1974 |  | cultuur | 2 | Hello Kitty | Personage uit reclame | Q191794 | Hello Kitty | Fictional character by Sanrio
+1975 |  | cultuur | 2 | Punk | Muziekgenre | Q3071 | Punk rock | Genre of rock music
+1975 |  | cultuur | 2 | Bohemian Rhapsody | Nummer van Queen | Q187745 | Bohemian Rhapsody | 1975 Queen song written and composed by Freddie Mercury
 1975 |  | cultuur | 2 | Sholay | Film uit 1975 van Ramesh Sippy | Q949228 | Sholay | 1975 Indian Hindi-language action-adventure film directed by Ramesh Sippy
 1975 |  | cultuur | 2 | De spiegel | Film uit 1975 | Q838149 | Mirror | 1975 film by Andrei Tarkovsky
 1975 |  | cultuur | 2 | Jaws | Film uit 1975 van Steven Spielberg | Q189505 | Jaws | 1975 film by Steven Spielberg
+1977 |  | cultuur | 2 | Dance | Muziekgenre | Q851213 | Electronic dance music | Broad genre of electronic music
 1977 |  | cultuur | 3 | Star Wars | Epische space-opera-filmserie bedacht door George Lucas | Q462 | Star Wars | Epic space opera multimedia franchise created by George Lucas
+1978 |  | cultuur | 2 | Alternatieve rock | Muziekstijl | Q11366 | Alternative rock | Subgenre of rock music
 1981 |  | cultuur | 2 | Middernachtskinderen | Boek van Salman Rushdie | Q625764 | Midnight's Children | 1981 novel by Salman Rushdie
+1982 |  | cultuur | 2 | Thriller | Album uit 1982 van Michael Jackson | Q44320 | Thriller | 1982 studio album by Michael Jackson
 1984 |  | cultuur | 2 | Dragon Ball | Manga van Akira Toriyama | Q2020 | Dragon Ball | Japanese media franchise
 1986 |  | cultuur | 2 | Musée d'Orsay | Museum in Parijs | Q23402 | Musée d'Orsay | Art museum in Paris, France
+1988 |  | cultuur | 2 | J-pop | Muziekgenre | Q131578 | J-pop | Japanese popular music genre
 1989 |  | cultuur | 3 | The Simpsons | Televisieserie van Matt Groening | Q886 | The Simpsons | American animated sitcom created by Matt Groening
+1990 |  | cultuur | 2 | K-pop | Koreaanse muzieksoort | Q213665 | K-pop | Popular music originating in South Korea
 1995 |  | cultuur | 2 | Toy Story | Film | Q171048 | Toy Story | 1995 animated film directed by John Lasseter
 1997 |  | cultuur | 3 | Harry Potter | Boekenreeks | Q8337 | Harry Potter | 1997–2007 fantasy book series by J. K. Rowling
 1997 |  | cultuur | 2 | One Piece | Japanse mangareeks door Eiichiro Oda | Q28667972 | One Piece | Japanese manga series
 1999 | 2007 | cultuur | 2 | The Sopranos | Televisieserie uit Verenigde Staten van Amerika | Q23628 | The Sopranos | American crime drama television series (1999–2007)
 2001 |  | cultuur | 2 | Spirited Away: De reis van Chihiro | Japanse animatiefilm uit 2001 | Q155653 | Spirited Away | 2001 anime film directed by Hayao Miyazaki
 2003 |  | cultuur | 2 | Nationaal Museum van de Volksrepubliek China | Museum in China | Q1074318 | National Museum of China | Museum in Beijing, China
+2004 |  | cultuur | 1 | Sociale media | Facebook wordt opgericht. | Q202833 | Social media | Facebook is founded.
 2004 |  | cultuur | 3 | Burj Khalifa | Wolkenkrabber in Verenigde Arabische Emiraten | Q12495 | Burj Khalifa | Skyscraper in Dubai, United Arab Emirates
+2012 |  | cultuur | 2 | Gangnam Style | Single van PSY (2012) | Q890 | Gangnam Style | 2012 single by Psy

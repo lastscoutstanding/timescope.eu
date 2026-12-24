@@ -138,18 +138,17 @@
             for (const it of all) {
                 if (it.eigen) continue;          // own data: no places, nothing is looked up
                 names.add(it.naam);
-                const own = !it.extra ? data.own.get(it.naam) : null, wd = it.qid ? data.wd.get(it.qid) : null;
-                const own2 = own || (it.extra && data.own.get(it.naam)) || null;
-                for (const q of [it.qid, ...((own2 && own2.realms) || [])]) if (q && !byRealm.has(q)) byRealm.set(q, it);
-                if (own2 && own2.none) continue;
-                const xy = (own2 && own2.xy) || (wd && wd.xy);
+                const own = data.own.get(it.naam) || null, wd = it.qid ? data.wd.get(it.qid) : null;
+                for (const q of [it.qid, ...((own && own.realms) || [])]) if (q && !byRealm.has(q)) byRealm.set(q, it);
+                if (own && own.none) continue;
+                const xy = (own && own.xy) || (wd && wd.xy);
                 if (!xy) continue;
-                const e = { it, xy, route: own2 && own2.route, area: own2 && own2.area, wd: own2 && own2.xy ? null : wd, moved: data.moved.get(it.naam) || null };
+                const e = { it, xy, route: own && own.route, area: own && own.area, wd: own && own.xy ? null : wd, moved: data.moved.get(it.naam) || null };
                 placed.push(e); hasPlace.set(it, e);
             }
-            placed.sort((p, q) => q.it.belang - p.it.belang || (p.it.extra ? 1 : 0) - (q.it.extra ? 1 : 0));
+            placed.sort((p, q) => q.it.belang - p.it.belang);
             const stale = [...data.own.keys()].filter((n) => !names.has(n));
-            if (stale.length && host.complete()) console.warn('Tijdkaart: plaatsen.txt noemt items die niet (meer) bestaan:\n' + stale.join('\n'));
+            if (stale.length) console.warn('Tijdkaart: plaatsen.txt noemt items die niet (meer) bestaan:\n' + stale.join('\n'));
             regionKey = '';
         }
         function era(year) {
@@ -256,7 +255,7 @@
                 if (!keep && !whole && !(it.uS >= young && it.uE <= old)) continue;
                 if (!keep && whole && far && it.laag === 'personen' && it.belang < 4) continue;
                 const wide = whole ? 1 : Math.max(1, (ax.frac(it.uE) - ax.frac(it.uS)) / (2 * BAND));
-                out.push({ it, e: hasPlace.get(it) || null, score: it.belang - 0.3 * Math.log2(wide) - (it.extra ? 0.01 : 0) });
+                out.push({ it, e: hasPlace.get(it) || null, score: it.belang - 0.3 * Math.log2(wide) });
             }
             return out.sort((p, q) => q.score - p.score);
         }

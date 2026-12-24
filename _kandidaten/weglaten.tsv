@@ -1,6 +1,5 @@
-# Wikidata-ID's die nooit in een extra lijst komen (met de hand nagekeken; gaat voor toestaan.tsv).
-# Eén per regel: ID, tab of spaties, reden. Na een wijziging: kandidaten.py --opschonen (zonder internet).
-# Een item wel op de kaart, met een goede datum? Zet het in gebeurtenissen.txt.
+# Wikidata-ID's die kandidaten.py nooit meer voorstelt (met de hand nagekeken).
+# Eén per regel: ID, tab of spaties, reden. Toch op de kaart, met een goede datum? Zet het zelf in data/.
 #
 # Verkeerde laag of ontdekkingsjaar in Kosmos
 Q42523	Atol (1842): ontdekkingsjaar, staat in Kosmos

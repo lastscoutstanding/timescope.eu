@@ -3,9 +3,8 @@
 
     python3 _kandidaten/plaatsen.py
 
-Looks up a place for every item with a Wikidata id (own items and the extra lists that
-are switched on) and writes kaart/plekken.txt. That file is generated: corrections go in
-plaatsen.txt, which always wins. gebeurtenissen.txt is never touched.
+Looks up a place for every item with a Wikidata id and writes kaart/plekken.txt. That file is generated: corrections go in
+plaatsen.txt, which always wins. data/ is never touched.
 People: place of birth, else place of death. Other items: own coordinates, else the place
 where something was made, found, founded or happened, else the capital. A continent or
 ocean (TOO_WIDE) says too little and is skipped. Cache in .cache/plekken.json, 30 days.
@@ -128,7 +127,7 @@ def km(a, b):
 
 
 def review(rows, names):
-    """Own items: which place the map uses, where it comes from, and what looks odd."""
+    """Every item: which place the map uses, where it comes from, and what looks odd."""
     own = {}
     for line in open(os.path.join(K.MAP, 'plaatsen.txt'), encoding='utf-8'):
         if '|' in line and not line.startswith('#'):
@@ -136,11 +135,8 @@ def review(rows, names):
             own[n] = p
     wd = {r.split(' | ')[0]: r.split(' | ')[1:4] for r in rows}
     out = {'geen': [], 'verschil': [], 'hand': [], 'wikidata': []}
-    for line in open(os.path.join(K.MAP, 'gebeurtenissen.txt'), encoding='utf-8'):
-        if line.startswith('#') or '|' not in line:
-            continue
-        c = [x.strip() for x in line.split('|')]
-        n, q = c[4], next((x for x in c[5:8] if x[:1] == 'Q' and x[1:].isdigit()), '')
+    for c in K.data_rows():
+        n, q = c[4], c[6]
         w, o = wd.get(q), own.get(n)
         if c[2] in ('tijdvak', 'periode') and not o and not w:
             continue

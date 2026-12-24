@@ -17,8 +17,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 | `plaatsen.txt` | Plekken op de kaart, met de hand. Gaat altijd voor Wikidata. Formaat bovenin het bestand |
 | `kaart/` | Gegenereerde kaartdata (kust, grenzen, oude kustlijnen, plekken). Niet met de hand bewerken |
 | `lagen.txt` | De lagen (swimlanes): volgorde, naam NL/EN, gewicht, opties. Formaat bovenin het bestand |
-| `vertaling-en.txt` | Engelse namen en beschrijvingen per item (`naam | name | description`) |
-| `gebeurtenissen.txt` | De data. Wordt met `fetch` geladen, dus testen via `python3 -m http.server` |
+| `data/<laag>.txt` | De items, één bestand per laag, Nederlands en Engels in dezelfde regel. Met `fetch` geladen, dus testen via `python3 -m http.server` |
+| `data/zelf-toegevoegd.txt` | Items die Bas zelf toevoegt; alle lagen door elkaar |
 | `categorieen.txt` | Categorieën (groepen om te vergelijken): `naam | naam-en | regel | +Q/-Q`. Uitleg bovenin het bestand |
 | `categorie-leden.txt` | Gegenereerd door `kandidaten.py --categorieen`: de Wikidata-ID's van de leden per categorie |
 
@@ -56,6 +56,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - Periodes die het hele beeld bedekken (bijv. Fanerozoïcum als je op Rome inzoomt) gaan niet in een rij
   maar in het kruimelpad naast de laagnaam. Alleen bij Geologische tijd staat er `›` tussen (die nesten echt);
   bij de andere lagen `·`, want daar zijn het gewoon overlappende periodes.
+  In het kruimelpad (`isContext`): perioden, geologische tijd, belang 4 en 5, en eigen data. De rest valt dan weg.
 - Laag `tijdvak` houdt een vaste hiërarchie: belang 5 = eon (rij 1), 4 = era, 3 = periode, 2 = epoch.
 - Laaghoogtes schalen mee met wat er in beeld is, maar rustig: het doel verandert pas bij een duidelijke
   verandering (hysterese, `HYSTERESIS`) en de hoogtes glijden er in de tijd naartoe (`EASE_MS`).
@@ -108,18 +109,31 @@ CC BY 4.0 en vereenvoudigd; Natural Earth; Wikidata; GPlates.
 
 ## Lagen toevoegen
 
-Een regel in `lagen.txt` (`id | naam | naam-en | gewicht | opties`), geen codewijziging.
+Een regel in `lagen.txt` (`id | naam | naam-en | gewicht | opties`) en een bestand `data/<id>.txt`, geen codewijziging.
 Kleur: `--laag-<id>` in `theme.css`; zonder eigen kleur krijgt de laag de eerstvolgende
 reservekleur (`--laag-reserve-1` t/m `-4`). Optie `hierarchie` = vaste rij per belang
 (alleen zinvol voor geologische tijd). Verborgen lagen in `tk.lagen` die niet meer bestaan worden genegeerd.
 
-## Data toevoegen
+## Data
 
-Eén regel per item in `gebeurtenissen.txt`; het formaat staat bovenin dat bestand.
-Een item toevoegen = een regel toevoegen, geen codewijziging. Een eigen webadres kan als laatste veld
-(`| k2electronics.nl` of `| https://…`, na het Wikidata-ID of direct na de beschrijving); het infopaneel
-toont het als link. Alleen http(s). Fouten verschijnen in de console
-en als melding op de pagina; de rest laadt gewoon.
+Alles op de kaart staat in `data/`: een bestand per laag, oudste eerst, plus `zelf-toegevoegd.txt`. Alles is gewoon
+met de hand te wijzigen; geen script schrijft erin. Eén regel per item:
+
+`start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link`
+
+- **start, eind**: `1453`, `-44` (v.Chr., er is geen jaar 0), `12ka`, `66Ma`, `4.54Ga`; `ca.` ervoor = onzeker; `reg.` voor
+  het begin = regering, voor personen zonder bekend geboortejaar. Eind leeg = een moment; `nu` = loopt door.
+- **laag**: een id uit `lagen.txt`. **belang**: 1 t/m 5, een rangorde binnen de laag, geen zoomgrens. In de laag
+  `tijdvak` bepaalt het ook de rij: 5 = eon, 4 = era, 3 = periode, 2 = epoch.
+- **wikidata** (`Q937`): voedt de Wikipedia-samenvatting, de plek op de wereldkaart en de categorieën.
+- **name, description**: Engels; leeg = de Nederlandse tekst. **link**: `k2electronics.nl` of `https://…`, in het infopaneel.
+- Verplicht zijn alleen de eerste vijf velden. Een regel van hoogstens 7 velden mag eindigen op een ID of een link.
+- Een ID dat al in een ander bestand staat wordt overgeslagen, met een melding. Andere fouten ook; de rest laadt gewoon.
+- Links gebruiken de Nederlandse naam. Bij gelijke namen (nu zes paren, zoals Jin-dynastie) krijgt de tweede in het
+  bestand `-2`: laat hun onderlinge volgorde zo.
+
+De meeste gegevens komen uit Wikidata en zijn niet allemaal nagekeken (tot 24 december 2026 heetten die "extra" en
+hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
 
 ## Taal (NL/EN)
 
@@ -127,9 +141,7 @@ en als melding op de pagina; de rest laadt gewoon.
   ook via `?taal=nl` / `?taal=en`; anders de browsertaal.
 - Vaste teksten: `TEKSTEN` in `app.js`. Datums, as en duur: `WORDS` in `tijd.js`.
   Laagnamen: kolom `naam-en` in `lagen.txt`. Tijdsprongen: `en` in `PRESETS`.
-- Items: `vertaling-en.txt`, sleutel is de Nederlandse naam (uniek; een Wikidata-ID is dat niet altijd,
-  bijv. Q11188 voor zowel 1 als 8 miljard mensen). Ontbreekt iets, dan staat de Nederlandse tekst er.
-  Wordt alleen geladen als Engels gekozen is. Zoeken vindt items ook op hun vertaalde naam.
+- Items: de velden `name` en `description` in `data/`. Zoeken vindt items in beide talen.
 - Wikipedia: eerst het artikel in de gekozen taal, dan de andere.
 - Foutmeldingen over de databestanden blijven Nederlands (die zijn voor wie de data bijhoudt).
 
@@ -146,7 +158,7 @@ en als melding op de pagina; de rest laadt gewoon.
 - **Ik ben**: het belang wordt berekend vanaf die persoon: ik 5; voorouders, nakomelingen en partner 4;
   hun broers en zussen (ook half) en partners 3; de rest 2; huwelijken één lager. Standaard de eerste
   persoon in het bestand.
-- **txt** in het formaat van `gebeurtenissen.txt`: lagen uit `lagen.txt` plus `familie`.
+- **txt** met regels als `1946 | nu | personen | 3 | Naam | Beschrijving` (zie de korte vorm onder Data): lagen uit `lagen.txt` plus `familie`.
 - Infopaneel: volledige datum, plaats, ouders, partner, kinderen en broers/zussen; namen springen naar die persoon.
 - Testbestand: `_voorbeeld/simpsons.ged` (fictief). Mappen met `_` publiceert GitHub Pages niet.
 - Later: een versleutelde versie in de repo (zelfde opslag, met wachtwoord geopend).
@@ -185,7 +197,7 @@ Zo toont een link jaren later nog hetzelfde. Oude links met `v=a,b` (log10 van j
 aan het moment van openen) werken nog; de kaart schrijft ze om naar `j=`.
 Een geopend item staat er ook in: `#i=romeinse-keizerrijk&j=…`. De slug komt uit de Nederlandse
 naam (`Tijd.slug`), dus NL en EN delen dezelfde link; bij dubbele namen krijgt de tweede `-2`.
-Een naam wijzigen in `gebeurtenissen.txt` breekt oude links naar dat item. Zonder `v=` zoomt de kaart
+Een naam wijzigen in `data/` breekt oude links naar dat item. Zonder `v=` zoomt de kaart
 naar het item; staat het in een verborgen laag, dan gaat die laag aan. Openen en sluiten van een item
 maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. Eigen items krijgen nooit een `i=`.
 
@@ -222,7 +234,7 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
   (leden met de meeste Wikipedia-taalversies eerst) plus een leesbare controlelijst
   `_kandidaten/categorieen-controle.txt` (lokaal). Cache in `_kandidaten/.cache/`, 30 dagen.
 - De pagina leest alleen die twee bestanden; geen Wikidata tijdens het gebruik. Een categorie telt de items die nu
-  op de kaart staan, dus met Extra uit worden het er minder.
+  op de kaart staan.
 - Zoeken vindt categorieën ("▦ Amerikaanse presidenten · categorie · 17"). In het infopaneel staat onder "Hoort bij"
   een knop per categorie van het item. Kiezen zet de leden in de vergelijking en zoomt erop; het kaartje noemt de
   categorie. In de link als `c=<slug>`, losse items erbij in `s=`. Meer dan 300 leden (komt nu niet voor): de
@@ -236,41 +248,14 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - Versleepbaar aan de kop, met muis of vinger, en altijd helemaal binnen de kaart; wat je het laatst pakt ligt
   bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag. De plek geldt zolang de pagina open is; niet bewaard.
 
-localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.extra` (extra lijsten aan/uit), `tk.taal` (taal).
-
-## Extra lijsten (`extra/`)
-
-Automatisch gemaakte items, los van `gebeurtenissen.txt`, zodat ze in één keer weg kunnen.
-
-- `extra/bronnen.txt`: welke lijsten de kaart laadt, één bestand per regel; `#` ervoor zet een lijst uit.
-- Formaat per lijst (vast, Engels in dezelfde regel, dus niet in `vertaling-en.txt`):
-  `start | eind | laag | belang | naam | beschrijving | wikidata | name-en | description-en`.
-- Eigen items gaan voor: een extra item met een Wikidata-ID dat al op de kaart staat wordt overgeslagen,
-  bij gelijk belang krijgt het eigen item de ruimte, extra items hebben hoogstens belang 3 en komen niet
-  in de kruimels (context) van een laag.
-- Chip "Extra (n)" zet alles aan of uit (`tk.extra`, standaard aan). Het infopaneel meldt "niet nagekeken".
-- Een extra item houden: zet het (met eigen beschrijving) in `gebeurtenissen.txt`; dan valt het uit de extra lijst.
-- Slugs (deeplinks) van extra items komen ná die van eigen items, zodat eigen links nooit verschuiven.
+localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.taal` (taal).
 
 ## Nieuwe items zoeken (`_kandidaten/`)
 
-`_kandidaten/kandidaten.py` maakt een controlelijst uit Wikipedia's *Vital articles*. Zonder `--extra` verandert het
-de kaart niet: aangevinkte items worden met de hand overgenomen, na controle. Met `--extra` schrijft het alle veilige
-kandidaten naar `extra/<thema>.txt` en de rest, met reden, naar `_kandidaten/<thema>-uitgesloten.txt` (lokaal).
-Uitgesloten worden: mogelijke dubbels, "hetzelfde als" volgens Wikidata, onwaarschijnlijke levensduur, legendarische
-figuren, zeer onzekere datums en onbekende laag. `_kandidaten/toestaan.tsv` (in git) noemt ID's die na controle
-toch mogen. `_kandidaten/weglaten.tsv` (in git) noemt ID's die nooit in een extra lijst komen (ruis: verkeerd jaartal,
-vondstjaar, verkeerde laag); dat gaat voor `toestaan.tsv`. Na een wijziging haalt `--opschonen` die ID's zonder internet
-uit alle bestaande lijsten. Alleen standaardbibliotheek, Python 3.9+.
-
-```
-python3 _kandidaten/kandidaten.py History --extra
-python3 _kandidaten/kandidaten.py Arts --sectie Music --extra     # alleen muziek → arts-music.txt
-python3 _kandidaten/kandidaten.py Arts --zonder Music --extra     # de rest → arts-zonder-music.txt
-```
-
-`--sectie` / `--zonder` filteren op het kopje van de sectie op de Wikipedia-pagina, zodat een deel een eigen,
-los uit te zetten lijst krijgt. Een item dat al in een andere extra lijst staat, komt niet nog eens.
+`_kandidaten/kandidaten.py` maakt een lijst met voorstellen uit Wikipedia's *Vital articles*. Het schrijft nooit in
+`data/`: wat erin moet wordt na controle met de hand overgenomen. `_kandidaten/weglaten.tsv` (in git) noemt ID's die het
+niet meer voorstelt (ruis: verkeerd jaartal, vondstjaar, verkeerde laag). Alleen standaardbibliotheek, Python 3.9+.
+`--sectie Music` / `--zonder Music` filteren op het kopje van de sectie op de Wikipedia-pagina.
 
 ```
 python3 _kandidaten/kandidaten.py History

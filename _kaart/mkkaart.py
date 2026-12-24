@@ -161,7 +161,7 @@ def past_places():
     steps = [int(x[0]) for x in lines('kaart/oer.txt')]
     own = {x[0]: x[1] for x in lines('plaatsen.txt') if len(x) > 1}
     wd = {x[0]: x[1] for x in lines('kaart/plekken.txt')}
-    files = ['gebeurtenissen.txt'] + ['extra/' + x[0] for x in lines('extra/bronnen.txt')]
+    files = sorted('data/' + f for f in os.listdir(os.path.join(MAP, 'data')) if f.endswith('.txt'))
     pts = {}
     for f in files:
         for c in lines(f):

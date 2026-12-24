@@ -77,7 +77,7 @@
         return n >= 1 ? `${fmtInt.format(n)} ${W.agoY}` : '';
     }
 
-    // Parse one date token from gebeurtenissen.txt.
+    // Parse one date token from data/*.txt.
     // "reg." in front: the start of a reign, for a person whose birth is unknown.
     function parseToken(raw) {
         const s = (raw || '').trim();
@@ -134,8 +134,10 @@
 
     // Parse the whole data file. laneIds: the ids from lagen.txt.
     // Returns { items, errors }.
-    // opts.extra: an automatic list from extra/ with fixed fields
-    //   start | eind | laag | belang | naam | beschrijving | wikidata | name-en | description-en
+    // opts.fixed: the site's own files in data/, with fixed fields
+    //   start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+    // A line with 7 fields or fewer may use the short form (as in a visitor's own txt):
+    //   start | eind | laag | belang | naam | beschrijving | wikidata and/or link
     // A web address in the data: https://example.nl/… or just example.nl. Only http(s).
     const LINK = /^(https?:\/\/)?[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(\/\S*)?$/i;
     const toUrl = (s) => (/^https?:\/\//i.test(s) ? s : `https://${s}`);
@@ -158,10 +160,12 @@
                 // so a description containing | still works.
                 let rest = f.slice(5);
                 let qid = '', naamEn = '', beschrijvingEn = '', link = '';
-                if (opts.extra) {
+                if (opts.fixed && f.length >= 8) {
                     qid = (rest[1] || '').toUpperCase();
                     naamEn = rest[2] || '';
                     beschrijvingEn = rest[3] || '';
+                    if (rest[4] && !LINK.test(rest[4])) throw new Error(`ongeldige link "${rest[4]}"`);
+                    link = rest[4] ? toUrl(rest[4]) : '';
                     rest = [rest[0] || ''];
                 } else {
                     // Optional own link after the id (or instead of it): https://… or a bare domain.
@@ -177,11 +181,12 @@
                 const tS = Math.max(start.t, T_MIN);
                 const tE = end ? Math.max(end.t, T_MIN) : tS;
                 items.push({
-                    id: items.length, start, end, laag, belang, naam, beschrijving, qid, link,
-                    ...(opts.extra ? { extra: true, naamEn, beschrijvingEn } : {}),
+                    id: items.length, start, end, laag, belang, naam, beschrijving, qid, link, naamEn, beschrijvingEn,
                     uS: Math.log10(tS), uE: Math.log10(tE),
                     zoek: normalize(naam + ' ' + beschrijving),
                     zoekNaam: normalize(naam),
+                    zoekVert: normalize(naamEn + ' ' + beschrijvingEn),
+                    zoekNaamVert: normalize(naamEn),
                     regel: i + 1,
                 });
             } catch (e) {
@@ -189,22 +194,6 @@
             }
         });
         return { items, errors };
-    }
-
-    // Parse vertaling-<taal>.txt: naam | name | description.
-    // Returns { map: Map(naam -> {naam, beschrijving}), errors }.
-    function parseTranslations(text) {
-        const map = new Map();
-        const errors = [];
-        text.split(/\r?\n/).forEach((line, i) => {
-            const trimmed = line.trim();
-            if (!trimmed || trimmed.startsWith('#')) return;
-            const f = line.split('|').map((x) => x.trim());
-            if (f.length < 2 || !f[0]) { errors.push(`regel ${i + 1}: te weinig velden`); return; }
-            if (map.has(f[0])) { errors.push(`regel ${i + 1}: "${f[0]}" staat er dubbel in`); return; }
-            map.set(f[0], { naam: f[1] || '', beschrijving: f.slice(2).join('|').trim() });
-        });
-        return { map, errors };
     }
 
     function normalize(s) {
@@ -648,7 +637,7 @@
 
     global.Tijd = {
         NOW, T_MIN, T_MAX, U_MIN, U_MAX,
-        parseToken, parseLanes, parseData, parseTranslations, ticks, describeRange, duration, tokenToU,
+        parseToken, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
         axis, zoomView, dragView, fitView,
         compare, formatSpan,
         formatYear, formatAgo, label, agoYears, normalize, slug, setLang,

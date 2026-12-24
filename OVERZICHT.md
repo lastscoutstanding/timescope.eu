@@ -1,7 +1,7 @@
 # Tijdkaart: hoe het werkt
 
 Kort overzicht voor Bas: wie wat doet, waar de data vandaan komt en hoe er wordt besloten.
-De technische details staan in `README.md`. Bijwerken als er iets verandert. Stand: 20 december 2026.
+De technische details staan in `README.md`. Bijwerken als er iets verandert. Stand: 24 december 2026.
 
 ## De kaart in één alinea
 
@@ -28,19 +28,16 @@ streepje onderaan de laag en verschijnt als je verder inzoomt.
   Een link toont jaren later nog hetzelfde. Terug-knop werkt.
 - **NL/EN**, keuze bewaard in de browser.
 - **Eigen data / familielaag**: een GEDCOM-bestand (bijv. uit Gramps) of txt, alleen lokaal in je browser.
-- **Extra lijsten** uit Wikidata, in één keer uit te zetten met de chip "Extra".
 - Geen tracking, geen cookies, geen build-stap; alleen localStorage voor je eigen instellingen.
 
-## Drie soorten items
+## Waar staan de items?
 
-| Soort | Waar | Wie maakt het | Nagekeken? |
-| --- | --- | --- | --- |
-| **Eigen items** | `gebeurtenissen.txt` (+ Engels in `vertaling-en.txt`) | Bas of Claude, met de hand | Ja |
-| **Extra items** | `extra/*.txt`, aan/uit in `extra/bronnen.txt` | het script, automatisch | Nee (het paneel zegt dat ook) |
-| **Familie / eigen data** | alleen in je browser (`tk.eigen`) | jij, via "Eigen data" | n.v.t., gaat nooit naar internet |
+Alles staat in `data/`, één bestand per laag, met Nederlands en Engels in dezelfde regel. Bas zet eigen toevoegingen
+in `data/zelf-toegevoegd.txt`; een korte regel is genoeg. Tot 24 december 2026 waren er "eigen" en "extra" items met een
+knop; dat onderscheid zei alleen iets over de herkomst en is weg. De meeste items komen uit Wikidata, de rest is een
+eerste aanzet van Claude. Ze zijn niet allemaal nagekeken.
 
-Eigen items gaan altijd voor: staat iets al in `gebeurtenissen.txt` (zelfde Wikidata-ID), dan valt het
-extra item weg. Een extra item houden of verbeteren = het in `gebeurtenissen.txt` zetten.
+Familiedata ("Eigen data") staat alleen in je browser en gaat nooit naar internet.
 
 ## Wie doet wat
 
@@ -51,37 +48,21 @@ extra item weg. Een extra item houden of verbeteren = het in `gebeurtenissen.txt
    en het aantal taalversies.
 3. Gooit weg wat al op de kaart staat (zelfde ID of zelfde naam) en wat geen bruikbare datum heeft.
 4. Zet waarschuwingen bij twijfelgevallen (zie hieronder).
-5. Schrijft, afhankelijk van de stand:
-   - **controlelijst** (zonder `--extra`): alleen een lijst om door te nemen; verandert niets aan de kaart;
-   - **extra lijst** (`--extra`): de veilige items naar `extra/<thema>.txt`, de uitgesloten items met reden
-     naar `_kandidaten/<thema>-uitgesloten.txt` (lokaal, niet gepubliceerd).
-
-Het script schrijft **nooit** in `gebeurtenissen.txt`. Dat is een bewuste keuze van Bas.
+5. Schrijft een lijst met voorstellen in `_kandidaten/`, om door te nemen. Het script schrijft **nooit** in `data/`;
+   dat is een bewuste keuze van Bas.
 
 **Claude**:
-- draait het script en leest de uitgesloten items na;
-- zet terecht uitgesloten items die toch mogen in `_kandidaten/toestaan.tsv`, met de reden erbij,
-  en draait het script opnieuw;
-- zet ruis in `_kandidaten/weglaten.tsv` (verkeerd jaartal, vondstjaar in plaats van ontstaan, verkeerde laag)
-  en haalt die met `--opschonen` uit alle lijsten; ook na opnieuw draaien blijft het weg;
-- doet een steekproef in de lijst en zet een lijst uit (`#` in `bronnen.txt`) als die te veel ruis geeft;
-- neemt items met de hand over in `gebeurtenissen.txt` als Bas daarom vraagt, met een eigen beschrijving
-  en Engelse vertaling;
+- draait het script en maakt van de voorstellen een themapakket: 20 tot 40 items met datum, belang en beschrijving;
+- neemt over in `data/` wat Bas goedkeurt, met Engelse tekst;
+- zet ruis in `_kandidaten/weglaten.tsv`, zodat het script die niet meer voorstelt;
 - test lokaal, commit, en pusht pas na akkoord van Bas.
 
 **Bas**: kiest thema's, meldt ruis ("Atol mag weg"), beslist over twijfelgevallen, keurt pushen goed, en kan alles zelf aanpassen in de txt-bestanden.
 
 ## Hoe wordt besloten
 
-**Komt een item in een extra lijst?** Uitgesloten worden:
-- mogelijke dubbels: lijkt op een naam op de kaart, of Wikidata zegt "deel van", "hetzelfde als", "volgt op";
-- fictieve en legendarische figuren (Sherlock Holmes, Mozes): hun datum is verzonnen of overlevering;
-- een levensduur van meer dan 110 jaar (meestal een fout in Wikidata);
-- een zeer onzekere datum (op duizend jaar of grover), tenzij dat zo ver terug niet uitmaakt;
-- items waarvoor geen laag te bepalen is.
-
-Dat zijn hints, geen oordelen: Qin- naast Qing-dynastie is terecht. Daarom bestaat `toestaan.tsv`.
-Andersom: wat het script doorlaat maar toch fout is, gaat in `weglaten.tsv`. Dat wint altijd.
+**Waar waarschuwt het script voor?** Mogelijke dubbels, legendarische figuren, een levensduur boven 110 jaar, een zeer
+onzekere datum en een onbekende laag. Dat zijn hints, geen oordelen: Qin- naast Qing-dynastie is terecht.
 
 **In welke laag?** Uit het thema of de sectie van de bronpagina (`LANE_RULES` in het script): History →
 Mens & beschaving, Technology → Wetenschap & techniek, Astronomy → Kosmos, Arts → Cultuur & religie.
@@ -92,9 +73,8 @@ ontdekt, tijdstip, gepubliceerd. Daarom kan een nevel op zijn ontdekkingsjaar st
 (astronomie, scheikunde) staan nu uit.
 
 **Welk belang?** Het aantal taalversies op Wikipedia als maat voor bekendheid, vergeleken met de items
-die al in dezelfde laag staan (rangorde). Extra items krijgen hoogstens belang 3; eigen items kunnen tot 5.
-Belang is een rangorde binnen de laag, geen zoomgrens. Bij gelijk belang gaat een eigen item voor;
-een extra item met 3 mag een eigen item met 2 verdringen (besluit van Bas, 20 december 2026).
+die al in dezelfde laag staan (rangorde). Het script stelt hoogstens 4 voor; een 5 is een keuze met de hand.
+Belang is een rangorde binnen de laag, geen zoomgrens. Bij gelijk belang gaat het item dat het breedst in beeld is voor.
 Belang 1–2 tekent de naam grijs, 3 en hoger wit.
 
 ## Waar komen de vertalingen vandaan
@@ -104,16 +84,8 @@ Belang 1–2 tekent de naam grijs, 3 en hoger wit.
 | Knoppen en vaste teksten | `TEKSTEN` in `app.js` (met de hand) |
 | Datums, as, "jaar geleden" | `WORDS` in `tijd.js` (met de hand) |
 | Laagnamen | kolom `naam-en` in `lagen.txt` |
-| Eigen items | `vertaling-en.txt`, met de hand geschreven door Claude of Bas |
-| Extra items | de Nederlandse en Engelse naam en beschrijving uit Wikidata; geen Nederlandse naam → de Engelse |
+| Items | `name` en `description` in `data/`: uit Wikidata, of geschreven door Claude of Bas |
 | Samenvatting in het paneel | live van Wikipedia (nl of en artikel bij het Wikidata-ID), met bronvermelding |
-
-## Huidige extra lijsten
-
-In `extra/bronnen.txt`, in deze volgorde (bij een dubbel wint de eerste):
-History, People, Nederlandse politici en vorsten (niveau 5, alleen de Nederlandse kopjes: stadhouders, koningen,
-premiers; 17 items), Technology, Physical sciences (zonder astronomie en scheikunde), Philosophy and religion,
-Arts-muziek, Arts-rest. Gemaakt maar uit: astronomie en scheikunde.
 
 ## Privacy
 

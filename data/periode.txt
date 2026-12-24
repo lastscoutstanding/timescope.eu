@@ -1,0 +1,18 @@
+# Tijdkaart: laag Historische perioden. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
+#
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+
+3.3Ma | ca.11.7ka | periode | 3 | Oude Steentijd | Paleolithicum: jagers en verzamelaars met stenen werktuigen. | Q40203 | Old Stone Age | Palaeolithic: hunter-gatherers with stone tools.
+ca.11.7ka | ca.-5300 | periode | 2 | Midden-Steentijd | Mesolithicum in de Lage Landen: jagers in een opwarmend landschap. | Q44155 | Middle Stone Age | Mesolithic in the Low Countries: hunters in a warming landscape.
+ca.-5300 | ca.-2000 | periode | 2 | Nieuwe Steentijd | Neolithicum in de Lage Landen: de eerste boeren. | Q36422 | New Stone Age | Neolithic in the Low Countries: the first farmers.
+ca.-3000 | 476 | periode | 4 | Oudheid | Van het ontstaan van het schrift tot de val van West-Rome. | Q41493 | Antiquity | From the invention of writing to the fall of Western Rome.
+ca.-2000 | ca.-800 | periode | 2 | Bronstijd | In de Lage Landen. | Q11761 | Bronze Age | In the Low Countries.
+ca.-800 | -12 | periode | 2 | IJzertijd | In de Lage Landen, tot de komst van de Romeinen. | Q11764 | Iron Age | In the Low Countries, until the arrival of the Romans.
+476 | 1492 | periode | 4 | Middeleeuwen | Europese indeling: van de val van West-Rome tot Columbus. | Q12554 | Middle Ages | European division: from the fall of Western Rome to Columbus.
+476 | 1050 | periode | 2 | Vroege middeleeuwen | Volksverhuizingen, Franken en Vikingen. | Q202763 | Early Middle Ages | Migrations, Franks and Vikings.
+1050 | 1250 | periode | 2 | Hoge middeleeuwen | Groei van steden, handel en kathedralen. | Q212685 | High Middle Ages | Growth of towns, trade and cathedrals.
+1250 | 1492 | periode | 2 | Late middeleeuwen | Pest, crises en het begin van de renaissance. | Q212976 | Late Middle Ages | Plague, crises and the beginning of the Renaissance.
+1492 | 1789 | periode | 4 | Vroegmoderne tijd | Ontdekkingsreizen, Reformatie en Verlichting. | Q5308718 | Early modern period | Voyages of discovery, Reformation and Enlightenment.
+1789 | nu | periode | 4 | Moderne tijd | Revoluties, industrialisatie en wereldoorlogen. | Q6495391 | Modern era | Revolutions, industrialisation and world wars.
