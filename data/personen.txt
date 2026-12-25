@@ -4,132 +4,132 @@
 #
 # start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
 
-ca.-2800 | ca.-2700 | personen | 1 | Imhotep | Architect uit het oude Egypte (2700 v.Chr - 2600 v.Chr) | Q131171 | Imhotep | Egyptian architect, physician, astronomer, and god of medicine in ancient Egyptian mythology.
-ca.-2350 | ca.-2300 | personen | 1 | Sargon van Akkad | Stichter van het Akkadische RIjk | Q199461 | Sargon of Akkad | Founder of the Akkadian Empire
+ca.-2650 | ca.-2600 | personen | 1 | Imhotep | Architect uit het oude Egypte (2700 v.Chr - 2600 v.Chr) | Q131171 | Imhotep | Egyptian architect, physician, astronomer, and god of medicine in ancient Egyptian mythology.
+reg.ca.-2334 | ca.-2279 | personen | 1 | Sargon van Akkad | Stichter van het Akkadische RIjk | Q199461 | Sargon of Akkad | Founder of the Akkadian Empire
 ca.-2300 | ca.-2300 | personen | 1 | Enheduanna | Schrijfster (-229-) | Q232505 | Enheduanna | Akkadian princess; Sumerian high priestess of Nanna at Ur; poet and philosopher
-ca.-1810 | -1750 | personen | 2 | Hammurabi | Koning van Babylon, bekend van zijn wetten. | Q36359 | Hammurabi | King of Babylon, known for his laws.
+ca.-1810 | ca.-1750 | personen | 2 | Hammurabi | Koning van Babylon, bekend van zijn wetten. | Q36359 | Hammurabi | King of Babylon, known for his laws.
 ca.-1560 | ca.-1525 | personen | 1 | Ahmose | Farao en de stichter van de achttiende dynastie | Q7222 | Ahmose I | Pharaoh of Ancient Egypt
 ca.-1507 | ca.-1458 | personen | 2 | Hatsjepsoet | Egyptische farao (1507 v.Chr.-1458 v.Chr.) | Q129234 | Hatshepsut | 5th Pharaoh of the Eighteenth Dynasty of Egypt (c. 1479 BC - 1458 BC)
 -1481 | ca.-1425 | personen | 1 | Thoetmosis III | Staatsman uit het oude Egypte (1481v Chr-1425v Chr) | Q157899 | Thutmose III | Sixth Egyptian Pharaoh of the Eighteenth Dynasty
-ca.-1400 | -1336 | personen | 2 | Achnaton | Egyptische farao (1400 v. Chr. -1335 v. Chr.) | Q81794 | Akhenaten | Egyptian pharaoh in 18th Dynasty
-ca.-1375 | ca.-1335 | personen | 1 | Suppiluliuma I |  | Q354903 | Šuppiluliuma I | Hittite king
+ca.-1373 | ca.-1335 | personen | 2 | Achnaton | Egyptische farao (1400 v. Chr. -1335 v. Chr.) | Q81794 | Akhenaten | Egyptian pharaoh in 18th Dynasty
 ca.-1370 | ca.-1330 | personen | 2 | Nefertiti | Koningin uit het oude Egypte (-1330 v.Chr.) | Q40930 | Nefertiti | Egyptian queen and Great Royal Wife (chief consort) of Akhenaten, an Egyptian Pharaoh
-ca.-1341 | -1323 | personen | 2 | Toetanchamon |  | Q12154 | Tutankhamun
-ca.-1303 | -1213 | personen | 2 | Ramses II |  | Q1523 | Ramesses II
+reg.ca.-1344 | ca.-1322 | personen | 1 | Suppiluliuma I | Koning die van het Hettitische Rijk een grootmacht maakte. | Q354903 | Šuppiluliuma I | Hittite king
+ca.-1341 | ca.-1323 | personen | 2 | Toetanchamon | Jong gestorven farao, beroemd door zijn vrijwel ongeschonden graf. | Q12154 | Tutankhamun | Pharaoh who died young, famous for his almost intact tomb.
+ca.-1303 | -1213 | personen | 2 | Ramses II | Farao die ruim zestig jaar regeerde en Aboe Simbel liet bouwen. | Q1523 | Ramesses II | Pharaoh who reigned for over sixty years and built Abu Simbel.
 ca.-1217 | ca.-1155 | personen | 1 | Ramses III | Soevereine uit het oude Egypte (1217v Chr-1154v Chr) | Q1528 | Ramesses III | Egyptian pharaoh of the 20th dynasty
 reg.ca.-1047 | ca.-998 | personen | 1 | Psusennes I | Farao van de 21ste dynastie; zijn graf in Tanis werd vrijwel ongeschonden gevonden. | Q380676 | Psusennes I | Pharaoh of the 21st Dynasty; his tomb at Tanis was found almost intact.
 reg.ca.-943 | ca.-922 | personen | 1 | Sjosjenq I | Farao van Libische afkomst, stichter van de 22ste dynastie. | Q311811 | Shoshenq I | Pharaoh of Libyan descent, founder of the 22nd Dynasty.
-ca.-900 | ca.-800 | personen | 3 | Homeros | Dichter uit het oude Griekenland | Q6691 | Homer | Reputed author of the Iliad and the Odyssey
+ca.-800 | ca.-700 | personen | 3 | Homeros | Dichter uit het oude Griekenland | Q6691 | Homer | Reputed author of the Iliad and the Odyssey
 ca.-776 | ca.-700 | personen | 2 | Hesiodos | Schrijver | Q44233 | Hesiod | Ancient Greek poet of the archaic period
 reg.ca.-744 | ca.-714 | personen | 1 | Piye | Ook Pianchi. Koning van Koesj (Nubië) die Egypte veroverde; 25ste dynastie. | Q315695 | Piye | Also Piankhy. King of Kush (Nubia) who conquered Egypt; 25th Dynasty.
 reg.-690 | -664 | personen | 1 | Taharqa | Nubische farao van de 25ste dynastie; verloor Egypte aan de Assyriërs. | Q315714 | Taharqa | Nubian pharaoh of the 25th Dynasty; lost Egypt to the Assyrians.
--685 | -631 | personen | 1 | Assurbanipal | Boekverzamelaar uit Assyrische Rijk (685v Chr-627v Chr) | Q171191 | Ashurbanipal | Assyrian ruler
+ca.-685 | -631 | personen | 1 | Assurbanipal | Boekverzamelaar uit Assyrische Rijk (685v Chr-627v Chr) | Q171191 | Ashurbanipal | Assyrian ruler
 reg.-664 | -610 | personen | 1 | Psammetichus I | Stichter van de 26ste dynastie; verenigde Egypte vanuit Saïs. | Q328763 | Psamtik I | Founder of the 26th Dynasty; reunited Egypt from Sais.
-ca.-650 | ca.-570 | personen | 2 | Sappho | Lyrische dichteres uit het oude Griekenland (-639--569) | Q17892 | Sappho | Ancient Greek poet from Lesbos (c. 630-c. 570 BC)
 ca.-650 | ca.-600 | personen | 1 | Draco | Wetgever | Q28626 | Draco | First legislator of Athens in Ancient Greece
-ca.-642 | ca.-561 | personen | 2 | Nebukadnezar II | Monarch uit Irak (630v Chr-562v Chr) | Q12591 | Nebuchadnezzar II | King of Babylon
+ca.-642 | -562 | personen | 2 | Nebukadnezar II | Monarch uit Irak (630v Chr-562v Chr) | Q12591 | Nebuchadnezzar II | King of Babylon
 ca.-630 | ca.-560 | personen | 2 | Solon | Atheens dichter en staatsman | Q133337 | Solon | Athenian legislator
+ca.-630 | ca.-570 | personen | 2 | Sappho | Lyrische dichteres uit het oude Griekenland (-639--569) | Q17892 | Sappho | Ancient Greek poet from Lesbos (c. 630-c. 570 BC)
 ca.-628 | ca.-551 | personen | 2 | Zarathustra | Profeet uit Iran (?-?) | Q35811 | Zoroaster | Founder of Zoroastrianism
 ca.-625 | ca.-545 | personen | 2 | Thales van Milete | Natuurkundige | Q36303 | Thales of Miletus | Ancient Greek philosopher and mathematician
 ca.-604 | ca.-500 | personen | 3 | Laozi | Legendarische grondlegger van het taoïsme. | Q9333 | Laozi | Legendary founder of Taoism.
 ca.-600 | ca.-500 | personen | 1 | Ananda | Indiaas Bhikkhu (600v Chr-500v Chr) | Q28988 | Ānanda | Attendant of the Buddha and main figure in First Buddhist Council
 ca.-600 | -530 | personen | 2 | Cyrus II de Grote | Grondlegger Perzische Rijk (ca. 590-580 v.Chr. - 530 v.Chr.) | Q8423 | Cyrus the Great | Founder of the Achaemenid Empire (559–529 BC)
 ca.-599 | ca.-527 | personen | 2 | Mahavira | Grondlegger van het jaïnisme | Q9422 | Mahavira | Indian religious leader
-ca.-582 | ca.-490 | personen | 2 | Pythagoras | Grieks wiskundige en filosoof (c. 570 – c. 495 v.Chr) | Q10261 | Pythagoras | Greek philosopher and mathematician (c. 570 – c. 495 BC)
 reg.-570 | -526 | personen | 1 | Amasis | Farao van de 26ste dynastie, kort voor de Perzische verovering in 525 v.Chr. | Q312045 | Amasis II | Pharaoh of the 26th Dynasty, shortly before the Persian conquest of 525 BC.
--568 | -484 | personen | 1 | Sariputta |  | Q320142 | Śāriputra | Chief disciple of Gautama Buddha
+ca.-570 | ca.-495 | personen | 2 | Pythagoras | Grieks wiskundige en filosoof (c. 570 – c. 495 v.Chr) | Q10261 | Pythagoras | Greek philosopher and mathematician (c. 570 – c. 495 BC)
+-568 | -484 | personen | 1 | Sariputta | Een van de twee belangrijkste leerlingen van Boeddha. | Q320142 | Śāriputra | Chief disciple of Gautama Buddha
 ca.-563 | ca.-483 | personen | 4 | Boeddha | Jaartallen onzeker; mogelijk leefde hij een eeuw later. | Q9441 | The Buddha | Dates uncertain; he may have lived a century later.
--551 | -479 | personen | 3 | Confucius |  | Q4604 | Confucius
--550 | -486 | personen | 2 | Darius I | Staatsman uit Achaemenidrijk (550v Chr-486v Chr) | Q44387 | Darius the Great | The fourth and greatest Achaemenid emperor (522–486 BC)
+ca.-551 | ca.-479 | personen | 3 | Confucius | Chinese denker over moraal, familie en goed bestuur. | Q4604 | Confucius | Chinese thinker on morality, family and good government.
+ca.-550 | -486 | personen | 2 | Darius I | Staatsman uit Achaemenidrijk (550v Chr-486v Chr) | Q44387 | Darius the Great | The fourth and greatest Achaemenid emperor (522–486 BC)
 ca.-550 |  | personen | 1 | Maharshi Kapila | Filosoof | Q574355 | Kapila | Vedic sage in Hindu tradition
 ca.-544 | ca.-496 | personen | 2 | Sunzi | Chinees auteur | Q37151 | Sun Tzu | 6th century BCE Chinese general and military strategist
 ca.-535 | ca.-470 | personen | 2 | Heraclitus | Grieks filosoof (-540 - -480) | Q41155 | Heraclitus | Greek philosopher (late 6th/early 5th-century BC)
--525 | -456 | personen | 2 | Aeschylus | Toneelschrijver uit Oude Athene | Q40939 | Aeschylus | Ancient Athenian playwright
--524 | -459 | personen | 1 | Themistocles | Politicus uit Oude Athene (524v Chr-459v Chr) | Q179552 | Themistocles | Athenian politician and general (c. 524–459 BC)
+ca.-525 | ca.-456 | personen | 2 | Aeschylus | Toneelschrijver uit Oude Athene | Q40939 | Aeschylus | Ancient Athenian playwright
+ca.-524 | ca.-459 | personen | 1 | Themistocles | Politicus uit Oude Athene (524v Chr-459v Chr) | Q179552 | Themistocles | Athenian politician and general (c. 524–459 BC)
 ca.-520 | ca.-460 | personen | 1 | Pāṇini | Indiaas taalkundige (?-?) | Q189725 | Pāṇini | Ancient philologist who standardized classical Sanskrit through grammatical rules
 -519 | -465 | personen | 2 | Xerxes I | Staatsman uit Achaemenidrijk (519v Chr-475v Chr) | Q129165 | Xerxes I | Fifth Achaemenid emperor (486–465 BC)
-ca.-500 | ca.-430 | personen | 1 | Phidias | Beeldhouwer uit Oude Athene (490v Chr-430v Chr) | Q177302 | Phidias | Greek sculptor, painter and architect (c.480–430 BC)
 ca.-500 | -460 | personen | 1 | Ajatashatru | Indiaas politicus (-461v Chr) | Q379242 | Ajatashatru | King of Magadha Empire from c. 492 to 460 BCE
 ca.-499 | ca.-401 | personen | 1 | Hanno | Ontdekkingsreiziger | Q296478 | Hanno the Navigator | 5th century BC Carthaginian explorer
 ca.-496 | ca.-406 | personen | 3 | Sophocles | Een van de drie grote Attische tragediedichters | Q7235 | Sophocles | Ancient Greek playwright
--494 | -429 | personen | 2 | Perikles | Politicus, redenaar en strategos uit het oude Athene (494-429 v.Chr.) | Q80398 | Pericles | Athenian statesman, orator and general (c. 495 – 429 BC)
+ca.-494 | -429 | personen | 2 | Perikles | Politicus, redenaar en strategos uit het oude Athene (494-429 v.Chr.) | Q80398 | Pericles | Athenian statesman, orator and general (c. 495 – 429 BC)
 ca.-484 | ca.-425 | personen | 2 | Herodotus | Schrijver uit Achaemenidrijk (-483--424) | Q26825 | Herodotus | Greek historian and geographer (c. 484–c. 425 BC)
 ca.-480 | ca.-406 | personen | 2 | Euripides | Toneelschrijver uit Oude Athene (480v Chr-406v Chr) | Q48305 | Euripides | Classical Athenian playwright
-ca.-470 | -399 | personen | 3 | Socrates |  | Q913 | Socrates
-ca.-460 | ca.-360 | personen | 2 | Democritus | Grieks filosoof | Q41980 | Democritus | Greek philosopher (c. 460–c. 370 BC)
+ca.-480 | ca.-430 | personen | 1 | Phidias | Beeldhouwer uit Oude Athene (490v Chr-430v Chr) | Q177302 | Phidias | Greek sculptor, painter and architect (c.480–430 BC)
+ca.-470 | -399 | personen | 3 | Socrates | Griekse filosoof die alles bevroeg; ter dood veroordeeld in Athene. | Q913 | Socrates | Greek philosopher who questioned everything; sentenced to death in Athens.
+ca.-460 | ca.-370 | personen | 2 | Democritus | Grieks filosoof | Q41980 | Democritus | Greek philosopher (c. 460–c. 370 BC)
 ca.-460 | ca.-370 | personen | 2 | Hippocrates van Kos | Griekse arts (ca. 460 – ca. 370 v.Chr.) | Q5264 | Hippocrates | Ancient Greek physician (c. 460 – c. 370 BCE)
 ca.-460 | -395 | personen | 2 | Thucydides | Historicus | Q41683 | Thucydides | 5th-century BC Athenian historian and general
 ca.-450 | -404 | personen | 1 | Alcibiades | Politicus uit Oude Athene (450v Chr-404v Chr) | Q187982 | Alcibiades | Athenian statesman
 ca.-445 | -385 | personen | 2 | Aristophanes | Blijspeldichter | Q43353 | Aristophanes | Classical Athenian comic playwright (c. 446 – c. 386 BC)
 ca.-430 | ca.-354 | personen | 2 | Xenophon | Historicus uit het oude Athene (430 v.Chr.-354 v.Chr.) | Q129772 | Xenophon | Greek philosopher, historian, and soldier (c.430–355/354 BC)
-ca.-428 | -348 | personen | 3 | Plato |  | Q859 | Plato
+ca.-428 | -348 | personen | 3 | Plato | Griekse filosoof, leerling van Socrates en stichter van de Akademie. | Q859 | Plato | Greek philosopher, pupil of Socrates and founder of the Academy.
 ca.-400 | ca.-323 | personen | 2 | Diogenes van Sinope | Cynisch filosoof uit Sinope | Q59180 | Diogenes | 4th-century BC Greek Cynic philosopher
--390 | -338 | personen | 1 | Shang Yang | Chinees staatsman (390v Chr-338v Chr) | Q351345 | Shang Yang | Qin State statesman, chancellor and reformer (c. 390–338 BC)
-ca.-385 | -336 | personen | 2 | Philippus II van Macedonië | Monarch uit Macedonië (382v Chr-336v Chr) | Q130650 | Philip II of Macedon | King of Macedon from 359 to 336 BC
--384 | -322 | personen | 4 | Aristoteles |  | Q868 | Aristotle
+ca.-390 | -338 | personen | 1 | Shang Yang | Chinees staatsman (390v Chr-338v Chr) | Q351345 | Shang Yang | Qin State statesman, chancellor and reformer (c. 390–338 BC)
+-384 | -322 | personen | 4 | Aristoteles | Griekse filosoof en natuuronderzoeker, leermeester van Alexander de Grote. | Q868 | Aristotle | Greek philosopher and naturalist, tutor of Alexander the Great.
 -384 | -322 | personen | 2 | Demosthenes | Redenaar | Q117253 | Demosthenes | Classical Athenian statesman and orator (384–322 BC)
 -382 | -301 | personen | 1 | Antigonos I Monophthalmos | Militair leider uit Macedonië (382v Chr-301v Chr) | Q200401 | Antigonus I Monophthalmus | Macedonian general, founder of Antigonid dynasty (382–301 BC)
+-382 | -336 | personen | 2 | Philippus II van Macedonië | Monarch uit Macedonië (382v Chr-336v Chr) | Q130650 | Philip II of Macedon | King of Macedon from 359 to 336 BC
 -375 | -283 | personen | 2 | Chanakya | Indiaas schrijver (370v Chr-283v Chr) | Q9045 | Chanakya | Ancient Indian teacher and strategist who authored the foundational manual on political economy
 ca.-372 | ca.-289 | personen | 2 | Mencius | Chinees filosoof (372v Chr-289v Chr) | Q188903 | Mencius | Chinese Confucian philosopher (372–289 BC)
 ca.-365 | ca.-285 | personen | 1 | Ptolemaeus I Soter | Soevereine uit Macedonië (367v Chr-283v Chr) | Q168261 | Ptolemy I Soter | Macedonian general, ruler of Egypt
--358 | -281 | personen | 1 | Seleucus I Nicator | Soevereine uit Macedonië (358v Chr-281v Chr) | Q184176 | Seleucus I Nicator | General of Alexander and founder of the Seleucid dynasty
--356 | -323 | personen | 4 | Alexander de Grote |  | Q8409 | Alexander the Great
+ca.-358 | -281 | personen | 1 | Seleucus I Nicator | Soevereine uit Macedonië (358v Chr-281v Chr) | Q184176 | Seleucus I Nicator | General of Alexander and founder of the Seleucid dynasty
+-356 | -323 | personen | 4 | Alexander de Grote | Koning van Macedonië die het Perzische Rijk veroverde. | Q8409 | Alexander the Great | King of Macedon who conquered the Persian Empire.
 -343 | -278 | personen | 1 | Qu Yuan | Chinees auteur | Q313330 | Qu Yuan | Chinese poet and politician (c.340–278 BC)
--342 | -270 | personen | 2 | Epicurus | Filosoof | Q43216 | Epicurus | Ancient Greek philosopher
+-341 | -270 | personen | 2 | Epicurus | Filosoof | Q43216 | Epicurus | Ancient Greek philosopher
 -340 | -297 | personen | 2 | Chandragupta Maurya | Heerser uit Mauriaanse Rijk (340v Chr-297v Chr) | Q188541 | Chandragupta Maurya | Founder of the Maurya Empire (350–295 BCE)
 ca.-333 | ca.-285 | personen | 3 | Euclides | Schrijft de Elementen, het wiskundeboek voor 2000 jaar. | Q8747 | Euclid | Writes the Elements, the mathematics textbook for 2000 years.
 -318 | -272 | personen | 1 | Pyrrhus van Epirus | Politicus uit Epirus (318–272 v Chr) | Q172353 | Pyrrhus of Epirus | King of Epirus from 307 to 302 and 297 to 272 BC
 ca.-313 | ca.-230 | personen | 1 | Xunzi | Filosoof uit Qi (313v Chr-238v Chr) | Q216072 | Xunzi | Chinese Confucian philosopher (c. 310 – after 238 BCE)
--304 | -232 | personen | 2 | Asoka | Maurya-keizer die het boeddhisme verspreidt. | Q8589 | Ashoka | Maurya emperor who spreads Buddhism.
-ca.-287 | -212 | personen | 2 | Archimedes |  | Q8739 | Archimedes
--280 | -208 | personen | 1 | Li Si | Politicus uit Chu (280v Chr-208v Chr) | Q152919 | Li Si | Chinese politician of the Qin Dynasty
-ca.-279 | -232 | personen | 1 | Han Fei | Chinees filosoof | Q28959 | Han Fei | Chinese Legalist, 280–233 BCE
--276 | -194 | personen | 2 | Eratosthenes | Schrijver (-275--195) | Q43182 | Eratosthenes | Greek mathematician, geographer, poet, astronomer, librarian and music theorist
+ca.-304 | -232 | personen | 2 | Asoka | Maurya-keizer die het boeddhisme verspreidt. | Q8589 | Ashoka | Maurya emperor who spreads Buddhism.
+ca.-287 | ca.-212 | personen | 2 | Archimedes | Griekse wiskundige en uitvinder uit Syracuse. | Q8739 | Archimedes | Greek mathematician and inventor from Syracuse.
+ca.-280 | -208 | personen | 1 | Li Si | Politicus uit Chu (280v Chr-208v Chr) | Q152919 | Li Si | Chinese politician of the Qin Dynasty
+ca.-279 | -233 | personen | 1 | Han Fei | Chinees filosoof | Q28959 | Han Fei | Chinese Legalist, 280–233 BCE
+ca.-276 | ca.-194 | personen | 2 | Eratosthenes | Schrijver (-275--195) | Q43182 | Eratosthenes | Greek mathematician, geographer, poet, astronomer, librarian and music theorist
 ca.-262 | ca.-190 | personen | 1 | Apollonius van Perga | Oudgrieks meetkundige en astronoom | Q180109 | Apollonius of Perga | Ancient Greek geometer and astronomer noted for his writings on conic sections
 -259 | -210 | personen | 3 | Qin Shi Huangdi | Eerste keizer van een verenigd China. | Q7192 | Qin Shi Huang | First emperor of a unified China.
--256 | -195 | personen | 1 | Han Gaozu | Chinees keizer (255 VC-194 VC) | Q7210 | Emperor Gaozu of Han | Founding emperor of the Han dynasty (256–195 BC)
+ca.-256 | -195 | personen | 1 | Han Gaozu | Chinees keizer (255 VC-194 VC) | Q7210 | Emperor Gaozu of Han | Founding emperor of the Han dynasty (256–195 BC)
 -250 | -184 | personen | 2 | Titus Maccius Plautus | Toneelschrijver uit Oude Rome (250v Chr-184v Chr) | Q47160 | Plautus | Roman comic playwright (c. 254 – 184 BC)
 -247 | -183 | personen | 2 | Hannibal Barkas | Politicus uit Carthago (247v Chr-183v Chr) | Q36456 | Hannibal | Carthaginian general (247–183/181 BC)
 ca.-242 | -187 | personen | 1 | Antiochus III de Grote | Soevereine uit Irak (241v Chr-187v Chr) | Q3365 | Antiochus III the Great | Sixth Seleucid emperor (223–187 BC)
-ca.-235 | -183 | personen | 1 | Publius Cornelius Scipio Africanus maior | Romeins generaal en politicus | Q2253 | Scipio Africanus | Roman general and politician (236/235–183 BC)
+ca.-235 | ca.-183 | personen | 1 | Publius Cornelius Scipio Africanus maior | Romeins generaal en politicus | Q2253 | Scipio Africanus | Roman general and politician (236/235–183 BC)
 ca.-234 | -149 | personen | 2 | Marcus Porcius Cato Censorius maior | Politicus uit Oude Rome (234v Chr-149v Chr) | Q180081 | Cato the Elder | Roman politician, soldier and writer (234–149 BC)
--234 | -174 | personen | 1 | Mao Dun | Heerser | Q382816 | Modu Chanyu | Chanyu of the Xiongnu Empire from 209 to 174 BCE
+ca.-234 | -174 | personen | 1 | Mao Dun | Heerser | Q382816 | Modu Chanyu | Chanyu of the Xiongnu Empire from 209 to 174 BCE
 -200 | ca.-114 | personen | 1 | Zhang Qian | Chinees diplomaat | Q197276 | Zhang Qian | Imperial envoy to the world outside of China in the 2nd century BC
 ca.-200 | ca.-160 | personen | 1 | Kanada | Indiaas filosoof | Q29049 | Kaṇāda | Vedic sage and founder of Deepak school of Hindu philosophy
--195 | -132 | personen | 1 | Mithridates I de Grote |  | Q312442 | Mithridates I of Parthia | King of Parthian Empire from 165 to 132 BC
+-195 | -132 | personen | 1 | Mithridates I de Grote | Koning die van Parthië een groot rijk maakte. | Q312442 | Mithridates I of Parthia | King of Parthian Empire from 165 to 132 BC
 ca.-190 | ca.-120 | personen | 2 | Hipparchus | Grieks astronoom, geograaf en wiskundige (±190 v.Chr.–120 v.Chr.) | Q159905 | Hipparchus | 2nd century Greek astronomer, geographer and mathematician
--185 | -159 | personen | 2 | Publius Terentius Afer | Comedyschrijver uit Oude Rome (185v Chr-159v Chr) | Q172048 | Terence | Roman comic playwright (2nd cent. BC)
+ca.-185 | ca.-159 | personen | 2 | Publius Terentius Afer | Comedyschrijver uit Oude Rome (185v Chr-159v Chr) | Q172048 | Terence | Roman comic playwright (2nd cent. BC)
 -156 | -87 | personen | 1 | Han Wudi | Chinees keizer (155 VC-086 VC) | Q7225 | Emperor Wu of Han | Seventh emperor of the Han dynasty of China (157 BC–87 BC)
--145 | -86 | personen | 2 | Sima Qian | Chinees historicus uit de Han-dynastie | Q9372 | Sima Qian | Chinese historian (c. 145 – c. 86 BCE)
+ca.-145 | ca.-86 | personen | 2 | Sima Qian | Chinees historicus uit de Han-dynastie | Q9372 | Sima Qian | Chinese historian (c. 145 – c. 86 BCE)
 -140 | -55 | personen | 1 | Tigranes II | Soevereine uit Armenië (140v Chr-55v Chr) | Q201303 | Tigranes the Great | King of Armenia
 -138 | -78 | personen | 1 | Lucius Cornelius Sulla | Romeins politicus en generaal (138–78 v.Chr.) | Q483783 | Sulla | Roman dictator and general
--134 | -63 | personen | 1 | Mithridates VI van Pontus | Koning van Pontus (120-63 v.Chr.) | Q185126 | Mithridates VI Eupator | Ruler of the Kingdom of Pontus from 120 to 63 BC
+ca.-135 | -63 | personen | 1 | Mithridates VI van Pontus | Koning van Pontus (120-63 v.Chr.) | Q185126 | Mithridates VI Eupator | Ruler of the Kingdom of Pontus from 120 to 63 BC
 -115 | -53 | personen | 1 | Marcus Licinius Crassus Dives | Romeins consul | Q175121 | Marcus Licinius Crassus | Member of the First Triumvirate
 -106 | -43 | personen | 2 | Marcus Tullius Cicero | Advocaat, politicus en filosofisch schrijver uit de Romeinse Republiek (106 v.Chr - 43 v.Chr) | Q1541 | Cicero | Roman statesman, lawyer, orator, and philosopher (106–43 BC)
 -106 | -48 | personen | 2 | Pompeius | Politicus uit Oude Rome (106v Chr-48v Chr) | Q125414 | Pompey | Roman general and statesman (106–48 BC)
--103 | -71 | personen | 2 | Spartacus | Slavenleider | Q83406 | Spartacus | Thracian gladiator who led a slave uprising against the Roman Republic
--100 | -44 | personen | 4 | Julius Caesar |  | Q1048 | Julius Caesar
--94 | -55 | personen | 2 | Titus Lucretius Carus | Dichter uit Romeinse Republiek (99v Chr-55v Chr) | Q47154 | Lucretius | 1st-century BC Roman poet and philosopher
+ca.-103 | -71 | personen | 2 | Spartacus | Slavenleider | Q83406 | Spartacus | Thracian gladiator who led a slave uprising against the Roman Republic
+-100 | -44 | personen | 4 | Julius Caesar | Romeins veldheer en dictator, veroveraar van Gallië; vermoord door senatoren. | Q1048 | Julius Caesar | Roman general and dictator, conqueror of Gaul; murdered by senators.
+ca.-99 | -55 | personen | 2 | Titus Lucretius Carus | Dichter uit Romeinse Republiek (99v Chr-55v Chr) | Q47154 | Lucretius | 1st-century BC Roman poet and philosopher
 ca.-84 | ca.-54 | personen | 2 | Gaius Valerius Catullus | Lyrische Latijnse dichter uit Romeinse Republiek | Q163079 | Catullus | Lyric Latin poet of the Roman Republic
 -83 | -30 | personen | 2 | Marcus Antonius | Politicus uit Oude Rome (83v Chr-30v Chr) | Q51673 | Mark Antony | Roman politician and general (83 BC – 30 BC)
 ca.-80 | ca.-15 | personen | 2 | Vitruvius | Architect (-79--14) | Q47163 | Vitruvius | Roman architect and engineer
 ca.-80 | -46 | personen | 1 | Vercingetorix | Condottiero uit Arverni (80v Chr-46v Chr) | Q178953 | Vercingetorix | Protohistoric chieftain of the Arverni tribe, defeated by Julius Caesar during the Gallic wars
 -73 | ca.-4 | personen | 1 | Herodes I | Vazalkoning van Judea | Q51672 | Herod the Great | King of Judea from 37/6 BCE to 4/1 BCE
 -70 | -19 | personen | 3 | Vergilius | Romeins dichter (-69--18) | Q1398 | Virgil | Roman poet (1st century BC)
--69 | -30 | personen | 3 | Cleopatra |  | Q635 | Cleopatra
+-69 | -30 | personen | 3 | Cleopatra | Laatste koningin van het Egypte van de Ptolemaeën. | Q635 | Cleopatra | Last queen of Ptolemaic Egypt.
 -65 | -8 | personen | 2 | Horatius | Dichter uit Oude Rome (65 v.Chr.-8 v.Chr.) | Q6197 | Horace | Roman lyric poet (65–8 BC)
--63 | 14 | personen | 3 | Augustus |  | Q1405 | Augustus
+-63 | 14 | personen | 3 | Augustus | Eerste keizer van Rome. | Q1405 | Augustus | First emperor of Rome.
 -43 | 17 | personen | 2 | Ovidius | Dichter uit Oude Rome (43 v Chr-17) | Q7198 | Ovid | Roman poet (43 BC – 17/18 AD)
 -42 | 37 | personen | 2 | Tiberius Claudius Nero | Romeins generaal en tweede princeps (keizer) van Rome (regering: 14 - 37 n.Chr.) | Q1407 | Tiberius | Second Roman Emperor from 14 to 37 AD
 ca.-17 | ca.21 | personen | 1 | Arminius | Germaanse veldheer | Q68880 | Arminius | 1st century chieftain of the Germanic Cherusci tribe, defeated the Romans in 9 AD
 ca.-4 | 65 | personen | 2 | Lucius Annaeus Seneca | Toneelschrijver uit Oude Rome (4v Chr-65) | Q2054 | Seneca the Younger | Roman Stoic philosopher, statesman and dramatist (c. 4 BCE–65 CE)
-ca.-4 | ca.30 | personen | 4 | Jezus van Nazareth |  | Q302 | Jesus of Nazareth
+ca.-4 | ca.30 | personen | 4 | Jezus van Nazareth | Joodse prediker, centrale figuur van het christendom. | Q302 | Jesus of Nazareth | Jewish preacher, central figure of Christianity.
 -1 | ca.65 | personen | 2 | Petrus | Apostel en eerste paus | Q33923 | Saint Peter | Apostle of Jesus Christ
 ca.5 | ca.66 | personen | 2 | Paulus | Apostel | Q9200 | Paul the Apostle | Early Christian apostle and missionary (c. AD 5 – c. 64/65)
 ca.10 | ca.75 | personen | 1 | Heron van Alexandrië | Oud-Griekse uitvinder en wetenschapper | Q161853 | Hero of Alexandria | Ancient Greek mathematician and engineer
 ca.20 | 79 | personen | 2 | Plinius de Oudere | Schrijver uit Oude Rome (23-79) | Q82778 | Pliny the Elder | Roman military commander and writer (AD23/24–79)
-ca.30 | 61 | personen | 1 | Boudicca | Keltisch koningin van de Iceni | Q184634 | Boudica | Queen of the British Iceni tribe
-37 | 100 | personen | 2 | Flavius Josephus | Schrijver uit Oude Rome (37-100) | Q134461 | Josephus | Roman–Jewish historian and military leader (c. 37–c. 100)
+ca.30 | ca.61 | personen | 1 | Boudicca | Keltisch koningin van de Iceni | Q184634 | Boudica | Queen of the British Iceni tribe
+37 | ca.100 | personen | 2 | Flavius Josephus | Schrijver uit Oude Rome (37-100) | Q134461 | Josephus | Roman–Jewish historian and military leader (c. 37–c. 100)
 37 | 68 | personen | 2 | Nero | Romeins keizer (37-69) | Q1413 | Nero | Fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)
 ca.40 | ca.120 | personen | 2 | Plutarchus | Essayist uit Romeinse Keizerrijk (46-127) | Q41523 | Plutarch | Greek philosopher and historian (c. AD 46 – after AD 119)
 ca.48 | 121 | personen | 1 | Cai Lun | Politicus uit Han-dynastie | Q229235 | Cai Lun | Chinese official credited with inventing paper (died 121)
@@ -138,35 +138,35 @@ ca.50 | 135 | personen | 1 | Rabbi Akiva | Theoloog | Q310821 | Rabbi Akiva | Je
 53 | 117 | personen | 2 | Trajanus | Staatsman uit Oude Rome (53-117) | Q1425 | Trajan | 13th Roman Emperor (98–117)
 ca.55 | ca.120 | personen | 2 | Publius Cornelius Tacitus | Romeins consul, historicus en redenaar | Q2161 | Tacitus | Roman historian and senator (c. 56 – c. 120)
 76 | 138 | personen | 2 | Hadrianus | Romeins keizer (76-138) | Q1427 | Hadrian | 14th Roman Emperor (117–138)
-78 | 144 | personen | 1 | Kanishka | Monarch uit Kushana (-144) | Q312544 | Kanishka | The fourth and greatest Kushan emperor (127–150)
 78 | 139 | personen | 1 | Zhang Heng | Cartograaf uit China (78-139) | Q197206 | Zhang Heng | Chinese scientist and statesman (78–139)
+reg.87 | 106 | personen | 1 | Decebalus | Laatste koning van Dacië, verslagen door keizer Trajanus. | Q28928 | Decebalus | King of Dacia
 ca.100 | ca.170 | personen | 2 | Claudius Ptolemaeus | Wiskundige uit Egypte (100-160) | Q34943 | Ptolemy | Greco-Roman astronomer and geographer (c. 100–170)
-ca.100 | 106 | personen | 1 | Decebalus |  | Q28928 | Decebalus | King of Dacia
 ca.120 | ca.180 | personen | 2 | Lucianus van Samosata | Schrijver uit Syrië (120-200) | Q177847 | Lucian | 2nd-century Syrian satirist and rhetorician
 121 | 180 | personen | 2 | Marcus Aurelius | Politicus uit Romeinse Keizerrijk (121-180) | Q1430 | Marcus Aurelius | 16th Roman Emperor from 161 to 180 and Stoic philosopher
+reg.ca.127 | ca.150 | personen | 1 | Kanishka | Monarch uit Kushana (-144) | Q312544 | Kanishka | The fourth and greatest Kushan emperor (127–150)
 ca.130 | ca.202 | personen | 1 | Ireneüs van Lyon | Eerste theoloog en kerkvader (130-202) | Q182123 | Irenaeus | 2nd-century Greek bishop and Doctor of the Church
 ca.150 | ca.250 | personen | 2 | Nagarjuna | Indiaas filosoof (150-250) | Q171195 | Nagarjuna | 3rd-century Indian Buddhist philosopher
 ca.150 | ca.215 | personen | 1 | Clemens van Alexandrië | Theoloog uit Oude Athene (150-215) | Q188883 | Clement of Alexandria | Christian theologian (c.150 – c.215)
-155 | 220 | personen | 1 | Cao Cao | Chinees politicus | Q204077 | Cao Cao | Chinese warlord and statesman (155–220)
-ca.160 | ca.240 | personen | 2 | Tertullianus | Schrijver uit Romeinse Keizerrijk (155-230) | Q174929 | Tertullian | Roman Christian theologian and writer (c. 155 – c. 220)
+ca.155 | 220 | personen | 1 | Cao Cao | Chinees politicus | Q204077 | Cao Cao | Chinese warlord and statesman (155–220)
+ca.155 | ca.220 | personen | 2 | Tertullianus | Schrijver uit Romeinse Keizerrijk (155-230) | Q174929 | Tertullian | Roman Christian theologian and writer (c. 155 – c. 220)
 181 | 234 | personen | 1 | Zhuge Liang | Ingenieur uit China (181-234) | Q198211 | Zhuge Liang | Chinese statesman and military strategist (181–234)
-185 | 254 | personen | 2 | Origenes | Theoloog uit Romeinse Keizerrijk (185-254) | Q170472 | Origen | Christian scholar, ascetic, and theologian (c. 185 – c. 253)
+ca.185 | ca.253 | personen | 2 | Origenes | Theoloog uit Romeinse Keizerrijk (185-254) | Q170472 | Origen | Christian scholar, ascetic, and theologian (c. 185 – c. 253)
 ca.200 | ca.284 | personen | 1 | Diophantus | Wiskundige uit Romeinse Keizerrijk (201-300) | Q178217 | Diophantus | 3rd century Alexandrian Greek mathematician
 205 | 270 | personen | 2 | Plotinus | Neoplatonisch filosoof uit het Romeinse Keizerrijk | Q134189 | Plotinus | Egyptian Hellenistic Platonist philosopher and founder of Neoplatonism (c. 204/5–270)
-ca.240 | 316 | personen | 2 | Diocletianus | Politicus uit Oude Rome (244–311) | Q43107 | Diocletian | Augustus of the Eastern Roman Empire (244-311)
-ca.240 | 274 | personen | 1 | Zenobia | Koningin van Palmyra | Q189705 | Zenobia | 3rd-century Queen of the Palmyrene Empire
-ca.250 | ca.350 | personen | 2 | Nicolaas van Myra | Christelijk heilige | Q44269 | Saint Nicholas | 4th-century Christian bishop and saint
+ca.240 | ca.274 | personen | 1 | Zenobia | Koningin van Palmyra | Q189705 | Zenobia | 3rd-century Queen of the Palmyrene Empire
+ca.244 | ca.311 | personen | 2 | Diocletianus | Politicus uit Oude Rome (244–311) | Q43107 | Diocletian | Augustus of the Eastern Roman Empire (244-311)
 ca.250 | 336 | personen | 1 | Arius | Theoloog | Q106026 | Arius | Cyrenaic presbyter and founder of Arianism (died 336)
 ca.265 | ca.340 | personen | 1 | Eusebius van Caesarea | Christelijk schrijver en bisschop (265–339) | Q142999 | Eusebius | Greek Christian scholar, c. 260–c. 339
+270 | 343 | personen | 2 | Nicolaas van Myra | Christelijk heilige | Q44269 | Saint Nicholas | 4th-century Christian bishop and saint
 ca.272 | 337 | personen | 2 | Constantijn de Grote | Romeins keizer (272-337) | Q8413 | Constantine the Great | Roman emperor from 306 to 337 and first to convert to Christianity (272–337)
 275 | ca.303 | personen | 2 | Sint Joris | 4e-eeuwse martelaar en heilige | Q48438 | Saint George | Christian saint and martyr (died 303)
-296 | 373 | personen | 2 | Athanasius van Alexandrië | Priester uit Egypte (296-373) | Q44024 | Athanasius of Alexandria | Pope of Alexandria from 328 to 373 (296–373)
+ca.296 | 373 | personen | 2 | Athanasius van Alexandrië | Priester uit Egypte (296-373) | Q44024 | Athanasius of Alexandria | Pope of Alexandria from 328 to 373 (296–373)
 ca.300 | ca.399 | personen | 1 | Vasubandhu | Indiaas filosoof | Q316343 | Vasubandhu | 4th/5th century Indian Buddhist monk
-321 | 361 | personen | 1 | Wang Xizhi | Kunstschilder uit China (303-361) | Q378564 | Wang Xizhi | Chinese calligrapher (c. 321 – c. 361)
-329 | 389 | personen | 2 | Gregorius van Nazianze | Priester uit Byzantijnse Rijk (329-389) | Q44011 | Gregory of Nazianzus | Christian saint and theologian (c. 329 – 390)
+ca.303 | ca.361 | personen | 1 | Wang Xizhi | Kunstschilder uit China (303-361) | Q378564 | Wang Xizhi | Chinese calligrapher (c. 321 – c. 361)
+ca.329 | 390 | personen | 2 | Gregorius van Nazianze | Priester uit Byzantijnse Rijk (329-389) | Q44011 | Gregory of Nazianzus | Christian saint and theologian (c. 329 – 390)
 329 | 379 | personen | 2 | Basilius van Caesarea | Theoloog uit Byzantijnse Rijk (329-379) | Q44258 | Basil of Caesarea | 4th-century Christian bishop, theologian, and saint (329–379)
 ca.335 | ca.395 | personen | 1 | Gregorius van Nyssa | Schrijver (0335-0395) | Q191734 | Gregory of Nyssa | Bishop of Nyssa Christian saint
-335 | 380 | personen | 1 | Samudragupta |  | Q1133363 | Samudragupta | 4th-century ruler of the Gupta Empire
+reg.ca.335 | ca.375 | personen | 1 | Samudragupta | Koning die het Guptarijk in India sterk uitbreidde. | Q1133363 | Samudragupta | 4th-century ruler of the Gupta Empire
 ca.339 | 397 | personen | 2 | Ambrosius van Milaan | Schrijver uit Oude Rome (339–397) | Q43689 | Ambrose | Roman theologian and Bishop of Milan (c. 340–397)
 344 | 413 | personen | 1 | Kumarajiva | Schrijver (0343-0413) | Q335293 | Kumārajīva | Kuchan Buddhist monk and translator (344-413)
 ca.345 | ca.420 | personen | 2 | Hiëronymus van Stridon | Priester uit Oude Rome (342-420) | Q44248 | Jerome | 4th and 5th-century Catholic and Eastern Orthodox saint and Doctor of the Church
@@ -175,13 +175,13 @@ ca.349 | 407 | personen | 2 | Johannes Chrysostomus | Theoloog uit Byzantijnse R
 354 | 430 | personen | 3 | Augustinus van Hippo | Bisschop, theoloog, filosoof en kerkvader (354–430) | Q8018 | Augustine of Hippo | Christian theologian, philosopher, and saint (354–430)
 ca.360 | 415 | personen | 2 | Hypatia | Wiskundige uit Byzantijnse Rijk (355-415) | Q11903 | Hypatia | Greek Neoplatonist philosopher
 365 | 427 | personen | 1 | Tao Yuanming | Dichter uit China (365-427) | Q314210 | Tao Yuanming | Chinese poet (365–427)
+ca.370 | 410 | personen | 1 | Alarik I | Gotische vorst (370-410) | Q102371 | Alaric I | King of the Visigoths
 374 | 413 | personen | 1 | Gwanggaeto de Grote | Monarch uit Koguryo (374-413) | Q498791 | Gwanggaeto the Great | King of the Goguryeo dynasty of Korea (374–413) (r. 391–413)
-376 | 444 | personen | 1 | Cyrillus van Alexandrië | Patriarch van Alexandrie, 412-444 | Q44079 | Cyril of Alexandria | Patriarchate of Alexandria from 412 to 444
-389 | 477 | personen | 1 | Geiserik | Soeverein uit Vandaalse Rijk (389-477) | Q152127 | Gaiseric | King of the Vandals and Alans
+reg.ca.375 | ca.415 | personen | 1 | Chandragupta II | Monarch uit Gupta's (-) | Q844536 | Chandragupta II | Ruler of Gupta Empire from c. 375 to c. 415
+ca.376 | 444 | personen | 1 | Cyrillus van Alexandrië | Patriarch van Alexandrie, 412-444 | Q44079 | Cyril of Alexandria | Patriarchate of Alexandria from 412 to 444
+ca.389 | 477 | personen | 1 | Geiserik | Soeverein uit Vandaalse Rijk (389-477) | Q152127 | Gaiseric | King of the Vandals and Alans
 ca.390 | 461 | personen | 2 | Paus Leo I | Priester uit Oude Rome (390-461) | Q43954 | Pope Leo I | Pope from 440 to 461 (390–461)
 ca.390 | 454 | personen | 1 | Flavius Aëtius | Politicus uit Oude Rome (390-454) | Q185476 | Flavius Aetius | Roman general and statesman ( c. 390 – 454)
-ca.400 | ca.500 | personen | 1 | Chandragupta II | Monarch uit Gupta's (-) | Q844536 | Chandragupta II | Ruler of Gupta Empire from c. 375 to c. 415
-ca.400 | 410 | personen | 1 | Alarik I | Gotische vorst (370-410) | Q102371 | Alaric I | King of the Visigoths
 454 | 526 | personen | 2 | Theodorik de Grote | Italiaans politicus (454-526) | Q105105 | Theodoric the Great | King of the Germanic Ostrogoths and ruler of Italy (493–526)
 ca.466 | 511 | personen | 2 | Clovis I | Eerste koning der Franken | Q82339 | Clovis I | First king of the Franks (c. 466-511)
 476 | 550 | personen | 2 | Aryabhata | Indiaas astronoom en wiskundige (476-550) | Q11359 | Aryabhata | Pioneer astronomer who formulated zero, quadratic rules, and earth's rotation.
@@ -196,44 +196,44 @@ ca.540 | 604 | personen | 2 | Paus Gregorius I | 64e hoofd van de Rooms-Katholie
 541 | 604 | personen | 1 | Sui Wendi | Chinees keizer (0541-0604) | Q7418 | Emperor Wen of Sui | Founding emperor of the Sui Dynasty (541-604)
 ca.550 |  | personen | 1 | Gaudapada | Indiaas filosoof | Q1771062 | Gaudapada | Vedanta philosopher, Hinduism
 ca.557 | 619 | personen | 2 | Khadija | Handelaar | Q42034 | Khadija bint Khuwaylid | First wife of Prophet Muḥammad, First believer in Islam and Prophet Muhammad’s most beloved wife
-570 | 664 | personen | 1 | Amr ibn al-As | Condottiero uit Rashidun-kalifaat (573-664) | Q314781 | Amr ibn al-As | Arab military commander and governor (c.573–664)
-ca.570 | 632 | personen | 4 | Mohammed |  | Q9458 | Muhammad
+ca.570 | 632 | personen | 4 | Mohammed | Stichter en profeet van de islam. | Q9458 | Muhammad | Founder and prophet of Islam.
 ca.573 | 634 | personen | 2 | Aboe Bakr | Muezzin uit Saoedi-Arabië (573-634) | Q334923 | Abu Bakr | 1st Rashidun Caliph and father-in-law of Muhammad
-574 | 656 | personen | 2 | Oethman ibn Affan | Politicus uit Rashidun-kalifaat (574-656) | Q37731 | Uthman | Caliph of the Rashidun Caliphate from 644 to 656
+ca.573 | 664 | personen | 1 | Amr ibn al-As | Condottiero uit Rashidun-kalifaat (573-664) | Q314781 | Amr ibn al-As | Arab military commander and governor (c.573–664)
 ca.575 | 641 | personen | 2 | Herakleios | Politicus uit Byzantijnse Rijk (575-641) | Q41852 | Heraclius | Byzantine emperor from 610 to 641
+ca.576 | 656 | personen | 2 | Oethman ibn Affan | Politicus uit Rashidun-kalifaat (574-656) | Q37731 | Uthman | Caliph of the Rashidun Caliphate from 644 to 656
 582 | 642 | personen | 1 | Khalid ibn Walid | Sahabi en moslimgeneraal, later krijgsheer van Mohammed | Q26918 | Khalid ibn al-Walid | Arab Muslim military general (d. 642)
 ca.583 | 644 | personen | 2 | Omar ibn al-Chattab | Staatsman uit Rashidun-kalifaat (585-644) | Q8467 | Umar | Second Rashidun Caliph from 634 to 644
 590 | 647 | personen | 1 | Harsha | Dichter | Q216895 | Harsha | Emperor of Kannauj from 606 to 647
 ca.598 | ca.670 | personen | 2 | Brahmagupta | Indiaas wiskundige en astronoom (598-670) | Q202943 | Brahmagupta | Indian mathematician and astronomer (c. 598 – c. 668 CE)
 598 | 649 | personen | 1 | Tang Taizong | Chinees dichter (598-649) | Q9701 | Emperor Taizong of Tang | Chinese emperor of the Tang Dynasty (598-649) (r. 626-649)
-599 | 661 | personen | 2 | Ali ibn Aboe Talib | Staatsman uit Rashidun-kalifaat (599-661) | Q39619 | Ali | 4th Rashidun Caliph (r. 656–661) and first Shia Imam
+ca.600 | 661 | personen | 2 | Ali ibn Aboe Talib | Staatsman uit Rashidun-kalifaat (599-661) | Q39619 | Ali | 4th Rashidun Caliph (r. 656–661) and first Shia Imam
 602 | 664 | personen | 1 | Xuanzang | Ontdekkingsreiziger uit China (602-664) | Q42063 | Xuanzang | 7th-century Chinese Buddhist monk and scholar (602–664)
-603 | 680 | personen | 2 | Moe'awija I | Sahaba uit Omajjaden (603-680) | Q181154 | Mu'awiya I | Founder and first caliph of the Umayyad Caliphate (r. 661–680)
-614 | ca.678 | personen | 2 | Aïsja | Echtgenote van Mohammed | Q4730963 | Aisha | Muhammad's third wife (c. 613/614 – 678)
-615 | 632 | personen | 2 | Fatima Zahra | Religieus leider uit Rashidun-kalifaat (604-632) | Q180123 | Fatima | Daughter of Muhammad (c. 605–632)
+ca.603 | 680 | personen | 2 | Moe'awija I | Sahaba uit Omajjaden (603-680) | Q181154 | Mu'awiya I | Founder and first caliph of the Umayyad Caliphate (r. 661–680)
+ca.614 | ca.678 | personen | 2 | Aïsja | Echtgenote van Mohammed | Q4730963 | Aisha | Muhammad's third wife (c. 613/614 – 678)
+ca.615 | 632 | personen | 2 | Fatima Zahra | Religieus leider uit Rashidun-kalifaat (604-632) | Q180123 | Fatima | Daughter of Muhammad (c. 605–632)
 624 | 705 | personen | 1 | Wu Zetian | Schrijfster uit China (0624-0705) | Q9738 | Wu Zetian | Founding empress of Zhou dynasty (r. 690–705); de facto ruler of Tang dynasty from 665 to 690
 626 | 680 | personen | 2 | Hoessein | Imam | Q112128 | Husayn ibn Ali | Grandson of Muhammad and the 3rd Shia Imam (626–680)
 638 | 713 | personen | 1 | Huineng | Filosoof uit Tang-dynastie (638-713) | Q345012 | Huineng | Semi-legendary Chinese Chan (Zen) patriarch
 ca.646 | 705 | personen | 1 | Abd al-Malik | Politicus uit Omajjaden (646-705) | Q36788 | Abd al-Malik ibn Marwan | Umayyad caliph from 685 to 705
 ca.672 | 735 | personen | 2 | Beda | Monnik uit Koninkrijk Northumbria (672-735) | Q154938 | Bede | Anglo-Saxon monk, writer and saint (672/3–735)
 675 | 749 | personen | 1 | Johannes van Damascus | Priester en theoloog uit Syrië (675-749) | Q51884 | John of Damascus | Christian monk, priest, hymnographer and apologist (675/6-749)
-675 | 741 | personen | 1 | Leo III van Byzantium | Militair uit Byzantijnse Rijk (675-741) | Q31755 | Leo III the Isaurian | Emperor of Byzantine Empire
 685 | 762 | personen | 1 | Tang Xuanzong | Keizer van de Chinese Tang-dynastie, mecenas en dichter | Q9746 | Emperor Xuanzong of Tang | 7th emperor of the Tang dynasty, reigning from 713 to 756 CE
-688 | 741 | personen | 2 | Karel Martel | Frankische hofmeier (717-741), militair en de facto politiek leider van het Frankische Rijk (690-741) | Q3301 | Charles Martel | Frankish military and political leader (c. 688–741)
+ca.685 | 741 | personen | 1 | Leo III van Byzantium | Militair uit Byzantijnse Rijk (675-741) | Q31755 | Leo III the Isaurian | Emperor of Byzantine Empire
+ca.688 | 741 | personen | 2 | Karel Martel | Frankische hofmeier (717-741), militair en de facto politiek leider van het Frankische Rijk (690-741) | Q3301 | Charles Martel | Frankish military and political leader (c. 688–741)
 699 | 767 | personen | 2 | Abu Hanifa | Faqîh uit Omajjaden (699-767) | Q190896 | Abu Hanifa | 8th-century Sunni theologian and jurist
-699 | 759 | personen | 1 | Wang Wei | Kunstschilder uit China (699-759) | Q313605 | Wang Wei | Chinese poet, musician, painter, and statesman
+699 | 761 | personen | 1 | Wang Wei | Kunstschilder uit China (699-759) | Q313605 | Wang Wei | Chinese poet, musician, painter, and statesman
 ca.700 | ca.700 | personen | 1 | Kumarila Bhatta | Filosoof | Q774847 | Kumārila Bhaṭṭa | Master alchemist who documented rasayana (mercurial processing) and metal purifications.
-701 | 762 | personen | 2 | Li Bai | Dichter uit Tang-dynastie (701-762) | Q7071 | Li Bai | Classical Chinese poet of the Tang dynasty (701–762)
-702 | 765 | personen | 1 | Jafer Sadiq | Theoloog uit Omajjaden (702-765) | Q170046 | Ja'far al-Sadiq | Muslim scholar and Imam (died 765)
+ca.701 | 762 | personen | 2 | Li Bai | Dichter uit Tang-dynastie (701-762) | Q7071 | Li Bai | Classical Chinese poet of the Tang dynasty (701–762)
+ca.702 | 765 | personen | 1 | Jafer Sadiq | Theoloog uit Omajjaden (702-765) | Q170046 | Ja'far al-Sadiq | Muslim scholar and Imam (died 765)
 ca.711 | 795 | personen | 1 | Malik ibn Anas | Muhaddith uit Omajjaden (711-795) | Q312299 | Malik ibn Anas | Arab Islamic jurist, theologian and hadith traditionist (711–795)
 712 | 770 | personen | 2 | Du Fu | Dichter uit China (712-770) | Q33772 | Du Fu | Tang dynasty Chinese poet (712–770)
 717 | 762 | personen | 1 | Padmasambhava | Grondlegger van het tantrisch boeddhisme in Tibet | Q231582 | Padmasambhava | 8th-century Vajrayana Master
-718 | 755 | personen | 1 | Abu Muslim | Militair leider uit Omajjaden (718-755) | Q335210 | Abu Muslim | Abbasid general
+ca.718 | 755 | personen | 1 | Abu Muslim | Militair leider uit Omajjaden (718-755) | Q335210 | Abu Muslim | Abbasid general
 721 | 815 | personen | 2 | Jabir ibn Hayyan | Scheikundige uit Irak (721-815) | Q167852 | Jabir ibn Hayyan | 8th-century Islamic alchemist and author
 731 | 788 | personen | 1 | Abd al-Rahman I | Politicus uit Omajjaden (731-788) | Q29000 | Abd al-Rahman I | Emir of Córdoba from 756 to 788
-ca.748 | 814 | personen | 3 | Karel de Grote |  | Q3044 | Charlemagne
-755 | 814 | personen | 1 | Kroem |  | Q192104 | Krum | Bulgarian ruler
-ca.756 | 814 | personen | 2 | Abu Nuwas | Arabisch dichter (756-814) | Q5670 | Abu Nuwas | 8th-century classical Arabic poet
+ca.748 | 814 | personen | 3 | Karel de Grote | Koning der Franken, in 800 in Rome tot keizer gekroond. | Q3044 | Charlemagne | King of the Franks, crowned emperor in Rome in 800.
+ca.755 | 814 | personen | 1 | Kroem | Khan van Bulgarije die de Byzantijnse keizer Nikephoros I versloeg. | Q192104 | Krum | Bulgarian ruler
+ca.756 | ca.814 | personen | 2 | Abu Nuwas | Arabisch dichter (756-814) | Q5670 | Abu Nuwas | 8th-century classical Arabic poet
 766 | 809 | personen | 2 | Haroen ar-Rashid | Politicus uit kalifaat van de Abbasiden (0763-0809) | Q131002 | Harun al-Rashid | 5th Abbasid caliph (r. 786–809)
 767 | 820 | personen | 1 | Mohammed Al-Shafi'i | Faqîh uit kalifaat van de Abbasiden (767-820) | Q294281 | Al-Shafi'i | Arab Muslim theologian, writer and scholar (767–820)
 768 | 824 | personen | 1 | Han Yu | Dichter uit China (768-824) | Q318998 | Han Yu | Chinese historian, poet, philosopher and politician (768–824)
@@ -244,16 +244,16 @@ ca.756 | 814 | personen | 2 | Abu Nuwas | Arabisch dichter (756-814) | Q5670 | A
 ca.780 | ca.850 | personen | 2 | Al-Chwarizmi | Perzische wiskundige, astronoom en geograaf uit kalifaat van de Abbasiden | Q9038 | Al-Khwarizmi | 9th-century Persian mathematician and astronomer
 ca.788 | ca.820 | personen | 2 | Shankara | Indiaas filosoof (788-820) | Q180967 | Adi Shankara | Indian philosopher and theologian who consolidated the doctrine of Advaita Vedanta and revitalized Sanskrit scholasticism
 798 | 838 | personen | 1 | Babak | Soldaat uit Iran (798-838) | Q379997 | Babak Khorramdin | 9th-century Iranian revolutionary leader
-ca.801 | 884 | personen | 1 | Huang Chao | Dichter uit Tang-dynastie (????-0884) | Q714113 | Huang Chao | Chinese emperor
-ca.801 | 870 | personen | 2 | Al-Kindi | Filosoof uit kalifaat van de Abbasiden (801-866) | Q179759 | Al-Kindi | Muslim Arab philosopher, mathematician and physician (c.801–873)
+ca.801 | ca.873 | personen | 2 | Al-Kindi | Filosoof uit kalifaat van de Abbasiden (801-866) | Q179759 | Al-Kindi | Muslim Arab philosopher, mathematician and physician (c.801–873)
 810 | 870 | personen | 2 | Al-Bukhari | Muhaddith uit kalifaat van de Abbasiden (810-870) | Q241026 | Muhammad al-Bukhari | Persian Islamic scholar (810-870)
-821 | 875 | personen | 1 | Moslim ibn al-Hajjaj | Theoloog uit kalifaat van de Abbasiden (817-875) | Q140124 | Muslim ibn al-Hajjaj | Islamic hadith scholar (821–875)
+ca.821 | 875 | personen | 1 | Moslim ibn al-Hajjaj | Theoloog uit kalifaat van de Abbasiden (817-875) | Q140124 | Muslim ibn al-Hajjaj | Islamic hadith scholar (821–875)
 ca.827 | 907 | personen | 1 | Boris I van Bulgarije | Bulgaars monarch (0828-0907) | Q311057 | Boris I of Bulgaria | Bulgarian ruler
-839 | 888 | personen | 1 | Karel III de Dikke |  | Q150712 | Charles the Fat | Emperor of the Carolingian Empire (839-888) (r. 881-887)
+835 | 884 | personen | 1 | Huang Chao | Dichter uit Tang-dynastie (????-0884) | Q714113 | Huang Chao | Chinese emperor
+839 | 888 | personen | 1 | Karel III de Dikke | Laatste keizer die bijna het hele Karolingische Rijk regeerde. | Q150712 | Charles the Fat | Emperor of the Carolingian Empire (839-888) (r. 881-887)
 ca.840 | 894 | personen | 1 | Svatopluk I | Heerser over het Groot-Moravische Rijk | Q437589 | Svatopluk I of Moravia | Ruler of Moravia
-849 | ca.899 | personen | 2 | Alfred de Grote | Koning der Angelsaksen | Q83476 | Alfred the Great | King of Wessex (r. 872–901)
+ca.849 | ca.899 | personen | 2 | Alfred de Grote | Koning der Angelsaksen | Q83476 | Alfred the Great | King of Wessex (r. 872–901)
 859 | 941 | personen | 1 | Rudaki | Dichter uit Iran (858-941) | Q312954 | Rudaki | Persian poet, the father of Persian poetry
-866 | 925 | personen | 2 | Muhammad ibn Zakarīya Rāzi | Wetenschapper uit Iran (865-925) | Q169234 | Abu Bakr al-Razi | Persian polymath, physician, chemist and philosopher (854-925)
+ca.865 | 925 | personen | 2 | Muhammad ibn Zakarīya Rāzi | Wetenschapper uit Iran (865-925) | Q169234 | Abu Bakr al-Razi | Persian polymath, physician, chemist and philosopher (854-925)
 ca.870 | 951 | personen | 2 | Al-Farabi | Filosoof en natuurkundige | Q160460 | Al-Farabi | 10th century Persian philosopher and jurist
 873 | 934 | personen | 1 | Abdullah al-Mahdi Billah | Schrijver uit Syrië (873-934) | Q307629 | Abd Allah al-Mahdi Billah | Isma'ili Imam and Fatimid Caliph from 909 to 934
 877 | 943 | personen | 1 | Taejo of Goryeo | Politicus uit Goryeo (877-943) | Q334312 | Taejo of Goryeo | Founder of the Goryeo Dynasty (877-943)
@@ -261,21 +261,21 @@ ca.870 | 951 | personen | 2 | Al-Farabi | Filosoof en natuurkundige | Q160460 | 
 ca.895 | 939 | personen | 1 | Athelstan van Engeland | Engels monarch (895-939) | Q170017 | Æthelstan | King of Wessex and first king of England (r. 924-939)
 912 | 973 | personen | 2 | Keizer Otto I de Grote | Oostfrankisch koning en Ottoons keizer, hertog van Sachsen (912-973) | Q43915 | Otto the Great | Holy Roman Emperor from 962 to 973
 927 | 976 | personen | 1 | Song Taizu | Commandant uit Song-dynastie (927-976) | Q7471 | Emperor Taizu of Song | Founding emperor of the Song Dynasty (reigned 960–976)
-936 | 1010 | personen | 1 | Abu al-Qasim al-Zahravi | Chirurg uit Kalifaat van Córdoba (936-1013) | Q311495 | Al-Zahrawi | Arab Andalusian physician, surgeon and chemist (936–1013)
+ca.936 | 1013 | personen | 1 | Abu al-Qasim al-Zahravi | Chirurg uit Kalifaat van Córdoba (936-1013) | Q311495 | Al-Zahrawi | Arab Andalusian physician, surgeon and chemist (936–1013)
 940 | ca.1020 | personen | 2 | Ferdowsi | Dichter uit Iran (940-1020) | Q43459 | Ferdowsi | Persian poet, author of Shahnameh (940–1020)
-ca.942 | 972 | personen | 1 | Svjatoslav I van Kiev |  | Q1058572 | Sviatoslav I | Prince of Kiev
+ca.942 | 972 | personen | 1 | Svjatoslav I van Kiev | Vorst van Kiev die het rijk van de Chazaren ten val bracht. | Q1058572 | Sviatoslav I | Prince of Kiev
 947 | 1014 | personen | 1 | Raja Raja Chola I | Indiaas koning (947-1014) | Q2128757 | Rajaraja I | Chola Emperor
 958 | 1025 | personen | 1 | Basileios II Boulgaroktonos | Keizer uit Byzantijnse Rijk (958-1025) | Q41833 | Basil II | Byzantine Emperor from the Macedonian dynasty
-958 | 1015 | personen | 1 | Vladimir van Kiev |  | Q14974 | Vladimir the Great | Grand Prince of Kiev
+ca.958 | 1015 | personen | 1 | Vladimir van Kiev | Grootvorst die het Kievse Rijk tot het christendom bekeerde. | Q14974 | Vladimir the Great | Grand Prince of Kiev
 ca.965 | 1039 | personen | 2 | Alhazen | Arabisch astronoom en wiskundige (965-1040) | Q11104 | Ibn al-Haytham | Arab physicist, mathematician and astronomer (c. 965 – c. 1040)
-967 | 1025 | personen | 1 | Bolesław I van Polen | Pools politicus (967-1025) | Q53436 | Bolesław I the Brave | First King of Poland (967–1025)
+ca.967 | 1025 | personen | 1 | Bolesław I van Polen | Pools politicus (967-1025) | Q53436 | Bolesław I the Brave | First King of Poland (967–1025)
 971 | 1030 | personen | 1 | Mahmud van Ghazni | Koning uit Ghaznaviden (971-1030) | Q189271 | Mahmud of Ghazni | Sultan of the Ghaznavid Empire from 998 to 1030
 ca.972 | ca.1020 | personen | 2 | Leif Eriksson | Ontdekkingsreiziger uit IJsland (970-1020) | Q42838 | Leif Erikson | Norse explorer (c. 970 – c. 1020)
-973 | 1048 | personen | 2 | Al-Biruni | Perzische Astronoom (973-1048) | Q11826 | Al-Biruni | 11th-century Khwarazmian scholar and polymath (973–1048)
+ca.973 | 1048 | personen | 2 | Al-Biruni | Perzische Astronoom (973-1048) | Q11826 | Al-Biruni | 11th-century Khwarazmian scholar and polymath (973–1048)
 ca.975 | 1038 | personen | 1 | Stefanus I van Hongarije | Hongaars monarch (0969-1038) | Q177903 | Stephen I of Hungary | 11th-century king of Hungary and saint
-978 | 1054 | personen | 1 | Jaroslav de Wijze | Vorst van het Kievse Rijk | Q188943 | Yaroslav the Wise | Grand Prince of Kiev from 1019 to 1054
+ca.978 | 1054 | personen | 1 | Jaroslav de Wijze | Vorst van het Kievse Rijk | Q188943 | Yaroslav the Wise | Grand Prince of Kiev from 1019 to 1054
 ca.978 | ca.1014 | personen | 2 | Murasaki Shikibu | Schrijft het Verhaal van Genji. | Q81731 | Murasaki Shikibu | Writes The Tale of Genji.
-980 | 1037 | personen | 2 | Avicenna | Perzisch arts en filosoof. | Q8011 | Avicenna | Persian physician and philosopher.
+ca.980 | 1037 | personen | 2 | Avicenna | Perzisch arts en filosoof. | Q8011 | Avicenna | Persian physician and philosopher.
 985 | 1021 | personen | 1 | Al-Hakim bi-Amr Allah | Schrijver uit Egypte (985-1021) | Q342137 | Al-Hakim bi-Amr Allah | 6th Fatimid caliph (r. 996–1021) and 16th Ismaili Imam
 ca.990 | 1063 | personen | 1 | Togrul Beg | Militair leider uit Seltsjoekenrijk (990–1063) | Q144565 | Tughril I | Founder of the Seljuk Empire (1037–1063)
 994 | 1035 | personen | 1 | Knoet de Grote | Deens monarch (????–1035) | Q134128 | Cnut | 11th-century King of Denmark, Norway, and England
@@ -294,8 +294,8 @@ ca.1040 | 1105 | personen | 1 | Rasji | Frans rabbijn (1040-1105) | Q26456 | Ras
 1048 | 1131 | personen | 2 | Omar Khayyám | Perzisch wiskundige, astronoom, filosoof, schrijver en dichter (1048-1131) | Q35900 | Omar Khayyam | Persian mathematician and poet (1048–1131)
 ca.1048 | 1099 | personen | 1 | Rodrigo Díaz de Vivar | Spaans Condottiero (1048-1099) | Q43958 | El Cid | 11th century Castilian nobleman and military leader
 1050 | 1106 | personen | 1 | Keizer Hendrik IV | Politicus uit Heilige Roomse Rijk (1050-1106) | Q60094 | Henry IV, Holy Roman Emperor | Holy Roman Emperor from 1084 to 1105
-1058 | 1111 | personen | 2 | Al-Ghazali | Perzische filosoof, theoloog, jurist en soefi (1058-1111) | Q9546 | Al-Ghazali | Persian Sunni Muslim scholar and mystic (c.1058–1111)
-1060 | 1100 | personen | 1 | Godfried van Bouillon | Hertog van Neder-Lotharingen | Q76721 | Godfrey of Bouillon | Medieval Frankish knight
+ca.1058 | 1111 | personen | 2 | Al-Ghazali | Perzische filosoof, theoloog, jurist en soefi (1058-1111) | Q9546 | Al-Ghazali | Persian Sunni Muslim scholar and mystic (c.1058–1111)
+ca.1060 | 1100 | personen | 1 | Godfried van Bouillon | Hertog van Neder-Lotharingen | Q76721 | Godfrey of Bouillon | Medieval Frankish knight
 1079 | 1142 | personen | 2 | Petrus Abaelardus | Schrijver uit Koninkrijk Frankrijk (1079-1142) | Q4295 | Peter Abelard | French scholastic philosopher, theologian and preeminent logician (c.1079-1142)
 1094 | 1150 | personen | 1 | Suryavarman II | Politicus uit Cambodja (?-1145) | Q313298 | Suryavarman II | Cambodian king (1094-1150)
 1095 | 1154 | personen | 1 | Rogier II van Sicilië | Politicus uit Graafschap Sicilië (1095-1154) | Q193901 | Roger II of Sicily | King of Sicily from 1130 to 1154
@@ -305,20 +305,20 @@ ca.1114 | ca.1185 | personen | 1 | Bhāskara II | Indiaas wiskundige (1114-1185)
 1118 | 1180 | personen | 1 | Manuel I Komnenos | Byzantijns keizer (1118-1180) | Q41610 | Manuel I Komnenos | Byzantine Emperor
 1122 | 1218 | personen | 1 | Jayavarman VII | Cambodjaans monarch (1125-1218) | Q335273 | Jayavarman VII | Cambodian king, considered by historians to be the most powerful Khmer monarch of all time
 1122 | 1190 | personen | 2 | Keizer Frederik I Barbarossa | Keizer van het Oost-Frankische Rijk of Heilig-Roomse Rijk (1122-1190) | Q79789 | Frederick Barbarossa | Holy Roman Emperor from 1155 to 1190
-1124 | 1204 | personen | 1 | Eleonora van Aquitanië | Hertogin van Aquitanië, koningin-gemalin van Frankrijk en vervolgens van Engeland (1122-1204) | Q178525 | Eleanor of Aquitaine | Queen consort of France; Queen consort of England; suo jure Duchess of Aquitaine; patroness
+ca.1124 | 1204 | personen | 1 | Eleonora van Aquitanië | Hertogin van Aquitanië, koningin-gemalin van Frankrijk en vervolgens van Engeland (1122-1204) | Q178525 | Eleanor of Aquitaine | Queen consort of France; Queen consort of England; suo jure Duchess of Aquitaine; patroness
 1126 | 1198 | personen | 2 | Averroes | Islamitische filosoof uit Andalusië | Q39837 | Averroes | Arab Andalusian Muslim writer and philosopher (1126–1198)
 1130 | 1200 | personen | 2 | Zhu Xi | Dichter uit Song-dynastie (1130-1200) | Q9397 | Zhu Xi | Chinese historian, neo-Confucian philosopher, poet, and politician during the Song dynasty (1130–1200)
 1133 | 1189 | personen | 2 | Hendrik II van Engeland | Graaf van Anjou, hertog van Normandië, hertog van Aquitanië (de iure uxoris), koning van Engeland | Q102140 | Henry II of England | King of England from 1154 to 1189
 1134 | 1196 | personen | 1 | Basava | Indiaas dichter (1134-1196) | Q771686 | Basava | 12th-century Hindu philosopher, statesman, Kannada Bhakti poet of Lingayatism
 ca.1135 | ca.1181 | personen | 1 | Chretien de Troyes | Frans schrijver | Q4302 | Chrétien de Troyes | 12th century French poet and trouvère
+ca.1137 | 1193 | personen | 2 | Saladin | Condottiero uit Irak (1138-1193) | Q8581 | Saladin | Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)
 1138 | 1204 | personen | 2 | Maimonides | Spaans rabbijn, rechtsgeleerde, filosoof en arts | Q127398 | Maimonides | Medieval Jewish philosopher from Spain (1135–1204)
-1138 | 1193 | personen | 2 | Saladin | Condottiero uit Irak (1138-1193) | Q8581 | Saladin | Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)
 ca.1141 | 1209 | personen | 2 | Nezami | Dichter uit Iran (1141-1209) | Q234908 | Nizami Ganjavi | Persian poet
-1144 | 1206 | personen | 1 | Muhammad Ghowri | Monarch uit Iran (1160–1206) | Q1647182 | Muhammad of Ghor | Ruler of Ghurid Sultanate from 1173 to 1206
+ca.1144 | 1206 | personen | 1 | Muhammad Ghowri | Monarch uit Iran (1160–1206) | Q1647182 | Muhammad of Ghor | Ruler of Ghurid Sultanate from 1173 to 1206
 1157 | 1199 | personen | 2 | Richard I van Engeland | Koning van Engeland, hertog van Normandië, Aquitanië, graaf van Potiers, Anjou (1157–1199) | Q42305 | Richard I of England | King of England from 1189 to 1199 (1157–1199)
 ca.1159 | 1192 | personen | 1 | Prithviraj Chauhan | Politicus | Q558219 | Prithviraj Chauhan | 12th century Indian king
 ca.1160 | 1216 | personen | 2 | Paus Innocentius III | Italiaans priester (?-1216) | Q128076 | Pope Innocent III | Head of the Catholic Church from 1198 to 1216
-ca.1162 | 1227 | personen | 3 | Dzjengis Khan |  | Q720 | Genghis Khan
+ca.1162 | 1227 | personen | 3 | Dzjengis Khan | Stichter van het Mongoolse Rijk. | Q720 | Genghis Khan | Founder of the Mongol Empire.
 1165 | 1240 | personen | 2 | Ibn Arabi | Filosoof uit Al-Andalus (1165-1240) | Q46420 | Ibn Arabi | Sufi scholar and Sunni philosopher (1165–1240)
 1165 | 1223 | personen | 1 | Filips II van Frankrijk | Koning van Frankrijk (1165-1223), regeerde van 1180 tot 1223 (1165-1223) | Q34428 | Philip II of France | King of France, and the first to be called by that title (1165–1223)
 1166 | 1216 | personen | 2 | Jan zonder Land | Koning van Engeland | Q129308 | John, King of England | King of England from 1199 to 1216
@@ -326,9 +326,9 @@ ca.1162 | 1227 | personen | 3 | Dzjengis Khan |  | Q720 | Genghis Khan
 ca.1170 | ca.1240 | personen | 2 | Fibonacci | Italiaans wiskundige | Q8763 | Fibonacci | Italian mathematician (c. 1170–c. 1240/50)
 ca.1175 | 1248 | personen | 1 | Subedei | Kan uit Mongolië (1176-1248) | Q162217 | Subutai | Primary military strategist and general under Genghis Khan and Ögedei Khan
 1179 | 1241 | personen | 1 | Snorri Sturluson | IJslands schrijver | Q102323 | Snorri Sturluson | Icelandic historian, poet and politician (AD 1179–1241)
-1182 | 1227 | personen | 1 | Jochi | Militair leider uit Yuan-dynastie (1181-1227) | Q186581 | Jochi | Military leader; eldest son of Genghis Khan
+ca.1182 | ca.1227 | personen | 1 | Jochi | Militair leider uit Yuan-dynastie (1181-1227) | Q186581 | Jochi | Military leader; eldest son of Genghis Khan
 1182 | 1226 | personen | 2 | Franciscus van Assisi | Stichter van de orde van Franciscanen (1181/1182–1226) | Q676555 | Francis of Assisi | Italian Catholic saint, friar, deacon and preacher and founder of the Franciscan Order (1181/2–1226)
-1186 | 1241 | personen | 1 | Ögedei Khan | Condottiero uit Mongolië (1186-1241) | Q7519 | Ögedei Khan | Khan of the Mongol Empire (c.1186-1241) (r. 1229-1241)
+ca.1186 | 1241 | personen | 1 | Ögedei Khan | Condottiero uit Mongolië (1186-1241) | Q7519 | Ögedei Khan | Khan of the Mongol Empire (c.1186-1241) (r. 1229-1241)
 1190 | 1241 | personen | 1 | Ivan Asen II | Soeverein uit Tweede Bulgaarse Rijk (1195-1241) | Q313427 | Ivan Asen II | Bulgarian ruler
 1194 | 1250 | personen | 2 | Keizer Frederik II | Koning van Sicilië, Duits koning en keizer van het Heilige Roomse Rijk (1195-1250) | Q130221 | Frederick II, Holy Roman Emperor | King of Sicily, Holy Roman Emperor (1194–1250, 1220–1250)
 1200 | 1253 | personen | 1 | Dogen | Japans filosoof | Q318064 | Dōgen | Japanese Zen Buddhist teacher (1200-1253)
@@ -340,50 +340,50 @@ ca.1205 | ca.1255 | personen | 1 | Batu Khan | Kan uit Yuan-dynastie (1205-1255)
 ca.1210 | 1292 | personen | 2 | Saadi | Dichter uit Iran (1184-1291) | Q170302 | Saadi Shirazi | Persian poet
 1214 | 1270 | personen | 2 | Lodewijk IX van Frankrijk | Frans koning van Frankrijk (1214-1270) | Q346 | Louis IX of France | King of France from 1226 to 1270 (1214–1270)
 1215 | 1294 | personen | 2 | Koeblai Khan | Keizer uit Yuan-dynastie (1215-1294) | Q7523 | Kublai Khan | Founding emperor of the Yuan dynasty, grandson of Genghis Khan (1215–1294)
-1217 | 1265 | personen | 1 | Hulagu | Mongoolse ilkhan (1217-1265) | Q177320 | Hulegu Khan | Western Asian Mongol ruler (c. 1217–1265)
-1220 | 1263 | personen | 1 | Alexander Nevski | Grootvorst | Q174044 | Alexander Nevsky | Political and military figure of Kievan Rus' (1246–1263)
+ca.1217 | 1265 | personen | 1 | Hulagu | Mongoolse ilkhan (1217-1265) | Q177320 | Hulegu Khan | Western Asian Mongol ruler (c. 1217–1265)
 1221 | 1274 | personen | 1 | Bonaventura | Italiaanse franciscaanse theoloog en filosoof | Q43746 | Bonaventure | Franciscan, bishop, cardinal, Doctor of the Church, Catholic saint (1221–1274)
-1223 | 1277 | personen | 1 | Baibars | Politicus uit Egypte (1223-1277) | Q192960 | Baybars | 4th Sultan of Egypt from 1260 to 1277
-1225 | 1274 | personen | 2 | Thomas van Aquino | Italiaans filosoof en theoloog (1225-1274) | Q9438 | Thomas Aquinas | Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (1225–1274)
+1221 | 1263 | personen | 1 | Alexander Nevski | Grootvorst | Q174044 | Alexander Nevsky | Political and military figure of Kievan Rus' (1246–1263)
+ca.1223 | 1277 | personen | 1 | Baibars | Politicus uit Egypte (1223-1277) | Q192960 | Baybars | 4th Sultan of Egypt from 1260 to 1277
+ca.1225 | 1274 | personen | 2 | Thomas van Aquino | Italiaans filosoof en theoloog (1225-1274) | Q9438 | Thomas Aquinas | Italian Dominican friar, philosopher, Catholic priest, and Doctor of the Church (1225–1274)
 1228 | 1300 | personen | 1 | Tran Hung Dao | Militair leider uit Vietnam (1228-1300) | Q511375 | Trần Hưng Đạo | Vietnamese prince, military general of Trần dynasty
-1233 | 1278 | personen | 1 | An-Nawawi | Muhaddith uit Mamelukken-sultanaat Caïro (1233-1278) | Q293571 | Al-Nawawi | Sunni Shafi'ite jurist and hadith scholar (1233–1277)
-1235 | 1303 | personen | 2 | Paus Bonifatius VIII | Leider Rooms-Katholieke Kerk (1294-1303) | Q134646 | Pope Boniface VIII | Pope of the Catholic Church from 1294 to 1303
+ca.1230 | 1303 | personen | 2 | Paus Bonifatius VIII | Leider Rooms-Katholieke Kerk (1294-1303) | Q134646 | Pope Boniface VIII | Pope of the Catholic Church from 1294 to 1303
+1233 | 1277 | personen | 1 | An-Nawawi | Muhaddith uit Mamelukken-sultanaat Caïro (1233-1278) | Q293571 | Al-Nawawi | Sunni Shafi'ite jurist and hadith scholar (1233–1277)
 1238 | 1317 | personen | 1 | Madhvacharya | Indiaas filosoof (1199-1278) | Q335371 | Madhvacharya | 13th-century Hindu Dvaita philosopher
 1239 | 1307 | personen | 2 | Eduard I van Engeland | Engels monarch (1239-1307) | Q57798 | Edward I | King of England from 1272 to 1307
-1239 | 1298 | personen | 1 | Ramkhamhaeng | Schrijver uit Thailand (1239-1298) | Q349249 | Ramkhamhaeng | Ruler of Sukhothai
+ca.1239 | 1298 | personen | 1 | Ramkhamhaeng | Schrijver uit Thailand (1239-1298) | Q349249 | Ramkhamhaeng | Ruler of Sukhothai
 1253 | 1325 | personen | 1 | Amir Khusrow | Indiaas dichter (1253-1325) | Q207817 | Amir Khusrau | Indian poet, writer, singer and scholar (1253–1325)
-1254 | 1324 | personen | 2 | Marco Polo |  | Q6101 | Marco Polo
-1258 | 1326 | personen | 2 | Osman I | Politicus uit Ottomaanse Rijk (1258-1326) | Q83100 | Osman I | Founder of the Ottoman Empire (died 1323/4)
+ca.1254 | 1324 | personen | 2 | Marco Polo | Koopman uit Venetië, bekend van zijn reisverhaal over China. | Q6101 | Marco Polo | Merchant from Venice, known for the account of his travels to China.
+ca.1258 | ca.1324 | personen | 2 | Osman I | Politicus uit Ottomaanse Rijk (1258-1326) | Q83100 | Osman I | Founder of the Ottoman Empire (died 1323/4)
 1263 | 1328 | personen | 1 | Ahmad ibn Tajmijja | Theoloog uit Mamelukken-sultanaat Caïro (1263-1328) | Q491558 | Ibn Taymiyya | Islamic scholar, jurist and philosopher (1263–1328)
 1265 | 1321 | personen | 3 | Dante Alighieri | Schrijft de Goddelijke Komedie. | Q1067 | Dante Alighieri | Writes the Divine Comedy.
-1266 | 1316 | personen | 1 | Alauddin Khalji | Politicus | Q335362 | Alauddin Khalji | 13th Sultan of the Delhi Sultanate and 2nd from the Khalji dynasty (1266-1316)
+ca.1266 | 1316 | personen | 1 | Alauddin Khalji | Politicus | Q335362 | Alauddin Khalji | 13th Sultan of the Delhi Sultanate and 2nd from the Khalji dynasty (1266-1316)
 1266 | 1308 | personen | 1 | Johannes Duns Scotus | Filosoof uit Schotland (1265-1308) | Q190089 | Duns Scotus | Priest, friar, philosopher, theologian, college teacher
-1267 | 1337 | personen | 2 | Giotto di Bondone | Italiaans schilder en architect | Q7814 | Giotto | Italian painter and architect (c. 1267–1337)
+ca.1267 | 1337 | personen | 2 | Giotto di Bondone | Italiaans schilder en architect | Q7814 | Giotto | Italian painter and architect (c. 1267–1337)
 1268 | 1314 | personen | 2 | Filips IV van Frankrijk | Frans heerser (1268-1314) | Q130969 | Philip IV of France | King of France from 1285 to 1314 (1268–1314)
 1274 | 1329 | personen | 1 | Robert I van Schotland | Koning van Schotland (1274-1329) | Q187312 | Robert the Bruce | King of Scotland (1306–1329)
-ca.1275 | 1341 | personen | 1 | Gediminas |  | Q244852 | Gediminas | Grand Duke of Lithuania (1316-1341)
+ca.1275 | 1341 | personen | 1 | Gediminas | Grootvorst van Litouwen die zijn land tot een grote macht maakte. | Q244852 | Gediminas | Grand Duke of Lithuania (1316-1341)
 ca.1280 | ca.1337 | personen | 2 | Mansa Musa | Koning van Mali, mogelijk de rijkste mens ooit. | Q309333 | Mansa Musa | King of Mali, possibly the richest person ever.
-1284 | 1341 | personen | 1 | Al-Nasir Muhammad | Monarch uit Egypte (1285-1341) | Q293505 | Al-Nasir Muhammad | Sultan of Egypt from 1293 to 1294
-ca.1287 | ca.1349 | personen | 2 | Willem van Ockham | Brits filosoof | Q43936 | William of Ockham | English Franciscan friar and theologian (c.1287–1347)
-1290 | 1364 | personen | 1 | Gajah Mada | Politicus uit Indonesië (1290-1364) | Q49329 | Gajah Mada | Prime minister of the Majapahit Empire (1290-1364)
-1300 | 1377 | personen | 1 | Guillaume de Machault | Frans auteur | Q200580 | Guillaume de Machaut | Medieval French composer and poet (c. 1300–1377)
+1285 | 1341 | personen | 1 | Al-Nasir Muhammad | Monarch uit Egypte (1285-1341) | Q293505 | Al-Nasir Muhammad | Sultan of Egypt from 1293 to 1294
+ca.1287 | 1347 | personen | 2 | Willem van Ockham | Brits filosoof | Q43936 | William of Ockham | English Franciscan friar and theologian (c.1287–1347)
+ca.1290 | ca.1364 | personen | 1 | Gajah Mada | Politicus uit Indonesië (1290-1364) | Q49329 | Gajah Mada | Prime minister of the Majapahit Empire (1290-1364)
+ca.1300 | 1377 | personen | 1 | Guillaume de Machault | Frans auteur | Q200580 | Guillaume de Machaut | Medieval French composer and poet (c. 1300–1377)
 1304 | 1374 | personen | 2 | Francesco Petrarca | Italiaans schrijver (1304-1374) | Q1401 | Petrarch | Italian scholar and poet (1304-1374)
 1304 | ca.1369 | personen | 2 | Ibn Battuta | Reisde zo'n 120.000 km door de islamitische wereld en verder. | Q7331 | Ibn Battuta | Travelled some 120,000 km through the Islamic world and beyond.
-1308 | 1355 | personen | 1 | Stefan Uroš IV Dušan | Heerser van Servië en Griekenland | Q207303 | Stefan Dušan | Emperor of Serbia 1331–1355
+ca.1308 | 1355 | personen | 1 | Stefan Uroš IV Dušan | Heerser van Servië en Griekenland | Q207303 | Stefan Dušan | Emperor of Serbia 1331–1355
 1310 | 1370 | personen | 1 | Casimir III van Polen | Pools politicus (1310-1370) | Q53457 | Casimir III the Great | King of Poland from 1333 to 1370
 1312 | 1377 | personen | 2 | Eduard III van Engeland | Engelse koning (1312-1377) | Q129247 | Edward III | King of England from 1327 to 1377
 1313 | 1375 | personen | 2 | Giovanni Boccaccio | Italiaans schrijver (1313–1375) | Q1402 | Giovanni Boccaccio | Italian author and poet (1313–1375)
-1314 | 1344 | personen | 1 | Amda Seyon I | Politicus | Q460342 | Amda Seyon I | Emperor of Ethiopia,
+reg.1314 | 1344 | personen | 1 | Amda Seyon I | Politicus | Q460342 | Amda Seyon I | Emperor of Ethiopia,
 1316 | 1378 | personen | 1 | Keizer Karel IV | Keizer van het Heilig Roomse Rijk | Q155669 | Charles IV, Holy Roman Emperor | Holy Roman Emperor
 ca.1320 | 1384 | personen | 2 | John Wyclif | Theoloog uit Koninkrijk Engeland (1320-1384) | Q173893 | John Wycliffe | English theologian and dissident in the Roman Catholic Church
-1326 | 1389 | personen | 2 | Khwajeh Shams Al-din Muhammad Hafez-e Shiraz | Perzische dichter en mysticus (1325-1389) | Q6240 | Hafez | Persian poet and mystic (1325–1389)
+ca.1325 | ca.1390 | personen | 2 | Khwajeh Shams Al-din Muhammad Hafez-e Shiraz | Perzische dichter en mysticus (1325-1389) | Q6240 | Hafez | Persian poet and mystic (1325–1389)
 1326 | 1382 | personen | 1 | Lodewijk I van Hongarije | Hongaars monarch (1326-1382) | Q53998 | Louis I of Hungary | King of Hungary, Poland and Croatia
 1328 | 1398 | personen | 1 | Hongwu | Chinees keizer (1328–1398) | Q9957 | Hongwu Emperor | Founding emperor of China's Ming dynasty; ruled 1368–1398
 1332 | 1406 | personen | 2 | Ibn Khaldun | Antropoloog uit Tunesië (1332-1406) | Q9294 | Ibn Khaldun | Historiographer and historian
 1335 | 1408 | personen | 1 | Taejo van Joseon | Militair en monarch van de Koreaanse Joseondynastie | Q378483 | Taejo of Joseon | The first king of Joseon Dynasty in Korean history
 1336 | 1405 | personen | 2 | Timoer Lenk | Turks krijger (1336–1405) | Q8462 | Timur | The founder of the Timurid Empire (1370–1405)
 ca.1337 | ca.1410 | personen | 1 | Jean Froissart | Frans schrijver | Q315000 | Jean Froissart | French writer
-1342 | 1406 | personen | 1 | Tochtamysj | Mongools Khan van de Witte Horde | Q309585 | Tokhtamysh | Khan of the Golden Horde
+ca.1342 | 1406 | personen | 1 | Tochtamysj | Mongools Khan van de Witte Horde | Q309585 | Tokhtamysh | Khan of the Golden Horde
 ca.1343 | 1400 | personen | 2 | Geoffrey Chaucer | Engelse schrijver en dichter (1343-1400) | Q5683 | Geoffrey Chaucer | 14th century English poet and author (1343–1400)
 ca.1350 | 1430 | personen | 1 | Vytautas | Grootvorst van Litouwen | Q218186 | Vytautas the Great | Grand Duke of Lithuania
 1353 | 1412 | personen | 1 | Margaretha I van Denemarken | Koningin van Denemarken, Noorwegen en Zweden (1353-1412) | Q202266 | Margaret I of Denmark | Queen of Denmark, Norway, and Sweden
@@ -394,10 +394,9 @@ ca.1363 | ca.1443 | personen | 1 | Zeami Motokiyo | Japans acteur | Q169352 | Ze
 1364 | 1430 | personen | 1 | Christine de Pizan | Schrijfster en politiek denker in middeleeuws Frankrijk | Q234816 | Christine de Pizan | French poet and author (1364 – c. 1430)
 1368 | 1437 | personen | 1 | Keizer Sigismund | Duits monarch (1368-1437) | Q57124 | Sigismund, Holy Roman Emperor | Monarch from the House of Luxemburg (1368-1437)
 ca.1370 | 1415 | personen | 2 | Johannes Hus | Theoloog en filosoof uit Tsjechië (1369-1415) | Q43977 | Jan Hus | Czech theologian, philosopher and preacher (1369-1415)
-1371 | 1433 | personen | 2 | Zheng He | Ontdekkingsreiziger uit China (1371-1433) | Q7333 | Zheng He | Chinese mariner, explorer, and diplomat
+1371 | ca.1433 | personen | 2 | Zheng He | Ontdekkingsreiziger uit China (1371-1433) | Q7333 | Zheng He | Chinese mariner, explorer, and diplomat
 1377 | 1446 | personen | 1 | Filippo Brunelleschi | Architect, ingenieur, goudsmid en beeldhouwer uit de Italiaanse renaissance (1377–1446) | Q174330 | Filippo Brunelleschi | Italian architect, sculptor and engineer
-1380 | 1460 | personen | 1 | Pachacuti | Politicus | Q213758 | Pachacuti | 11th Inca Emperor
-1384 | 1433 | personen | 1 | Lê Lợi | Soeverein uit Vietnam (1384-1433) | Q1195391 | Lê Lợi | Founding Emperor of the Later Lê dynasty
+1385 | 1433 | personen | 1 | Lê Lợi | Soeverein uit Vietnam (1384-1433) | Q1195391 | Lê Lợi | Founding Emperor of the Later Lê dynasty
 ca.1386 | 1466 | personen | 2 | Donatello | Italiaans kunstschilder (1386–1466) | Q37562 | Donatello | Early Renaissance Italian sculptor (1386–1466)
 1386 | 1422 | personen | 2 | Hendrik V van Engeland | Engelse koning | Q131581 | Henry V of England | King of England from 1413 to 1422
 1389 | 1464 | personen | 1 | Cosimo de' Medici de Oude | Italiaans politicus (1389–1464) | Q48544 | Cosimo de' Medici | First ruler of the Medici political dynasty (1389–1464)
@@ -406,24 +405,25 @@ ca.1390 | 1441 | personen | 2 | Jan van Eyck | Zuid-Nederlands kunstschilder (13
 1394 | 1449 | personen | 1 | Ulug Bey | Iraans-Oezbeekse heerser en astronoom (1394–1449) | Q486088 | Ulugh Beg | Timurid sultan, astronomer and mathematician (1394–1449)
 1397 | 1474 | personen | 1 | Guillaume Dufay | Brabants componist (1397-1474) | Q207717 | Guillaume Du Fay | Composer of the Renaissance (1397–1474)
 1397 | 1450 | personen | 1 | Sejong de Grote van Joseon | Politicus uit Joseondynastie | Q37682 | Sejong the Great | Fourth king of Joseon (Korea), creator of Hangul
-1398 | 1469 | personen | 1 | Motecuhzoma I | De leider van de Azteken vanaf 1440 tot 1469 | Q13702 | Moctezuma I | Aztec emperor (1398–1469)
+ca.1398 | 1469 | personen | 1 | Motecuhzoma I | De leider van de Azteken vanaf 1440 tot 1469 | Q13702 | Moctezuma I | Aztec emperor (1398–1469)
 1399 | 1468 | personen | 1 | Zara Yaqob | Schrijver en keizer | Q147677 | Zara Yaqob | Emperor of Ethiopia
 ca.1400 | 1468 | personen | 2 | Johannes Gutenberg | Duits uitvinder en drukker (1400-1468) | Q8958 | Johannes Gutenberg | German inventor and craftsman (1400-1468)
 1401 | 1428 | personen | 1 | Masaccio | Italiaans kunstschilder (1401-1428) | Q5811 | Masaccio | Italian painter (1401–1428)
 1404 | 1472 | personen | 2 | Leon Battista Alberti | Italiaans schrijver en architect (1404-1472) | Q182046 | Leon Battista Alberti | Italian architect and writer (1404-1472)
-1405 | 1468 | personen | 2 | Skanderbeg | Albanese prins en militair (1405–1468), vorst van Albanië | Q160614 | Skanderbeg | Albanian noble and military commander (1405–1468)
+ca.1405 | 1468 | personen | 2 | Skanderbeg | Albanese prins en militair (1405–1468), vorst van Albanië | Q160614 | Skanderbeg | Albanian noble and military commander (1405–1468)
 1407 | 1456 | personen | 1 | Johannes Hunyadi | Hongaars politicus, Stadhouder van Transsylvanië, Regent van Hongarije | Q242688 | John Hunyadi | Regent-Governor of the Kingdom of Hungary, 1446–1453
 ca.1412 | 1431 | personen | 2 | Jeanne d'Arc | Nationale heldin van Frankrijk (1412–1431) | Q7226 | Joan of Arc | French folk heroine (1412–1431), military leader who crowned Charles VII and Roman Catholic saint, canonized 500 years after her death
 1414 | 1492 | personen | 2 | Dsjami | Dichter uit Tadzjikistan (1414-1492) | Q312458 | Jami | Persian poet (1414–1492)
-1420 | 1506 | personen | 1 | Sesshū Tōyō | Japans kunstschilder (1420-1506) | Q48514 | Sesshū Tōyō | Japanese artist (1420-1506)
+ca.1418 | 1471 | personen | 1 | Pachacuti | Politicus | Q213758 | Pachacuti | 11th Inca Emperor
+ca.1420 | 1506 | personen | 1 | Sesshū Tōyō | Japans kunstschilder (1420-1506) | Q48514 | Sesshū Tōyō | Japanese artist (1420-1506)
 1420 | 1498 | personen | 1 | Tomás de Torquemada | Spaans politicus | Q210735 | Tomás de Torquemada | Grand Inquisitor of Spain (1420-1498)
 1423 | 1483 | personen | 2 | Lodewijk XI van Frankrijk | Frans koning (1423-1483) | Q8058 | Louis XI | King of France from 1461 to 1483 (1423–1483)
-1431 | 1503 | personen | 2 | Paus Alexander VI | Paus | Q108316 | Pope Alexander VI | Pope of the Catholic Church 1492–1503 from the Borgia family (1430/32-1503)
-ca.1431 | 1476 | personen | 2 | Vlad Dracula | Soevereine uit Vorstendom Walachije (1431-1476) | Q43715 | Vlad the Impaler | 15th-century ruler of Wallachia
-1431 | 1463 | personen | 2 | François Villon | Dichter uit Koninkrijk Frankrijk (1431-1463) | Q849 | François Villon | French poet and criminal
+ca.1431 | 1503 | personen | 2 | Paus Alexander VI | Paus | Q108316 | Pope Alexander VI | Pope of the Catholic Church 1492–1503 from the Borgia family (1430/32-1503)
+ca.1431 | ca.1476 | personen | 2 | Vlad Dracula | Soevereine uit Vorstendom Walachije (1431-1476) | Q43715 | Vlad the Impaler | 15th-century ruler of Wallachia
+ca.1431 | 1463 | personen | 2 | François Villon | Dichter uit Koninkrijk Frankrijk (1431-1463) | Q849 | François Villon | French poet and criminal
 1432 | 1481 | personen | 2 | Mehmet II | Ottomaans monarch (1432-1481) | Q34503 | Mehmed II | Seventh Sultan of the Ottoman Empire (1444–1446, 1451–1481)
-1433 | 1504 | personen | 1 | Stefanus III van Moldavië | Soevereine uit Vorstendom Moldavië (1429-1504) | Q218134 | Stephen the Great | Prince of Moldavia from 1457 to 1504
-1440 | 1518 | personen | 2 | Kabir | Indiaas wever (1440-1518) | Q312551 | Kabir | 15th-century Indian mystic poet and saint
+ca.1433 | 1504 | personen | 1 | Stefanus III van Moldavië | Soevereine uit Vorstendom Moldavië (1429-1504) | Q218134 | Stephen the Great | Prince of Moldavia from 1457 to 1504
+ca.1440 | 1518 | personen | 2 | Kabir | Indiaas wever (1440-1518) | Q312551 | Kabir | 15th-century Indian mystic poet and saint
 1440 | 1505 | personen | 1 | Ivan III van Moskou | Moskovitisch politicus (1440-1505) | Q171185 | Ivan III of Russia | Grand Prince of Moscow and all Russia from 1462 to 1505
 1443 | 1538 | personen | 1 | Askia Mohammed I | Monarch uit Mali (1443-1538) | Q1771994 | Askia Muhammad I | Emperor of the Songhai empire
 1443 | 1513 | personen | 2 | Paus Julius II | Paus (1503–1513) | Q80516 | Pope Julius II | Pope of the Catholic Church from 1503 to 1513 (1443–1513)
@@ -431,40 +431,41 @@ ca.1431 | 1476 | personen | 2 | Vlad Dracula | Soevereine uit Vorstendom Walachi
 ca.1445 | 1510 | personen | 2 | Sandro Botticelli | Italiaans kunstschilder (1445–1510) | Q5669 | Sandro Botticelli | Italian painter (1445–1510)
 1449 | 1492 | personen | 2 | Lorenzo I de' Medici | Italiaans politicus (1449–1492) | Q177854 | Lorenzo de' Medici | Italian politician, literary man and humanist
 ca.1450 | 1516 | personen | 2 | Jheronimus Bosch | Nederlands kunstschilder en tekenaar (ca. 1450–1516) | Q130531 | Hieronymus Bosch | Painters in art (1450–1516)
-ca.1451 | 1506 | personen | 3 | Christoffel Columbus |  | Q7322 | Christopher Columbus
+ca.1451 | 1506 | personen | 3 | Christoffel Columbus | Zeevaarder uit Genua die in Spaanse dienst Amerika bereikte. | Q7322 | Christopher Columbus | Navigator from Genoa who reached the Americas in Spanish service.
 1451 | 1504 | personen | 2 | Isabella I van Castilië | Castilisch monarch (1451-1504) | Q45859 | Isabella I of Castile | Queen of the Crown of Castile, from 1474 to 1504; first queen of a dynastically-united Spain, from 1479 to 1504 (1451–1504)
-1452 | 1519 | personen | 4 | Leonardo da Vinci |  | Q762 | Leonardo da Vinci
+1452 | 1519 | personen | 4 | Leonardo da Vinci | Italiaans schilder, uitvinder en onderzoeker; maakte de Mona Lisa. | Q762 | Leonardo da Vinci | Italian painter, inventor and researcher; made the Mona Lisa.
 1452 | 1516 | personen | 2 | Ferdinand II van Aragon | Koning van Aragon, Sicilië, Napels en Valencia (1452-1516) | Q12860 | Ferdinand II of Aragon | King of Aragon, Sicily, Naples, and Valencia (1452-1516)
-1453 | 1515 | personen | 1 | Afonso de Albuquerque | Ontdekkingsreiziger uit Portugal (1453-1515) | Q204397 | Afonso de Albuquerque | Portuguese general, admiral, and statesman (1453–1515)
+ca.1453 | 1515 | personen | 1 | Afonso de Albuquerque | Ontdekkingsreiziger uit Portugal (1453-1515) | Q204397 | Afonso de Albuquerque | Portuguese general, admiral, and statesman (1453–1515)
 1454 | 1512 | personen | 2 | Amerigo Vespucci | Italiaans ontdekkingsreiziger (1454-1512) | Q47674 | Amerigo Vespucci | Florentine explorer, financier, navigator and cartographer
-1455 | 1521 | personen | 1 | Josquin Des Prez | Componist uit België (1450-1521) | Q143100 | Josquin des Prez | Composer of the Renaissance (c. 1450–1521)
+ca.1455 | 1521 | personen | 1 | Josquin Des Prez | Componist uit België (1450-1521) | Q143100 | Josquin des Prez | Composer of the Renaissance (c. 1450–1521)
 1459 | 1525 | personen | 1 | Jakob Fugger de Rijke | Duits bankier (1459-1525) | Q65103 | Jakob Fugger | German merchant (1459-1526)
 1459 | 1519 | personen | 1 | Keizer Maximiliaan I | Rooms keizer en aartshertog van Oostenrijk (1459-1519) | Q150726 | Maximilian I, Holy Roman Emperor | Holy Roman Emperor (1459-1519)
-1460 | 1521 | personen | 1 | Juan Ponce de León | Spaans ontdekkingsreiziger (1474-1521) | Q185974 | Juan Ponce de León | Spanish explorer and conquistador
-ca.1466 | 1536 | personen | 2 | Erasmus |  | Q43499 | Erasmus
-1466 | 1520 | personen | 1 | Motecuhzoma II | Leider van de Azteken | Q141791 | Moctezuma II | 9th tlatoani of Tenochtitlan and ruler of the Aztec Triple Alliance (1466-1520)
+ca.1466 | 1536 | personen | 2 | Erasmus | Humanist en geleerde uit Rotterdam, schrijver van Lof der Zotheid. | Q43499 | Erasmus | Humanist and scholar from Rotterdam, author of In Praise of Folly.
+ca.1466 | 1520 | personen | 1 | Motecuhzoma II | Leider van de Azteken | Q141791 | Moctezuma II | 9th tlatoani of Tenochtitlan and ruler of the Aztec Triple Alliance (1466-1520)
 1468 | ca.1520 | personen | 1 | Pedro Álvares Cabral | Ontdekkingsreiziger uit Portugal (1467-1520) | Q174432 | Pedro Álvares Cabral | Portuguese military commander and explorer (c.1467/8 – c.1521)
 1469 | 1539 | personen | 2 | Goeroe Nanak | Indiaas mysticus (1469-1539) | Q83322 | Guru Nanak | First Sikh Guru and founder of Sikhism
 1469 | 1527 | personen | 3 | Niccolò Machiavelli | Italiaans schrijver (1469–1527) | Q1399 | Niccolò Machiavelli | Florentine statesman, diplomat, and political theorist (1469–1527)
-1469 | 1524 | personen | 2 | Vasco da Gama | Ontdekkingsreiziger uit Portugal (1469-1525) | Q7328 | Vasco da Gama | Portuguese explorer (c. 1460s – 1524)
+ca.1469 | 1524 | personen | 2 | Vasco da Gama | Ontdekkingsreiziger uit Portugal (1469-1525) | Q7328 | Vasco da Gama | Portuguese explorer (c. 1460s – 1524)
 1470 | 1520 | personen | 2 | Selim I | Politicus uit Ottomaanse Rijk (1465-1520) | Q494660 | Selim I | 9th Sultan of the Ottoman Empire from 1512 to 1520
 1471 | 1529 | personen | 1 | Krishnadevaraya | Keizer uit Vijayanagararijk (1471-1529) | Q121235 | Krishnadevaraya | Sri Rajadhiraja Raja Parameswara Mooru Rayara Ganda Yavana Rajya Pratisthapanacharya Andhra Bhoja Kannada Rajya Rama Ramana Sri Krishnadevaraya Vijayanagara emperor from 1509 to 1529
 1471 | 1528 | personen | 2 | Albrecht Durer | Duits kunstenaar en humanist (1471–1528) | Q5580 | Albrecht Dürer | German painter, printmaker, mathematician, and theorist (1471–1528)
 1472 | 1529 | personen | 1 | Wang Yangming | Filosoof uit China (1472-1529) | Q378462 | Wang Yangming | Chinese philosopher and general (1472–1529)
-1473 | 1543 | personen | 2 | Copernicus |  | Q619 | Copernicus
-1475 | 1564 | personen | 2 | Michelangelo |  | Q5592 | Michelangelo
+1473 | 1543 | personen | 2 | Copernicus | Astronoom die de zon in het midden plaatste, niet de aarde. | Q619 | Copernicus | Astronomer who placed the Sun at the centre, not the Earth.
+ca.1474 | 1521 | personen | 1 | Juan Ponce de León | Spaans ontdekkingsreiziger (1474-1521) | Q185974 | Juan Ponce de León | Spanish explorer and conquistador
+1475 | 1564 | personen | 2 | Michelangelo | Italiaans beeldhouwer, schilder en architect; maakte de David. | Q5592 | Michelangelo | Italian sculptor, painter and architect; made the David.
 1475 | 1507 | personen | 1 | Cesare Borgia | Italiaans Condottiero (1475-1507) | Q187998 | Cesare Borgia | Duke of Romagna and former Catholic cardinal
 ca.1478 | 1546 | personen | 1 | Khair ad Din | Kaper uit Ottomaanse Rijk (1475-1546) | Q200582 | Hayreddin Barbarossa | Turkish admiral (1478–1546)
 ca.1478 | 1541 | personen | 2 | Francisco Pizarro | Conquistador uit Kroon van Castilië (1478–1541) | Q44741 | Francisco Pizarro | Spanish conquistador who conquered the Inca Empire
 1478 | 1535 | personen | 2 | Thomas More | Brits filosoof (1478-1535) | Q42544 | Thomas More | English statesman, lawyer and philosopher (1478–1535)
 ca.1480 | 1521 | personen | 2 | Ferdinand Magellaan | Portugees ontdekkingsreiziger (1480–1521) | Q1496 | Ferdinand Magellan | Portuguese explorer in the service of Spain
-1483 | 1546 | personen | 3 | Maarten Luther |  | Q9554 | Martin Luther
+1483 | 1546 | personen | 3 | Maarten Luther | Duitse theoloog die de Reformatie in gang zette. | Q9554 | Martin Luther | German theologian who set the Reformation in motion.
 1483 | 1530 | personen | 2 | Babur | Eerste Mughal-heerser (1483-1531) | Q797848 | Babur | Founder of the Mughal Empire (1526–1530)
 1483 | 1520 | personen | 2 | Rafaël Santi | Italiaanse kunstschilder en architect uit de renaissance (1483–1520) | Q5597 | Raphael | Italian painter and architect (1483–1520)
+1483 | 1556 | personen | 2 | Fuzûlî | Schrijver (1483-1556) | Q178379 | Fuzuli | 16th-century Azerbaijani poet
 1484 | 1566 | personen | 1 | Bartolomé de las Casas | Spaans schrijver | Q207416 | Bartolomé de las Casas | Spanish Dominican friar, historian, and social reformer (1474–1566)
 1484 | 1531 | personen | 2 | Huldrych Zwingli | Theoloog uit Zwitserland (1484–1531) | Q123034 | Huldrych Zwingli | Protestant Reformation leader in Switzerland, Swiss Reformed Church founder (1484-1531)
-1485 | 1547 | personen | 2 | Hernán Cortés | Spaans ontdekkingsreiziger (1485-1547) | Q7326 | Hernán Cortés | Spanish conquistador
-1486 | 1545 | personen | 1 | Sher Shah Suri |  | Q83680 | Sher Shah Suri | Founder of the Suri Empire in India (1472-1545)
+ca.1485 | 1547 | personen | 2 | Hernán Cortés | Spaans ontdekkingsreiziger (1485-1547) | Q7326 | Hernán Cortés | Spanish conquistador
+1486 | 1545 | personen | 1 | Sher Shah Suri | Heerser in Noord-India die de Mogols tijdelijk verdreef. | Q83680 | Sher Shah Suri | Founder of the Suri Empire in India (1472-1545)
 1486 | 1534 | personen | 1 | Chaitanya | Indiaas monnik (1486-1534) | Q870262 | Chaitanya Mahaprabhu | 15th century Indian Vaishnavite saint
 1487 | 1524 | personen | 1 | Ismail I | Soevereine uit Iran (1487-1524) | Q214559 | Ismail I | Founder and first shah of Safavid Iran
 1489 | 1556 | personen | 1 | Thomas Cranmer | Brits theoloog (1489-1556) | Q199894 | Thomas Cranmer | Leader of the English Reformation and Archbishop of Canterbury
@@ -476,13 +477,12 @@ ca.1490 | 1576 | personen | 2 | Titiaan | Italiaans kunstschilder | Q47551 | Tit
 1491 | 1547 | personen | 2 | Hendrik VIII van Engeland | Koning van Engeland van 1509 tot 1547 (1491–1547) | Q38370 | Henry VIII | King of England from 1509 to 1547 (1491–1547)
 1493 | 1541 | personen | 2 | Paracelsus | Zwitsers arts, theoloog, alchemist en astronoom | Q83428 | Paracelsus | Swiss physician, philosopher, theologian, and alchemist (c. 1493–1541)
 1494 | 1566 | personen | 2 | Süleyman I | Sultan van het Osmaanse Rijk (1494-1566) | Q8474 | Suleiman the Magnificent | The tenth and greatest Sultan of Ottoman Empire (1520–1566)
-ca.1494 | 1556 | personen | 2 | Fuzûlî | Schrijver (1483-1556) | Q178379 | Fuzuli | 16th-century Azerbaijani poet
 1494 | 1553 | personen | 2 | François Rabelais | Frans schrijver (1494-1553) | Q131018 | François Rabelais | 16th-century French writer and humanist (1494–1553)
 1494 | 1547 | personen | 2 | Frans I van Frankrijk | Koning van Frankrijk (1494-1547) | Q129857 | Francis I of France | King of France from 1515 to 1547 (1494-1547)
 1497 | 1560 | personen | 1 | Philipp Melanchthon | Duits reformator (1497-1560) | Q76325 | Philipp Melanchthon | German theologian and reformer (1497-1560)
-1497 | 1543 | personen | 1 | Hans Holbein de Jonge | Duits kunstschilder (1497-1543) | Q48319 | Hans Holbein the Younger | German artist and printmaker (1497–1543)
-1498 | 1546 | personen | 1 | Mirabai | Indiaas dichteres (1498-1546) | Q466330 | Mirabai | 16th-century Hindu mystic poet, saint and devotee of the god Krishna
-1500 | 1559 | personen | 1 | La Malinche | Personage uit folklore | Q230314 | La Malinche | Nahua woman who was the interpreter, advisor, and intermediary to Hernán Cortés
+ca.1497 | 1543 | personen | 1 | Hans Holbein de Jonge | Duits kunstschilder (1497-1543) | Q48319 | Hans Holbein the Younger | German artist and printmaker (1497–1543)
+ca.1498 | ca.1546 | personen | 1 | Mirabai | Indiaas dichteres (1498-1546) | Q466330 | Mirabai | 16th-century Hindu mystic poet, saint and devotee of the god Krishna
+ca.1500 | ca.1529 | personen | 1 | La Malinche | Personage uit folklore | Q230314 | La Malinche | Nahua woman who was the interpreter, advisor, and intermediary to Hernán Cortés
 1500 | 1558 | personen | 2 | Keizer Karel V | Keizer van het Heilige Roomse Rijk, koning van Spanje, heer der Nederlanden (1500-1558) | Q32500 | Charles V, Holy Roman Emperor | Holy Roman Emperor from 1519 to 1556 (1500–1558)
 ca.1500 | 1542 | personen | 1 | Hernando de Soto | Ontdekkingsreiziger | Q60040 | Hernando de Soto | Spanish explorer and conquistador
 ca.1500 | 1533 | personen | 1 | Atahualpa | Stamhoofd uit Inca's (1502-1533) | Q179577 | Atahualpa | Last Incan emperor
@@ -506,16 +506,16 @@ ca.1514 | 1572 | personen | 1 | John Knox | Theoloog uit Schotland (1513-24) | Q
 1516 | 1550 | personen | 1 | Tabinshwehti | Soevereine uit Myanmar (1516-1550) | Q981475 | Tabinshwehti | King of Burma
 1519 | 1589 | personen | 2 | Catharina de' Medici | Frans regentes (1519-1589) | Q131552 | Catherine de' Medici | Queen-consort and regent of France (1519–1589)
 ca.1520 | 1609 | personen | 1 | Jehoeda Löw | Duits rabbijn (1512-1609) | Q363513 | Judah Loew ben Bezalel | Czech rabbi
-1524 | 1580 | personen | 2 | Luís de Camões | Portugees schrijver | Q590 | Luís de Camões | 16th-century Portuguese poet
+ca.1524 | 1580 | personen | 2 | Luís de Camões | Portugees schrijver | Q590 | Luís de Camões | 16th-century Portuguese poet
 1525 | 1594 | personen | 2 | Giovanni Pierluigi da Palestrina | Italiaans componist (1525-1594) | Q179277 | Giovanni Pierluigi da Palestrina | Italian Renaissance composer (c. 1525–1594)
 ca.1525 | 1569 | personen | 2 | Pieter Bruegel de Oude | Zuid-Nederlands kunstschilder (1525–1569) | Q43270 | Pieter Bruegel the Elder | Flemish painter (1526–1569)
 1527 | 1598 | personen | 2 | Filips II van Spanje | Feodaal heerser van Aragon, Castillië, Portugal, Napels en Sicilië, laatste Heer der Nederlanden (1527-1598) | Q34417 | Philip II of Spain | King of Spain, Portugal, Naples and Sicily; King consort of England, lived 1527-1598
 1530 | 1584 | personen | 2 | Ivan IV | Eerste tsaar van de Russen (1530-1584) | Q7996 | Ivan the Terrible | Tsar of all Russia from 1547 to 1584
-1532 | 1623 | personen | 1 | Tulsidas | Indiaas dichter (1532-1623) | Q312976 | Tulsidas | Hindu saint and poet (1532–1623), author of the Ramcharitmanas and Hanuman Chalisa
+ca.1532 | ca.1623 | personen | 1 | Tulsidas | Indiaas dichter (1532-1623) | Q312976 | Tulsidas | Hindu saint and poet (1532–1623), author of the Ramcharitmanas and Hanuman Chalisa
 1533 | 1603 | personen | 2 | Elizabeth I van Engeland | Koningin van Engeland. | Q7207 | Elizabeth I of England | Queen of England.
 1533 | 1592 | personen | 2 | Michel de Montaigne | Frans filosoof (1533–1592) | Q41568 | Michel de Montaigne | French author, philosopher, and statesman (1533–1592)
 1533 | 1586 | personen | 1 | Stefanus Báthory | Hongaars politicus (1533-1586) | Q54030 | Stephen Báthory | King of Poland and Grand Duke of Lithuania, 1576–1586 (lived 1533-1586)
-1533 | 1584 | personen | 3 | Willem van Oranje |  | Q78454 | William of Orange
+1533 | 1584 | personen | 3 | Willem van Oranje | Leider van de Nederlandse Opstand tegen Spanje; vermoord in Delft. | Q78454 | William of Orange | Leader of the Dutch Revolt against Spain; murdered in Delft.
 1534 | 1582 | personen | 1 | Oda Nobunaga | Japans Daimyo (1534-1582) | Q171411 | Oda Nobunaga | Japanese samurai and warlord (1534–1582)
 1537 | 1598 | personen | 1 | Toyotomi Hideyoshi | Politicus uit Ashikaga-shogunaat (1536-1598) | Q187550 | Toyotomi Hideyoshi | Japanese samurai and daimyo (1537–1598)
 ca.1540 | 1596 | personen | 2 | Francis Drake | Ontdekkingsreiziger uit Koninkrijk Engeland (1540-1596) | Q36517 | Francis Drake | English sailor and privateer (c. 1540 – 1596)
@@ -524,15 +524,15 @@ ca.1540 | 1596 | personen | 2 | Francis Drake | Ontdekkingsreiziger uit Koninkri
 1542 | 1591 | personen | 1 | Johannes van het Kruis | Spaans heilige, mysticus, dichter en kerkleraar (1542-1591) | Q190388 | John of the Cross | Spanish mystic and Roman Catholic saint (1542–1591)
 1542 | 1587 | personen | 2 | Maria I van Schotland | Koningin van Schotland (1542-1587) | Q131412 | Mary, Queen of Scots | Queen of Scotland from 1542 to 1567 (1542–1587)
 1543 | 1616 | personen | 2 | Tokugawa Ieyasu | Shogun van het Tokugawa-shogunaat (1543-1616) | Q171977 | Tokugawa Ieyasu | Founder and first shogun of the Tokugawa shogunate of Japan (1543–1616)
-1544 | 1603 | personen | 1 | William Gilbert | Filosoof uit Engeland (1544-1603) | Q192706 | William Gilbert | English physician, physicist and natural philosopher (1544-1603)
+ca.1544 | 1603 | personen | 1 | William Gilbert | Filosoof uit Engeland (1544-1603) | Q192706 | William Gilbert | English physician, physicist and natural philosopher (1544-1603)
 1545 | 1598 | personen | 1 | Yi Sun-sin | Marineofficier uit Joseondynastie (1545-1598) | Q50184 | Yi Sun-sin | Korean (Joseon) naval commander (1545 – 1598)
-1545 | 1572 | personen | 1 | Túpac Amaru |  | Q296269 | Túpac Amaru | 4th and last Inca Emperor of the Kingdom of Vilcabamba
+1545 | 1572 | personen | 1 | Túpac Amaru | Laatste Incaheerser van Vilcabamba, door de Spanjaarden terechtgesteld. | Q296269 | Túpac Amaru | 4th and last Inca Emperor of the Kingdom of Vilcabamba
 1546 | 1601 | personen | 2 | Tycho Brahe | Deens astronoom | Q36620 | Tycho Brahe | Danish astronomer and alchemist, 1546–1601
 1547 | 1619 | personen | 1 | Johan van Oldenbarnevelt | Hollands raadpensionaris (1547–1619) | Q166623 | Johan van Oldenbarnevelt | Dutch statesman and revolutionary (1547-1619)
 1547 | 1616 | personen | 3 | Miguel de Cervantes | Schrijft Don Quichot. | Q5682 | Miguel de Cervantes | Writes Don Quixote.
 1548 | 1600 | personen | 2 | Giordano Bruno | Italiaans filosoof, wiskundige en astronoom | Q36330 | Giordano Bruno | Italian Dominican friar, philosopher and mathematician (1548–1600)
 1549 | 1603 | personen | 1 | Ahmad al-Mansur | Politicus uit Marokko (1549-1603) | Q400911 | Ahmad al-Mansur | Moroccan Sultan of the Saadi dynasty (1549-1603) (r.1578-1603)
-1550 | 1597 | personen | 1 | Willem Barentsz | Nederlands ontdekkingsreiziger (1550–1597) | Q133060 | Willem Barentsz | Dutch navigator, cartographer, and Arctic explorer (1550–1597)
+ca.1550 | 1597 | personen | 1 | Willem Barentsz | Nederlands ontdekkingsreiziger (1550–1597) | Q133060 | Willem Barentsz | Dutch navigator, cartographer, and Arctic explorer (1550–1597)
 1552 | 1608 | personen | 1 | Seonjo van Joseon | Monarch uit Joseondynastie | Q484359 | Seonjo of Joseon | 14th King of Joseon Dynasty in Korean history
 ca.1552 | 1599 | personen | 1 | Edmund Spenser | Engels dichter (1552–1599) | Q4352055 | Edmund Spenser | English poet (c. 1552–1599)
 1553 | 1610 | personen | 2 | Hendrik IV van Frankrijk | Koning van Frankrijk en Navarra (1553-1610) | Q936976 | Henry IV of France | King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-1610)
@@ -541,13 +541,13 @@ ca.1552 | 1599 | personen | 1 | Edmund Spenser | Engels dichter (1552–1599) | 
 1561 | 1626 | personen | 2 | Francis Bacon | Wetenschapper (1561-1626) | Q37388 | Francis Bacon | English philosopher and statesman (1561–1626)
 1562 | 1635 | personen | 2 | Lope de Vega | Spaans toneelschrijver (1562-1635) | Q165257 | Lope de Vega | Spanish playwright and poet (1562-1635)
 1563 | 1620 | personen | 1 | Wanli | Chinees keizer (1563-1620) | Q10061 | Wanli Emperor | Emperor of the Ming Dynasty (1563-1620)
-1564 | 1642 | personen | 3 | Galileo Galilei |  | Q307 | Galileo Galilei
-1564 | 1616 | personen | 3 | William Shakespeare |  | Q692 | William Shakespeare
+1564 | 1642 | personen | 3 | Galileo Galilei | Italiaans natuurkundige en astronoom die de manen van Jupiter ontdekte. | Q307 | Galileo Galilei | Italian physicist and astronomer who discovered the moons of Jupiter.
+1564 | 1616 | personen | 3 | William Shakespeare | Engels toneelschrijver en dichter van onder meer Hamlet. | Q692 | William Shakespeare | English playwright and poet, author of Hamlet among others.
 ca.1564 | 1593 | personen | 2 | Christopher Marlowe | Engels dichter en toneelschrijver | Q28975 | Christopher Marlowe | English dramatist, poet and translator (1564–1593)
 1566 | 1632 | personen | 1 | Sigismund III van Polen | Mecenas uit Grootvorstendom Litouwen (1566-1632) | Q52940 | Sigismund III Vasa | King of Poland, Grand Duke of Lithuania and king of the Polish–Lithuanian Commonwealth from 1587 until 1632 and King of Sweden from 1592 until 1599 (1566–1632)
 1566 | 1625 | personen | 2 | Jacobus I van Engeland | Koning van Schotland, Engeland en Ierland | Q79972 | James VI and I | King of Scotland from 1567 to 1625, King of England and Ireland from 1603 to 1625 (1566–1625)
 1567 | 1643 | personen | 2 | Claudio Monteverdi | Italiaans componist (1567-1643) | Q53068 | Claudio Monteverdi | Italian composer, string player, choirmaster, and priest (1567–1643)
-1571 | 1641 | personen | 1 | Sadr al-Din al-Shirazi | Filosoof uit Iran (1571-1636) | Q2010955 | Mulla Sadra | 17th-century Iranian Shia philosopher and theologian
+ca.1571 | ca.1640 | personen | 1 | Sadr al-Din al-Shirazi | Filosoof uit Iran (1571-1636) | Q2010955 | Mulla Sadra | 17th-century Iranian Shia philosopher and theologian
 1571 | 1630 | personen | 2 | Johannes Kepler | Duits natuurwetenschapper (1571–1630) | Q8963 | Johannes Kepler | German mathematician and astronomer (1571–1630)
 1571 | 1629 | personen | 2 | Abbas I van Perzië | Politicus uit Iran (1571-1629) | Q171349 | Abbas the Great | Shah of Safavid Iran (1587–1629)
 1571 | 1610 | personen | 2 | Caravaggio | Italiaans kunstschilder (1571–1610) | Q42207 | Caravaggio | Italian painter (1571–1610)
@@ -557,18 +557,18 @@ ca.1564 | 1593 | personen | 2 | Christopher Marlowe | Engels dichter en toneelsc
 1577 | 1640 | personen | 2 | Pieter Paul Rubens | Vlaamse barokschilder, tekenaar en diplomaat (1577–1640) | Q5599 | Peter Paul Rubens | Flemish painter (1577–1640)
 1578 | 1657 | personen | 2 | William Harvey | Bioloog uit Koninkrijk Engeland (1578-1657) | Q93128 | William Harvey | English physician (1578-1657)
 ca.1582 | 1663 | personen | 1 | Nzinga Mbande | Angolees politica (1583-1663) | Q467650 | Nzinga of Ndongo and Matamba | Ambundu queen in Angola (c. 1583–1663)
-1583 | 1645 | personen | 2 | Hugo de Groot |  | Q154959 | Hugo Grotius
-1583 | 1636 | personen | 1 | Iskandar Muda |  | Q375774 | Iskandar Muda | Sultan of Aceh
-1584 | 1645 | personen | 2 | Miyamoto Musashi | Japans schrijver (1584-1645) | Q193344 | Miyamoto Musashi | Japanese swordsman, philosopher, strategist, writer, artist, and rōnin (1584–1645)
+1583 | 1645 | personen | 2 | Hugo de Groot | Nederlands rechtsgeleerde, grondlegger van het volkenrecht. | Q154959 | Hugo Grotius | Dutch jurist, a founder of international law.
+ca.1583 | 1636 | personen | 1 | Iskandar Muda | Sultan onder wie Atjeh op het toppunt van zijn macht stond. | Q375774 | Iskandar Muda | Sultan of Aceh
+ca.1584 | 1645 | personen | 2 | Miyamoto Musashi | Japans schrijver (1584-1645) | Q193344 | Miyamoto Musashi | Japanese swordsman, philosopher, strategist, writer, artist, and rōnin (1584–1645)
 1585 | 1642 | personen | 2 | Kardinaal de Richelieu | Frans staatsman (1585–1642) | Q26702 | Cardinal Richelieu | French clergyman, cardinal, noble and statesman (1585-1642)
 1588 | 1679 | personen | 2 | Thomas Hobbes | Brits filosoof (1588–1679) | Q37621 | Thomas Hobbes | English philosopher (1588–1679)
 1592 | 1666 | personen | 2 | Shah Jahan | Monarch uit Mogolrijk (1592-1666) | Q83672 | Shah Jahan | The fifth Mughal Emperor from 1628 to 1658
 1592 | 1643 | personen | 1 | Hong Taiji | Chinees politicus | Q296367 | Hong Taiji | 1st emperor of the Qing Dynasty (1592-1643)
-1593 | 1653 | personen | 1 | Artemisia Gentileschi | Italiaans kunstschilder (1593-1653) | Q212657 | Artemisia Gentileschi | Italian Baroque painter (1593-1651)
+1593 | ca.1654 | personen | 1 | Artemisia Gentileschi | Italiaans kunstschilder (1593-1653) | Q212657 | Artemisia Gentileschi | Italian Baroque painter (1593-1651)
 1593 | 1645 | personen | 1 | Agung de Grote | Politicus uit Indonesië (1613-1645) | Q1771129 | Sultan Agung of Mataram | Sultan of Mataram (1593-1645)
 1594 | 1665 | personen | 2 | Nicolas Poussin | Frans kunstschilder (1594–1665) | Q41554 | Nicolas Poussin | French painter (1594-1665)
 1594 | 1632 | personen | 2 | Gustaaf II Adolf van Zweden | Zweeds koning en militair leider (1594-1632) | Q52938 | Gustavus Adolphus | Swedish king (regent 1611–1632) (1594–1632)
-1595 | 1657 | personen | 1 | Bohdan Chmelnytsky | Diplomaat uit Oekraïne (1595-1657) | Q203808 | Bohdan Khmelnytsky | Ukrainian military, political and statesman, Hetman of the Zaporizhzhya Army, head of Ukraine (1648–1657) during the Hetmanship
+ca.1595 | 1657 | personen | 1 | Bohdan Chmelnytsky | Diplomaat uit Oekraïne (1595-1657) | Q203808 | Bohdan Khmelnytsky | Ukrainian military, political and statesman, Hetman of the Zaporizhzhya Army, head of Ukraine (1648–1657) during the Hetmanship
 1596 | 1650 | personen | 3 | René Descartes | Woont lang in de Republiek; "Ik denk, dus ik ben". | Q9191 | René Descartes | Lives for years in the Dutch Republic; "I think, therefore I am".
 1598 | 1680 | personen | 1 | Gian Lorenzo Bernini | Italiaans beeldhouwer, architect en schilder (1598–1680) | Q160538 | Gian Lorenzo Bernini | Italian sculptor and architect (1598–1680)
 1599 | 1660 | personen | 2 | Diego Velázquez | Spaans kunstschilder (1599-1660) | Q297 | Diego Velázquez | Spanish painter (1599–1660)
@@ -578,7 +578,7 @@ ca.1582 | 1663 | personen | 1 | Nzinga Mbande | Angolees politica (1583-1663) | 
 1602 | 1661 | personen | 2 | Jules Mazarin | Frans kardinaal en diplomaat | Q166056 | Cardinal Mazarin | French cardinal and statesman
 1603 | 1659 | personen | 2 | Abel Tasman | Nederlands ontdekkingsreiziger (1603-1659) | Q42188 | Abel Tasman | Dutch seafarer, explorer and merchant (1603–1659)
 1605 | 1681 | personen | 1 | Nikon van Moskou | Russisch priester (1605-1681) | Q379587 | Patriarch Nikon of Moscow | 8th Patriarch of Moscow (1652–1666)
-1606 | 1669 | personen | 3 | Rembrandt |  | Q5598 | Rembrandt
+1606 | 1669 | personen | 3 | Rembrandt | Nederlands schilder en etser, maker van De Nachtwacht. | Q5598 | Rembrandt | Dutch painter and etcher, maker of The Night Watch.
 1607 | 1676 | personen | 1 | Michiel de Ruyter | Nederlandse admiraal van de Republiek der Zeven Verenigde Nederlanden (1607-1676) | Q316945 | Michiel de Ruyter | Dutch admiral (1607-1676)
 1607 | 1665 | personen | 2 | Pierre de Fermat | Frans jurist en wiskundige (1607–1665) | Q75655 | Pierre de Fermat | French mathematician and lawyer
 1608 | 1674 | personen | 2 | John Milton | Brits schrijver (1608-1674) | Q79759 | John Milton | English poet and civil servant (1608–1674)
@@ -590,16 +590,16 @@ ca.1582 | 1663 | personen | 1 | Nzinga Mbande | Angolees politica (1583-1663) | 
 1626 | 1689 | personen | 2 | Christina I van Zweden | Koningin van Zweden (1626-1689) | Q52937 | Christina, Queen of Sweden | Queen of Sweden, ruled from 1632 until abdication in 1654 (1626–1689)
 1626 | 1650 | personen | 1 | Willem II van Oranje | Nederlands stadhouder (1626–1650) | Q311455 | William II of Orange | Prince of Orange and Stadtholder of Holland (1626–1650)
 1627 | 1691 | personen | 2 | Robert Boyle | Natuurkundige uit Koninkrijk Engeland (1627-1691) | Q43393 | Robert Boyle | Anglo-Irish natural philosopher, chemist, physicist, and inventor (1627-1691)
-1627 | 1680 | personen | 1 | Shivaji | Leider van de Maratha's | Q239505 | Shivaji | Indian Maratha king and founder of the Maratha Swaraj (Empire)
 1628 | 1703 | personen | 2 | Charles Perrault | Frans schrijver (1628-1703) | Q128460 | Charles Perrault | French author (1628-1703)
 1629 | 1696 | personen | 2 | Jan III Sobieski | Koning van Polen en grootvorst Litouwen (1629–1696) | Q53454 | John III Sobieski | King of Poland and Grand Duke of Lithuania (1629–1696)
-1629 | 1695 | personen | 2 | Christiaan Huygens |  | Q39599 | Christiaan Huygens
+1629 | 1695 | personen | 2 | Christiaan Huygens | Nederlands natuurkundige, uitvinder van het slingeruurwerk. | Q39599 | Christiaan Huygens | Dutch physicist, inventor of the pendulum clock.
 1629 | 1676 | personen | 1 | Aleksej van Rusland | Tsaar van Rusland | Q7731 | Alexis of Russia | Tsar of Russia (1645–1676)
+1630 | 1680 | personen | 1 | Shivaji | Leider van de Maratha's | Q239505 | Shivaji | Indian Maratha king and founder of the Maratha Swaraj (Empire)
 1631 | 1700 | personen | 2 | John Dryden | Brits toneelschrijver (1631-1700) | Q213355 | John Dryden | 17th-century English poet and playwright (1631–1700)
-1632 | 1723 | personen | 2 | Antoni van Leeuwenhoek |  | Q43522 | Antonie van Leeuwenhoek
+1632 | 1723 | personen | 2 | Antoni van Leeuwenhoek | Delftenaar die met eigen microscopen als eerste bacteriën zag. | Q43522 | Antonie van Leeuwenhoek | Man from Delft who first saw bacteria, through his own microscopes.
 1632 | 1723 | personen | 2 | Christopher Wren | Architect uit Koninkrijk Engeland (1632-1723) | Q170373 | Christopher Wren | English architect (1632–1723)
 1632 | 1704 | personen | 2 | John Locke | Engels filosoof (1632-1704) | Q9353 | John Locke | English philosopher and physician (1632-1704)
-1632 | 1677 | personen | 2 | Spinoza |  | Q35802 | Spinoza
+1632 | 1677 | personen | 2 | Spinoza | Filosoof uit Amsterdam, schrijver van de Ethica. | Q35802 | Spinoza | Philosopher from Amsterdam, author of the Ethics.
 1632 | 1675 | personen | 2 | Johannes Vermeer | Nederlands kunstschilder (1632–1675) | Q41264 | Johannes Vermeer | Dutch painter (1632–1675)
 1635 | 1703 | personen | 2 | Robert Hooke | Engelse wetenschapper (1635-1703) | Q46830 | Robert Hooke | English natural philosopher, architect and polymath (1635 — 1703)
 1638 | 1715 | personen | 2 | Lodewijk XIV van Frankrijk | Koning van Frankrijk (1638-1715) | Q7742 | Louis XIV | King of France and Navarre from 1643 to 1715 (1638-1715)
@@ -607,7 +607,7 @@ ca.1582 | 1663 | personen | 1 | Nzinga Mbande | Angolees politica (1583-1663) | 
 1640 | 1705 | personen | 1 | Keizer Leopold I | Keizer van het Heilige Roomse Rijk (1640-1705) | Q150494 | Leopold I, Holy Roman Emperor | Holy Roman Emperor (1658-1705), King of Hungary and Croatia and King of Bohemia (lived 1640-1705)
 1642 | 1707 | personen | 1 | Shitao | Kunstschilder uit China (1642-1707) | Q469439 | Shitao | Chinese painter and poet (1642-1707)
 1642 | 1693 | personen | 1 | Mehmet IV | Sultan uit Ottomaanse Rijk (1642-1693) | Q170514 | Mehmed IV | 19th Sultan of the Ottoman Empire (1648–1687)
-1643 | 1727 | personen | 4 | Isaac Newton |  | Q935 | Isaac Newton
+1643 | 1727 | personen | 4 | Isaac Newton | Engels natuurkundige van de bewegingswetten en de zwaartekracht. | Q935 | Isaac Newton | English physicist of the laws of motion and gravity.
 ca.1644 | 1737 | personen | 1 | Antonio Stradivari | Italiaans luthier (1644-1737) | Q182011 | Antonio Stradivari | Italian stringed instrument maker (1643/1649-1737)
 1644 | 1694 | personen | 2 | Matsuo Basho | Japans schrijver (1644-1694) | Q5676 | Matsuo Bashō | Japanese poet（1644-1694）
 1646 | 1716 | personen | 2 | Gottfried Wilhelm Leibniz | Duits wiskundige en filosoof (1646-1716) | Q9047 | Gottfried Wilhelm Leibniz | German mathematician and philosopher (1646–1716)
@@ -634,17 +634,17 @@ ca.1680 | 1718 | personen | 1 | Zwartbaard | Brits piraat (1680-1718) | Q213518 
 1684 | 1721 | personen | 1 | Antoine Watteau | Frans kunstschilder (1684-1721) | Q183221 | Antoine Watteau | French painter (1684-1721)
 1685 | 1759 | personen | 2 | Georg Friedrich Händel | Duits-Brits componist (1685-1759) | Q7302 | George Frideric Handel | German-British Baroque composer (1685–1759)
 1685 | 1753 | personen | 2 | George Berkeley | Filosoof uit Koninkrijk Ierland (1685-1753) | Q82049 | George Berkeley | Irish idealist philosopher and Anglican bishop (1685–1753)
-1685 | 1750 | personen | 2 | Johann Sebastian Bach |  | Q1339 | Johann Sebastian Bach
+1685 | 1750 | personen | 2 | Johann Sebastian Bach | Duits componist van onder meer de Matthäus-Passion. | Q1339 | Johann Sebastian Bach | German composer of the St Matthew Passion, among others.
 1688 | 1747 | personen | 1 | Nadir Sjah Afshar | Politicus uit Iran (1688-1747) | Q192868 | Nader Shah | Shah of Iran (r. 1736–47) and founder of the Afsharid dynasty
 1688 | 1744 | personen | 2 | Alexander Pope | Brits auteur en dichter (1688-1744) | Q164047 | Alexander Pope | English poet (1688–1744)
 1688 | 1740 | personen | 1 | Frederik Willem I van Pruisen | Pruisisch monarch (1688-1740) | Q105013 | Frederick William I of Prussia | King of Prussia (1688-1740)
 1689 | 1755 | personen | 2 | Charles de Montesquieu | Frans filosoof (1689-1755) | Q15975 | Montesquieu | French philosopher (1689–1755)
 1694 | 1778 | personen | 3 | Voltaire | Frans auteur, historicus en filosoof uit de 18e eeuw (1694–1778) | Q9068 | Voltaire | French writer, historian and philosopher (1694–1778)
 1697 | 1764 | personen | 1 | William Hogarth | Brits kunstschilder (1697-1764) | Q171344 | William Hogarth | English painter, printmaker, pictorial satirist, social critic and editorial cartoonist (1697-1764)
-1698 | 1760 | personen | 1 | Yisroel ben Eliezer | Pools rabbijn (1698-1760) | Q319062 | Baal Shem Tov | Polish founder of Hasidic Judaism (1698–1760)
 1699 | 1782 | personen | 1 | Sebastião de Melo | Portugees politicus (1699–1782) | Q319511 | Sebastião José de Carvalho e Melo, 1st Marquis of Pombal | Portuguese noble and diplomat (1699–1782)
 1700 | 1782 | personen | 2 | Daniel Bernoulli | Zwitsers wiskundige | Q122366 | Daniel Bernoulli | Swiss mathematician and physicist (1700-1782)
-1703 | 1792 | personen | 1 | Mohammed ibn Abdul-Wahhab | Theoloog uit Saoedi-Arabië (1703-1792) | Q69351 | Muhammad ibn Abd al-Wahhab | Islamic Saudi scholar, jurist and eponym of Wahhabi movement (1703–1792)
+ca.1700 | 1760 | personen | 1 | Yisroel ben Eliezer | Pools rabbijn (1698-1760) | Q319062 | Baal Shem Tov | Polish founder of Hasidic Judaism (1698–1760)
+ca.1703 | 1792 | personen | 1 | Mohammed ibn Abdul-Wahhab | Theoloog uit Saoedi-Arabië (1703-1792) | Q69351 | Muhammad ibn Abd al-Wahhab | Islamic Saudi scholar, jurist and eponym of Wahhabi movement (1703–1792)
 1703 | 1791 | personen | 1 | John Wesley | Brits theoloog en grondlegger van het Methodisme (1703-1791) | Q213393 | John Wesley | British cleric and founder of the Methodist movement (1703-1791)
 1703 | 1758 | personen | 1 | Jonathan Edwards | Theoloog (1703-1758) | Q313073 | Jonathan Edwards | Christian preacher, philosopher, and theologian (1703-1758)
 1706 | 1790 | personen | 3 | Benjamin Franklin | Amerikaans wetenschapper en politicus (1706–1790) | Q34969 | Benjamin Franklin | American polymath and statesman (1706–1790)
@@ -695,7 +695,7 @@ ca.1722 | 1772 | personen | 1 | Ahmad Shah Durrani | Dichter uit Durraniden (172
 1738 | 1781 | personen | 1 | Túpac Amaru II | Politicus uit Peru (1738–1781) | Q315937 | Túpac Amaru II | Leader of a large Andean uprising against the Spanish in Peru (1738-1781)
 1740 | 1814 | personen | 2 | Marquis de Sade | Frans schrijver (1740–1814) | Q123867 | Marquis de Sade | French nobleman, revolutionary politician, philosopher and writer of erotic works
 1741 | 1790 | personen | 1 | Keizer Jozef II | Keizer uit Heilige Roomse Rijk (1741-1790) | Q76555 | Joseph II | Holy Roman Emperor from 1765 to 1790, (1741-1790).
-1742 | 1775 | personen | 1 | Jemeljan Poegatsjov | Revolutionair uit Keizerrijk Rusland (1742-1775) | Q154240 | Yemelyan Pugachev | Leader of a Russian peasant uprising (1742–1775)
+ca.1742 | 1775 | personen | 1 | Jemeljan Poegatsjov | Revolutionair uit Keizerrijk Rusland (1742-1775) | Q154240 | Yemelyan Pugachev | Leader of a Russian peasant uprising (1742–1775)
 1743 | 1826 | personen | 3 | Thomas Jefferson | Amerikaans wetenschapper en politicus (1743–1826), derde president van de Verenigde Staten (1743-1826) | Q11812 | Thomas Jefferson | Founding Father, U.S. president from 1801 to 1809 (1743–1826)
 1743 | 1820 | personen | 1 | Joseph Banks | Brits botanicus (1743–1820) | Q153408 | Joseph Banks | English naturalist, botanist and patron of the natural sciences (1743-1820)
 1743 | 1803 | personen | 1 | Toussaint Louverture | Politicus uit Saint-Domingue (1743-1803) | Q205783 | Toussaint Louverture | Haitian national hero (1743–1803)
@@ -703,7 +703,7 @@ ca.1722 | 1772 | personen | 1 | Ahmad Shah Durrani | Dichter uit Durraniden (172
 1743 | 1793 | personen | 2 | Jean-Paul Marat | Frans politicus (1743–1793) | Q122290 | Jean-Paul Marat | Politician and journalist during the French Revolution (1743-1793)
 1744 | 1829 | personen | 2 | Jean-Baptiste de Lamarck | Frans botanicus (1744-1829) | Q82122 | Jean-Baptiste Lamarck | French naturalist (1744-1829)
 1745 | 1827 | personen | 2 | Alessandro Volta | Italiaans natuurkundige (1745-1827) | Q680 | Alessandro Volta | Italian chemist and physicist (1745–1827)
-1745 | 1810 | personen | 1 | Andrianampoinimerina | Koning uit Madagaskar (1745-1810) | Q218622 | Andrianampoinimerina | King of Imerina
+ca.1745 | 1810 | personen | 1 | Andrianampoinimerina | Koning uit Madagaskar (1745-1810) | Q218622 | Andrianampoinimerina | King of Imerina
 1746 | 1828 | personen | 2 | Francisco Goya | Spaans kunstschilder (1746–1828) | Q5432 | Francisco Goya | Spanish painter and printmaker (1746–1828)
 1746 | 1818 | personen | 1 | Gaspard Monge | Frans wiskundige (1746-1818) | Q206832 | Gaspard Monge | French mathematician, inventor of descriptive geometry and father of differential geometry (1746-1818)
 1748 | 1832 | personen | 2 | Jeremy Bentham | Brits filosoof | Q60887 | Jeremy Bentham | British philosopher, jurist, and social reformer (1748–1832)
@@ -716,15 +716,16 @@ ca.1722 | 1772 | personen | 1 | Ahmad Shah Durrani | Dichter uit Durraniden (172
 1751 | 1799 | personen | 1 | Tipoe Sultan | Indiaas politicus (1750-1799) | Q10088 | Tipu Sultan | Ruler of the Kingdom of Mysore from 1782 to 1799
 1752 | 1833 | personen | 1 | Adrien-Marie Legendre | Frans wiskundige | Q191021 | Adrien-Marie Legendre | French mathematician (1752–1833)
 1752 | 1800 | personen | 1 | Jeongjo van Joseon | Monarch van de Koreaanse Joseondynastie | Q26530 | Jeongjo of Joseon | 22nd King of Joseon (r. 1776–1800)
-1752 | 1792 | personen | 1 | Quang Trung | Keizer | Q379775 | Quang Trung | Vietnamese emperor
 1753 | 1811 | personen | 1 | Miguel Hidalgo | Priester uit Mexico (1753-1811) | Q55636 | Miguel Hidalgo y Costilla | Catholic priest, leader of the Mexican War of Independence
+1753 | 1792 | personen | 1 | Quang Trung | Keizer | Q379775 | Quang Trung | Vietnamese emperor
 1754 | 1793 | personen | 2 | Lodewijk XVI van Frankrijk | Frans koning (1754-1793) | Q7732 | Louis XVI | King of France and Navarre from 1774 to 1791, then King of the French from 1791 to 1792 (1754-1793)
 1755 | 1793 | personen | 2 | Marie Antoinette van Oostenrijk | Koningin van Frankrijk (1755–1793) | Q47365 | Marie Antoinette | Last Queen of France prior to the French Revolution (1755–1793)
-1756 | 1791 | personen | 3 | Mozart |  | Q254 | Mozart
+1756 | 1791 | personen | 3 | Mozart | Oostenrijks componist en wonderkind, bekend van Die Zauberflöte. | Q254 | Mozart | Austrian composer and child prodigy, known for The Magic Flute.
 1757 | 1827 | personen | 2 | William Blake | Brits dichter en kunstschilder (1757–1827) | Q41513 | William Blake | English poet and artist (1757–1827)
 1758 | 1843 | personen | 1 | Noah Webster | Amerikaans lexicograaf en auteur (1758–1843) | Q241676 | Noah Webster | American lexicographer, textbook pioneer, English-language spelling reformer, writer, editor and author (1758-1843)
 1758 | 1805 | personen | 2 | Horatio Nelson, 1st Viscount Nelson | Hoge Britse marine officier (admiraal) (1758-1805) | Q83235 | Horatio Nelson, 1st Viscount Nelson | British admiral (1758–1805)
 1758 | 1794 | personen | 2 | Maximilien de Robespierre | Frans politicus (1758-1794) | Q44197 | Maximilien Robespierre | French revolutionary, lawyer and politician (1758–1794)
+ca.1758 | 1819 | personen | 1 | Kamehameha I | Soeverein uit Koninkrijk Hawaï (1758-1819) | Q214910 | Kamehameha I | Founder and ruler of the Kingdom of Hawaii
 1759 | 1833 | personen | 1 | William Wilberforce | Brits politicus en abolitionist | Q207672 | William Wilberforce | English politician and abolitionist (1759–1833)
 1759 | 1806 | personen | 1 | William Pitt de Jongere | Brits politicus (1759–1806) | Q128902 | William Pitt the Younger | British statesman (1759–1806)
 1759 | 1805 | personen | 2 | Friedrich Schiller | Duits filosoof (1759-1805) | Q22670 | Friedrich Schiller | German playwright, poet, philosopher and historian (1759–1805)
@@ -749,11 +750,11 @@ ca.1768 | 1813 | personen | 1 | Tecumseh | Shawnee | Q257808 | Tecumseh | Shawne
 1769 | 1852 | personen | 2 | Arthur Wellesley | Arthur Wellesley, politicus en eerste Hertog van Wellington (1769–1852) | Q131691 | Arthur Wellesley, 1st Duke of Wellington | British Field Marshal, Prime Minister of the United Kingdom, 1828–1830, 1834 (1769-1852)
 1769 | 1849 | personen | 1 | Mohammed Ali van Egypte | Condottiero uit Ottomaanse Rijk (1769-1849) | Q182781 | Muhammad Ali of Egypt | Wali of Egypt and Sudan (1769–1849)
 1769 | 1832 | personen | 2 | Georges Cuvier | Franse zoöloog geoloog en paleontoloog (1769-1832) | Q171969 | Georges Cuvier | French naturalist, zoologist and paleontologist (1769–1832)
-1769 | 1821 | personen | 4 | Napoleon |  | Q517 | Napoleon
+1769 | 1821 | personen | 4 | Napoleon | Frans generaal en keizer die een groot deel van Europa veroverde. | Q517 | Napoleon | French general and emperor who conquered much of Europe.
 1770 | 1850 | personen | 2 | William Wordsworth | Brits schrijver (1770-1850) | Q45546 | William Wordsworth | English Romantic poet (1770–1850)
 ca.1770 | 1843 | personen | 1 | Sequoyah | Amerikaans zilversmid (1763-1843) | Q313595 | Sequoyah | Cherokee silversmith and creator of the Cherokee syllabary
 1770 | 1831 | personen | 2 | Georg Wilhelm Friedrich Hegel | Duits filosoof (1770-1831) | Q9235 | Georg Wilhelm Friedrich Hegel | German philosopher and theologian (1770–1831)
-1770 | 1827 | personen | 2 | Beethoven |  | Q255 | Beethoven
+1770 | 1827 | personen | 2 | Beethoven | Duits componist van negen symfonieën, op latere leeftijd doof. | Q255 | Beethoven | German composer of nine symphonies, deaf in later life.
 1771 | 1832 | personen | 2 | Walter Scott | Schots dichter en schrijver (1771–1832) | Q79025 | Walter Scott | Scottish novelist, poet and playwright (1771–1832)
 1772 | 1843 | personen | 1 | Willem I der Nederlanden | Koning der Nederlanden en groothertog van Luxemburg (1815-1840) | Q2079957 | William I of the Netherlands | King of the Netherlands and Grand Duke of Luxembourg 1815-1840 (1772-1843)
 1772 | 1834 | personen | 2 | Samuel Taylor Coleridge | Brits filosoof (1772-1834) | Q82409 | Samuel Taylor Coleridge | English poet, literary critic and philosopher (1772–1834)
@@ -829,7 +830,6 @@ ca.1797 | 1883 | personen | 2 | Sojourner Truth | Amerikaans auteur (1797-1883) 
 1799 | 1837 | personen | 3 | Aleksandr Poesjkin | Dichter uit Keizerrijk Rusland (1799–1837) | Q7200 | Alexander Pushkin | Russian poet, playwright, and novelist (1799–1837)
 1800 | 1891 | personen | 1 | Helmuth Karl Bernhard von Moltke | Duits veldmaarschalk (1800-1891) | Q44205 | Helmuth von Moltke the Elder | German Field Marshal (1800–1891)
 1800 | 1882 | personen | 1 | Friedrich Wöhler | Duits scheikundige (1800-1882) | Q58575 | Friedrich Wöhler | German chemist (1800-1882)
-ca.1800 | 1819 | personen | 1 | Kamehameha I | Soeverein uit Koninkrijk Hawaï (1758-1819) | Q214910 | Kamehameha I | Founder and ruler of the Kingdom of Hawaii
 1802 | 1885 | personen | 3 | Victor Hugo | Frans schrijver (1802-1885) | Q535 | Victor Hugo | French novelist, poet, dramatist and politician (1802–1885)
 1802 | 1870 | personen | 2 | Alexandre Dumas père | Frans schrijver (1802–1870) | Q38337 | Alexandre Dumas | French writer and dramatist (1802–1870)
 1802 | 1829 | personen | 2 | Niels Henrik Abel | Noors wiskundige | Q124115 | Niels Henrik Abel | Norwegian mathematician (1802–1829)
@@ -853,7 +853,7 @@ ca.1800 | 1819 | personen | 1 | Kamehameha I | Soeverein uit Koninkrijk Hawaï (
 1808 | 1873 | personen | 2 | Napoleon III | Frans president en keizer van Frankrijk (1808–1873) | Q7721 | Napoleon III | President of the Second French Republic, Emperor of the Second French Empire and last monarch of France (1808–1873)
 1809 | 1898 | personen | 2 | William Ewart Gladstone | Brits politicus (1809-1898) | Q160852 | William Ewart Gladstone | British Liberal prime minister (1809–1898)
 1809 | 1891 | personen | 1 | Georges-Eugène Haussmann | Frans politicus en stedenbouwkundige (1809-1891) | Q191798 | Georges-Eugène Haussmann | French official and politician (1809-1891)
-1809 | 1882 | personen | 4 | Charles Darwin |  | Q1035 | Charles Darwin
+1809 | 1882 | personen | 4 | Charles Darwin | Brits bioloog van de evolutie door natuurlijke selectie. | Q1035 | Charles Darwin | British biologist of evolution by natural selection.
 1809 | 1865 | personen | 3 | Abraham Lincoln | President tijdens de Amerikaanse Burgeroorlog; schaft de slavernij af. | Q91 | Abraham Lincoln | President during the American Civil War; abolishes slavery.
 1809 | 1865 | personen | 2 | Pierre-Joseph Proudhon | Frans politicus (1809-1865) | Q5749 | Pierre-Joseph Proudhon | French politician, philosopher, anarchist and socialist (1809-1865)
 1809 | 1852 | personen | 2 | Nikolai Gogol | Russisch schrijver (1809-1852) | Q43718 | Nikolai Gogol | Russian writer of Ukrainian origin (1809–1852)
@@ -926,7 +926,7 @@ ca.1821 | 1913 | personen | 2 | Harriet Tubman | Amerikaans schrijfster (1820-19
 1823 | 1849 | personen | 2 | Sándor Petőfi | Hongaars auteur | Q81219 | Sándor Petőfi | Hungarian poet and liberal revolutionary (1823–1849)
 1824 | 1896 | personen | 2 | Anton Bruckner | Oostenrijks componist (1824–1896) | Q81752 | Anton Bruckner | Austrian composer (1824-1896)
 1824 | 1887 | personen | 2 | Gustav Robert Kirchhoff | Duits natuurkundige (1824–1887) | Q60052 | Gustav Kirchhoff | German physicist (1824–1887)
-1825 | 1907 | personen | 2 | William Thomson | Brits natuurkundige Lord Kelvin (1824-1907) | Q122701 | Lord Kelvin | British physicist and engineer (1824–1907)
+1824 | 1907 | personen | 2 | William Thomson | Brits natuurkundige Lord Kelvin (1824-1907) | Q122701 | Lord Kelvin | British physicist and engineer (1824–1907)
 1825 | 1899 | personen | 2 | Johann Strauss jr. | Componist uit Oostenrijk (1825–1899) | Q83309 | Johann Strauss II | Austrian composer (1825-1899)
 1825 | 1895 | personen | 2 | Thomas Huxley | Brits bioloog (1825–1895) | Q184366 | Thomas Henry Huxley | British biologist and comparative anatomist (1825–1895)
 1825 | 1891 | personen | 1 | Peter II van Brazilië | Politicus uit Brazilië (1825–1891) | Q156774 | Pedro II of Brazil | 2nd and final Emperor of Brazil (r. 1831–89)
@@ -936,7 +936,7 @@ ca.1821 | 1913 | personen | 2 | Harriet Tubman | Amerikaans schrijfster (1820-19
 1828 | 1910 | personen | 2 | Henri Dunant | Zwitsers ondernemer en oprichter van het Rode Kruis (1828-1910) | Q12091 | Henry Dunant | Swiss businessman and co-founder of the Red Cross (1828-1910)
 1828 | 1906 | personen | 2 | Henrik Ibsen | Noors toneelschrijver en dichter (1828–1906) | Q36661 | Henrik Ibsen | Norwegian playwright and theatre director (1828–1906)
 1828 | 1905 | personen | 2 | Jules Verne | Frans schrijver (1828–1905) | Q33977 | Jules Verne | French writer (1828–1905)
-1828 | 1858 | personen | 1 | Rani Lakshmibai | Indiase koningin van het vorstenland Jhansi, een van de leiders in de opstand van 1857 | Q181878 | Lakshmibai, Rani of Jhansi | Queen of a princely state in India
+ca.1828 | 1858 | personen | 1 | Rani Lakshmibai | Indiase koningin van het vorstenland Jhansi, een van de leiders in de opstand van 1857 | Q181878 | Lakshmibai, Rani of Jhansi | Queen of a princely state in India
 1830 | 1916 | personen | 2 | Frans Jozef I van Oostenrijk | Keizer van Oostenrijk, Koning van Hongarije en Bohemen, Aartshertog van Oostenrijk (1830-1916) | Q51056 | Franz Joseph I | Emperor of Austria and King of Hungary (1830–1916)
 1830 | 1915 | personen | 1 | Porfirio Díaz | Mexicaans politicus (1830-1915) | Q150688 | Porfirio Díaz | President of Mexico (1830–1915)
 1830 | 1904 | personen | 1 | Eadweard Muybridge | Brits fotograaf (1830-1904) | Q190568 | Eadweard Muybridge | English-American photographer (1830–1904)
@@ -1027,18 +1027,18 @@ ca.1831 | 1890 | personen | 2 | Sitting Bull | Amerikaans stamhoofd (1831-1890) 
 1852 | 1926 | personen | 2 | Antoni Gaudí | Spaans architect (1852–1926) | Q25328 | Antoni Gaudí | Catalan architect (1852–1926)
 1852 | 1912 | personen | 2 | Meiji | Keizer van Japan | Q174231 | Emperor Meiji | Emperor of Japan from 1867 until 1912
 1852 | 1908 | personen | 2 | Antoine Henri Becquerel | Frans natuurkundige, Nobelprijswinnaar (1852–1908) | Q41269 | Henri Becquerel | French physicist (1852–1908)
-1852 | 1901 | personen | 2 | Jacobus van 't Hoff | Nederlands scheikundige en Nobelprijswinnaar (1852-1911) | Q102822 | Jacobus Henricus van 't Hoff | Dutch physical and organic chemist (1852-1911)
+1852 | 1911 | personen | 2 | Jacobus van 't Hoff | Nederlands scheikundige en Nobelprijswinnaar (1852-1911) | Q102822 | Jacobus Henricus van 't Hoff | Dutch physical and organic chemist (1852-1911)
 1853 | 1928 | personen | 2 | Hendrik Lorentz | Nederlands natuurkundige en Nobelprijswinnaar | Q41688 | Hendrik Lorentz | Dutch physicist (1853–1928)
 1853 | 1910 | personen | 1 | Rama V | Koning van Thailand (1853-1910) | Q158861 | Chulalongkorn | King of Siam (1853-1910)
 1853 | 1902 | personen | 2 | Cecil Rhodes | Brits ondernemer (1853-1902) | Q19825 | Cecil Rhodes | British businessman, mining magnate and politician in South Africa (1853-1902)
 1853 | 1895 | personen | 2 | José Martí | Taalkundige uit Cuba (1853-1895) | Q103285 | José Martí | Cuban poet, philosopher and nationalist (1853-1895)
-1853 | 1890 | personen | 3 | Vincent van Gogh |  | Q5582 | Vincent van Gogh
+1853 | 1890 | personen | 3 | Vincent van Gogh | Nederlands schilder van onder meer De sterrennacht. | Q5582 | Vincent van Gogh | Dutch painter of The Starry Night, among others.
 1854 | 1932 | personen | 1 | George Eastman | Amerikaans ondernemer (1854-1932) | Q189147 | George Eastman | American entrepreneur, inventor and photographer (1854–1932)
 1854 | 1912 | personen | 2 | Henri Poincaré | Frans natuur- en wiskundige (1854-1912) | Q81082 | Henri Poincaré | French mathematician, physicist and engineer (1854–1912)
 1854 | 1900 | personen | 3 | Oscar Wilde | Iers schrijver en dichter (1854–1900) | Q30875 | Oscar Wilde | Irish poet, playwright, and aesthete (1854-1900)
 1854 | 1891 | personen | 2 | Arthur Rimbaud | Frans dichter (1854–1891) | Q493 | Arthur Rimbaud | French poet (1854-1891)
 1856 | 1950 | personen | 2 | George Bernard Shaw | Muziekcriticus uit Ierland (1856–1950) | Q19185 | George Bernard Shaw | Irish playwright, critic, and polemicist (1856–1950)
-1856 | 1943 | personen | 2 | Nikola Tesla |  | Q9036 | Nikola Tesla
+1856 | 1943 | personen | 2 | Nikola Tesla | Uitvinder die belangrijk was voor de wisselstroom. | Q9036 | Nikola Tesla | Inventor who was important for alternating current.
 1856 | 1940 | personen | 2 | Joseph John Thomson | Brits natuurkundige (1856–1940) | Q47285 | J. J. Thomson | British physicist (1856-1940)
 1856 | 1939 | personen | 3 | Sigmund Freud | Grondlegger van de psychoanalyse. | Q9215 | Sigmund Freud | Founder of psychoanalysis.
 1856 | 1925 | personen | 1 | John Singer Sargent | Amerikaans kunstschilder (1856–1925) | Q155626 | John Singer Sargent | American painter (1856–1925)
@@ -1114,7 +1114,7 @@ ca.1864 | 1943 | personen | 1 | George Washington Carver | Amerikaans landbouw-w
 1867 | 1951 | personen | 2 | Carl Gustaf Mannerheim | Fins generaal en staatsman | Q152306 | Carl Gustaf Emil Mannerheim | Finnish military leader and statesman (1867–1951)
 1867 | 1936 | personen | 2 | Luigi Pirandello | Italiaans schrijver | Q1403 | Luigi Pirandello | Italian dramatist, novelist, short story writer and poet (1867-1936)
 1867 | 1935 | personen | 2 | Józef Piłsudski | Pools politicus | Q885 | Józef Piłsudski | Polish politician, First Marshall, and Prime Minister (1867–1935)
-1867 | 1934 | personen | 3 | Marie Curie |  | Q7186 | Marie Curie
+1867 | 1934 | personen | 3 | Marie Curie | Onderzoeker van radioactiviteit, won twee Nobelprijzen. | Q7186 | Marie Curie | Researcher of radioactivity, winner of two Nobel Prizes.
 1867 | 1916 | personen | 1 | Natsume Soseki | Japans schrijver | Q180903 | Natsume Sōseki | Japanese novelist
 1868 | 1963 | personen | 1 | William Edward Burghardt Du Bois | Afro-Amerikaanse mensenrechtenactivist en academicus (1868-1963) | Q158060 | W. E. B. Du Bois | American sociologist and activist (1868–1963)
 1868 | 1953 | personen | 2 | Robert Millikan | Amerikaans natuurkundige (1868–1953) | Q130975 | Robert Millikan | American physicist (1868–1953)
@@ -1124,7 +1124,7 @@ ca.1864 | 1943 | personen | 1 | George Washington Carver | Amerikaans landbouw-w
 1868 | 1917 | personen | 1 | Scott Joplin | Amerikaans pianist (1868-1917) | Q191499 | Scott Joplin | American composer, musician, pianist (1867/68-1917)
 1868 | 1912 | personen | 1 | Robert Falcon Scott | Brits poolreiziger (1868-1912) | Q102527 | Robert Falcon Scott | Royal Navy officer and explorer (1868–1912)
 1869 | 1954 | personen | 2 | Henri Matisse | Frans kunstschilder (1869-1954) | Q5589 | Henri Matisse | French artist (1869–1954)
-1869 | 1948 | personen | 3 | Mahatma Gandhi |  | Q1001 | Mahatma Gandhi
+1869 | 1948 | personen | 3 | Mahatma Gandhi | Leider van het geweldloze verzet tegen het Britse bestuur in India. | Q1001 | Mahatma Gandhi | Leader of the non-violent resistance to British rule in India.
 1869 | 1940 | personen | 2 | Emma Goldman | Amerikaans schrijfster (1869-1940) | Q79969 | Emma Goldman | Russian-born American anarchist (1869–1940)
 1869 | 1934 | personen | 1 | Winsor McCay | Amerikaans cartoonist (1867-1934) | Q207960 | Winsor McCay | American cartoonist and animator
 1869 | 1916 | personen | 2 | Grigori Raspoetin | Monnik uit Keizerrijk Rusland (1869–1916) | Q43989 | Grigori Rasputin | Russian mystic (1869–1916)
@@ -1174,15 +1174,15 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Politicus uit Saoedi-Arab
 1878 | 1968 | personen | 2 | Lise Meitner | Oostenrijks-Zweeds natuurkundige (1878–1968) | Q56189 | Lise Meitner | Austrian-Swedish physicist
 1878 | 1958 | personen | 1 | John B. Watson | Amerikaans psycholoog (1878–1958) | Q217477 | John B. Watson | American psychologist (1878
 1878 | 1953 | personen | 3 | Jozef Stalin | Dictator van de Sovjet-Unie. | Q855 | Joseph Stalin | Dictator of the Soviet Union.
-1878 | 1935 | personen | 2 | Kazimir Malevitsj | Kunstschilder uit Oekraïne (1879-1935) | Q130777 | Kazimir Malevich | Russian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)
 1878 | 1923 | personen | 1 | Pancho Villa | Mexicaans politicus | Q192278 | Pancho Villa | Mexican revolutionary (1878-1923)
 1879 | 1968 | personen | 2 | Otto Hahn | Duits scheikundige (1879-1968) | Q57065 | Otto Hahn | German chemist and physicist (1879–1968)
 1879 | 1966 | personen | 1 | Margaret Sanger | Amerikaans verpleegster (1879–1966) | Q285514 | Margaret Sanger | American birth control activist and nurse (1879–1966)
-1879 | 1955 | personen | 4 | Albert Einstein |  | Q937 | Albert Einstein
+1879 | 1955 | personen | 4 | Albert Einstein | Natuurkundige van de relativiteitstheorie. | Q937 | Albert Einstein | Physicist of the theory of relativity.
 1879 | 1950 | personen | 1 | Ramana Maharshi | Indiaas filosoof (1879-1950) | Q288441 | Ramana Maharshi | Indian spiritual teacher (1879–1950)
 1879 | 1940 | personen | 2 | Paul Klee | Duits kunstschilder (1879–1940) | Q44007 | Paul Klee | German-Swiss artist (1879–1940)
 1879 | 1940 | personen | 2 | Leon Trotski | Politicus uit het Keizerrijk Rusland en de Sovjet-Unie (1879–1940) | Q33391 | Leon Trotsky | Russian Marxist revolutionary (1879–1940)
 1879 | 1919 | personen | 2 | Emiliano Zapata | Mexicaans politicus | Q41718 | Emiliano Zapata | Mexican revolutionary (1879–1919)
+1879 | 1935 | personen | 2 | Kazimir Malevitsj | Kunstschilder uit Oekraïne (1879-1935) | Q130777 | Kazimir Malevich | Russian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)
 1880 | 1968 | personen | 2 | Helen Keller | Amerikaans schrijfster (1880–1968) | Q38203 | Helen Keller | American deafblind author, political activist, lecturer, scholar (1880-1968)
 1880 | 1964 | personen | 2 | Douglas MacArthur | Amerikaans officier (1880-1964) | Q127417 | Douglas MacArthur | United States Army general in WWI, WWII and Korea (1880–1964)
 1880 | 1962 | personen | 1 | Wilhelmina der Nederlanden | Koningin der Nederlanden van 1898 tot 1948 (1880-1962) | Q150747 | Wilhelmina of the Netherlands | Queen of the Netherlands from 1890 to 1948 (1880-1962)
@@ -1198,7 +1198,8 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Politicus uit Saoedi-Arab
 1881 | 1938 | personen | 3 | Mustafa Kemal Atatürk | Turks politicus (1881–1938) | Q5152 | Mustafa Kemal Atatürk | Founding father of the Republic of Turkey (c. 1881–1938)
 1881 | 1936 | personen | 2 | Lu Xun | Essayist uit Republiek China (1881-1936) | Q23114 | Lu Xun | Chinese novelist and essayist (1881–1936)
 1881 | 1922 | personen | 1 | Enver Pasja | Politicus uit Ottomaanse Rijk (1881-1922) | Q153899 | Enver Pasha | Ottoman politician and general (1881–1922)
-1882 | 1975 | personen | 1 | Éamon de Valera |  | Q173347 | Éamon de Valera | Irish statesman (1882–1975)
+1881 | 1931 | personen | 2 | Anna Pavlova | Ballerina uit Keizerrijk Rusland (1881-1931) | Q151874 | Anna Pavlova | Russian ballet dancer (1881–1931)
+1882 | 1975 | personen | 1 | Éamon de Valera | Iers onafhankelijkheidsstrijder, later premier en president. | Q173347 | Éamon de Valera | Irish statesman (1882–1975)
 1882 | 1974 | personen | 1 | Samuel Goldwyn | Amerikaans filmproducent (1879–1974) | Q72579 | Samuel Goldwyn | Polish-American film producer (c. 1879–1974)
 1882 | 1971 | personen | 2 | Igor Stravinsky | Frans componist (1882-1971) | Q7314 | Igor Stravinsky | Russian, French, and American composer (1882–1971)
 1882 | 1970 | personen | 2 | Max Born | Duits natuurkundige, Nobelprijswinnaar (1882–1970) | Q58978 | Max Born | German-Jewish physicist and mathematician (1882–1970)
@@ -1211,7 +1212,6 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Politicus uit Saoedi-Arab
 1882 | 1941 | personen | 2 | Virginia Woolf | Brits schrijfster en feministe (1882-1941) | Q40909 | Virginia Woolf | English modernist writer (1882–1941)
 1882 | 1941 | personen | 2 | James Joyce | Schrijver uit Ierland (1882-1941) | Q6882 | James Joyce | Irish novelist and poet (1882–1941)
 1882 | 1935 | personen | 2 | Emmy Noether | Duits wiskundige (1882–1935) | Q7099 | Emmy Noether | German Jewish mathematician (1882–1935)
-1882 | 1931 | personen | 2 | Anna Pavlova | Ballerina uit Keizerrijk Rusland (1881-1931) | Q151874 | Anna Pavlova | Russian ballet dancer (1881–1931)
 1883 | 1971 | personen | 2 | Coco Chanel | Frans modeontwerpster (1883–1971) | Q45661 | Coco Chanel | French fashion designer (1883–1971)
 1883 | 1969 | personen | 2 | Walter Gropius | Duits-Amerikaans architect (1883–1969) | Q61071 | Walter Gropius | German-American architect (1883–1969)
 1883 | 1967 | personen | 2 | Clement Attlee | Brits politicus (1883–1967) | Q129006 | Clement Attlee | Prime Minister of the United Kingdom from 1945 to 1951 (1883–1967)
@@ -1269,7 +1269,6 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Politicus uit Saoedi-Arab
 1889 | 1951 | personen | 2 | Ludwig Wittgenstein | Oostenrijks-Britse filosoof (1889–1951) | Q9391 | Ludwig Wittgenstein | Austrian philosopher and logician (1889–1951)
 1889 | 1950 | personen | 1 | Vaslav Nijinsky | Russisch balletdanser (1889-1950) | Q194363 | Vaslav Nijinsky | Polish-Russian ballet dancer and choreographer
 1889 | 1945 | personen | 3 | Adolf Hitler | Dictator van nazi-Duitsland. | Q352 | Adolf Hitler | Dictator of Nazi Germany.
-ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (1898-1997) | Q184945 | Hastings Banda | First president of Malawi
 1890 | 1976 | personen | 1 | Man Ray | Amerikaans kunstenaar (1890-1976) | Q46139 | Man Ray | American and French visual artist (1890–1976)
 1890 | 1976 | personen | 2 | Agatha Christie | Brits auteur (1890–1976) | Q35064 | Agatha Christie | English mystery and detective writer (1890–1976)
 1890 | 1976 | personen | 1 | Fritz Lang | Duits filmregisseur (1890–1976) | Q19504 | Fritz Lang | Austrian filmmaker (1890–1976)
@@ -1304,7 +1303,6 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1893 | 1981 | personen | 1 | Soong Ching-ling | Chinees politicus (1893–1981) | Q17132 | Soong Ching-ling | Former Vice President of the People's Republic of China and third wife of Sun Yat-sen (1893–1981)
 1893 | 1981 | personen | 1 | Harold Urey | Amerikaans astronoom (1893–1981) | Q179777 | Harold Urey | American physical chemist (1893-1981)
 1893 | 1980 | personen | 2 | Mae West | Amerikaans actrice (1893-1980) | Q202878 | Mae West | American actress, singer, screenwriter, and writer (1893–1980)
-1893 | 1978 | personen | 2 | Jomo Kenyatta | Keniaanse politicus | Q173563 | Jomo Kenyatta | First Prime Minister (1963 to 1964) and President (1964 to 1978) of self-governing Kenya
 1893 | 1976 | personen | 3 | Mao Zedong | Leider van de Volksrepubliek China. | Q5816 | Mao Zedong | Leader of the People's Republic of China.
 1893 | 1952 | personen | 2 | Paramahansa Yogananda | Filosoof uit Brits-Indië (1893-1952) | Q312549 | Paramahansa Yogananda | Yogi, Kriya Yoga guru and founder of Self-Realization Fellowship (1893-1952)
 1893 | 1946 | personen | 2 | Hermann Göring | Nazi-Duits politicus, rijksmaarschalk en oorlogsmisdadiger (1893–1946) | Q47906 | Hermann Göring | German Nazi politician, military leader, and convicted war criminal (1893–1946)
@@ -1338,6 +1336,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1897 | 1945 | personen | 2 | Joseph Goebbels | Duits politicus (1897–1945) | Q41749 | Joseph Goebbels | Nazi politician and Propaganda Minister (1897–1945)
 1897 | 1945 | personen | 1 | Subhas Bose | Bengaalse politicus (1897-1945) | Q2153 | Subhas Chandra Bose | Indian nationalist leader (1897-1945)
 1897 | 1937 | personen | 2 | Amelia Earhart | Amerikaanse luchtvaartpionier en schrijfster (1897–1937) | Q3355 | Amelia Earhart | American aviation pioneer and author (1897–1937)
+ca.1897 | 1978 | personen | 2 | Jomo Kenyatta | Keniaanse politicus | Q173563 | Jomo Kenyatta | First Prime Minister (1963 to 1964) and President (1964 to 1978) of self-governing Kenya
 1898 | 1988 | personen | 1 | Enzo Ferrari | Italiaans autobouwer en coureur (1898–1988) | Q181282 | Enzo Ferrari | Italian racing driver and entrepreneur (1898–1988)
 1898 | 1986 | personen | 1 | Henry Moore | Brits beeldhouwer (1898–1986) | Q151097 | Henry Moore | English sculptor (1898–1986)
 1898 | 1976 | personen | 2 | Alvar Aalto | Fins architect en ontwerper (1898-1976) | Q82840 | Alvar Aalto | Finnish architect and designer (1898–1976)
@@ -1350,6 +1349,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1898 | 1948 | personen | 2 | Sergej Eisenstein | Filmregisseur uit Keizerrijk Rusland (1898-1948) | Q8003 | Sergei Eisenstein | Soviet filmmaker (1898–1948)
 1898 | 1937 | personen | 2 | George Gershwin | Amerikaans componist (1898–1937) | Q123829 | George Gershwin | American composer and pianist (1898–1937)
 1898 | 1936 | personen | 2 | Federico García Lorca | Spaans schrijver (1898-1936) | Q41408 | Federico García Lorca | Spanish poet, dramatist and prose writer (1898–1936)
+ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (1898-1997) | Q184945 | Hastings Banda | First president of Malawi
 1899 | 1992 | personen | 2 | Friedrich von Hayek | Oostenrijks econoom (1899-1992) | Q1325 | Friedrich Hayek | Austrian and British economist (1899–1992)
 1899 | 1987 | personen | 2 | Fred Astaire | Amerikaans danser, acteur en zanger (1899–1987) | Q100937 | Fred Astaire | American dancer, choreographer, actor, and singer (1899–1987)
 1899 | 1986 | personen | 2 | Jorge Luis Borges | Argentijns schrijver (1899-1986) | Q909 | Jorge Luis Borges | Argentine writer, essayist, poet and translator (1899–1986)
@@ -1384,6 +1384,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1901 | 1960 | personen | 2 | Clark Gable | Amerikaans acteur (1901–1960) | Q71243 | Clark Gable | American actor (1901–1960)
 1901 | 1958 | personen | 2 | Ernest Lawrence | Amerikaans natuurkundige (1901–1958) | Q169577 | Ernest Lawrence | American nuclear physicist (1901–1958)
 1901 | 1954 | personen | 2 | Enrico Fermi | Italiaans natuurkundige (1901-1954) | Q8753 | Enrico Fermi | Italian-American physicist (1901–1954)
+1901 | 1967 | personen | 2 | Langston Hughes | Amerikaans dichter (1902–1967) | Q188093 | Langston Hughes | American writer and social activist (1901–1967)
 1902 | 2003 | personen | 2 | Leni Riefenstahl | Duits filmregisseur (1902–2003) | Q55415 | Leni Riefenstahl | German filmmaker, photographer, actress, and nazi propagandist (1902–2003)
 1902 | 1994 | personen | 2 | Karl Popper | Oostenrijks filosoof (1902–1994) | Q81244 | Karl Popper | Austrian–British philosopher, academic and social commentator (1902-1994)
 1902 | 1994 | personen | 1 | Erik Erikson | Duits psycholoog (1902-1994) | Q58074 | Erik Erikson | American German-born psychoanalyst & essayist
@@ -1397,7 +1398,6 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1902 | 1979 | personen | 1 | Talcott Parsons | Amerikaans socioloog (1902-1979) | Q203913 | Talcott Parsons | American sociologist (1902 – 1979)
 1902 | 1974 | personen | 2 | Charles Lindbergh | Amerikaans luchtvaartpionier, auteur en uitvinder | Q1618 | Charles Lindbergh | American aviator, author, inventor, explorer, and social activist (1902–1974)
 1902 | 1968 | personen | 2 | John Steinbeck | Amerikaans schrijver (1902–1968) | Q39212 | John Steinbeck | American writer (1902–1968)
-1902 | 1967 | personen | 2 | Langston Hughes | Amerikaans dichter (1902–1967) | Q188093 | Langston Hughes | American writer and social activist (1901–1967)
 1903 | 1990 | personen | 1 | Tunku Abdul Rahman | Premier | Q296317 | Tunku Abdul Rahman | First Prime Minister of Malaysia (1903-1990)
 1903 | 1989 | personen | 1 | Vladimir Horowitz | Oekraïens pianist (1903-1989) | Q192506 | Vladimir Horowitz | Russian/Ukrainian and American pianist (1903-1989)
 1903 | 1989 | personen | 2 | Konrad Lorenz | Oostenrijks militair arts (1903–1989) | Q78496 | Konrad Lorenz | Austrian zoologist, winner of the Nobel Prize in Physiology or Medicine in 1973 (1903–1989)
@@ -1440,7 +1440,6 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1906 | 1971 | personen | 1 | Philo Farnsworth | Amerikaans uitvinder (1906-1971) | Q360098 | Philo Farnsworth | American inventor (1906–1971)
 1906 | 1967 | personen | 2 | Puyi | Laatste keizer van China | Q185152 | Puyi | Last Emperor of Qing dynasty and Manchukuo (1906–1967)
 1906 | 1966 | personen | 1 | Said Qutb | Egyptisch politicus | Q211379 | Sayyid Qutb | Egyptian political theorist and revolutionary (1906–1966)
-1906 | 1966 | personen | 1 | Sergej Koroljov | Oekraïens ruimteingenieur uit Keizerrijk Rusland (1907-1966) | Q170842 | Sergei Korolev | Soviet rocket engineer and spacecraft designer (1907-1966)
 1907 | 2012 | personen | 2 | Oscar Niemeyer | Braziliaans architect (1907-2012) | Q134165 | Oscar Niemeyer | Brazilian architect (1907–2012)
 1907 | 2003 | personen | 2 | Katharine Hepburn | Amerikaans actrice (1907–2003) | Q56016 | Katharine Hepburn | American actress (1907–2003)
 1907 | 2002 | personen | 2 | Astrid Lindgren | Zweeds auteur (1907–2002) | Q55767 | Astrid Lindgren | Swedish writer of fiction and screenplays (1907–2002)
@@ -1451,6 +1450,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1907 | 1971 | personen | 1 | François Duvalier | Haitiaans dictator (1907-1971) | Q187697 | François Duvalier | 40th President of the Republic of Haiti (1907-1971)
 1907 | 1964 | personen | 2 | Rachel Carson | Amerikaans schrijfster (1907-1964) | Q100948 | Rachel Carson | American marine biologist and conservationist (1907–1964)
 1907 | 1954 | personen | 2 | Frida Kahlo | Mexicaans kunstschilderes (1907–1954) | Q5588 | Frida Kahlo | Mexican painter (1907–1954)
+1907 | 1966 | personen | 1 | Sergej Koroljov | Oekraïens ruimteingenieur uit Keizerrijk Rusland (1907-1966) | Q170842 | Sergei Korolev | Soviet rocket engineer and spacecraft designer (1907-1966)
 1908 | 2009 | personen | 2 | Claude Lévi-Strauss | Frans antropoloog (1908–2009) | Q128126 | Claude Lévi-Strauss | French anthropologist and ethnologist (1908–2009)
 1908 | 2006 | personen | 1 | John Kenneth Galbraith | Canadees econoom (1908–2006) | Q186042 | John Kenneth Galbraith | Canadian-American economist and diplomat (1908–2006)
 1908 | 2004 | personen | 1 | Henri Cartier-Bresson | Frans fotograaf (1908–2004) | Q156567 | Henri Cartier-Bresson | French photographer (1908–2004)
@@ -1502,7 +1502,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1912 | 1969 | personen | 1 | Sonja Henie | Noors actrice | Q204205 | Sonja Henie | Norwegian figure skater and actress (1912–1969)
 1912 | 1967 | personen | 1 | Woody Guthrie | Amerikaans gitarist (1912–1967) | Q4061 | Woody Guthrie | American singer-songwriter (1912–1967)
 1912 | 1956 | personen | 2 | Jackson Pollock | Amerikaans kunstschilder (1912–1956) | Q37571 | Jackson Pollock | American painter (1912–1956)
-1912 | 1954 | personen | 2 | Alan Turing |  | Q7251 | Alan Turing
+1912 | 1954 | personen | 2 | Alan Turing | Brits wiskundige, grondlegger van de informatica en codekraker. | Q7251 | Alan Turing | British mathematician, founder of computer science and codebreaker.
 1913 | 2007 | personen | 1 | Albert Ellis | Amerikaans psycholoog | Q313931 | Albert Ellis | American psychologist (1913–2007)
 1913 | 2005 | personen | 1 | Kenzo Tange | Japans architect (1913–2005) | Q151794 | Kenzō Tange | Japanese architect (1913–2005)
 1913 | 2005 | personen | 2 | Rosa Parks | Amerikaans burgerrechtenactiviste (1913–2005) | Q41921 | Rosa Parks | American civil rights activist
@@ -1550,7 +1550,7 @@ ca.1890 | 1997 | personen | 1 | Hastings Kamuzu Banda | Politicus uit Malawi (18
 1917 | 1979 | personen | 1 | Robert Burns Woodward | Amerikaans scheikundige (1917-1979) | Q232316 | Robert Burns Woodward | American chemist
 1917 | 1963 | personen | 3 | John F. Kennedy | Amerikaans 35e president van de Verenigde Staten (1917–1963) | Q9696 | John F. Kennedy | President of the United States from 1961 to 1963 (1917–1963)
 1918 | 2018 | personen | 1 | Billy Graham | Amerikaans theoloog (1918–2018) | Q213550 | Billy Graham | American Baptist evangelist (1918–2018)
-1918 | 2013 | personen | 3 | Nelson Mandela |  | Q8023 | Nelson Mandela
+1918 | 2013 | personen | 3 | Nelson Mandela | Strijder tegen de apartheid, eerste zwarte president van Zuid-Afrika. | Q8023 | Nelson Mandela | Opponent of apartheid, first black president of South Africa.
 1918 | 2013 | personen | 2 | Frederick Sanger | Brits biochemicus (1918-2013) | Q151564 | Frederick Sanger | British biochemist (1918–2013)
 1918 | 2008 | personen | 2 | Aleksandr Solzjenitsyn | Russisch schrijver (1918–2008) | Q34474 | Aleksandr Solzhenitsyn | Russian writer, publicist, poet and politician (1918–2008)
 1918 | 2007 | personen | 2 | Ingmar Bergman | Zweeds toneel- en filmregisseur (1918–2007) | Q7546 | Ingmar Bergman | Swedish director and screenwriter (1918–2007)
@@ -1669,16 +1669,16 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1929 | 2018 | personen | 2 | Ursula Le Guin | Amerikaans schrijfster (1929–2018) | Q181659 | Ursula K. Le Guin | American fantasy and science fiction author (1929–2018)
 1929 | 2004 | personen | 2 | Yasser Arafat | Politicus uit de Palestijnse Autoriteit (1929–2004) | Q34211 | Yasser Arafat | Palestinian political leader (1929-2004) and Former President of the Palestinian National Authority (1994-2004)
 1929 | 1993 | personen | 2 | Audrey Hepburn | Brits actrice (1929–1993) | Q42786 | Audrey Hepburn | British actress (1929–1993)
-1929 | 1968 | personen | 2 | Martin Luther King |  | Q8027 | Martin Luther King
-1929 | 1945 | personen | 3 | Anne Frank |  | Q4583 | Anne Frank
-1930 | nu | personen | 2 | Clint Eastwood | Amerikaans acteur en regisseur (1930) | Q43203 | Clint Eastwood | American actor and film director (born 1930)
+1929 | 1968 | personen | 2 | Martin Luther King | Amerikaans dominee en leider van de burgerrechtenbeweging. | Q8027 | Martin Luther King | American minister and leader of the civil rights movement.
+1929 | 1945 | personen | 3 | Anne Frank | Joods meisje dat in het Achterhuis in Amsterdam haar dagboek schreef. | Q4583 | Anne Frank | Jewish girl who wrote her diary in hiding in Amsterdam.
+1930 | 2026 | personen | 2 | Clint Eastwood | Amerikaans acteur en regisseur (1930) | Q43203 | Clint Eastwood | American actor and film director (born 1930)
 1930 | nu | personen | 2 | George Soros | Hongaars-Amerikaans magnaat en publicist (1930) | Q12908 | George Soros | Hungarian-American investor and philanthropist (born 1930)
 1930 | 2026 | personen | 2 | Warren Buffett | Amerikaans ondernemer en investeerder (1930–2026) | Q47213 | Warren Buffett | American businessman and investor (1930–2026)
 1930 | 2022 | personen | 2 | Jean-Luc Godard | Frans filmregisseur (1930–2022) | Q53001 | Jean-Luc Godard | French and Swiss film director (1930–2022)
 1930 | 2020 | personen | 2 | Sean Connery | Schotse acteur (1930–2020) | Q4573 | Sean Connery | Scottish actor (1930–2020)
 1930 | 2017 | personen | 2 | Helmut Kohl | Duits conservatief politicus en bondskanselier van Duitsland | Q2518 | Helmut Kohl | Chancellor of West Germany and reunified Germany (1982–1998)
 1930 | 2013 | personen | 2 | Chinua Achebe | Romanschrijver uit Nigeria (1930-2013) | Q155845 | Chinua Achebe | Nigerian novelist, poet, professor, and critic (1930-2013)
-1930 | 2012 | personen | 2 | Neil Armstrong |  | Q1615 | Neil Armstrong
+1930 | 2012 | personen | 2 | Neil Armstrong | Amerikaans astronaut, eerste mens op de maan. | Q1615 | Neil Armstrong | American astronaut, first person on the Moon.
 1930 | 2004 | personen | 2 | Ray Charles | Amerikaans zanger en pianist (1930–2004) | Q544387 | Ray Charles | American singer, pianist and songwriter (1930–2004)
 1930 | 2004 | personen | 2 | Jacques Derrida | Frans filosoof (1930–2004) | Q130631 | Jacques Derrida | French philosopher (1930–2004)
 1930 | 2002 | personen | 2 | Pierre Bourdieu | Frans filosoof (1930-2002) | Q156268 | Pierre Bourdieu | French sociologist, anthropologist, and philosopher (1930–2002)
@@ -1780,7 +1780,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1942 | nu | personen | 2 | Martin Scorsese | Amerikaans filmregisseur (1942) | Q41148 | Martin Scorsese | American filmmaker (born 1942)
 1942 | nu | personen | 1 | Margaret Smith-Court | Tennisspeelster uit Australië | Q202342 | Margaret Court | Australian tennis player
 1942 | 2022 | personen | 2 | José Eduardo dos Santos | Angolees politicus (1942–2022) | Q57313 | José Eduardo dos Santos | President of Angola from 1979 to 2017
-1942 | 2018 | personen | 2 | Stephen Hawking |  | Q17714 | Stephen Hawking
+1942 | 2018 | personen | 2 | Stephen Hawking | Brits natuurkundige, bekend om zijn werk over zwarte gaten. | Q17714 | Stephen Hawking | British physicist, known for his work on black holes.
 1942 | 2018 | personen | 2 | Aretha Franklin | Amerikaans zangeres en pianiste (1942–2018) | Q125121 | Aretha Franklin | American singer, songwriter, and pianist (1942–2018)
 1942 | 2016 | personen | 2 | Muhammad Ali | Amerikaans bokser (1942–2016) | Q36107 | Muhammad Ali | American boxer (1942–2016)
 1942 | 2011 | personen | 2 | Moammar al-Qadhafi | Politicus uit Libië (1942–2011) | Q19878 | Muammar Gaddafi | Military officer and former Brotherly Leader and Guide of the Revolution of Libya (1969-2011)
@@ -1808,7 +1808,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1947 | nu | personen | 2 | Arnold Schwarzenegger | Amerikaans acteur | Q2685 | Arnold Schwarzenegger | Austrian and American actor, bodybuilder, and politician (born 1947)
 1947 | nu | personen | 2 | Kareem Abdul-Jabbar | Amerikaans basketballer | Q179051 | Kareem Abdul-Jabbar | American basketball player (born 1947)
 1947 | 2017 | personen | 2 | Ali Abdullah Saleh | Politicus uit Jemen | Q483672 | Ali Abdullah Saleh | President of North Yemen (1978–1990) and Yemen (1990–2012)
-1947 | 2016 | personen | 1 | Johan Cruijff |  | Q17163 | Johan Cruyff
+1947 | 2016 | personen | 1 | Johan Cruijff | Nederlands voetballer en trainer van Ajax en Barcelona. | Q17163 | Johan Cruyff | Dutch footballer and coach of Ajax and Barcelona.
 1947 | 2016 | personen | 2 | David Bowie | Brits zanger, musicus en acteur (1947–2016) | Q5383 | David Bowie | English musician and actor (1947–2016)
 1947 | 2014 | personen | 1 | Paco de Lucía | Flamenco gitarist | Q153300 | Paco de Lucía | Spanish flamenco, classical, jazz guitarist & musician (1947-2014)
 1948 | nu | personen | 1 | Mikhail Baryshnikov | Amerikaans acteur | Q295420 | Mikhail Baryshnikov | Latvian-American dancer, choreographer and actor
@@ -1852,9 +1852,9 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1958 | nu | personen | 1 | Wong Kar-wai | Chinees filmregisseur | Q55431 | Wong Kar-wai | Chinese-born Hong Kong filmmaker (born 1958)
 1958 | 2016 | personen | 2 | Prince | Amerikaans artiest (1958–2016) | Q7542 | Prince | American musician (1958–2016)
 1958 | 2009 | personen | 2 | Michael Jackson | "King of Pop". | Q2831 | Michael Jackson | "King of Pop".
-1958 | 1977 | personen | 1 | The Supremes | Amerikaanse meidengroep | Q218837 | The Supremes | American female singing group
 1959 | nu | personen | 1 | Ben Okri | Schrijver uit Nigeria | Q315362 | Ben Okri | Nigerian-born British poet and novelist (1959-)
 1959 | 1998 | personen | 1 | Florence Griffith-Joyner | Amerikaans sprintster (1959–1998) | Q31082 | Florence Griffith Joyner | American track and field athlete (1959-1998)
+1959 | 1977 | personen | 1 | The Supremes | Amerikaanse meidengroep | Q218837 | The Supremes | American female singing group
 1960 | 2020 | personen | 2 | Diego Maradona | Argentijns voetballer en voetbaltrainer (1960–2020) | Q17515 | Diego Maradona | Argentine football player and manager (1960–2020)
 1960 | 1970 | personen | 3 | The Beatles | Britse popgroep | Q1299 | The Beatles | English pop rock band (1960–1970)
 1961 | 2026 | personen | 1 | The Beach Boys | Amerikaanse pop- en rockgroep | Q183048 | The Beach Boys | American rock band
@@ -1862,12 +1862,11 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1961 | nu | personen | 1 | Carl Lewis | Amerikaans atleet | Q131237 | Carl Lewis | US track & field athlete
 1961 | nu | personen | 2 | Nadia Comăneci | Roemeens turnster | Q33228 | Nadia Comăneci | Romanian gymnast and five-time Olympic gold medalist (born 1961)
 1961 | nu | personen | 1 | Wayne Gretzky | Canadees ijshockeyspeler | Q209518 | Wayne Gretzky | Canadian ice hockey player and coach (born 1961)
-1961 |  | personen | 1 | Kraftwerk | Duitse band | Q44892 | Kraftwerk | German music band
 1962 |  | personen | 2 | The Rolling Stones | Britse rockband | Q11036 | The Rolling Stones | British rock band
 1963 | nu | personen | 2 | Quentin Tarantino | Amerikaans filmregisseur, acteur en scenarioschrijver (1963) | Q3772 | Quentin Tarantino | American filmmaker and actor (born 1963)
 1963 | nu | personen | 2 | Garri Kasparov | Russisch schaker | Q28614 | Garry Kasparov | Russian chess grandmaster and activist
 1963 | nu | personen | 2 | Michael Jordan | Amerikaans basketballer | Q41421 | Michael Jordan | American basketball player and businessman (born 1963)
-1964 |  | personen | 2 | Pink Floyd | Britse rockband | Q2306 | Pink Floyd | English rock band
+1965 |  | personen | 2 | Pink Floyd | Britse rockband | Q2306 | Pink Floyd | English rock band
 1967 | nu | personen | 2 | Willem-Alexander | Koning der Nederlanden sinds 2013. | Q154952 | Willem-Alexander | King of the Netherlands since 2013.
 1967 | nu | personen | 1 | Alexander Karelin | Russisch politicus | Q187247 | Aleksandr Karelin | Soviet-Russian wrestler
 1967 | nu | personen | 2 | Mark Rutte | Secretaris-generaal van de NAVO (2024–heden), minister-president van Nederland (2010–2024) | Q57792 | Mark Rutte | Secretary General of NATO since 2024 and former Prime Minister of the Netherlands (2010–2024)
@@ -1878,6 +1877,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1969 | nu | personen | 2 | Steffi Graf | Tennisspeelster uit Duitsland | Q11662 | Steffi Graf | German tennis player
 1969 | 2014 | personen | 1 | Monty Python | Britse komediegroep | Q16402 | Monty Python | British surreal comedy group
 1970 |  | personen | 2 | Queen | Britse rockband | Q15862 | Queen | British musical group; rock band
+1970 |  | personen | 1 | Kraftwerk | Duitse band | Q44892 | Kraftwerk | German music band
 1971 | nu | personen | 2 | Elon Musk | Amerikaans ondernemer | Q317521 | Elon Musk | Businessman (born 1971)
 1971 | 1996 | personen | 2 | Tupac Shakur | Amerikaans rapper (1971–1996) | Q6107 | Tupac Shakur | American rapper and actor (1971–1996)
 1972 | nu | personen | 2 | Zinédine Zidane | Frans voetballer en voetbaltrainer | Q1835 | Zinedine Zidane | French association football player and coach (born 1972)
@@ -1890,8 +1890,8 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1977 | nu | personen | 1 | Tom Brady | Amerikaans American footballspeler | Q313381 | Tom Brady | American football player (born 1977)
 1981 | nu | personen | 2 | Roger Federer | Voormalig professioneel tennisspeler uit Zwitserland | Q1426 | Roger Federer | Swiss tennis player (born 1981)
 1981 | nu | personen | 2 | Serena Williams | Amerikaans tennisspeelster | Q11459 | Serena Williams | American tennis player (born 1981)
-1981 |  | personen | 1 | Run-D.M.C. | Amerikaanse rapgroep | Q159351 | Run-DMC | American hip-hop group
 1981 |  | personen | 2 | Metallica | Amerikaanse metalband | Q15920 | Metallica | American heavy metal band
+1983 | 2002 | personen | 1 | Run-D.M.C. | Amerikaanse rapgroep | Q159351 | Run-DMC | American hip-hop group
 1984 | nu | personen | 2 | LeBron James | Amerikaans basketballer (1984) | Q36159 | LeBron James | American basketball player (born 1984)
 1985 | nu | personen | 2 | Michael Phelps | Amerikaans zwemmer | Q39562 | Michael Phelps | American swimmer (born 1985)
 1985 | nu | personen | 2 | Cristiano Ronaldo | Portugees voetballer (1985) | Q11571 | Cristiano Ronaldo | Portuguese association football player (born 1985)
@@ -1900,7 +1900,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator van Oeganda (1928–2003) | 
 1986 | 1991 | personen | 1 | N.W.A | Amerikaanse band | Q216856 | N.W.A | American hip hop group
 1987 | nu | personen | 2 | Novak Djokovic | Servisch tennisser | Q5812 | Novak Djokovic | Serbian tennis player (born 1987)
 1987 | nu | personen | 3 | Lionel Messi | Argentijns voetballer (geboren 1987) | Q615 | Lionel Messi | Argentine association football player (born 1987)
-1987 |  | personen | 2 | Nirvana | Amerikaanse band | Q11649 | Nirvana | American rock band
+1987 | 1994 | personen | 2 | Nirvana | Amerikaanse band | Q11649 | Nirvana | American rock band
 1989 | nu | personen | 2 | Taylor Swift | Amerikaans zangeres | Q26876 | Taylor Swift | American singer-songwriter (born 1989)
 1994 | nu | personen | 1 | Yuzuru Hanyu | Japans kunstschaatser | Q597023 | Yuzuru Hanyu | Japanese figure skater
 1997 | nu | personen | 1 | Simone Biles | Amerikaans artistiek turnster | Q7520267 | Simone Biles | American artistic gymnast
