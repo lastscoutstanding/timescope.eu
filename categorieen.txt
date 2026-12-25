@@ -21,12 +21,7 @@ Farao's | Pharaohs | P39=Q37110
 Pausen | Popes | P39=Q19546
 Nederlanders | Dutch people | P27=Q170072,Q29999
 Nederlandse kunstschilders | Dutch painters | P27=Q170072,Q29999 & P106=Q1028181 | -Q150747   # Wilhelmina: schilderde als hobby
-Musici en componisten | Musicians and composers | va=People:Musicians and composers
-Beeldend kunstenaars | Visual artists | va=People:Visual artists
-Schrijvers | Writers | va=People:Writers
-Filmmakers | Filmmakers | va=People:Directors, producers and screenwriters
 Denkers | Thinkers | va=People:Philosophers, historians, political and social scientists
 Wetenschappers en uitvinders | Scientists and inventors | va=People:Scientists, inventors and mathematicians
 Ontdekkingsreizigers | Explorers | va=People:Explorers
-Legeraanvoerders | Military leaders | va=People:Military leaders and theorists
 Nobelprijswinnaars | Nobel laureates | P166=Q38104,Q44585,Q80061,Q37922,Q35637,Q47170,Q7191   # incl. economie (Rijksbankprijs)
