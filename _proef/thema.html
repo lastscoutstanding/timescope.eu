@@ -26,11 +26,14 @@
     const thName = (t) => (taal === 'en' ? t.en : t.nl);
     const thItems = (t) => items.filter((it) => it.qid && t.set.has(it.qid));
     const inThema = (it) => !thema || it === selected || isPicked(it) || (!!it.qid && thema.set.has(it.qid));
-    // Lanes without items of the theme give way; historical periods stay as a backdrop.
-    const thLane = (id) => !thema || id === 'periode' || (byLane[id] || []).some(inThema);
+    // Lanes without items of the theme give way, historical periods too.
+    const thLane = (id) => !thema || (byLane[id] || []).some(inThema);
     const themasOf = (it) => (it && it.qid ? THEMAS.filter((t) => t.set.has(it.qid)) : []);
-    const thView = (t) => {
-        const l = thItems(t), a = Math.max(...l.map((i) => i.uS)), b = Math.min(...l.map((i) => i.uE));
+    // A theme opens on the stretch where nearly all of it lies: a few very old items would
+    // squeeze the rest. "Hele tijdlijn" then shows the theme from its very first item.
+    const thView = (t, whole) => {
+        const l = thItems(t), s = l.map((i) => i.uS).sort((p, q) => q - p);
+        const a = s[whole ? 0 : Math.floor(s.length * 0.05)], b = Math.min(...l.map((i) => i.uE));
         return clamp(T.fitView(a, b, 0.05));
     };
     function setThema(t, zoom) {
@@ -72,22 +75,25 @@
 
     function laneItems(id) {
         const all = laneItemsAll(id);
-        return !thema || id === 'periode' || id === SEL.id ? all : all.filter(inThema);
+        return !thema || id === SEL.id ? all : all.filter(inThema);
     }
     function laneItemsAll(id) {`],
         ['LANES.filter((l) => !hidden.has(l.id)))];', 'LANES.filter((l) => !hidden.has(l.id) && thLane(l.id)))];'],
-        // As a backdrop the periods get one row, so the theme itself has the room.
-        ['return n ? l.w *', "return n ? (thema && l.id === 'periode' ? 0.05 : l.w) *"],
         ['shown: (it) => it.uS', 'shown: (it) => inThema(it) && it.uS'],
         ['        for (const l of LANES) {\n            const on = !hidden.has(l.id);', '        for (const l of LANES) {\n            if (!thLane(l.id)) continue;\n            const on = !hidden.has(l.id);'],
-        ["        ic.hidden = !cs.length;", `        const ths = themasOf(it);
-        ic.hidden = !cs.length && !ths.length;
-        for (const t of ths) {
+        // Themes stand as plain links behind the layer name, on a line that is there anyway.
+        ["        ic.hidden = !cs.length;", `        ic.hidden = !cs.length;
+        const tl = $('#th-info'); tl.innerHTML = '';
+        for (const t of themasOf(it)) {
             const b = document.createElement('button');
-            b.type = 'button'; b.textContent = \`◈ \${thName(t)} (\${thItems(t).length})\`;
+            b.type = 'button'; b.textContent = thName(t);
+            b.title = taal === 'en' ? \`Show the theme \${thName(t)} (\${thItems(t).length})\` : \`Toon het thema \${thName(t)} (\${thItems(t).length})\`;
             b.addEventListener('click', () => setThema(t, true));
-            ic.append(b);
+            tl.append(b);
         }`],
+        ["b.textContent = `+ ${catName(c)} (${c.members.length})`;", "b.textContent = `${catName(c)} (${c.members.length})`;"],
+        ["b.addEventListener('click', () => animateTo(presetView(p)));", "b.addEventListener('click', () => animateTo(thema && p === PRESETS[0] ? thView(thema, true) : presetView(p)));"],
+        ["else if (e.key === '0') animateTo(presetView(PRESETS[0]));", "else if (e.key === '0') animateTo(thema ? thView(thema, true) : presetView(PRESETS[0]));"],
         ['matches = [...cats.map((cat) => ({ cat })), ...matches]', `const ths = THEMAS.filter((t) => T.normalize(t.nl).includes(q) || T.normalize(t.en).includes(q));
         matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches]`],
         ['            if (it.cat) {\n', `            if (it.th) {
@@ -120,11 +126,23 @@
         #th-menu { position: fixed; z-index: 40; min-width: 210px; max-height: 70vh; }
         #th-menu button { display: flex; align-items: center; font-family: inherit; }
         #th-menu i { margin-left: auto; padding-left: 20px; font-style: normal; font-size: 12px; color: var(--gedempt); font-variant-numeric: tabular-nums; }
+        .info-laag { flex-wrap: wrap; row-gap: 0; }
+        #th-info { display: contents; }
+        #th-info button { padding: 0; border: 0; background: none; font: inherit; color: var(--tekst-zacht); cursor: pointer; }
+        #th-info button::before { content: "·"; margin-right: 7px; color: var(--gedempt); display: inline-block; }
+        #th-info button:hover { color: var(--tekst); text-decoration: underline; }
+        /* Categories: one quiet line of text below the Wikipedia part. */
+        .info-cats { gap: 2px 10px; margin: 10px 0 4px; }
+        .info-cats-kop { flex-basis: auto; color: var(--gedempt); }
+        .info-cats button { padding: 0; border: 0; background: none; border-radius: 0; text-decoration: underline; text-underline-offset: 2px; }
     </style>`;
     const page = patch(html, [
         ['<meta charset="utf-8">', '<meta charset="utf-8"><base href="../">'],
         ['</head>', css + '</head>'],
         ['<div id="sprongen"', '<span class="th"><button id="th-knop" type="button" class="sprong" aria-pressed="false" aria-expanded="false"><span>Thema</span></button><button id="th-weg" type="button" class="sprong" hidden>×</button></span><div id="sprongen"'],
+        ['<span id="info-laag"></span>', '<span id="info-laag"></span><span id="th-info"></span>'],
+        ['            <div id="info-cats" class="info-cats" hidden><span class="info-cats-kop" data-t="catKop">Hoort bij</span></div>\n', ''],
+        ['            <p id="info-prive"', '            <div id="info-cats" class="info-cats" hidden><span class="info-cats-kop" data-t="catKop">Hoort bij</span></div>\n            <p id="info-prive"'],
         ['<main id="werk"', '<div id="th-menu" class="w-menu" role="group" aria-label="Thema" hidden></div><main id="werk"'],
         ['<script src="app.js">', `<script src="_proef/thema-data.js"><\/script><script src="${app2}">`],
     ]);
