@@ -1,5 +1,5 @@
-# Categorieën: groepen items die je in één keer in de vergelijking zet.
-# Een regel per categorie:   naam | naam-en | regel | met de hand erbij of eraf (optioneel)
+# Groepen (eerder: categorieën): items die je in één keer in de vergelijking zet.
+# Een regel per groep:   naam | naam-en | regel | met de hand erbij of eraf (optioneel)
 #
 # Regel: voorwaarden, met & ertussen als ze allemaal moeten gelden.
 #   P39=Q11696            Wikidata-eigenschap = waarde (P39 functie, P27 nationaliteit, P106 beroep);

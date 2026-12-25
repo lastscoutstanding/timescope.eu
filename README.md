@@ -20,8 +20,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 | `data/<laag>.txt` | De items, één bestand per laag, Nederlands en Engels in dezelfde regel. Met `fetch` geladen, dus testen via `python3 -m http.server` |
 | `data/zelf-toegevoegd.txt` | Items die Bas zelf toevoegt; alle lagen door elkaar |
 | `themas.txt` | Thema's (filter, knop Thema): `== id | naam | naam-en` met daaronder de items als `naam | Q-nummer`. Met de hand bijgehouden, uitleg bovenin het bestand |
-| `categorieen.txt` | Categorieën (groepen om te vergelijken): `naam | naam-en | regel | +Q/-Q`. Uitleg bovenin het bestand |
-| `categorie-leden.txt` | Gegenereerd door `kandidaten.py --categorieen`: de Wikidata-ID's van de leden per categorie |
+| `categorieen.txt` | Groepen om te vergelijken (heetten eerst categorieën): `naam | naam-en | regel | +Q/-Q`. Uitleg bovenin het bestand |
+| `categorie-leden.txt` | Gegenereerd door `kandidaten.py --categorieen`: de Wikidata-ID's van de leden per groep |
 
 ## Hoe het werkt
 
@@ -128,7 +128,7 @@ met de hand te wijzigen; geen script schrijft erin. Eén regel per item:
   het begin = regering, voor personen zonder bekend geboortejaar. Eind leeg = een moment; `nu` = loopt door.
 - **laag**: een id uit `lagen.txt`. **belang**: 1 t/m 5, een rangorde binnen de laag, geen zoomgrens. In de laag
   `tijdvak` bepaalt het ook de rij: 5 = eon, 4 = era, 3 = periode, 2 = epoch.
-- **wikidata** (`Q937`): voedt de Wikipedia-samenvatting, de plek op de wereldkaart en de categorieën.
+- **wikidata** (`Q937`): voedt de Wikipedia-samenvatting, de plek op de wereldkaart en de groepen.
 - **name, description**: Engels; leeg = de Nederlandse tekst. **link**: `k2electronics.nl` of `https://…`, in het infopaneel.
 - Verplicht zijn alleen de eerste vijf velden. Een regel van hoogstens 7 velden mag eindigen op een ID of een link.
 - Een ID dat al in een ander bestand staat wordt overgeslagen, met een melding. Andere fouten ook; de rest laadt gewoon.
@@ -231,14 +231,18 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - `themas.txt`, met de hand bijgehouden: `== id | naam | naam-en` begint een thema, daaronder een item per regel
   (`naam | Q-nummer`). Het Q-nummer mag weg als de naam maar een keer voorkomt. Een item mag in meer thema's staan.
   Regels die geen item vinden, staan in de console. Nieuw item in `data/` = zelf ook in `themas.txt` zetten.
-- Een thema is een filter (een categorie is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
+- Een thema is een filter (een groep is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
   items van het thema, en lagen zonder zulke items verdwijnen. Vergeleken items blijven altijd zichtbaar.
-- Kiezen via de knop Thema, via zoeken ("◈ Muziek · thema") of via de laagregel in het infopaneel. De tijdlijn opent
+- Kiezen via de knop Thema, via zoeken ("◈ Toon alleen: Muziek · thema"; "thema" typen toont ze allemaal) of via de laagregel in het infopaneel. De tijdlijn opent
   waar bijna alles ligt (de oudste 5% telt niet mee); `0` toont het thema vanaf het eerste item.
 - In de link als `t=<id>`, niet in localStorage. Naar een item buiten het thema gaan zet het thema uit.
 - Eigen en familie-items horen nooit bij een thema.
 
-## Categorieën
+## Groepen
+
+Heetten tot 25 december 2026 categorieën; de bestandsnamen, `c=` in de link en `cat` in de code zijn gebleven.
+Een groep is bedoeld om te vergelijken: reeksen en kleine groepen. Dekt een thema een brede groep al (musici,
+schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen groep van.
 
 - Bas houdt `categorieen.txt` bij: per regel een naam (NL en EN) en een regel. Regels zijn Wikidata-eigenschappen
   (`P39=Q11696` functie, `P27=Q170072,Q29999` nationaliteit met een komma voor "of", `&` voor "en", bijv.
@@ -248,13 +252,13 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - `python3 _kandidaten/kandidaten.py --categorieen` zoekt de leden op en schrijft `categorie-leden.txt`
   (leden met de meeste Wikipedia-taalversies eerst) plus een leesbare controlelijst
   `_kandidaten/categorieen-controle.txt` (lokaal). Cache in `_kandidaten/.cache/`, 30 dagen.
-- De pagina leest alleen die twee bestanden; geen Wikidata tijdens het gebruik. Een categorie telt de items die nu
+- De pagina leest alleen die twee bestanden; geen Wikidata tijdens het gebruik. Een groep telt de items die nu
   op de kaart staan.
-- Zoeken vindt categorieën ("▦ Amerikaanse presidenten · categorie · 17"). In het infopaneel staat onder "Hoort bij"
-  een knop per categorie van het item. Kiezen zet de leden in de vergelijking en zoomt erop; het kaartje noemt de
-  categorie. In de link als `c=<slug>`, losse items erbij in `s=`. Meer dan 300 leden (komt nu niet voor): de
-  belangrijkste 300 (belang, dan taalversies). De categorie blijft genoemd zolang al haar leden erin staan.
-- Eigen en familie-items hebben geen Wikidata-ID en vallen dus nooit in een categorie.
+- Zoeken vindt groepen ("▦ Vergelijk: Amerikaanse presidenten · groep · 17"); "groep" typen toont ze allemaal, met
+  gewone items eronder. In het infopaneel staat onder "Hoort bij" een knop per groep van het item, en "alle groepen ›". Kiezen zet de leden in de vergelijking en zoomt erop; het kaartje noemt de
+  groep. In de link als `c=<slug>`, losse items erbij in `s=`. Meer dan 300 leden (komt nu niet voor): de
+  belangrijkste 300 (belang, dan taalversies). De groep blijft genoemd zolang al haar leden erin staan.
+- Eigen en familie-items hebben geen Wikidata-ID en vallen dus nooit in een groep.
 
 ## Panelen (infopaneel, vergelijking)
 

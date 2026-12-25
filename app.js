@@ -26,7 +26,8 @@
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'alle lagen ›',
             thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
             themaKies: (naam, n) => `Toon het thema ${naam} (${n})`,
-            catSoort: 'categorie', catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
+            catSoort: 'groep', catAlle: 'alle groepen ›', catZoek: 'groepen', catDoe: (naam) => `Vergelijk: ${naam}`, themaDoe: (naam) => `Toon alleen: ${naam}`,
+             catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
             catMeer: (n, tot) => `de ${n} belangrijkste van ${tot}`, catKop: 'Hoort bij',
             vgKop: (n) => `Vergelijking (${n})`, vgEen: 'Kies nog een item met + Vergelijk om ze naast elkaar te zien.',
             vgTegelijk: (n, mensen) => (n === 2 ? 'Tegelijk' : `Alle ${n} ${mensen ? 'leefden' : 'bestonden'} tegelijk`),
@@ -99,7 +100,8 @@
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'all layers ›',
             thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
             themaKies: (naam, n) => `Show the theme ${naam} (${n})`,
-            catSoort: 'category', catKies: (naam, n) => `${naam} (${n}) into the comparison`,
+            catSoort: 'group', catAlle: 'all groups ›', catZoek: 'groups', catDoe: (naam) => `Compare: ${naam}`, themaDoe: (naam) => `Show only: ${naam}`,
+             catKies: (naam, n) => `${naam} (${n}) into the comparison`,
             catMeer: (n, tot) => `the ${n} most important of ${tot}`, catKop: 'Part of',
             vgKop: (n) => `Comparison (${n})`, vgEen: 'Pick another item with + Compare to see them side by side.',
             vgTegelijk: (n, mensen) => (n === 2 ? 'At the same time' : `All ${n} ${mensen ? 'lived' : 'existed'} at the same time`),
@@ -1202,6 +1204,12 @@
             b.addEventListener('click', () => pickCategory(c));
             ic.append(b);
         }
+        const every = document.createElement('button');
+        every.type = 'button';
+        every.className = 'info-cats-alle';
+        every.textContent = tx().catAlle;
+        every.addEventListener('click', () => { zoek.value = tx().catZoek; zoek.focus(); search(); });
+        ic.append(every);
         showPlace();
         const own = it.eigen || it.laag === FAM_LANE.id || !!it.fam;
         $('#info-wiki').hidden = own;
@@ -1242,7 +1250,7 @@
         b.textContent = inIt ? tx().uitVergelijk : picks.length >= MAX_PICKS ? tx().vergelijkVol(MAX_PICKS) : tx().vergelijk;
         b.setAttribute('aria-pressed', String(inIt));
     }
-    // ------------------------------------------------------------ categories
+    // ------------------------------------------------------------ groups (called "cat" in the code)
     // categorieen.txt (names) + categorie-leden.txt (members' Wikidata ids, made by
     // kandidaten.py --categorieen). A category puts its members in the comparison.
     let CATS = [];
@@ -1906,6 +1914,8 @@
     const zoek = $('#zoek');
     const res = $('#resultaten');
     let matches = [], active = -1;
+    // The word itself ("groep", "themes") lists every group or theme, in both languages.
+    const isWord = (q, ...words) => words.some((w) => q.length >= 5 && w.startsWith(q));
     function search() {
         const q = T.normalize(zoek.value.trim());
         if (q.length < 2) { matches = []; renderResults(); return; }
@@ -1922,14 +1932,17 @@
             .sort((p, q2) => q2.s - p.s)
             .slice(0, 8)
             .map((m) => m.it);
+        const allCats = isWord(q, 'groepen', 'groups'), allThs = isWord(q, "thema's", 'themas', 'themes');
         const cats = CATS.filter((c) => c.members.length > 1
-            && (T.normalize(c.naam).includes(q) || T.normalize(c.naamEn || '').includes(q))).slice(0, 3);
-        const ths = THEMAS.filter((t) => T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, 3);
-        matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches].slice(0, 9);
+            && (allCats || T.normalize(c.naam).includes(q) || T.normalize(c.naamEn || '').includes(q))).slice(0, allCats ? undefined : 3);
+        const ths = THEMAS.filter((t) => allThs || T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, allThs ? undefined : 3);
+        matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches].slice(0, allCats || allThs ? undefined : 9);
         active = matches.length ? 0 : -1;
+        res.scrollTop = 0;
         renderResults();
     }
     function renderResults() {
+        const top = res.scrollTop;
         res.innerHTML = '';
         res.hidden = !matches.length;
         zoek.setAttribute('aria-expanded', String(!!matches.length));
@@ -1941,8 +1954,11 @@
                 li.className = 'r-cat';
                 li.innerHTML = '<span class="r-cat-teken" aria-hidden="true"></span><span class="r-naam"></span><span class="r-datum"></span>';
                 li.firstChild.textContent = it.th ? '◈' : '▦';
-                li.querySelector('.r-naam').textContent = it.th ? themaName(it.th) : catName(it.cat);
-                li.querySelector('.r-datum').textContent = it.th ? `${tx().themaSoort} · ${it.th.members.size}` : `${tx().catSoort} · ${it.cat.members.length}`;
+                li.querySelector('.r-naam').textContent = it.th ? tx().themaDoe(themaName(it.th)) : tx().catDoe(catName(it.cat));
+                const kind = document.createElement('span');
+                kind.className = 'r-soort';
+                kind.textContent = `${it.th ? tx().themaSoort : tx().catSoort} · `;
+                li.querySelector('.r-datum').append(kind, String(it.th ? it.th.members.size : it.cat.members.length));
                 li.addEventListener('mousedown', (e) => { e.preventDefault(); pick(it); });
                 res.append(li);
                 return;
@@ -1954,7 +1970,11 @@
             li.addEventListener('mousedown', (e) => { e.preventDefault(); pick(it); });
             res.append(li);
         });
+        res.scrollTop = top;
+        if (active >= 0 && res.children[active]) res.children[active].scrollIntoView({ block: 'nearest' });
     }
+    // Dragging the scroll bar of a long list must not take the focus and close it.
+    res.addEventListener('mousedown', (e) => e.preventDefault());
     function pick(it) {
         zoek.value = '';
         matches = [];

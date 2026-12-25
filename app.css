@@ -42,6 +42,7 @@ button { font: inherit; cursor: pointer; }
 #resultaten {
     position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px);
     margin: 0; padding: 4px; list-style: none; border-radius: 8px;
+    max-height: 70vh; overflow-y: auto; overscroll-behavior: contain;
 }
 #resultaten li {
     display: flex; align-items: center; gap: 8px;
@@ -220,14 +221,20 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 #info-themas { display: contents; }
 #info-themas button::before { content: "·"; display: inline-block; margin-right: 7px; }
 
-/* Categories: a quiet line in the info panel, a line in the comparison head, search results. */
+/* Groups: a quiet line in the info panel, a line in the comparison head, search results. */
 .info-cats { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 10px 0 4px; font-size: 12px; }
 .info-cats[hidden] { display: none; }
 .info-cats button, #info-themas button { padding: 0; border: 0; font: inherit; cursor: pointer; text-align: left; }
 .info-cats button { text-decoration: underline; text-underline-offset: 2px; }
+.info-cats .info-cats-alle { text-decoration: none; }
 .vg-titel { min-width: 0; }
 .vg-cat { margin: 1px 0 0; font-size: 12px; }
 .r-cat-teken { width: 9px; text-align: center; font-size: 12px; line-height: 1; }
+@media (max-width: 700px) {
+    /* Room for the name: "Compare:" or "Show only:" already tells which kind it is. */
+    .r-soort { display: none; }
+    .r-cat .r-naam { white-space: normal; }
+}
 
 /* World map (wereld.js): map and side panel above the time line, with a divider to drag. */
 .kaartknop { display: inline-flex; align-items: center; gap: 6px; }
