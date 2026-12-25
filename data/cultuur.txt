@@ -100,6 +100,7 @@ ca.1260 |  | cultuur | 2 | Poëtische Edda | Verzameling Oudnoordse gedichten ov
 ca.1300 |  | cultuur | 2 | Sonnet | Veertienregelig metrisch gedicht | Q80056 | Sonnet | Form of poetry with fourteen lines and strict rhyming structure
 1320 |  | cultuur | 2 | De goddelijke komedie | Epos van dichter Dante Alighieri | Q40185 | Divine Comedy | Italian narrative poem by Dante Alighieri
 ca.1350 |  | cultuur | 2 | Roman van de Drie Koninkrijken | Boek van Luo Guanzhong | Q70806 | Romance of the Three Kingdoms | One of China's Four Great Classical Novels
+1382 |  | cultuur | 1 | Domtoren | Hoogste kerktoren van Nederland, in Utrecht. | Q936545 | Dom Tower of Utrecht | The tallest church tower in the Netherlands, in Utrecht.
 1387 |  | cultuur | 2 | The Canterbury Tales | Boek van Geoffrey Chaucer | Q191663 | The Canterbury Tales | Collection of stories written in Middle English by Geoffrey Chaucer
 1397 |  | cultuur | 2 | Kinkaku-ji | Het Gouden Paviljoen, een zentempel in Kyoto. | Q270983 | Kinkaku-ji | The Golden Pavilion, a Zen temple in Kyoto.
 ca.1400 |  | cultuur | 2 | Contrabas | Snaarinstrument uit de strijkinstrumentenfamilie | Q80019 | Double bass | Acoustic stringed instrument of the violin family
@@ -148,6 +149,7 @@ ca.1600 |  | cultuur | 2 | Symfonie | Uitgebreide muziekcompositie | Q9734 | Sym
 1606 |  | cultuur | 2 | Macbeth | Toneelstuk van William Shakespeare | Q130283 | Macbeth | Tragic play by William Shakespeare from the early 1600s
 1609 |  | cultuur | 2 | Sonnetten van Shakespeare | Boek van William Shakespeare | Q662550 | Shakespeare's sonnets | Collection of 154 sonnets by William Shakespeare, which covers themes such as the passage of time, love, beauty and mortality
 1611 |  | cultuur | 2 | The Tempest | Toneelstuk van William Shakespeare | Q86440 | The Tempest | Play by William Shakespeare
+1613 |  | cultuur | 1 | Amsterdamse grachtengordel | Begin van de aanleg van de Herengracht, Keizersgracht en Prinsengracht. | Q478707 | Amsterdam canal belt | Work begins on the Herengracht, Keizersgracht and Prinsengracht canals.
 1626 |  | cultuur | 2 | Sint-Pietersbasiliek | Kerkgebouw in Vaticaanstad ontworpen door Bernardo Rossellino | Q12512 | St. Peter's Basilica | Church in Vatican City
 1637 |  | cultuur | 1 | Verhandeling over de methode | Werk van Descartes | Q731224 | Discourse on the Method | Work by Descartes
 1642 |  | cultuur | 3 | De Nachtwacht | Schuttersstuk van Rembrandt, in het Rijksmuseum. | Q219831 | The Night Watch | Militia painting by Rembrandt, in the Rijksmuseum.
@@ -221,6 +223,7 @@ ca.1830 |  | cultuur | 2 | De grote golf bij Kanagawa | Houtsnede van Katsushika
 1856 |  | cultuur | 2 | Madame Bovary | Boek van Gustave Flaubert | Q193417 | Madame Bovary | Novel by Gustave Flaubert (1857)
 1857 |  | cultuur | 2 | Symbolisme | Kunststroming uit de late negentiende eeuw, van Franse, Russische en Belgische oorsprong, die ernaar streefde absolute waarheden op symbolische wijze tot uitdrukking te brengen door middel van taal en metaforische beelden | Q164800 | Symbolism | Late nineteenth-century art movement of French, Russian and Belgian origin seeking to represent absolute truths symbolically through language and metaphorical images
 ca.1860 | ca.1970 | cultuur | 2 | Moderne kunst | Kunstenaars breken met de traditie, van impressionisme tot abstract. | Q38166 | Modern art | Artistic works produced during the period extending roughly from the 1860s to the 1970s
+1860 |  | cultuur | 1 | Max Havelaar | Roman van Multatuli over de uitbuiting op Java. | Q919067 | Max Havelaar | Novel by Multatuli about exploitation on Java.
 1863 |  | cultuur | 3 | Bahai | Monotheïstisch geloof gesticht door Bahá'u'lláh | Q22679 | Baháʼí Faith | Monotheistic religion revealed by Bahá’u’lláh
 1863 |  | cultuur | 2 | Zevendedagsadventisten | Internationaal christelijk kerkgenootschap | Q104319 | Seventh-day Adventist Church | Christian denomination
 1865 |  | cultuur | 2 | Tristan und Isolde | Opera van Richard Wagner. | Q1324254 | Tristan und Isolde | Opera by Richard Wagner
@@ -273,6 +276,7 @@ ca.1900 |  | cultuur | 2 | Modernisme | Breuk met de traditie in kunst, literatu
 1907 |  | cultuur | 2 | Kubisme | Stroming binnen de moderne kunst van het begin van de 20e eeuw | Q42934 | Cubism | Early-20th-century avant-garde art movement
 1907 |  | cultuur | 1 | Les Demoiselles d'Avignon | Werk van Picasso | Q910199 | Les Demoiselles d'Avignon | Painting by Pablo Picasso
 1909 |  | cultuur | 2 | Futurisme | Italiaanse beweging die snelheid, techniek en geweld verheerlijkt. | Q131221 | Futurism | Artistic and social movement
+1909 |  | cultuur | 1 | Eerste Elfstedentocht | Schaatstocht van bijna 200 kilometer langs elf Friese steden. | Q448936 | First Elfstedentocht | Skating tour of almost 200 kilometres past eleven Frisian cities.
 ca.1910 |  | cultuur | 2 | Art deco | Invloedrijke stijlbeweging uit de jaren 1920, ontstaan in Frankrijk | Q173782 | Art Deco | Influential visual arts design style which first appeared in France during the 1920s
 1910 |  | cultuur | 1 | Gitanjali | Boek van Rabindranath Tagore | Q2358930 | Gitanjali | Collection of poems by Rabindranath Tagore
 1913 |  | cultuur | 1 | Le Sacre du printemps | Compositie van Igor Stravinsky | Q206015 | The Rite of Spring | Ballet music by Igor Stravinsky, composed for the ballet of the same title by Vaslav Nijinsky
@@ -283,6 +287,7 @@ ca.1910 |  | cultuur | 2 | Art deco | Invloedrijke stijlbeweging uit de jaren 19
 ca.1917 |  | cultuur | 2 | Jazz | Ontstaat in New Orleans. | Q8341 | Jazz | Emerges in New Orleans.
 1917 |  | cultuur | 1 | Fountain | Een urinoir als kunstwerk, toegeschreven aan Marcel Duchamp. | Q1206847 | Fountain | A urinal as a work of art, attributed to Marcel Duchamp.
 1917 |  | cultuur | 2 | Samba | Braziliaans muziekgenre | Q11403 | Samba | Brazilian music genre
+1917 | 1932 | cultuur | 2 | De Stijl | Kunst in rechte lijnen en primaire kleuren, van Mondriaan, Van Doesburg en Rietveld. | Q207445 | De Stijl | Art of straight lines and primary colours, by Mondrian, Van Doesburg and Rietveld.
 ca.1920 | ca.1980 | cultuur | 2 | Surrealisme | Kunst van dromen en het onbewuste, met Dalí en Magritte. | Q39427 | Surrealism | International cultural movement that began in the early 1920s
 1920 |  | cultuur | 2 | Countrymuziek | Amerikaanse muziekstijl | Q83440 | Country music | Genre of American popular music
 ca.1920 |  | cultuur | 2 | Elektronische muziek | Muziek gemaakt met elektronische instrumenten, van theremin tot synthesizer. | Q9778 | Electronic music | Music that mainly employs electronic musical instruments, digital instruments and circuitry-based music technology
@@ -326,6 +331,7 @@ ca.1940 |  | cultuur | 2 | Postmodernisme | Twijfel aan grote verhalen en vaste 
 1944 |  | cultuur | 1 | Fantastische verhalen | Verhalen van Jorge Luis Borges over labyrinten, spiegels en eindeloze bibliotheken. | Q2483432 | Ficciones | Short story collection by Jorge Luis Borges
 1945 |  | cultuur | 1 | Eigentijdse klassieke muziek | Gecomponeerde muziek van na de Tweede Wereldoorlog. | Q612024 | Contemporary classical music | Post-1945 period in classical music
 1946 |  | cultuur | 2 | Filmfestival van Cannes | Jaarlijks filmfestival, met de Gouden Palm als hoofdprijs. | Q42369 | Cannes Film Festival | Annual film festival held in Cannes, France
+1947 |  | cultuur | 3 | Het Achterhuis | Het dagboek van Anne Frank uit haar onderduik in Amsterdam. | Q6911 | The Diary of Anne Frank | Anne Frank's diary from her hiding place in Amsterdam.
 1948 |  | cultuur | 3 | Rock | Muziek rond elektrische gitaar, bas en drums. | Q11399 | Rock music | Popular music genre
 1948 |  | cultuur | 2 | Ladri di biciclette | Film van Vittorio de Sica | Q172837 | Bicycle Thieves | 1948 film by Vittorio De Sica
 1949 |  | cultuur | 1 | Dood van een handelsreiziger | Toneelstuk van Arthur Miller | Q820862 | Death of a Salesman | 1949 play by Arthur Miller

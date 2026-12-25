@@ -149,6 +149,50 @@ Laatste trekduif | 39.1,-84.5
 Buidelwolf uitgestorven | -42.9,147.3
 Sahelanthropus | 16.3,17.5
 
+# ---- themapakket Nederland (25 december 2026)
+Dorestad | 51.98,5.34
+Sint-Luciavloed | 53.2,5.6
+Moord op Floris V | 52.33,5.07
+Hoekse en Kabeljauwse twisten | 52.1,4.5
+Domtoren | 52.09,5.12
+Sint-Elisabethsvloed | 51.75,4.77
+Beeldenstorm | 50.81,2.58
+Leidens ontzet | 52.16,4.49
+Unie van Utrecht | 52.09,5.12
+Plakkaat van Verlatinghe | 52.08,4.31
+Moord op Willem van Oranje | 52.01,4.36
+Beemster | 52.55,4.92
+Amsterdamse grachtengordel | 52.37,4.89
+West-Indische Compagnie | 52.37,4.9
+Nieuw-Amsterdam | 40.7,-74.01
+Tulpenmanie | 52.38,4.64
+Kaapkolonie | -33.92,18.42
+Tocht naar Chatham | 51.4,0.53
+Rampjaar | 52.08,4.31
+Java-oorlog | -7.8,110.36
+Belgische Revolutie | 50.85,4.35
+Cultuurstelsel | -6.6,106.8
+Grondwet van Thorbecke | 52.08,4.31
+Max Havelaar | 52.37,4.9
+Philips | 51.44,5.48
+Eerste Elfstedentocht | 53.2,5.8
+De Stijl | 52.16,4.49
+Vrouwenkiesrecht in Nederland | 52.08,4.31
+Afsluitdijk | 53,5.17
+Bombardement op Rotterdam | 51.92,4.48
+Februaristaking | 52.37,4.9
+Operatie Market Garden | 51.98,5.91
+Hongerwinter | 52.2,4.6
+Het Achterhuis | 52.38,4.88
+Groningse gasveld | 53.2,6.8
+Onafhankelijkheid van Suriname | 5.85,-55.2
+Provincie Flevoland | 52.53,5.67
+Bijlmerramp | 52.32,4.97
+Val van Srebrenica | 44.1,19.3
+Deltawerken | 51.65,3.72
+Eerste homohuwelijk | 52.37,4.9
+Moord op Pim Fortuyn | 52.23,5.17
+
 # ---- vindplaatsen uit de oertijd; schuiven mee met het continent
 Inslag Chicxulub | 21.4,-89.5
 Himalaya begint te rijzen | 28,87

@@ -36,6 +36,7 @@ ca.1450 |  | techniek | 5 | Boekdrukkunst | Johannes Gutenberg drukt met losse l
 1582 |  | techniek | 3 | Gregoriaanse kalender | De in bijna alle landen officiële kalender, genoemd naar paus Gregorius XIII | Q12138 | Gregorian calendar | Internationally accepted civil calendar, first used in 1582
 1595 |  | techniek | 2 | Optische microscoop | Lenzen maken zichtbaar wat te klein is voor het oog. | Q912313 | Optical microscope | Microscope that uses visible light
 1608 |  | techniek | 3 | Telescoop | Hans Lipperhey uit Middelburg vraagt octrooi aan. | Q2530956 | Telescope | Hans Lipperhey of Middelburg applies for a patent.
+1612 |  | techniek | 1 | Beemster | Een groot meer in Noord-Holland, drooggemalen met windmolens. | Q9900 | Beemster | A large lake in North Holland, pumped dry by windmills.
 1643 |  | techniek | 2 | Barometer | Instrument om luchtdruk te meten | Q79757 | Barometer | Scientific instrument used to measure atmospheric pressure
 1676 |  | techniek | 2 | Micro-organismen ontdekt | Antoni van Leeuwenhoek ziet 'diertjes' in een waterdruppel. | Q39833 | Microorganisms discovered | Antoni van Leeuwenhoek sees 'little animals' in a drop of water.
 1687 |  | techniek | 4 | Principia van Newton | Zwaartekracht en bewegingswetten. | Q205921 | Newton's Principia | Gravity and the laws of motion.
@@ -80,6 +81,7 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1886 |  | techniek | 3 | Elektromagnetische straling | Elektrische en magnetische trillingen | Q12969754 | Electromagnetic radiation | Form of energy emitted and absorbed by particles which are charged which shows wave-like behavior as it travels through space
 1887 |  | techniek | 2 | Windturbine | Installatie die windenergie omzet in elektrische energie | Q49833 | Wind turbine | Device that converts wind energy into electrical energy
 1887 |  | techniek | 2 | Michelson-Morley-experiment | Vindt geen spoor van de 'ether' waar licht door zou reizen; een opstap naar Einstein. | Q154844 | Michelson–Morley experiment | Attempt to detect the relative motion of matter through the stationary luminiferous aether
+1891 |  | techniek | 2 | Philips | Begint in Eindhoven als gloeilampenfabriek. | Q170416 | Philips | Starts out in Eindhoven as a light bulb factory.
 1893 |  | techniek | 2 | Dieselmotor | Verbrandingsmotor volgens het principe van zelfontbranding | Q174174 | Diesel engine | Internal combustion engine with quality rotational frequency governing, internal mixture formation, lean air-fuel-ratio, diffusion flame and compression ignition
 1894 |  | techniek | 2 | Radio | Eerste proeven met draadloze telegrafie; Marconi volgt in 1895. | Q872 | Radio | First experiments with wireless telegraphy; Marconi follows in 1895.
 1894 |  | techniek | 2 | Tower Bridge | Brug in Londen | Q83125 | Tower Bridge | Bascule and suspension bridge in London
@@ -110,6 +112,7 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1931 |  | techniek | 2 | Elektronenmicroscoop | Gebruikt elektronen in plaats van licht en vergroot daardoor veel sterker. | Q132560 | Electron microscope | A magnifying system capable of showing the interior or surface of a microscopic object by means of directed electron beams
 1932 |  | techniek | 3 | Neutron | Ongeladen subatomair deeltje | Q2348 | Neutron | Nucleon (constituent of the nucleus of the atom) that has neutral electric charge (no charge); symbol n
 1932 |  | techniek | 2 | Positron | Antideeltje van het elektron | Q3229 | Positron | Subatomic particle with positive charge
+1932 |  | techniek | 2 | Afsluitdijk | Dijk van 32 kilometer; de Zuiderzee wordt het IJsselmeer. | Q240960 | Afsluitdijk | A 32-kilometre dam; the Zuiderzee becomes the IJsselmeer lake.
 1936 |  | techniek | 2 | Muon | Negatief geladen elementair deeltje | Q3151 | Muon | Elementary subatomic particle with negative electric charge
 1936 |  | techniek | 2 | Hoover Dam | Stuwdam in Arizona | Q172822 | Hoover Dam | Hydroelectric dam on the Colorado River, United States
 1937 |  | techniek | 3 | Golden Gate Bridge | Brug in Californië | Q44440 | Golden Gate Bridge | Suspension bridge on the San Francisco Bay
@@ -132,6 +135,7 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1957 |  | techniek | 3 | Spoetnik | De eerste kunstmaan. | Q80811 | Sputnik | The first artificial satellite.
 1958 |  | techniek | 3 | Geïntegreerde schakeling | Samenstel van elektronische onderdelen op een enkel stuk halfgeleidermateriaal | Q80831 | Integrated circuit | Electronic circuit formed on a small, flat piece of semiconductor material
 1958 |  | techniek | 3 | NASA | Amerikaanse ruimtevaartorganisatie | Q23548 | NASA | American space and aeronautics agency
+1959 |  | techniek | 1 | Groningse gasveld | Grootste gasveld van Europa, ontdekt bij Slochteren; de winning veroorzaakt later aardbevingen. | Q2069152 | Groningen gas field | Europe's largest gas field, found near Slochteren; extraction later causes earthquakes.
 1960 |  | techniek | 2 | Laser | Theodore Maiman laat de eerste werken. | Q38867 | Laser | Theodore Maiman gets the first one to work.
 ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 | Calculator | Electronic device used for calculations
 1961 | 1972 | techniek | 3 | Apolloprogramma | Amerikaans ruimtevaartprogramma | Q46611 | Apollo program | 1961–1972 American human spaceflight program
@@ -172,6 +176,7 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1995 |  | techniek | 3 | JavaScript | Een scripttaal die veel gebruikt wordt om webpagina's interactief te maken en webapplicaties te ontwikkelen | Q2005 | JavaScript | High-level programming language
 1996 |  | techniek | 3 | Cascading Style Sheets | Opmaaktaal voor webpagina's | Q46441 | CSS | Declarative language for styling web pages
 1997 |  | techniek | 3 | Wi-Fi | Draadloos lokaal netwerk gebaseerd op de IEEE 802.11 standaarden | Q29643 | Wi-Fi | Family of wireless network protocols
+1997 |  | techniek | 3 | Deltawerken | Dammen en stormvloedkeringen na de Watersnoodramp; in 1997 volgt de Maeslantkering. | Q217480 | Delta Works | Dams and storm surge barriers built after the 1953 flood; the Maeslant barrier follows in 1997.
 1998 |  | techniek | 2 | Open source | Vrije toegang tot software, informatie en materialen | Q39162 | Open source | Practice of publishing digital resources publicly alongside their source code or source files
 1998 |  | techniek | 3 | Internationaal ruimtestation ISS | Sinds 2000 onafgebroken bewoond, door astronauten uit vele landen. | Q25271 | International Space Station | Modular space station in low Earth orbit
 2003 |  | techniek | 2 | Menselijk genoom | Het menselijk DNA is in kaart gebracht. | Q192446 | Human genome | Human DNA is mapped.
