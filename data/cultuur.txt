@@ -37,6 +37,7 @@ ca.-440 |  | cultuur | 2 | Historiën | Boek van Herodotus | Q746583 | Histories
 -412 |  | cultuur | 2 | Lysistrata | Komedie van Aristophanes | Q753907 | Lysistrata | Comedy by Aristophanes
 ca.-400 |  | cultuur | 2 | Legalisme | Chinese leer: strenge wetten en straffen houden de staat bijeen. | Q238344 | Legalism | One of the six classical schools of thought in Chinese philosophy
 ca.-400 |  | cultuur | 2 | Geschiedenis van de Peloponnesische Oorlogen | Boek van Thucydides | Q639493 | History of the Peloponnesian War | 5th century BC history book by Thucydides
+ca.-400 |  | cultuur | 2 | Eed van Hippocrates | Griekse artseneed; artsen beloven nog steeds iets wat erop lijkt. | Q134990 | Hippocratic Oath | Greek oath for physicians; doctors still make a similar promise today.
 ca.-395 |  | cultuur | 2 | Apologie van Socrates | Apologie van Plato | Q273668 | Apology | Work by Plato
 ca.-375 |  | cultuur | 2 | Staat | Plato's dialoog over rechtvaardigheid en de ideale staat, met de grot. | Q123397 | Republic | Philosophical work written by Plato
 ca.-350 |  | cultuur | 2 | Metafysica | Werk van Aristoteles | Q661655 | Metaphysics | Work by Aristotle
@@ -55,6 +56,7 @@ ca.1 |  | cultuur | 3 | Rooms-Katholieke Kerk | Grootste christelijke geloofsgem
 ca.30 |  | cultuur | 4 | Begin van het christendom | Volgelingen van Jezus verspreiden zijn leer na de kruisiging. | Q51644 | Beginning of Christianity | Followers of Jesus spread his teaching after the crucifixion.
 33 |  | cultuur | 3 | Paus | Hoofd van de Rooms-Katholieke Kerk en staatshoofd van Vaticaanstad | Q19546 | Pope | Bishop of Rome and head of the Roman Catholic church
 42 |  | cultuur | 2 | Koptisch-Orthodoxe Kerk | Oriëntaals-orthodoxe kerk | Q198998 | Coptic Orthodox Church | International Oriental Orthodox Christian church led by the Patriarch of Alexandria on the Holy See of St. Mark
+ca.60 |  | cultuur | 1 | De materia medica | Kruidenboek van de arts Dioscorides, eeuwenlang een standaardwerk. | Q3704131 | De materia medica | Herbal by the physician Dioscorides, a standard work for centuries.
 80 |  | cultuur | 3 | Colosseum | Amfitheater in Rome, Italië | Q10285 | Colosseum | Ancient Roman amphitheatre, a landmark of Rome, Italy
 ca.100 |  | cultuur | 3 | Nieuwe Testament | Tweede gedeelte van de Bijbel | Q18813 | New Testament | Second division of the Christian biblical canon
 ca.101 |  | cultuur | 2 | De gouden ezel | Boek van Lucius Apuleius Madaurensis (2e eeuw) | Q1044767 | The Golden Ass | Ancient Roman novel by Apuleius

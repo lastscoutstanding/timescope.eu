@@ -193,6 +193,51 @@ Deltawerken | 51.65,3.72
 Eerste homohuwelijk | 52.37,4.9
 Moord op Pim Fortuyn | 52.23,5.17
 
+# ---- themapakket Geneeskunde (25 december 2026)
+Trepanatie | 47,2.5
+Papyrus Ebers | 25.7,32.6
+Eed van Hippocrates | 36.9,27.3
+De materia medica | 41.9,12.5
+Antonijnse pest | 41.9,12.5
+Pest van Justinianus | 41,29
+Quarantaine | 42.64,18.11
+De humani corporis fabrica | 45.41,11.88
+Bloedsomloop | 51.51,-0.1
+Citrusvruchten tegen scheurbuik | 46,-5
+Stethoscoop | 48.86,2.35
+Etherverdoving | 42.36,-71.07
+Handen wassen tegen kraamvrouwenkoorts | 48.21,16.37
+Cholera in Londen | 51.51,-0.14
+Derde pestpandemie | 25,102.7
+Rode Kruis | 46.2,6.15
+Ontsmetting bij operaties | 55.86,-4.25
+Tuberkelbacil | 52.52,13.4
+Vaccin tegen hondsdolheid | 48.86,2.35
+Malaria komt van muggen | 17.4,78.5
+Ontdekking van het virus | 52.01,4.36
+Aspirine | 51.26,7.15
+Bloedgroepen | 48.21,16.37
+Elektrocardiogram | 52.16,4.49
+Vitaminen | 51.51,-0.1
+Insuline | 43.66,-79.39
+Sulfamiddelen | 51.26,7.15
+Kunstnier | 52.56,5.91
+Wereldgezondheidsorganisatie | 46.23,6.13
+Eerste niertransplantatie | 42.34,-71.11
+Poliovaccin | 42.28,-83.74
+Softenon | 50.77,6.23
+Pacemaker | 59.35,18.03
+De pil | 38.9,-77.04
+Eerste harttransplantatie | -33.94,18.46
+Artsen zonder Grenzen | 48.86,2.35
+CT-scan | 51.41,-0.23
+MRI-scan | 40.65,-73.95
+Eerste reageerbuisbaby | 53.54,-2.12
+Pokken uitgeroeid | 46.23,6.13
+Aids | 34.05,-118.24
+Schaap Dolly | 55.86,-3.2
+Ebola-epidemie in West-Afrika | 8.5,-10.3
+
 # ---- vindplaatsen uit de oertijd; schuiven mee met het continent
 Inslag Chicxulub | 21.4,-89.5
 Himalaya begint te rijzen | 28,87
