@@ -35,7 +35,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   Binnen één scroll- of knijpbeweging blijft het doel vast (`zoomAim`); anders zou een recent punt tijdens de
   overgang naar lineair onder de muis wegglijden. Dubbelklik zoomt door tot het aangeklikte punt weer onder de
   muis staat. Eigenschap: in- en uitzoomen is niet symmetrisch, en uitzoomen vanuit recente tijd kost meer
-  stappen; "Hele tijdlijn" en `0` blijven de snelle weg terug.
+  stappen; de knop "Hele tijdlijn" blijft de snelle weg terug.
 - Slepen (`dragView`): een zuivere verschuiving op de as van het moment dat je begon, dus terugslepen komt
   precies terug; onder de vinger kan het beeld een paar pixels glijden.
 - Inpassen van een item, selectie of sprong (`fitView`): de marge telt op de schermas.
@@ -192,7 +192,7 @@ hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
 - Klik = details.
 Laagfilter: "Alle lagen" toont alles. Klik dan een laag = alleen die laag; volgende klikken voegen lagen
 toe of halen ze weg. De laatste weghalen, of alle lagen aanzetten, geeft weer "Alle lagen".
-Toetsen: `+` `-` `←` `→`, `0` = hele tijdlijn, `/` = zoeken, `Esc` = paneel sluiten.
+Toetsen: `+` `-` `←` `→`, `0` = alles wat nu meedoet in beeld (de vergelijking, anders wat thema, lagen en kaartgebied overlaten, anders de hele tijdlijn; bij een kaartgebied tellen alleen items met een plek mee), `/` = zoeken, `Esc` = paneel sluiten.
 De view staat in de URL als jaartallen van de linker- en rechterrand: `#j=1836,1951` (`-44` = 44 v.Chr.),
 afgerond op wat het zoomniveau nodig heeft (hele jaren bij Einstein, miljoenen bij de dinosaurussen).
 `nu` als rechterrand = de rechterkant van de kaart (~18 dagen geleden), alleen als het beeld daar eindigt.
@@ -234,7 +234,7 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - Een thema is een filter (een categorie is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
   items van het thema, en lagen zonder zulke items verdwijnen. Vergeleken items blijven altijd zichtbaar.
 - Kiezen via de knop Thema, via zoeken ("◈ Muziek · thema") of via de laagregel in het infopaneel. De tijdlijn opent
-  waar bijna alles ligt (de oudste 5% telt niet mee); "Hele tijdlijn" en `0` tonen het thema vanaf het eerste item.
+  waar bijna alles ligt (de oudste 5% telt niet mee); `0` toont het thema vanaf het eerste item.
 - In de link als `t=<id>`, niet in localStorage. Naar een item buiten het thema gaan zet het thema uit.
 - Eigen en familie-items horen nooit bij een thema.
 

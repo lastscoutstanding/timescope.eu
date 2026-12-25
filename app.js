@@ -18,7 +18,7 @@
             kaart: 'Interactieve tijdkaart. Knijp of Ctrl+scroll om te zoomen, scroll of sleep om te schuiven.',
             zoomIn: 'Inzoomen', zoomUit: 'Uitzoomen', sluit: 'Sluiten',
             mini: 'Overzicht van de hele tijdlijn; klik om erheen te gaan',
-            voet1: '<kbd>Ctrl</kbd>+scroll zoomt · <kbd>/</kbd> zoeken · <kbd>0</kbd> hele tijdlijn',
+            voet1: '<kbd>Ctrl</kbd>+scroll zoomt · <kbd>/</kbd> zoeken · <kbd>0</kbd> alles in beeld',
             voet2: 'Tijdas: recent lineair, verder terug logaritmisch',
             aantal: (n) => `${n} items`,
             inBeeld: (n, t) => `${n} van ${t} in beeld ›`,
@@ -91,7 +91,7 @@
             kaart: 'Interactive time map. Pinch or Ctrl+scroll to zoom, scroll or drag to move.',
             zoomIn: 'Zoom in', zoomUit: 'Zoom out', sluit: 'Close',
             mini: 'Overview of the whole timeline; click to go there',
-            voet1: '<kbd>Ctrl</kbd>+scroll zooms · <kbd>/</kbd> search · <kbd>0</kbd> whole timeline',
+            voet1: '<kbd>Ctrl</kbd>+scroll zooms · <kbd>/</kbd> search · <kbd>0</kbd> fit everything',
             voet2: 'Time axis: linear for recent times, logarithmic further back',
             aantal: (n) => `${n} items`,
             inBeeld: (n, t) => `${n} of ${t} in view ›`,
@@ -1306,12 +1306,23 @@
         return (m && THEMAS.find((t) => t.id === m[1])) || null;
     }
     // A theme opens where nearly all of it lies: a few very old items would squeeze the
-    // rest. "Hele tijdlijn" and 0 show it from its very first item.
-    function themaView(t, whole) {
+    // rest. The 0 key shows it from its very first item.
+    function themaView(t) {
         const l = [...t.members], s = l.map((it) => it.uS).sort((p, q) => q - p);
-        return clamp(T.fitView(s[whole ? 0 : Math.floor(s.length * 0.05)], Math.min(...l.map((it) => it.uE)), 0.05));
+        return clamp(T.fitView(s[Math.floor(s.length * 0.05)], Math.min(...l.map((it) => it.uE)), 0.05));
     }
-    const wholeView = () => (thema ? themaView(thema, true) : presetView(PRESETS[0]));
+    // The 0 key: everything that takes part now. The comparison if there is one, otherwise what
+    // the theme, the chosen lanes and the map's area leave; without any of those the whole time line.
+    function allView() {
+        if (picks.length) return picksView();
+        const region = wereld && wereld.region();
+        if (!thema && !hidden.size && !region) return presetView(PRESETS[0]);
+        // Geological time and periods without a place are everywhere; they would make any area very wide.
+        const all = visibleLanes().flatMap((l) => laneItems(l.id)), local = region ? all.filter((it) => !NO_PLACE.has(it.laag) && wereld.placeOf(it)) : all;
+        let a = -Infinity, b = Infinity;
+        for (const it of local.length ? local : all) { a = Math.max(a, it.uS); b = Math.min(b, it.uE); }
+        return a > b ? clamp(T.fitView(a, b, 0.05)) : a === b ? clamp({ a: a + 0.08, b: b - 0.08 }) : presetView(PRESETS[0]);
+    }
     // Switch the filter only; the view and the link are up to the caller.
     function useThema(t) {
         thema = t;
@@ -1886,7 +1897,7 @@
             b.type = 'button';
             b.className = 'sprong';
             b.textContent = (taal === 'en' && p.en) || p.naam;
-            b.addEventListener('click', () => animateTo(p === PRESETS[0] ? wholeView() : presetView(p)));
+            b.addEventListener('click', () => animateTo(presetView(p)));
             box.append(b);
         }
         requestAnimationFrame(fadeRows);
@@ -2191,7 +2202,7 @@
         else if (e.key === '-' || e.key === '_') zoomAt(c, 1 / 0.7);
         else if (e.key === 'ArrowLeft') panBy(W * 0.15);
         else if (e.key === 'ArrowRight') panBy(-W * 0.15);
-        else if (e.key === '0') animateTo(wholeView());
+        else if (e.key === '0') animateTo(allView());
         else if (e.key === 'Escape' && !themaMenu.hidden) {
             if (document.activeElement.closest('.thema')) $('#thema-knop').focus();
             openThema(false);
