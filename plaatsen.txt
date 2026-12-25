@@ -66,7 +66,7 @@ Ming-dynastie | 39.9,116.4
 Aztekenrijk | 19.4,-99.1
 Incarijk | -13.5,-72
 Mogolrijk | 27.2,78
-Britse Rijk | 52.5,-1.5
+Britse Rijk | 51.51,-0.13
 Republiek der Zeven Verenigde Nederlanden | 52.2,5.4
 Qing-dynastie | 39.9,116.4
 Koninkrijk der Nederlanden | gebied Q55
@@ -318,3 +318,42 @@ Vroege middeleeuwen | 48.5,9,1300; 40,-4,600; 42,22,700; 54,-3,600; 60,14,700; 5
 Hoge middeleeuwen | 48.5,9,1300; 40,-4,600; 42,22,700; 54,-3,600; 60,14,700; 52,28,900
 Late middeleeuwen | 48.5,9,1300; 40,-4,600; 42,22,700; 54,-3,600; 60,14,700; 52,28,900
 Vroegmoderne tijd | 48.5,9,1300; 40,-4,600; 42,22,700; 54,-3,600; 60,14,700; 52,28,900
+
+# Verbeterd na controle, 25 december 2026 (Wikidata gaf vaak het midden van een land of rijk)
+Veldtocht van Napoleon naar Rusland | 55.75,37.62
+Keizerrijk Rusland | 59.94,30.31
+Revolutie van 1905 | 59.94,30.31
+Oostfront | 53,30
+Grote Zuivering | 55.75,37.62
+Uiteenvallen van de Sovjet-Unie | 55.75,37.62
+Pools-Moskovitische Oorlog | 55.75,37.62
+Eerste Opiumoorlog | 23.13,113.26
+Tweede Opiumoorlog | 39.9,116.4
+Bokseropstand | 39.9,116.4
+Xinhai-revolutie | 30.55,114.3
+An Lushan-opstand | 34.3,108.9
+Vietnamoorlog | 16.5,107.5
+Koreaanse Oorlog | 38,127
+Revoluties in de Arabische wereld | 35.04,9.48
+Oorlog van de Drievoudige Alliantie | -25.3,-57.6
+Salpeteroorlog | -22.5,-69.5
+Griekse onafhankelijkheidsoorlog | 37.5,22.3
+Armeense genocide | 38.7,39.5
+Balkanfront | 41.5,22
+Westfront | 49.5,3
+Gotische oorlog | 41.9,12.5
+Normandiërs | 49.44,1.1
+Mississippicultuur | 38.66,-90.06
+Avaren | 47,19.5
+Amorieten | 34.55,40.89
+Jodendom | 31.78,35.22
+Koninkrijk Sicilië | 38.12,13.36
+Franse koloniale rijk | 48.86,2.35
+New Deal | 38.9,-77.04
+Waterlelies | 49.08,1.53
+Een poppenhuis | geen
+Grote Versnelling | geen
+Karel de Grote | 50.78,6.08
+Xerxes I | 29.93,52.89
+Plinius de Oudere | 45.81,9.08
+Monty Python | 51.51,-0.13

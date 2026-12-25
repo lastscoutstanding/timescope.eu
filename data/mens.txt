@@ -65,7 +65,7 @@ ca.-900 | -192 | mens | 3 | Sparta | Griekse stadstaat met een streng militair l
 ca.-900 | ca.-250 | mens | 2 | Chavin-cultuur | Vroege beschaving in de Andes, rond de tempel van Chavín de Huántar. | Q13341477 | Chavín culture | Pre-Columbian civilisation from Peru
 ca.-860 | -590 | mens | 2 | Urartu | Koninkrijk rond het Vanmeer, rivaal van Assyrië. | Q185068 | Urartu | Iron Age kingdom located in a large region around Lake Van
 -808 | -167 | mens | 3 | Macedonië | Historische landstreek op het Balkanschiereiland | Q83958 | Macedonia | Ancient Hellenic kingdom
-ca.-801 | -146 | mens | 3 | Carthago | Voorstad van Tunis, vroeger een belangrijke Fenicische handelsstad | Q6343 | Carthage | Historical city in Tunisia
+ca.-801 | -146 | mens | 3 | Carthago | Machtige handelsstad bij het huidige Tunis, gesticht door Feniciërs en in 146 v.Chr. door Rome verwoest. | Q6343 | Carthage | Historical city in Tunisia
 -800 |  | mens | 3 | Petra | In rots gehouwen stad in Jordanië | Q5788 | Petra | Ancient rock-cut historical city in Jordan
 -753 | -509 | mens | 2 | Romeins Koninkrijk | Koninkrijk rond de stad Rome en de voorloper van het Romeinse Rijk | Q201038 | Roman Kingdom | Period of Roman history when the city and its territory were ruled by kings (c.753–c.509 BC)
 -753 |  | mens | 3 | Oude Rome | Rond 8e eeuw v.Chr. ontstane stadstaat in Latium, die het Middellandse Zeegebied zou gaan domineren | Q1747689 | Ancient Rome | Country that began growing on the Italian Peninsula from the 8th century BC
@@ -84,7 +84,7 @@ ca.-510 | -330 | mens | 3 | Persepolis | Historisch monument, Achaemenidisch pal
 -460 | 46 | mens | 2 | Odrysische koninkrijk | Rijk van Thracische stammen, in het huidige Bulgarije. | Q870517 | Odrysian kingdom | Union of Thracian tribes and kingdoms (5th century BC to 1st century AD)
 -431 | -404 | mens | 2 | Peloponnesische Oorlog | Oorlog tussen de Attisch-Delische Zeebond en de Peloponnesische Bond | Q33745 | Peloponnesian War | War fought between Athens and Sparta (431–404 BCE)
 ca.-400 |  | mens | 2 | Tikal | Een van de grootste steden van de Maya's, in Guatemala. | Q181172 | Tikal | Ruins of major ancient Maya city
--336 | -323 | mens | 3 | Rijk van Alexander de Grote | Van Griekenland tot de Indus, in ruim tien jaar veroverd. | Q551888 | Empire of Alexander the Great | From Greece to the Indus, conquered in little more than ten years.
+-336 | -323 | mens | 3 | Rijk van Alexander de Grote | Van Griekenland tot de Indus, in ruim tien jaar veroverd. | Q13405524 | Empire of Alexander the Great | From Greece to the Indus, conquered in little more than ten years.
 -323 | 226 | mens | 2 | Atropatene | Koninkrijk in het noordwesten van Iran; de naam leeft voort in Azerbeidzjan. | Q260437 | Atropatene | Ancient Iranian kingdom (c. 323 BC – 226 AD)
 ca.-322 | ca.-185 | mens | 2 | Mauryarijk | Eerste rijk dat vrijwel heel India verenigde; onder Ashoka verspreidt het boeddhisme zich. | Q62943 | Maurya Empire | First empire to unite nearly all of India; under Ashoka, Buddhism spreads.
 -312 | -63 | mens | 3 | Seleucidische rijk | Grootste opvolger van Alexanders rijk, van Anatolië tot Iran. | Q93180 | Seleucid Empire | Hellenistic-era Greek state in Western Asia (312–63 BC)
@@ -189,7 +189,6 @@ ca.1020 | 1918 | mens | 3 | Habsburg | Vorstenhuis dat onder meer over Oostenrij
 1037 | 1194 | mens | 2 | Seltsjoekenrijk | Turks rijk van Centraal-Azië tot Anatolië; zijn opmars leidde tot de kruistochten. | Q3708094 | Seljuk Empire | Turco-Persian Sunni Muslim empire (1037–1194)
 1040 | 1147 | mens | 2 | Almoraviden | Berberdynastie in Marokko en Al-Andalus; stichtte Marrakesh. | Q75613 | Almoravid dynasty | Berber dynasty that once ruled over Al-Andalus and Maghreb
 1050 |  | mens | 2 | Cahokia | Grote stad van de Mississippicultuur met aarden heuvels, in het huidige Illinois. | Q333661 | Cahokia | Large city of the Mississippian culture with earthen mounds, in present-day Illinois.
-1054 |  | mens | 3 | Oosters Schisma | Scheuring binnen de christelijke kerk | Q51648 | East–West Schism | Division of Christianity into two large parts in 1054
 1065 | 1833 | mens | 2 | Koninkrijk Castilië | Europese soevereine staat van 1065 tot 1230. Van 1230 tot 1833 was het de territoriale jurisdictie van de Kroon van Castilië | Q179293 | Kingdom of Castile | European sovereign state (1065–1230)
 1066 | 1075 | mens | 2 | Normandische verovering van Engeland | Willem de Veroveraar wint de Slag bij Hastings en wordt koning. | Q200485 | Norman Conquest | 1066 invasion and conquest of England by Normans
 1075 | 1124 | mens | 2 | Investituurstrijd | Machtsstrijd tussen de Rooms-Duitse keizer en de paus van Rome tijdens de 11e en 12e eeuw | Q154764 | Investiture Controversy | Conflict between church and state in medieval Europe over the ability to appoint local church officials
@@ -201,8 +200,8 @@ ca.1100 | 1900 | mens | 2 | Kanem-Bornu | Islamitisch rijk rond het Tsjaadmeer. 
 1118 | 1312 | mens | 3 | Tempeliers | Ridderorde uit de kruistochten, rijk en machtig tot ze werd opgeheven. | Q41300 | Knights Templar | Medieval Christian military order, 1118–1312
 ca.1120 | ca.1390 | mens | 2 | Ghibellijnen | Strijd in Italiaanse steden tussen aanhangers van de keizer en van de paus (Welfen). | Q187742 | Guelphs and Ghibellines | Rival political factions in medieval Italy
 1125 | 1389 | mens | 2 | Vladimir-Soezdal | Vorstendom waaruit Moskou voortkwam. | Q83546 | Vladimir-Suzdal | Russian duchy in 12th-14th century
-1126 | 1485 | mens | 2 | Huis Plantagenet | Organisatie uit Koninkrijk Engeland | Q106151 | House of Plantagenet | English royal dynasty in medieval England
-1130 | 1816 | mens | 2 | Koninkrijk Sicilië | Pennijns schiereiland, nu Zuid-Italië (1130-1816) | Q188586 | Kingdom of Sicily | Former state in southern Italy, 1130–1816
+1126 | 1485 | mens | 2 | Huis Plantagenet | Engels koningshuis, van Hendrik II tot Richard III; tijdens hun bewind kwam de Magna Carta. | Q106151 | House of Plantagenet | English royal dynasty in medieval England
+1130 | 1816 | mens | 2 | Koninkrijk Sicilië | Rijk van Normandische koningen op Sicilië en in Zuid-Italië; Palermo was een smeltkroes van culturen. | Q188586 | Kingdom of Sicily | Former state in southern Italy, 1130–1816
 1136 | 1478 | mens | 2 | Republiek Novgorod | Russische handelsrepubliek, verbonden met de Hanze. | Q151536 | Novgorod Republic | Russian city-state (1136–1478)
 ca.1150 | ca.1300 | mens | 2 | Oostkolonisatie | Duitse kolonisten trekken naar gebieden ten oosten van de Elbe. | Q170346 | Ostsiedlung | 12th–16th-century eastward migration of Germans from the Holy Roman Empire
 1184 |  | mens | 3 | Inquisitie | Katholieke stroming gericht op vervolging van vermeende ketters | Q43173 | Inquisition | Religious procedure in the ancient régime to persecute those not aligned with Catholic teachings of the Catholic Church
@@ -222,11 +221,9 @@ ca.1235 | ca.1670 | mens | 3 | Malirijk | Rijk aan goud, met Timboektoe als leer
 1265 | 1479 | mens | 2 | Byzantijns-Ottomaanse oorlogen | Reeks militaire conflicten tussen het Byzantijnse Rijk en het Ottomaanse Rijk | Q630259 | Byzantine–Ottoman wars | Conflict
 1270 | 1975 | mens | 2 | Keizerrijk Ethiopië | Christelijk rijk in de Hoorn van Afrika; Haile Selassie was de laatste keizer. | Q207521 | Ethiopian Empire | 1270–1974 state in the Horn of Africa
 1271 | 1368 | mens | 3 | Yuan | Mongoolse dynastie in China, gesticht door Kublai Khan. | Q7313 | Yuan dynasty | Mongol-led imperial dynasty of China (1271–1368)
-1287 |  | mens | 1 | Sint-Luciavloed | Zware stormvloed in Friesland en Groningen, met volgens een kroniek tienduizenden doden. | Q493534 | St. Lucia's flood | Severe storm surge in Friesland and Groningen; a chronicle reports tens of thousands of deaths.
 1293 | 1527 | mens | 2 | Koninkrijk Majapahit | Hindoe-boeddhistisch rijk op Java, met invloed in een groot deel van Indonesië. | Q49326 | Majapahit | Javanese Hindu-Buddhist empire based on Java
 1296 |  | mens | 1 | Moord op Floris V | Edelen ontvoeren en doden de graaf van Holland, 'der keerlen god'. | Q77245 | Murder of Floris V | Nobles abduct and kill the count of Holland, known as 'God of the peasants'.
 1299 | 1922 | mens | 4 | Ottomaanse Rijk | Turks rijk rond de Middellandse Zee, vanaf 1453 met Constantinopel als hoofdstad. | Q12560 | Ottoman Empire | Turkish empire around the Mediterranean, with Constantinople as its capital from 1453.
-1303 | 1850 | mens | 2 | Kleine IJstijd | Koelere eeuwen, met strenge winters en bevroren rivieren. | Q190530 | Little Ice Age | Period of cooling that occurred after the Medieval Warm Period, usually defined as between the 14th (or the 16th) to the 19th centuries
 ca.1325 | 1521 | mens | 3 | Tenochtitlan | De naam van huidig Mexico-Stad ten tijde van de Azteken | Q13695 | Tenochtitlan | Former city-state in the Valley of Mexico
 1336 | 1646 | mens | 2 | Vijayanagararijk | Hindoerijk in Zuid-India, met een schitterende hoofdstad bij Hampi. | Q167639 | Vijayanagara Empire | Hindu kingdom in Southern India (14th-17th century)
 1337 | 1453 | mens | 2 | Honderdjarige Oorlog | Engeland en Frankrijk strijden om de Franse troon; Jeanne d'Arc keert de kansen. | Q12551 | Hundred Years' War | England and France fight over the French throne; Joan of Arc turns the tide.
@@ -247,7 +244,6 @@ ca.1325 | 1521 | mens | 3 | Tenochtitlan | De naam van huidig Mexico-Stad ten ti
 1409 | 1411 | mens | 2 | Pools-Litouws-Teutoonse Oorlog | Polen en Litouwen verslaan de Duitse Orde bij Tannenberg (Grunwald). | Q937255 | Polish–Lithuanian–Teutonic War | War (1409-11) between the Teutonic Knights and the alliance of Poland and Lithuania
 1415 | 1999 | mens | 3 | Portugese koloniën | Alle overzeese gebieden beheerd door Portugal van de 15e tot de 20e eeuw | Q200464 | Portuguese Empire | Global empire centered in Portugal (1415–1999)
 1419 | 1434 | mens | 2 | Hussitische Oorlogen | Oorlogen tussen protestantse Hussieten en katholieke groeperingen (1419–±1434) | Q478301 | Hussite Wars | 15th-century wars fought between proto-Protestant Hussites and Catholic forces
-1421 |  | mens | 2 | Sint-Elisabethsvloed | De Grote Waard bij Dordrecht overstroomt; daar ligt nu de Biesbosch. | Q524797 | St. Elizabeth's flood | The Grote Waard near Dordrecht is flooded; the Biesbosch lies there today.
 1428 | 1788 | mens | 2 | Latere Le-dynastie | Vietnamese dynastie (±1428–1527 en 1533–1788) | Q10800789 | Lê dynasty | Imperial dynasty in Vietnam
 ca.1428 | 1521 | mens | 3 | Aztekenrijk | Rijk in Midden-Mexico, met Tenochtitlan als hoofdstad. | Q2608489 | Aztec Empire | Empire in central Mexico, with Tenochtitlan as its capital.
 1430 | 1760 | mens | 2 | Monomotapa | Koninkrijk van de Shona in Zimbabwe en Mozambique, rijk aan goud. | Q854468 | Mutapa Empire | Kingdom in southern Africa between 1430 and 1760
@@ -279,9 +275,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1527 | 1686 | mens | 2 | Sultanaten van de Dekan | Vijf sultanaten in het midden van India, veroverd door de Mogols. | Q1183649 | Deccan sultanates | Former country
 1532 | 1572 | mens | 2 | Spaanse verovering van het Incarijk | Francisco Pizarro neemt keizer Atahualpa gevangen; het verzet duurt tot 1572. | Q636771 | Spanish conquest of the Inca Empire | 1532 period of Spanish conquest in South America
 1534 | 1980 | mens | 2 | Franse koloniale rijk | Koloniën in Amerika en Azië, later vooral in Afrika. | Q179023 | French colonial empire | Set of territories that were under French rule primarily from the 17th century to the late 1960s
-1545 | 1648 | mens | 3 | Contrareformatie | Politieke en religieuze reactie van het katholicisme op de protestantse Reformatie | Q128168 | Counter-Reformation | Catholic political and religious response to the Protestant Reformation and earlier reformism
 1547 | 1721 | mens | 2 | Tsaardom Rusland | Van Ivan de Verschrikkelijke tot Peter de Grote; Rusland bereikt de Grote Oceaan. | Q186096 | Tsardom of Russia | Russian state from 1547 to 1721
-1556 |  | mens | 2 | Aardbeving Shaanxi 1556 | Een van de dodelijkste aardbevingen ooit: zo'n 100.000 directe doden, en veel meer door honger en ziekte. | Q191293 | 1556 Shaanxi earthquake | One of the deadliest earthquakes ever: about 100,000 killed directly, and many more by famine and disease.
 1558 | 1583 | mens | 2 | Lijflandse Oorlog | Rusland, Zweden, Denemarken en Polen-Litouwen strijden om de Baltische kust. | Q246863 | Livonian War | War in the Baltic region (1558-1583)
 1562 | 1598 | mens | 2 | Hugenotenoorlogen | Katholieken en protestanten strijden in Frankrijk, tot het Edict van Nantes. | Q673175 | French Wars of Religion | Religious and military conflicts between Protestants and Catholics in France from 1562 to 1598
 1566 |  | mens | 2 | Beeldenstorm | Protestanten vernielen beelden in katholieke kerken; de aanloop naar de Tachtigjarige Oorlog. | Q513860 | Iconoclastic Fury | Protestants smash images in Catholic churches; a prelude to the Eighty Years' War.
@@ -324,7 +318,6 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1740 | 1748 | mens | 2 | Oostenrijkse Successieoorlog | Europese oorlog om het erfrecht van Maria Theresia. | Q32929 | War of the Austrian Succession | 1740–1748 war
 1752 | 1885 | mens | 2 | Konbaung-dynastie | Laatste koningen van Birma, verslagen door de Britten. | Q1062422 | Konbaung dynasty | Last dynasty of Myanmar, that ruled the Third Empire of Myanmar
 1754 | 1763 | mens | 2 | Franse en Indiaanse Oorlog | Groot-Brittannië en Frankrijk vechten om Noord-Amerika; Frankrijk verliest Canada. | Q154697 | French and Indian War | North American theatre of the worldwide Seven Years' War
-1755 |  | mens | 2 | Aardbeving Lissabon 1755 | Beving, vloedgolf en brand verwoesten de stad en schokken het denken in Europa. | Q191055 | 1755 Lisbon earthquake | Earthquake in 1755
 1756 | 1763 | mens | 3 | Zevenjarige Oorlog | Strijd tussen de Europese grootmachten, tot in Amerika en India. | Q33143 | Seven Years' War | Global war among European powers (1756–1763)
 1765 | 1769 | mens | 2 | Chinees-Birmaanse Oorlog | Birma slaat vier Chinese invasies af. | Q3237019 | Sino-Burmese War | 1765 Qing-Konbaung conflict
 1769 | 1770 | mens | 2 | Hongersnood in Bengalen | Droogte en het bestuur van de Britse Compagnie kosten miljoenen levens. | Q2477522 | Great Bengal famine of 1770 | Famine affecting lower regions of India in 1770
@@ -339,7 +332,7 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1802 | 1945 | mens | 2 | Nguyen-dynastie | Laatste keizerlijke dynastie van Vietnam, met Hué als hoofdstad. | Q6500483 | Nguyễn dynasty | Imperial Vietnamese dynasty, 1802-1945
 1803 | 1815 | mens | 3 | Napoleontische oorlogen | Napoleon verovert een groot deel van Europa en verliest bij Waterloo. | Q15053704 | Napoleonic Wars | Napoleon conquers much of Europe and loses at Waterloo.
 1804 | 1903 | mens | 2 | Kalifaat Sokoto | Islamitisch rijk in Noord-Nigeria, gesticht door Usman dan Fodio. | Q600524 | Sokoto Caliphate | Independent Islamic Caliphate, in West Africa from 1804 to 1903
-1804 | 1867 | mens | 3 | Keizerrijk Oostenrijk | Land binnen het Heilige Roomse Rijk (1804–1806) | Q131964 | Austrian Empire | Central European multinational empire from 1804 to 1867
+1804 | 1867 | mens | 3 | Keizerrijk Oostenrijk | Habsburgs rijk van vele volken; na de nederlaag tegen Pruisen omgevormd tot Oostenrijk-Hongarije. | Q131964 | Austrian Empire | Central European multinational empire from 1804 to 1867
 1804 | 1806 | mens | 2 | Expeditie van Lewis en Clark | Amerikaanse ontdekkingstocht over land naar de Grote Oceaan. | Q505802 | Lewis and Clark Expedition | American overland expedition to the Pacific coast
 1804 |  | mens | 1 | 1 miljard mensen | De wereldbevolking passeert het miljard. | Q11188 | 1 billion people | World population passes one billion.
 1808 | 1833 | mens | 2 | Spaans-Amerikaanse onafhankelijkheidsoorlogen | Simón Bolívar, José de San Martín en anderen bevrijden Latijns-Amerika van Spanje. | Q1123201 | Spanish American wars of independence | 1808–1833 armed conflicts in the Americas between Spain and independence movements
@@ -370,7 +363,6 @@ ca.1526 | 1867 | mens | 3 | Trans-Atlantische slavenhandel | Ruim 12 miljoen Afr
 1856 | 1860 | mens | 2 | Tweede Opiumoorlog | Britten en Fransen nemen Peking in en branden het Zomerpaleis plat. | Q418151 | Second Opium War | 1856–1860 war between British–French forces and China
 1857 | 1858 | mens | 2 | Eerste oorlog van de Indiase onafhankelijkheid van 1857 | Oorlog voor Indiase onafhankelijkheid door mensen en staten van India tegen de Oost-Indische Compagnie en de Britse Kroon | Q129864 | Indian Rebellion of 1857 | 1857–58 uprising against British Company rule
 1858 | 1947 | mens | 3 | Brits-Indië | Britse kolonie in Indisch subcontinent, 1858-1947 | Q129286 | British Raj | British colonial rule on the Indian subcontinent (1858–1947)
-ca.1860 | ca.1890 | mens | 2 | Tweede industriële revolutie | Staal, elektriciteit, chemie en massaproductie. | Q217200 | Second Industrial Revolution | Phase of rapid industrialization in the final third of the 19th century and the beginning of the 20th
 1861 | 1865 | mens | 3 | Amerikaanse Burgeroorlog | Burgeroorlog over afschaffing van slavernij (1861–1865) | Q8676 | American Civil War | 1861–1865 civil war in the United States between the North and the South over the enslavement of African-Americans
 1863 |  | mens | 2 | Afschaffing slavernij | In Suriname en op de Antillen; door het staatstoezicht pas echt in 1873. | Q1835902 | Abolition of slavery | In Suriname and the Antilles; because of state supervision, only truly in 1873.
 1863 |  | mens | 2 | Rode Kruis | Opgericht door Henry Dunant, voor hulp aan gewonden in de oorlog. | Q7178 | Red Cross | Founded by Henry Dunant to help those wounded in war.
@@ -428,7 +420,6 @@ ca.1880 | ca.1920 | mens | 2 | Modern imperialisme | Europese landen, de VS en J
 1929 | 1939 | mens | 2 | Grote Depressie | Wereldwijde economische crisis. | Q8698 | Great Depression | Worldwide economic crisis.
 1929 |  | mens | 2 | Beurskrach Wall Street | Begin van de Grote Depressie. | Q201684 | Wall Street Crash | The start of the Great Depression.
 1930 | 1952 | mens | 2 | Gedwongen volksverhuizingen in de Sovjet-Unie | Miljoenen mensen, soms hele volken, worden onder Stalin gedeporteerd. | Q85125 | Population transfer in the Soviet Union | Transfer and deportation of people in the Soviet Union
-1931 |  | mens | 2 | Overstroming in Centraal-China 1931 | Ergste natuurramp van de 20e eeuw en veroorzaakt door zware regenval | Q1150973 | 1931 China floods | Series of devastating floods
 1932 | 1933 | mens | 3 | Holodomor | Genocide op het Oekraïense volk, 1932–1933 | Q165058 | Holodomor | Man-made famine in Soviet Ukraine in 1932–33 that killed as many as seven million Ukrainians
 1933 | 1945 | mens | 3 | Holocaust | Systematische Jodenvervolging en genocide door de nazi's | Q2763 | The Holocaust | Genocide of around 6 million Jews by Nazi Germany, other Axis powers and local collaborators in occupied territories
 1933 | 1945 | mens | 3 | Nazi-Duitsland | Duitse Rijk van 1933 tot 1945 | Q7318 | Nazi Germany | Germany from 1933 to 1945 while under control of the Nazi Party
@@ -441,7 +432,6 @@ ca.1880 | ca.1920 | mens | 2 | Modern imperialisme | Europese landen, de VS en J
 1939 | 1945 | mens | 5 | Tweede Wereldoorlog | De dodelijkste oorlog ooit, met naar schatting 70 miljoen slachtoffers. | Q362 | Second World War | The deadliest war ever, with an estimated 70 million dead.
 1939 | 1945 | mens | 2 | Slag om de Atlantische Oceaan | Duitse onderzeeboten jagen op konvooien naar Groot-Brittannië. | Q157627 | Battle of the Atlantic | 1939 longest continuous military campaign in World War II
 1939 | 1945 | mens | 2 | Westfront | Tweede Wereldoorlog: van de Duitse inval in 1940 tot D-day en de bevrijding. | Q216184 | Western Front | Military theatre of World War II encompassing Denmark, Norway, Luxembourg, Belgium, the Netherlands, the United Kingdom, France, Italy, and Germany
-ca.1940 | ca.1960 | mens | 2 | Groene revolutie | Nieuwe rassen, kunstmest en irrigatie laten de oogsten sterk stijgen. | Q186050 | Green Revolution | Period of high agricultural technology transfer in the 1950s and 1960s
 1940 | 1945 | mens | 2 | Oorlog rond de Middellandse Zee | Tweede Wereldoorlog: Noord-Afrika, Italië, de Balkan en het Midden-Oosten. | Q696817 | Mediterranean and Middle East theatre of World War II | Major theatre of operations during the Second World War
 1940 |  | mens | 2 | Bombardement op Rotterdam | Duitse bommen verwoesten op 14 mei de binnenstad; Nederland capituleert. | Q714349 | Bombing of Rotterdam | German bombs destroy the city centre on 14 May; the Netherlands surrenders.
 1941 | 1945 | mens | 3 | Oostfront | Tweede Wereldoorlog: Duitsland tegen de Sovjet-Unie, het grootste front ooit. | Q189266 | Eastern Front | 1941–1945 World War II theater
@@ -467,7 +457,6 @@ ca.1940 | ca.1960 | mens | 2 | Groene revolutie | Nieuwe rassen, kunstmest en ir
 1948 | 1994 | mens | 3 | Apartheid | Systeem van rassenscheiding en onderdrukking in Zuid-Afrika. | Q11409 | Apartheid | System of racial segregation in South Africa
 1948 |  | mens | 2 | Wereldgezondheidsorganisatie | WHO, de gezondheidsorganisatie van de Verenigde Naties. | Q7817 | World Health Organization | WHO, the health agency of the United Nations.
 1950 | 1953 | mens | 3 | Koreaanse Oorlog | Oorlog tussen Noord-Korea en Zuid-Korea van 1950 tot 1953 | Q8663 | Korean War | War between North and South Korea, 1950–1953
-1953 |  | mens | 2 | Watersnoodramp | 1836 doden in Zeeland, Zuid-Holland en Noord-Brabant. | Q504934 | North Sea flood of 1953 | 1,836 dead in Zeeland, South Holland and North Brabant.
 1953 | 1959 | mens | 3 | Cubaanse Revolutie | Fidel Castro en Che Guevara verdrijven dictator Batista. | Q11264 | Cuban Revolution | Revolution in Cuba starting in 1953 culminating in 1959
 1954 | 1968 | mens | 2 | Amerikaanse burgerrechtenbeweging | Geweldloos verzet tegen rassenscheiding, met Rosa Parks en Martin Luther King. | Q48537 | Civil rights movement | 1954–1968 U.S. nonviolent social movement
 1954 | 1962 | mens | 2 | Algerijnse oorlog | Bloedige strijd waarna Algerije onafhankelijk wordt van Frankrijk. | Q200790 | Algerian War | War between France and the Algerian independence movement from 1954 to 1962
@@ -483,7 +472,6 @@ ca.1960 | ca.1975 | mens | 2 | Seksuele revolutie | De pil en een vrijere moraal
 1966 | 1976 | mens | 3 | Culturele Revolutie | Mao zet de jeugd in tegen 'oude' cultuur en tegenstanders; het land raakt ontwricht. | Q8690 | Cultural Revolution | 1966–1976 Maoist sociopolitical movement in China
 1967 | 1970 | mens | 2 | Biafra-oorlog | Burgeroorlog in Nigeria (1967-1970) | Q829875 | Nigerian Civil War | Violent conflict within Nigeria
 1968 |  | mens | 2 | Praagse Lente | Periode in de Tsjecho-Slowaakse geschiedenis (1968) | Q162401 | Prague Spring | Period of liberalisation in Czechoslovakia from 5 January to 21 August 1968
-1970 | 1970 | mens | 2 | Cycloon Bhola | Dodelijkste cycloon ooit gemeten, met honderdduizenden doden in Oost-Pakistan. | Q245551 | 1970 Bhola cyclone | North Indian cyclone in 1970
 1971 | 1971 | mens | 2 | Bengaalse vrijheidsoorlog | Oost-Pakistan wordt met hulp van India het onafhankelijke Bangladesh. | Q371394 | Bangladesh Liberation War | Conflict that led to the independence of the majority-Bengali country
 1971 |  | mens | 1 | Artsen zonder Grenzen | Franse artsen en journalisten beginnen een hulporganisatie voor rampen en oorlogen. | Q49330 | Doctors Without Borders | French doctors and journalists start an aid organisation for disasters and wars.
 1973 | 1974 | mens | 2 | Oliecrisis van 1973 | Wereldwijd opzettelijk gecreëerd tekort aan aardolie | Q316817 | 1973 oil crisis | 1973 petroleum shortage
@@ -492,7 +480,6 @@ ca.1960 | ca.1975 | mens | 2 | Seksuele revolutie | De pil en een vrijere moraal
 1975 | 1979 | mens | 2 | Cambodjaanse genocide | Genocide gepleegd door de Rode Khmer (1975-1979) | Q2885072 | Cambodian genocide | Genocide of as many as 3,000,000 Cambodians by communist Khmer Rogue in 1975–79
 1975 | 1983 | mens | 2 | Operatie Condor | Zuid-Amerikaanse dictaturen vervolgen samen hun tegenstanders. | Q156017 | Operation Condor | Series of anti-communist, anti-dissent campaigns in South America
 1975 |  | mens | 2 | Onafhankelijkheid van Suriname | Op 25 november eindigt het Nederlandse bestuur. | Q730 | Independence of Suriname | Dutch rule ends on 25 November.
-1976 |  | mens | 2 | Aardbeving Tangshan 1976 | Een van de dodelijkste aardbevingen van de 20e eeuw; officieel ruim 240.000 doden. | Q462195 | 1976 Tangshan earthquake | Earthquake that occurred in 1976 Tangshan, Hebei, China
 1978 | 1979 | mens | 3 | Iraanse Revolutie | Revolutie in Iran die in 1978 begon en leidde tot de Islamitische Republiek Iran | Q126065 | Iranian Revolution | 1978–1979 revolution that overthrew the Iranian monarchy
 1978 |  | mens | 2 | Oorlog in Afghanistaan | Opeenvolgende oorlogen, met inmenging van de Sovjet-Unie en later de VS. | Q1519107 | Afghan conflict | Armed conflicts in Afghanistan since 1978
 1978 |  | mens | 2 | Economische hervormingen in China | Deng Xiaoping laat markt en buitenlands kapitaal toe; China groeit razendsnel. | Q1205521 | Reform and opening up | Reforms allowing more free markets in China since Deng Xiaoping
@@ -518,7 +505,6 @@ ca.1960 | ca.1975 | mens | 2 | Seksuele revolutie | De pil en een vrijere moraal
 2001 |  | mens | 3 | Eerste homohuwelijk | Nederland stelt als eerste land het huwelijk open voor paren van hetzelfde geslacht. | Q17463 | First same-sex marriage | The Netherlands is the first country to open marriage to same-sex couples.
 2002 |  | mens | 1 | Moord op Pim Fortuyn | De politicus wordt negen dagen voor de verkiezingen doodgeschoten in Hilversum. | Q2362167 | Assassination of Pim Fortuyn | The politician is shot dead in Hilversum nine days before the elections.
 2003 | 2011 | mens | 3 | Irakoorlog | De VS en bondgenoten verdrijven Saddam Hoessein; de beweerde massavernietigingswapens worden niet gevonden. | Q545449 | Iraq War | 2003–2011 war after an American-led invasion
-2004 |  | mens | 3 | Zeebeving Indische Oceaan 2004 | Een tsunami op tweede kerstdag doodt ongeveer 230.000 mensen rond de oceaan. | Q130754 | 2004 Indian Ocean earthquake and tsunami | Megathrust underwater earthquake and subsequent tsunami in the Indian Ocean
 2007 |  | mens | 2 | Kredietcrisis van 2007-2008 | Crisis in de financiële markten 2007-2011 | Q896666 | 2008 financial crisis | Global financial crisis triggered by bursting of the United States housing bubble and the devaluation of housing-related securities
 2010 | 2012 | mens | 3 | Revoluties in de Arabische wereld | Protesten en revoluties in de Arabische wereld | Q33761 | Arab Spring | Protests and revolutions in the Arab world in the 2010s
 2011 | 2024 | mens | 3 | Syrische Burgeroorlog | Van protest tegen president Assad tot zijn val in december 2024. | Q178810 | Syrian civil war | 2011–2024 armed conflict in Syria

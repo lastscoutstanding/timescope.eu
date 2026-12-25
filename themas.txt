@@ -470,7 +470,7 @@ Inquisitie | Q43173
 Duitse Orde | Q48189
 Poëtische Edda | Q205874
 Summa theologiae | Q653871
-Domtoren | Q936545
+Domtoren | Q3368242
 Kinkaku-ji | Q270983
 Hussitische Oorlogen | Q478301
 Kathedraal van Florence | Q191739
@@ -838,7 +838,7 @@ Notre-Dame van Parijs | Q2981
 Toren van Pisa | Q39054
 Alhambra | Q47476
 Moai | Q20350
-Domtoren | Q936545
+Domtoren | Q3368242
 Kinkaku-ji | Q270983
 Verboden Stad | Q80290
 Portret van Giovanni Arnolfini en zijn vrouw | Q220859

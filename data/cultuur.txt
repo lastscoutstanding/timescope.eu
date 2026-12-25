@@ -56,7 +56,6 @@ ca.1 |  | cultuur | 3 | Rooms-Katholieke Kerk | Grootste christelijke geloofsgem
 ca.30 |  | cultuur | 4 | Begin van het christendom | Volgelingen van Jezus verspreiden zijn leer na de kruisiging. | Q51644 | Beginning of Christianity | Followers of Jesus spread his teaching after the crucifixion.
 33 |  | cultuur | 3 | Paus | Hoofd van de Rooms-Katholieke Kerk en staatshoofd van Vaticaanstad | Q19546 | Pope | Bishop of Rome and head of the Roman Catholic church
 42 |  | cultuur | 2 | Koptisch-Orthodoxe Kerk | Oriëntaals-orthodoxe kerk | Q198998 | Coptic Orthodox Church | International Oriental Orthodox Christian church led by the Patriarch of Alexandria on the Holy See of St. Mark
-ca.60 |  | cultuur | 1 | De materia medica | Kruidenboek van de arts Dioscorides, eeuwenlang een standaardwerk. | Q3704131 | De materia medica | Herbal by the physician Dioscorides, a standard work for centuries.
 80 |  | cultuur | 3 | Colosseum | Amfitheater in Rome, Italië | Q10285 | Colosseum | Ancient Roman amphitheatre, a landmark of Rome, Italy
 ca.100 |  | cultuur | 3 | Nieuwe Testament | Tweede gedeelte van de Bijbel | Q18813 | New Testament | Second division of the Christian biblical canon
 ca.101 |  | cultuur | 2 | De gouden ezel | Boek van Lucius Apuleius Madaurensis (2e eeuw) | Q1044767 | The Golden Ass | Ancient Roman novel by Apuleius
@@ -74,7 +73,6 @@ ca.680 |  | cultuur | 2 | Ka'aba | Het centrale heiligdom van de islam, in Mekka
 712 |  | cultuur | 2 | Kojiki | Boek van Hieda no Are | Q813031 | Kojiki | 8th-century Japanese chronicle
 ca.800 |  | cultuur | 2 | Borobudur | Boeddhistische tempel in Magelang, Indonesië | Q42798 | Borobudur | Buddhist temple in Java, Indonesia
 ca.800 |  | cultuur | 2 | Book of Kells | Rijk versierd evangelieboek, nu in Trinity College in Dublin. | Q204221 | Book of Kells | Richly decorated Gospel book, now in Trinity College, Dublin.
-820 |  | cultuur | 1 | Het beknopte boek over berekening door restauratie en balancering | Boek van Al-Chwarizmi | Q8369 | Al-Jabr | Arabic mathematical treatise of algebra
 868 |  | cultuur | 2 | Diamantsoetra | Oudste gedrukte boek met een datum, uit China. | Q494235 | Diamond Sutra | Mahayana sutra
 ca.900 |  | cultuur | 2 | Gregoriaans gezang | Liturgisch gezang in het Latijn van de rooms-katholieke kerk | Q26473 | Gregorian chant | Form of song
 1000 | ca.1200 | cultuur | 2 | Romaanse kunst | Kerken met dikke muren, ronde bogen en kleine ramen. | Q46805 | Romanesque art | Artistic style of Europe from approximately 1000 AD to the 13th century
@@ -82,8 +80,8 @@ ca.900 |  | cultuur | 2 | Gregoriaans gezang | Liturgisch gezang in het Latijn v
 ca.1002 |  | cultuur | 1 | Makura no soshi | Boek van Sei Shonagon | Q615137 | The Pillow Book | 1002 book of observations and musings recorded by Sei Shōnagon
 ca.1010 |  | cultuur | 2 | Genji monogatari | Boek van Murasaki Shikibu | Q8269 | The Tale of Genji | Classic work of Japanese literature
 1014 |  | cultuur | 1 | The Book of Healing | Boek van Avicenna | Q1030940 | The Book of Healing | Book by Avicenna
-1025 |  | cultuur | 2 | Canon van de geneeskunde | Literair werk van Avicenna | Q466060 | The Canon of Medicine | ~1020 encyclopedia of medicine compiled by Ibn Sīnā/Avicenna
 1054 |  | cultuur | 3 | Oosters-orthodoxe Kerk | Gemeenschap van autocefale christelijke kerken die het orthodoxe christendom volgen | Q35032 | Eastern Orthodox Church | Second-largest Christian church
+1054 |  | cultuur | 3 | Oosters Schisma | Scheuring binnen de christelijke kerk | Q51648 | East–West Schism | Division of Christianity into two large parts in 1054
 ca.1077 |  | cultuur | 2 | Tapijt van Bayeux | Borduurwerk van 70 meter lang en 50 cm hoog, dat de geschiedenis uitbeeldt van de slag bij Hastings in 1066 | Q187483 | Bayeux Tapestry | Embroidered wall-hanging art depicting the Norman invasion of England
 1085 |  | cultuur | 1 | Langs de rivier tijdens het Qingmingfestival | Panorama van Zhang Zeduan | Q714802 | Along the River During the Qingming Festival | Painting attributed to Zhang Zeduan
 1095 |  | cultuur | 1 | The Incoherence of the Philosophers | Boek van Al-Ghazali | Q2736005 | The Incoherence of the Philosophers | 1095 CE book by Al-Ghazali
@@ -102,7 +100,7 @@ ca.1260 |  | cultuur | 2 | Poëtische Edda | Verzameling Oudnoordse gedichten ov
 ca.1300 |  | cultuur | 2 | Sonnet | Veertienregelig metrisch gedicht | Q80056 | Sonnet | Form of poetry with fourteen lines and strict rhyming structure
 1320 |  | cultuur | 2 | De goddelijke komedie | Epos van dichter Dante Alighieri | Q40185 | Divine Comedy | Italian narrative poem by Dante Alighieri
 ca.1350 |  | cultuur | 2 | Roman van de Drie Koninkrijken | Boek van Luo Guanzhong | Q70806 | Romance of the Three Kingdoms | One of China's Four Great Classical Novels
-1382 |  | cultuur | 1 | Domtoren | Hoogste kerktoren van Nederland, in Utrecht. | Q936545 | Dom Tower of Utrecht | The tallest church tower in the Netherlands, in Utrecht.
+1382 |  | cultuur | 1 | Domtoren | Hoogste kerktoren van Nederland, in Utrecht. | Q3368242 | Dom Tower of Utrecht | The tallest church tower in the Netherlands, in Utrecht.
 1387 |  | cultuur | 2 | The Canterbury Tales | Boek van Geoffrey Chaucer | Q191663 | The Canterbury Tales | Collection of stories written in Middle English by Geoffrey Chaucer
 1397 |  | cultuur | 2 | Kinkaku-ji | Het Gouden Paviljoen, een zentempel in Kyoto. | Q270983 | Kinkaku-ji | The Golden Pavilion, a Zen temple in Kyoto.
 ca.1400 |  | cultuur | 2 | Contrabas | Snaarinstrument uit de strijkinstrumentenfamilie | Q80019 | Double bass | Acoustic stringed instrument of the violin family
@@ -132,6 +130,7 @@ ca.1503 | ca.1519 | cultuur | 2 | Mona Lisa | Portret door Leonardo da Vinci, nu
 1519 |  | cultuur | 2 | Gereformeerd protestantisme | Stroming binnen het protestantisme | Q101849 | Reformed Christianity | Branch of Protestantism
 1520 | 1600 | cultuur | 2 | Maniërisme | Kunststijl die volgde op de hoogrenaissance | Q131808 | Mannerism | Style of European art
 1532 |  | cultuur | 2 | De vorst | Werk van Machiavelli | Q131719 | The Prince | Political treatise by Niccolò Machiavelli
+1545 | 1648 | cultuur | 3 | Contrareformatie | Politieke en religieuze reactie van het katholicisme op de protestantse Reformatie | Q128168 | Counter-Reformation | Catholic political and religious response to the Protestant Reformation and earlier reformism
 1554 |  | cultuur | 2 | Popol Vuh | Historisch-mythologische tekst van de Maya s | Q220264 | Popol Vuh | Sacred text of the Maya
 1560 |  | cultuur | 2 | Uffizi | Paleis en kunstmuseum in Florence | Q51252 | Uffizi | Palace and art museum in Florence, Italy
 1589 |  | cultuur | 2 | Harmandir Sahib | De Gouden Tempel in Amritsar, heiligste plek van de sikhs. | Q180422 | Golden Temple | Sikh religious site in Amritsar, Punjab, India

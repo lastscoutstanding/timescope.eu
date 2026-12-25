@@ -29,7 +29,7 @@ ca.130Ma |  | leven | 3 | Eerste bloemplanten | Bloemen en bestuivende insecten 
 66Ma |  | leven | 5 | Einde van de dinosauriërs | Na de inslag sterft ongeveer 75% van alle soorten uit. | Q55811 | End of the dinosaurs | After the impact, about 75% of all species die out.
 ca.55Ma |  | leven | 2 | Vroege primaten | Kleine boombewoners met grijphanden en naar voren gerichte ogen. | Q3138136 | Early primates | Small tree dwellers with grasping hands and forward-facing eyes.
 ca.50Ma |  | leven | 2 | Walvissen terug naar zee | Landdieren zoals Pakicetus zijn de voorouders van walvissen. | Q464493 | Whales return to the sea | Land animals such as Pakicetus are the ancestors of whales.
-ca.25Ma |  | leven | 2 | Mensapen splitsen af | De lijnen van mensapen en andere apen gaan uiteen. | Q5099441 | Great apes split off | The lineages of great apes and other apes diverge.
+ca.25Ma |  | leven | 2 | Mensapen splitsen af | De lijnen van mensapen en andere apen gaan uiteen. | Q102470 | Great apes split off | The lineages of great apes and other apes diverge.
 ca.400ka | ca.4ka | leven | 2 | Wolharige mammoet | De laatste populatie leeft nog op Wrangeleiland. | Q3699044 | Woolly mammoth | The last population survives on Wrangel Island.
 ca.50ka | ca.10ka | leven | 3 | Uitsterven megafauna | Mammoeten, reuzenluiaards en sabeltandtijgers verdwijnen. | Q1759232 | Megafauna extinction | Mammoths, giant sloths and sabre-toothed cats disappear.
 ca.20ka |  | leven | 3 | Hond gedomesticeerd | Wolven worden honden: het eerste huisdier. | Q39110 | Dog domesticated | Wolves become dogs: the first domestic animal.

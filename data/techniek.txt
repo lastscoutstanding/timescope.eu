@@ -23,9 +23,12 @@ ca.-400 |  | techniek | 2 | Katapult | Werptuig voor stenen en pijlen; de Grieks
 ca.-300 |  | techniek | 2 | Elementen van Euclides | Leerboek meetkunde dat ruim 2000 jaar gebruikt wordt. | Q172891 | Euclid's Elements | A geometry textbook used for more than 2,000 years.
 ca.-100 |  | techniek | 2 | Mechanisme van Antikythera | Griekse 'analoge computer' voor de stand van zon en maan. | Q182324 | Antikythera mechanism | A Greek 'analogue computer' for the positions of the Sun and Moon.
 -45 |  | techniek | 3 | Juliaanse kalender | Van oorsprong Romeinse kalender | Q11184 | Julian calendar | Calendar introduced by Julius Caesar in 45 BC
+ca.60 |  | techniek | 1 | De materia medica | Kruidenboek van de arts Dioscorides, eeuwenlang een standaardwerk. | Q3704131 | De materia medica | Herbal by the physician Dioscorides, a standard work for centuries.
 105 |  | techniek | 3 | Papier | Traditioneel toegeschreven aan Cai Lun in China. | Q11472 | Paper | Traditionally attributed to Cai Lun in China.
 628 |  | techniek | 2 | Nul als getal | De Indiase wiskundige Brahmagupta rekent met nul. | Q204 | Zero as a number | The Indian mathematician Brahmagupta calculates with zero.
+820 |  | techniek | 1 | Het beknopte boek over berekening door restauratie en balancering | Boek van Al-Chwarizmi | Q8369 | Al-Jabr | Arabic mathematical treatise of algebra
 ca.850 |  | techniek | 2 | Buskruit | Uitgevonden in China. | Q12861 | Gunpowder | Invented in China.
+1025 |  | techniek | 2 | Canon van de geneeskunde | Literair werk van Avicenna | Q466060 | The Canon of Medicine | ~1020 encyclopedia of medicine compiled by Ibn Sīnā/Avicenna
 1221 |  | techniek | 3 | Bom | Vroege bommen met buskruit, in China. | Q127197 | Bomb | Explosive weapon
 1270 |  | techniek | 3 | Bril | Optisch instrument ter verbetering van het gezichtsvermogen of ter bescherming van de ogen, bestaande uit een of meer lenzen die men voor de ogen plaatst | Q37501 | Glasses | Accessories that improve human vision
 1277 |  | techniek | 2 | Landmijn | Vroege vorm, met buskruit, uit China. | Q178795 | Land mine | Explosive weapon, concealed under or on the ground
@@ -76,6 +79,7 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1852 |  | techniek | 2 | Gyroscoop | Een draaiende schijf die zijn richting houdt; Léon Foucault toonde er de draaiing van de aarde mee. | Q483400 | Gyroscope | Device for measuring or maintaining orientation and direction
 1852 |  | techniek | 2 | Luchtschip | Henri Giffard vliegt met een stoommotor onder een ballon. | Q133585 | Airship | Powered lighter-than-air aircraft
 1859 |  | techniek | 4 | Evolutietheorie | Darwin publiceert On the Origin of Species. | Q11640129 | Theory of evolution | Darwin publishes On the Origin of Species.
+ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektriciteit, chemie en massaproductie. | Q217200 | Second Industrial Revolution | Phase of rapid industrialization in the final third of the 19th century and the beginning of the 20th
 1861 |  | techniek | 2 | Wetten van Maxwell | Vier samenhangende wetten in de fysica | Q51501 | Maxwell's equations | Set of partial differential equations that describe how electric and magnetic fields are generated and altered by each other and by charges and currents
 1863 |  | techniek | 2 | Metro van Londen | Metronetwerk in Groot-Londen, Verenigd Koninkrijk | Q20075 | London Underground | Public rapid transit system in London, UK
 1864 |  | techniek | 2 | Pasteuriseren | Korte verhitting ter doding van ziekteverwekkers | Q58148 | Pasteurization | Process in which certain foods are treated with mild heat in order to eliminate pathogens and extend shelf life
@@ -138,6 +142,7 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1937 |  | techniek | 3 | Golden Gate Bridge | Brug in Californië | Q44440 | Golden Gate Bridge | Suspension bridge on the San Francisco Bay
 1938 |  | techniek | 2 | Kernsplijting | Ontdekt door Hahn en Strassmann, verklaard door Meitner en Frisch. | Q11429 | Nuclear fission | Discovered by Hahn and Strassmann, explained by Meitner and Frisch.
 1940 |  | techniek | 2 | Magnetron | Buis die microgolven opwekt, eerst voor radar. | Q194154 | Cavity magnetron | Device for generating microwaves
+ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest en irrigatie laten de oogsten sterk stijgen. | Q186050 | Green Revolution | Period of high agricultural technology transfer in the 1950s and 1960s
 1942 | 1946 | techniek | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
 1943 |  | techniek | 2 | Kunstnier | Willem Kolff bouwt in Kampen een dialyseapparaat, met onder meer worstvel. | Q202301 | Artificial kidney | In Kampen, Willem Kolff builds a dialysis machine using sausage casing, among other things.
 1945 |  | techniek | 2 | Trinity-test | De eerste kernproef, in juli 1945 in de woestijn van New Mexico. | Q207342 | Trinity test | The first nuclear test, in July 1945 in the desert of New Mexico.
