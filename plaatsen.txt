@@ -122,7 +122,7 @@ Röntgenstraling | 49.79,9.93
 Eerste gemotoriseerde vlucht | 36.02,-75.67
 Relativiteitstheorie | 46.95,7.45
 Kernsplijting | 52.45,13.29
-Atoombom | 33.68,-106.48
+Trinity-test | 33.68,-106.48
 Transistor | 40.68,-74.4
 DNA-dubbele helix | 52.2,0.12
 Spoetnik | 45.92,63.34

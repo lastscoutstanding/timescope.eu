@@ -140,7 +140,8 @@ Hongerwinter | Q2562594
 Operatie Market Garden | Q189930
 Indonesische onafhankelijkheidsstrijd | Q1332160
 Conferentie van Jalta | Q161227
-Atoombom | Q488
+Atoombommen op Hiroshima en Nagasaki | Q488
+Trinity-test | Q207342
 Eerste Indochinese Oorlog | Q748780
 Koude Oorlog | Q8683
 AK-47 | Q37116

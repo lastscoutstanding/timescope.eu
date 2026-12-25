@@ -138,8 +138,9 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1937 |  | techniek | 3 | Golden Gate Bridge | Brug in Californië | Q44440 | Golden Gate Bridge | Suspension bridge on the San Francisco Bay
 1938 |  | techniek | 2 | Kernsplijting | Ontdekt door Hahn en Strassmann, verklaard door Meitner en Frisch. | Q11429 | Nuclear fission | Discovered by Hahn and Strassmann, explained by Meitner and Frisch.
 1940 |  | techniek | 2 | Magnetron | Buis die microgolven opwekt, eerst voor radar. | Q194154 | Cavity magnetron | Device for generating microwaves
+1942 | 1946 | techniek | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
 1943 |  | techniek | 2 | Kunstnier | Willem Kolff bouwt in Kampen een dialyseapparaat, met onder meer worstvel. | Q202301 | Artificial kidney | In Kampen, Willem Kolff builds a dialysis machine using sausage casing, among other things.
-1945 |  | techniek | 3 | Atoombom | Hiroshima en Nagasaki. | Q488 | Atomic bomb | Hiroshima and Nagasaki.
+1945 |  | techniek | 2 | Trinity-test | De eerste kernproef, in juli 1945 in de woestijn van New Mexico. | Q207342 | Trinity test | The first nuclear test, in July 1945 in the desert of New Mexico.
 1945 |  | techniek | 2 | ENIAC | Een van de eerste elektronische computers. | Q169399 | ENIAC | One of the first electronic computers.
 1945 |  | techniek | 3 | Computer | Apparaat waarmee gegevens volgens formele procedures (algoritmen) kunnen worden verwerkt | Q68 | Computer | General-purpose device for performing arithmetic or logical operations
 1945 |  | techniek | 2 | Magnetron | Oven op basis van microgolfstraling | Q127956 | Microwave oven | Kitchen cooking appliance

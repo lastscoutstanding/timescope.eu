@@ -449,7 +449,6 @@ ca.1940 | ca.1960 | mens | 2 | Groene revolutie | Nieuwe rassen, kunstmest en ir
 1941 |  | mens | 3 | Aanval op Pearl Harbor | Verrassingsaanval door de Japanse Keizerlijke Marine in 1941 | Q52418 | Attack on Pearl Harbor | 1941 Japanese surprise attack on the U.S
 1941 |  | mens | 1 | Februaristaking | Grote staking vanuit Amsterdam tegen de Jodenvervolging. | Q586082 | February strike | Mass strike starting in Amsterdam against the persecution of the Jews.
 1942 | 1943 | mens | 3 | Slag om Stalingrad | Gebeurtenis tijdens de Tweede Wereldoorlog | Q38789 | Battle of Stalingrad | 1942 major battle of World War II
-1942 | 1946 | mens | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
 1944 | 1990 | mens | 2 | Oostblok | Communistische landen in Europa onder invloed van de Sovjet-Unie. | Q170541 | Eastern Bloc | Group of socialist states of Central and Eastern Europe
 1944 |  | mens | 2 | Operatie Market Garden | Geallieerde luchtlandingen moeten de bruggen veroveren; bij Arnhem mislukt het. | Q189930 | Operation Market Garden | Allied airborne troops try to seize the bridges; at Arnhem the plan fails.
 1944 | 1945 | mens | 2 | Hongerwinter | Gebrek aan voedsel en brandstof kost in het westen minstens 20.000 mensen het leven. | Q2562594 | Dutch Hunger Winter | Lack of food and fuel kills at least 20,000 people, mostly in the west.
@@ -458,6 +457,7 @@ ca.1940 | ca.1960 | mens | 2 | Groene revolutie | Nieuwe rassen, kunstmest en ir
 1945 | 1949 | mens | 2 | Indonesische onafhankelijkheidsstrijd | Gewapend en diplomatiek conflict tussen Indonesië en Nederland | Q1332160 | Indonesian National Revolution | Armed conflict and diplomatic struggle between Indonesia and the Dutch Empire
 1945 |  | mens | 3 | Verenigde Naties | Opgericht door 51 landen om vrede en samenwerking te bewaren. | Q1065 | United Nations | Founded by 51 countries to keep peace and cooperation.
 1945 | 1945 | mens | 3 | Conferentie van Jalta | Conferentie van de geallieerden, februari 1945 | Q161227 | Yalta Conference | 1945 WWII Allied discussion of post-war reorganization
+1945 |  | mens | 3 | Atoombommen op Hiroshima en Nagasaki | De VS verwoesten twee Japanse steden, op 6 en 9 augustus; Japan geeft zich kort daarna over. | Q488 | Atomic bombings of Hiroshima and Nagasaki | The US destroys two Japanese cities, on 6 and 9 August; Japan surrenders shortly after.
 1946 | 1989 | mens | 3 | IJzeren Gordijn | Scheidingslijn tussen het communistische 'Oostblok' en het kapitalistische 'Westen' | Q124425 | Iron Curtain | Term symbolizing the ideological-political conflict and physical boundary dividing Europe during the Cold War
 1946 | 1954 | mens | 2 | Eerste Indochinese Oorlog | Vietnam verslaat Frankrijk bij Dien Bien Phu en wordt gedeeld. | Q748780 | First Indochina War | 1946–1954 French colonial war in Vietnam
 1947 | 1991 | mens | 4 | Koude Oorlog | De VS en de Sovjet-Unie staan tegenover elkaar, met kernwapens als dreiging. | Q8683 | Cold War | The US and the Soviet Union face each other, with nuclear weapons as a threat.
