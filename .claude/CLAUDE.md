@@ -37,6 +37,11 @@ localStorage-keys:
 - Toets `0` (25 december 2026, idee van Bas): past alles wat nu meedoet in beeld (`allView`): de vergelijking, anders wat thema, lagen en kaartgebied overlaten, anders de hele tijdlijn. De knop "Hele tijdlijn" gaat altijd naar oerknal tot nu.
 - Categorieën (21 december 2026): `categorieen.txt` (Bas, regels als `P39=Q11696` of `va=People:Explorers`) → `kandidaten.py --categorieen` → `categorie-leden.txt` (gegenereerd, niet met de hand). Pagina vraagt niets aan Wikidata. Te vinden via zoeken en "Hoort bij" onderaan het infopaneel; meer dan 300 leden (veiligheidsgrens): belang, dan taalversies. Beroepen via Vital articles, niet P106 (ruis).
 - Infopaneel en vergelijkingskaartje: versleepbaar aan de kop (vaste kop en knoppen, midden scrolt), op ≤ 700 px alleen verticaal; plek niet bewaard.
+- Ophalen bij Wikidata en Wikipedia (25 december 2026, op verzoek van Bas; we liepen hier vaker tegen HTTP 429 aan). Veilige snelheden uit ervaring, het echte maximum is niet gemeten:
+  - Altijd een verzoek tegelijk, nooit parallel. Drie tegelijk met alle gegevens (`claims`) gaf op Wikidata meteen 429.
+  - Wikidata: 50 items per verzoek, 1,5 seconde pauze, alleen de velden die nodig zijn. Namen en omschrijvingen: zo'n 450 items in 13 seconden.
+  - Wikipedia: inleidingen per 20 titels met 6 tot 8 seconden pauze; losse hele artikelen met 2,5 seconde.
+  - Bij 429: wachten zoals `Retry-After` zegt (anders 30 seconden), daarna alleen het ontbrekende opnieuw. Resultaat steeds tussentijds bewaren en aan het eind tellen of alles binnen is.
 
 ## Open punten
 
