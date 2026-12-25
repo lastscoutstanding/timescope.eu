@@ -1,0 +1,1904 @@
+# Thema's: kleinere groepen dan de lagen, zoals Muziek of Ruimtevaart. Te kiezen met de knop Thema.
+#
+#   == id | naam | naam-en        begint een thema; het id staat in de link (t=muziek)
+#   Naam van het item | Q-nummer  hoort bij dat thema; het Q-nummer (Wikidata) mag weg als de naam maar een keer voorkomt
+#
+# Een item mag in meer dan een thema staan. Weghalen = de regel wissen. Volgorde maakt niet uit.
+# Staat een item niet op de kaart, dan slaat de pagina de regel over en meldt dat in de console.
+
+== oorlog | Oorlog en revolutie | War and revolution
+Trojaanse Oorlog | Q42937
+Perzische Oorlogen | Q76026
+Slag bij Marathon | Q31900
+Peloponnesische Oorlog | Q33745
+Katapult | Q184393
+Punische oorlogen | Q124988
+Macedonische Oorlogen | Q75813
+Gallische Oorlog | Q202161
+Romeins-Perzische oorlogen | Q500409
+Gotische oorlog | Q477973
+Vroege islamitische veroveringen | Q275918
+Byzantijns-Arabische oorlogen | Q29100
+Arabische verovering van Perzië | Q887684
+Reconquista | Q79791
+An Lushan-opstand | Q253774
+Buskruit | Q12861
+Normandische verovering van Engeland | Q200485
+Kruistochten | Q12546
+Tempeliers | Q41300
+Duitse Orde | Q48189
+Bom | Q127197
+Byzantijns-Ottomaanse oorlogen | Q630259
+Landmijn | Q178795
+Kanon | Q81103
+Honderdjarige Oorlog | Q12551
+Hoekse en Kabeljauwse twisten | Q1758572
+Turkenoorlogen | Q698985
+Plaatharnas | Q3391846
+Pools-Litouws-Teutoonse Oorlog | Q937255
+Geweer | Q124072
+Hussitische Oorlogen | Q478301
+Val van Constantinopel | Q160077
+Rozenoorlogen | Q127751
+Italiaanse Oorlogen | Q273348
+Spaanse verovering van het Azteekse Rijk | Q828435
+Spaanse verovering van het Incarijk | Q636771
+Lijflandse Oorlog | Q246863
+Hugenotenoorlogen | Q673175
+Tachtigjarige Oorlog | Q164432
+Leidens ontzet | Q694619
+Moord op Willem van Oranje | Q537169
+Japanse invasies van Korea | Q576338
+Pools-Moskovitische Oorlog | Q1044829
+Dertigjarige Oorlog | Q2487
+Amerikaans-indiaanse oorlogen | Q849680
+Engelse Burgeroorlog | Q80330
+Vrede van Westfalen | Q150995
+Engels-Nederlandse oorlogen | Q755170
+Tocht naar Chatham | Q331740
+Rampjaar | Q1779786
+Beleg van Wenen | Q200855
+Grote Turkse oorlog | Q74623
+Grote Noordse Oorlog | Q151616
+Bajonet | Q173366
+Spaanse Successieoorlog | Q150701
+Oostenrijkse Successieoorlog | Q32929
+Franse en Indiaanse Oorlog | Q154697
+Zevenjarige Oorlog | Q33143
+Chinees-Birmaanse Oorlog | Q3237019
+Amerikaanse Revolutie | Q192769
+Franse Revolutie | Q6534
+Haïtiaanse Revolutie | Q689128
+Franse revolutionaire oorlogen | Q207318
+Napoleontische oorlogen | Q15053704
+Spaans-Amerikaanse onafhankelijkheidsoorlogen | Q1123201
+Mexicaanse Onafhankelijkheidsoorlog | Q68750
+Veldtocht van Napoleon naar Rusland | Q179250
+Griekse onafhankelijkheidsoorlog | Q182062
+Java-oorlog | Q2045508
+Belgische Revolutie | Q223933
+Julirevolutie | Q214028
+Eerste Opiumoorlog | Q191282
+Mexicaans-Amerikaanse Oorlog | Q6683
+Revolutiejaar 1848 | Q3588
+Taiping-opstand | Q192408
+Krimoorlog | Q254106
+Tweede Opiumoorlog | Q418151
+Eerste oorlog van de Indiase onafhankelijkheid van 1857 | Q129864
+Amerikaanse Burgeroorlog | Q8676
+Rode Kruis | Q7178
+Oorlog van de Drievoudige Alliantie | Q58947
+Frans-Duitse Oorlog | Q46083
+Commune van Parijs | Q133132
+Russisch-Turkse Oorlog | Q174205
+Salpeteroorlog | Q152004
+Zoeloe-oorlog | Q228911
+Eerste Chinees-Japanse Oorlog | Q178687
+Filipijnse revolutie | Q422082
+Spaans-Amerikaanse Oorlog | Q12583
+Filipijns-Amerikaanse Oorlog | Q214456
+Bokseropstand | Q150229
+Tweede Boerenoorlog | Q215112
+Russisch-Japanse Oorlog | Q159950
+Perzische Constitutionele Revolutie | Q1368440
+Revolutie van 1905 | Q184928
+Mexicaanse Revolutie | Q214426
+Xinhai-revolutie | Q190517
+Balkanoorlogen | Q165725
+Midden-Oostenfront | Q1765465
+Balkanfront | Q789406
+Westfront | Q152989
+Moord op Frans Ferdinand van Oostenrijk | Q192050
+Eerste Wereldoorlog | Q361
+Oostfront | Q154573
+Armeense genocide | Q80034
+Italiaans front | Q659745
+Tank | Q12876
+Russische Burgeroorlog | Q79911
+Russische Revolutie | Q8729
+Pools-Russische Oorlog | Q186284
+Turkse onafhankelijkheidsoorlog | Q234738
+Vrede van Versailles | Q8736
+Chinese Burgeroorlog | Q179975
+Holocaust | Q2763
+Tweede Italiaans-Ethiopische Oorlog | Q94916
+Spaanse Burgeroorlog | Q10859
+Bloedbad van Nanking | Q192055
+Tweede Chinees-Japanse Oorlog | Q170314
+Slag om de Atlantische Oceaan | Q157627
+Tweede Wereldoorlog | Q362
+Westfront | Q216184
+Bombardement op Rotterdam | Q714349
+Oorlog rond de Middellandse Zee | Q696817
+Aanval op Pearl Harbor | Q52418
+Oorlog in de Stille Oceaan | Q184425
+Februaristaking | Q586082
+Oostfront | Q189266
+Slag om Stalingrad | Q38789
+Manhattanproject | Q127050
+Hongerwinter | Q2562594
+Operatie Market Garden | Q189930
+Indonesische onafhankelijkheidsstrijd | Q1332160
+Conferentie van Jalta | Q161227
+Atoombom | Q488
+Eerste Indochinese Oorlog | Q748780
+Koude Oorlog | Q8683
+AK-47 | Q37116
+Arabisch-Israëlisch conflict | Q8669
+Israëlisch-Palestijns conflict | Q151622
+Koreaanse Oorlog | Q8663
+Waterstofbom | Q625107
+Cubaanse Revolutie | Q11264
+Algerijnse oorlog | Q200790
+Vietnamoorlog | Q8740
+Warschaupact | Q41644
+Hongaarse Opstand | Q164348
+Cubacrisis | Q128160
+Biafra-oorlog | Q829875
+Bengaalse vrijheidsoorlog | Q371394
+Ethiopische Burgeroorlog | Q257724
+Cambodjaanse genocide | Q2885072
+Angolese burgeroorlog | Q12055176
+Oorlog in Afghanistaan | Q1519107
+Iraanse Revolutie | Q126065
+Irak-Iranoorlog | Q82664
+Sri Lankaanse Burgeroorlog | Q213394
+Golfoorlog van 1990-1991 | Q37643
+Rwandese genocide | Q131297
+Val van Srebrenica | Q170334
+Tweede Congolese Oorlog | Q75756
+Strijd tegen terrorisme | Q185729
+Aanslagen van 11 september | Q10806
+Irakoorlog | Q545449
+Revoluties in de Arabische wereld | Q33761
+Syrische Burgeroorlog | Q178810
+Rusland valt Oekraïne binnen | Q110999040
+Cyrus II de Grote | Q8423
+Sunzi | Q37151
+Themistocles | Q179552
+Alexander de Grote | Q8409
+Pyrrhus van Epirus | Q172353
+Hannibal Barkas | Q36456
+Publius Cornelius Scipio Africanus maior | Q2253
+Lucius Cornelius Sulla | Q483783
+Pompeius | Q125414
+Spartacus | Q83406
+Julius Caesar | Q1048
+Marcus Antonius | Q51673
+Vercingetorix | Q178953
+Arminius | Q68880
+Boudicca | Q184634
+Zhuge Liang | Q198211
+Geiserik | Q152127
+Flavius Aëtius | Q185476
+Alarik I | Q102371
+Amr ibn al-As | Q314781
+Khalid ibn Walid | Q26918
+Karel Martel | Q3301
+Willem de Veroveraar | Q37594
+Rodrigo Díaz de Vivar | Q43958
+Godfried van Bouillon | Q76721
+Saladin | Q8581
+Richard I van Engeland | Q42305
+Dzjengis Khan | Q720
+Subedei | Q162217
+Ögedei Khan | Q7519
+Batu Khan | Q175138
+Hulagu | Q177320
+Tran Hung Dao | Q511375
+Timoer Lenk | Q8462
+Jan Žižka | Q215968
+Lê Lợi | Q1195391
+Skanderbeg | Q160614
+Johannes Hunyadi | Q242688
+Jeanne d'Arc | Q7226
+Mehmet II | Q34503
+Afonso de Albuquerque | Q204397
+Francisco Pizarro | Q44741
+Khair ad Din | Q200582
+Hernán Cortés | Q7326
+Fernando Álvarez de Toledo | Q80847
+Oda Nobunaga | Q171411
+Toyotomi Hideyoshi | Q187550
+Francis Drake | Q36517
+Yi Sun-sin | Q50184
+Miyamoto Musashi | Q193344
+Gustaaf II Adolf van Zweden | Q52938
+Oliver Cromwell | Q44279
+Michiel de Ruyter | Q316945
+Shivaji | Q239505
+John Churchill | Q153803
+Eugenius van Savoye | Q152428
+Karel XII van Zweden | Q52934
+Frederik II van Pruisen | Q33550
+Aleksandr Soevorov | Q154232
+George Washington | Q23
+Jemeljan Poegatsjov | Q154240
+Jean-Paul Marat | Q122290
+Toussaint Louverture | Q205783
+Miguel Hidalgo | Q55636
+Horatio Nelson, 1st Viscount Nelson | Q83235
+Maximilien de Robespierre | Q44197
+Georges Danton | Q184623
+Tecumseh | Q257808
+Napoleon | Q517
+Arthur Wellesley | Q131691
+José de San Martín | Q134160
+Carl von Clausewitz | Q76430
+Simón Bolívar | Q8605
+Diponegoro | Q28899
+Shaka Zoeloe | Q27695
+Antonio José de Sucre | Q189779
+Helmuth Karl Bernhard von Moltke | Q44205
+Giuseppe Garibaldi | Q539
+Abraham Lincoln | Q91
+Hong Xiuquan | Q334732
+Florence Nightingale | Q37103
+Ulysses S. Grant | Q34836
+Rani Lakshmibai | Q181878
+Henri Dunant | Q12091
+Sitting Bull | Q43527
+Paul von Hindenburg | Q2667
+Ferdinand Foch | Q192615
+Robert Baden-Powell | Q12665
+John Pershing | Q272383
+Erich Ludendorff | Q58579
+Sun Yat-sen | Q8573
+Carl Gustaf Mannerheim | Q152306
+Vladimir Lenin | Q1394
+Rosa Luxemburg | Q7231
+Winston Churchill | Q8016
+Jozef Stalin | Q855
+Pancho Villa | Q192278
+Emiliano Zapata | Q41718
+Leon Trotski | Q33391
+Douglas MacArthur | Q127417
+George Marshall | Q151414
+Mustafa Kemal Atatürk | Q5152
+Enver Pasja | Q153899
+Franklin Delano Roosevelt | Q8007
+Benito Mussolini | Q23559
+Hideki Tojo | Q160847
+Isoroku Yamamoto | Q152325
+Bernard Montgomery | Q152025
+Thomas Edward Lawrence | Q170596
+Adolf Hitler | Q352
+Dwight D. Eisenhower | Q9916
+Charles de Gaulle | Q2042
+Ho Chi Minh | Q36014
+Michael Collins | Q173196
+Erwin Rommel | Q14060
+Hermann Göring | Q47906
+Anton Mussert | Q537005
+Georgi Zjoekov | Q124617
+Subhas Bose | Q2153
+Joseph Goebbels | Q41749
+Heinrich Himmler | Q43067
+Ruhollah Khomeini | Q38823
+Robert Oppenheimer | Q132537
+Võ Nguyên Giáp | Q179910
+Fidel Castro | Q11256
+Che Guevara | Q5809
+Osama bin Laden | Q1317
+
+== rampen | Rampen en epidemieën | Disasters and epidemics
+Pompeï | Q43332
+Vesuvius begraaft Pompeii | Q2411998
+Antonijnse pest | Q599141
+Pest van Justinianus | Q821711
+Sint-Luciavloed | Q493534
+Zwarte Dood | Q42005
+Sint-Elisabethsvloed | Q524797
+Aardbeving Shaanxi 1556 | Q191293
+Aardbeving Lissabon 1755 | Q191055
+Hongersnood in Bengalen | Q2477522
+Uitbarsting Tambora | Q3591483
+Ierse hongersnood | Q188371
+Cholera in Londen | Q2035019
+Derde pestpandemie | Q1259178
+Uitbarsting Krakatau | Q8094772
+Ondergang van de Titanic | Q2577588
+Spaanse griep | Q178275
+Overstroming in Centraal-China 1931 | Q1150973
+Holodomor | Q165058
+Hongerwinter | Q2562594
+Watersnoodramp | Q504934
+Softenon | Q875992
+Grote Sprong Voorwaarts | Q58715
+Cycloon Bhola | Q245551
+Aardbeving Tangshan 1976 | Q462195
+Aids | Q12199
+Kernramp van Tsjernobyl | Q486
+Bijlmerramp | Q1323799
+Zeebeving Indische Oceaan 2004 | Q130754
+Ebola-epidemie in West-Afrika | Q15989108
+COVID-19-pandemie | Q81068910
+
+== rechten | Rechten en vrijheid | Rights and freedom
+Democratie in Athene | Q223767
+Trans-Atlantische slavenhandel | Q10701282
+Plakkaat van Verlatinghe | Q634839
+Onafhankelijkheid VS | Q127912
+Franse Revolutie | Q6534
+Haïtiaanse Revolutie | Q689128
+A Vindication of the Rights of Woman | Q300646
+Grondwet van Thorbecke | Q2330714
+Revolutiejaar 1848 | Q3588
+De negerhut van Oom Tom | Q2222
+Max Havelaar | Q919067
+Afschaffing slavernij | Q1835902
+Indiase onafhankelijkheidsbeweging | Q12444025
+Vrijheidsbeeld | Q9202
+Dreyfusaffaire | Q173457
+Vrouwenkiesrecht in Nederland | Q61856366
+Februaristaking | Q586082
+Dekolonisatie | Q230533
+Apartheid | Q11409
+Amerikaanse burgerrechtenbeweging | Q48537
+Hongaarse Opstand | Q164348
+De pil | Q817281
+To Kill a Mockingbird | Q212340
+Seksuele revolutie | Q465467
+Praagse Lente | Q162401
+Onafhankelijkheid van Suriname | Q730
+Val van de Berlijnse Muur | Q69163529
+Tiananmenprotest | Q99717
+Val van het communisme in Oost-Europa | Q382861
+Eerste homohuwelijk | Q17463
+Revoluties in de Arabische wereld | Q33761
+Solon | Q133337
+Perikles | Q80398
+Spartacus | Q83406
+Bartolomé de las Casas | Q207416
+Willem van Oranje | Q78454
+John Locke | Q9353
+Charles de Montesquieu | Q15975
+Jean-Jacques Rousseau | Q6527
+Thomas Paine | Q126462
+Cesare Beccaria | Q223723
+Túpac Amaru II | Q315937
+Thomas Jefferson | Q11812
+Toussaint Louverture | Q205783
+Jeremy Bentham | Q60887
+Miguel Hidalgo | Q55636
+Mary Wollstonecraft | Q101638
+William Wilberforce | Q207672
+José de San Martín | Q134160
+Simón Bolívar | Q8605
+Sojourner Truth | Q105180
+Johan Rudolph Thorbecke | Q182509
+John Stuart Mill | Q50020
+Abraham Lincoln | Q91
+Elizabeth Cady Stanton | Q465335
+Henry David Thoreau | Q131149
+Frederick Douglass | Q215562
+Susan B. Anthony | Q192245
+Harriet Tubman | Q102870
+Booker T. Washington | Q319871
+Emmeline Pankhurst | Q211519
+Jane Addams | Q180989
+José Rizal | Q1500
+William Edward Burghardt Du Bois | Q158060
+Mahatma Gandhi | Q1001
+Emma Goldman | Q79969
+Margaret Sanger | Q285514
+Helen Keller | Q38203
+Eleanor Roosevelt | Q83396
+Marcus Garvey | Q272504
+Jawaharlal Nehru | Q1047
+Bhimrao Ramji Ambedkar | Q231690
+Simone de Beauvoir | Q7197
+Kwame Nkrumah | Q8620
+Rosa Parks | Q41921
+Nelson Mandela | Q8023
+Jackie Robinson | Q221048
+Andrej Sacharov | Q997
+Betty Friedan | Q234604
+Alexander Dubček | Q150543
+Frantz Fanon | Q193670
+Malcolm X | Q43303
+Patrice Lumumba | Q161672
+Martin Luther King | Q8027
+Harvey Milk | Q17141
+Desmond Tutu | Q43033
+Václav Havel | Q36233
+Ken Saro-Wiwa | Q316292
+Lech Wałęsa | Q444
+Aung San Suu Kyi | Q36740
+Steve Biko | Q214473
+
+== religie | Religie | Religion
+Göbekli Tepe | Q214944
+Ziggoerat van Ur | Q202927
+Mantra | Q131510
+Rigveda | Q727413
+Zoroastrisme | Q9601
+Geschiedenis van Israël | Q193748
+Begin van het boeddhisme | Q748
+Jaïnisme | Q9232
+Jodendom | Q9268
+Parthenon | Q10288
+Rooms-Katholieke Kerk | Q9592
+Begin van het christendom | Q51644
+Paus | Q19546
+Koptisch-Orthodoxe Kerk | Q198998
+Nieuwe Testament | Q18813
+Ethiopisch-orthodoxe Kerk | Q179829
+Vulgaat | Q131175
+Hagia Sophia | Q12506
+Soennisme | Q483654
+Begin van de islam | Q4115424
+Vroege islamitische veroveringen | Q275918
+Vijf zuilen van de islam | Q176770
+Koran | Q428
+Ka'aba | Q29466
+Kerkelijke Staat | Q170174
+Borobudur | Q42798
+Book of Kells | Q204221
+Diamantsoetra | Q494235
+Gregoriaans gezang | Q26473
+Oosters-orthodoxe Kerk | Q35032
+Oosters Schisma | Q51648
+Investituurstrijd | Q154764
+The Incoherence of the Philosophers | Q2736005
+Kruistochten | Q12546
+Angkor Wat | Q43473
+Tempeliers | Q41300
+Notre-Dame van Parijs | Q2981
+Inquisitie | Q43173
+Duitse Orde | Q48189
+Poëtische Edda | Q205874
+Summa theologiae | Q653871
+Domtoren | Q936545
+Kinkaku-ji | Q270983
+Hussitische Oorlogen | Q478301
+Kathedraal van Florence | Q191739
+Russisch-orthodoxe Kerk | Q60995
+Gutenbergbijbel | Q158075
+Spaanse inquisitie | Q184725
+Sixtijnse Kapel | Q2943
+Sikhisme | Q9316
+Reformatie | Q12562
+Lutheranisme | Q75809
+Protestantisme | Q23540
+Gereformeerd protestantisme | Q101849
+Contrareformatie | Q128168
+Popol Vuh | Q220264
+Hugenotenoorlogen | Q673175
+Beeldenstorm | Q513860
+Harmandir Sahib | Q180422
+Dertigjarige Oorlog | Q2487
+Sint-Pietersbasiliek | Q12512
+Vodou | Q302729
+Zevendedagsadventisten | Q104319
+Bahai | Q22679
+Sagrada Família | Q48435
+Conservatief jodendom | Q205644
+Reformjodendom | Q1133485
+Christus de Verlosser | Q79961
+Wicca | Q59774
+Iraanse Revolutie | Q126065
+Achnaton | Q81794
+Zarathustra | Q35811
+Laozi | Q9333
+Ananda | Q28988
+Mahavira | Q9422
+Sariputta | Q320142
+Boeddha | Q9441
+Confucius | Q4604
+Maharshi Kapila | Q574355
+Asoka | Q8589
+Jezus van Nazareth | Q302
+Petrus | Q33923
+Paulus | Q9200
+Rabbi Akiva | Q310821
+Ireneüs van Lyon | Q182123
+Nagarjuna | Q171195
+Clemens van Alexandrië | Q188883
+Tertullianus | Q174929
+Origenes | Q170472
+Arius | Q106026
+Nicolaas van Myra | Q44269
+Eusebius van Caesarea | Q142999
+Constantijn de Grote | Q8413
+Sint Joris | Q48438
+Athanasius van Alexandrië | Q44024
+Vasubandhu | Q316343
+Gregorius van Nazianze | Q44011
+Basilius van Caesarea | Q44258
+Gregorius van Nyssa | Q191734
+Ambrosius van Milaan | Q43689
+Kumarajiva | Q335293
+Hiëronymus van Stridon | Q44248
+Johannes Chrysostomus | Q43706
+Augustinus van Hippo | Q8018
+Cyrillus van Alexandrië | Q44079
+Paus Leo I | Q43954
+Benedictus van Nursia | Q44265
+Bodhidharma | Q187172
+Zhiyi | Q197778
+Paus Gregorius I | Q42827
+Gaudapada | Q1771062
+Khadija | Q42034
+Mohammed | Q9458
+Aboe Bakr | Q334923
+Oethman ibn Affan | Q37731
+Omar ibn al-Chattab | Q8467
+Ali ibn Aboe Talib | Q39619
+Xuanzang | Q42063
+Aïsja | Q4730963
+Fatima Zahra | Q180123
+Hoessein | Q112128
+Huineng | Q345012
+Beda | Q154938
+Johannes van Damascus | Q51884
+Abu Hanifa | Q190896
+Kumarila Bhatta | Q774847
+Jafer Sadiq | Q170046
+Malik ibn Anas | Q312299
+Padmasambhava | Q231582
+Mohammed Al-Shafi'i | Q294281
+Kukai | Q222227
+Ahmad ibn Hanbal | Q194442
+Shankara | Q180967
+Al-Bukhari | Q241026
+Moslim ibn al-Hajjaj | Q140124
+Paus Gregorius VII | Q133063
+Anselmus van Canterbury | Q43939
+Paus Urbanus II | Q30578
+Rasji | Q26456
+Al-Ghazali | Q9546
+Petrus Abaelardus | Q4295
+Basava | Q771686
+Maimonides | Q127398
+Paus Innocentius III | Q128076
+Ibn Arabi | Q46420
+Franciscus van Assisi | Q676555
+Dogen | Q318064
+Bonaventura | Q43746
+Thomas van Aquino | Q9438
+An-Nawawi | Q293571
+Paus Bonifatius VIII | Q134646
+Madhvacharya | Q335371
+Ahmad ibn Tajmijja | Q491558
+Johannes Duns Scotus | Q190089
+Willem van Ockham | Q43936
+John Wyclif | Q173893
+Johannes Hus | Q43977
+Tomás de Torquemada | Q210735
+Paus Alexander VI | Q108316
+Paus Julius II | Q80516
+Erasmus | Q43499
+Goeroe Nanak | Q83322
+Maarten Luther | Q9554
+Huldrych Zwingli | Q123034
+Chaitanya | Q870262
+Thomas Cranmer | Q199894
+Thomas Müntzer | Q153981
+Hendrik VIII van Engeland | Q38370
+Ignatius van Loyola | Q44281
+Philipp Melanchthon | Q76325
+Franciscus Xaverius | Q163900
+Johannes Calvijn | Q37577
+John Knox | Q189937
+Theresia van Ávila | Q174880
+Jehoeda Löw | Q363513
+Johannes van het Kruis | Q190388
+Jacobus Arminius | Q313070
+Sadr al-Din al-Shirazi | Q2010955
+Nikon van Moskou | Q379587
+Goeroe Gobind Singh | Q312967
+Yisroel ben Eliezer | Q319062
+John Wesley | Q213393
+Mohammed ibn Abdul-Wahhab | Q69351
+Jonathan Edwards | Q313073
+Vilna Gaon | Q279359
+Paus Pius IX | Q43720
+Joseph Smith | Q47102
+Hong Xiuquan | Q334732
+Bahá'u'lláh | Q101054
+Mary Baker Eddy | Q235069
+Helena Blavatsky | Q189454
+Ramakrishna | Q183126
+Vivekananda | Q47478
+Grigori Raspoetin | Q43989
+Aurobindo | Q192207
+Aleister Crowley | Q172684
+Ramana Maharshi | Q288441
+Paus Johannes XXIII | Q23873
+Karl Barth | Q107473
+Paramahansa Yogananda | Q312549
+A.C. Bhaktivedanta Swami Praphupada | Q234898
+Ruhollah Khomeini | Q38823
+Said Qutb | Q211379
+Moeder Teresa | Q30547
+Billy Graham | Q213550
+Paus Johannes Paulus II | Q989
+Martin Luther King | Q8027
+Desmond Tutu | Q43033
+Tenzin Gyatso | Q17293
+
+== geneeskunde | Geneeskunde | Medicine
+Trepanatie | Q472953
+Papyrus Ebers | Q310301
+Eed van Hippocrates | Q134990
+De materia medica | Q3704131
+Antonijnse pest | Q599141
+Pest van Justinianus | Q821711
+Canon van de geneeskunde | Q466060
+Bril | Q37501
+Zwarte Dood | Q42005
+Quarantaine | Q182899
+De humani corporis fabrica | Q1233009
+Bloedsomloop | Q5232968
+Micro-organismen ontdekt | Q39833
+Citrusvruchten tegen scheurbuik | Q709525
+Eerste vaccin | Q1037810
+Stethoscoop | Q162339
+Etherverdoving | Q40029
+Handen wassen tegen kraamvrouwenkoorts | Q1419347
+Cholera in Londen | Q2035019
+Derde pestpandemie | Q1259178
+Rode Kruis | Q7178
+Pasteuriseren | Q58148
+Ontsmetting bij operaties | Q274493
+Tuberkelbacil | Q130971
+Vaccin tegen hondsdolheid | Q4007169
+Röntgenstraling | Q34777
+Malaria komt van muggen | Q102034
+Ontdekking van het virus | Q808
+Aspirine | Q18216
+Bloedgroepen | Q188010
+Elektrocardiogram | Q79785
+Vitaminen | Q34956
+Spaanse griep | Q178275
+Insuline | Q50265665
+Penicilline | Q12190
+Sulfamiddelen | Q411398
+Kunstnier | Q202301
+Wereldgezondheidsorganisatie | Q7817
+Eerste niertransplantatie | Q740909
+Poliovaccin | Q1519099
+Softenon | Q875992
+Pacemaker | Q372713
+De pil | Q817281
+Eerste harttransplantatie | Q643396
+CT-scan | Q32566
+Artsen zonder Grenzen | Q49330
+MRI-scan | Q161238
+Eerste reageerbuisbaby | Q234027
+Pokken uitgeroeid | Q12214
+Aids | Q12199
+Schaap Dolly | Q171433
+Menselijk genoom | Q192446
+CRISPR | Q17310682
+Ebola-epidemie in West-Afrika | Q15989108
+COVID-19-pandemie | Q81068910
+Imhotep | Q131171
+Hippocrates van Kos | Q5264
+Muhammad ibn Zakarīya Rāzi | Q169234
+Abu al-Qasim al-Zahravi | Q311495
+Avicenna | Q8011
+Maimonides | Q127398
+Paracelsus | Q83428
+Andreas Vesalius | Q170267
+William Harvey | Q93128
+Edward Jenner | Q40852
+John Snow | Q356407
+Claude Bernard | Q208230
+Ignaz Semmelweis | Q59736
+Florence Nightingale | Q37103
+Rudolf Virchow | Q76432
+Louis Pasteur | Q529
+Joseph Lister | Q155768
+Robert Koch | Q37193
+Wilhelm Röntgen | Q35149
+Santiago Ramón y Cajal | Q150526
+Sigmund Freud | Q9215
+Margaret Sanger | Q285514
+Alexander Fleming | Q37064
+Jonas Salk | Q200101
+
+== computers | Computers en internet | Computers and internet
+ENIAC | Q169399
+Computer | Q68
+Transistor | Q5339
+Assembleertaal | Q165436
+Harde schijf | Q4439
+Geïntegreerde schakeling | Q80831
+Rekenmachine | Q31087
+Muis | Q7987
+ARPANET | Q177524
+Internet | Q75
+Unix | Q11368
+E-mail | Q9158
+Microprocessor | Q5297
+C | Q15777
+Mobiele telefoon | Q17517
+Digitale animatie | Q1401416
+Personal computer | Q16338
+TCP/IP | Q81414
+MS-DOS | Q47604
+IBM PC | Q202712
+Windows | Q1406
+HyperText Markup Language | Q8811
+Hypertext Transfer Protocol | Q8777
+Webbrowser | Q6368
+Linux | Q388
+World Wide Web | Q466
+Java | Q251
+JavaScript | Q2005
+Cascading Style Sheets | Q46441
+Wi-Fi | Q29643
+Open source | Q39162
+Sociale media | Q202833
+Smartphone | Q621427
+Android | Q94
+ChatGPT | Q115564437
+Charles Babbage | Q46633
+Ada Lovelace | Q7259
+George Boole | Q134661
+John von Neumann | Q17455
+Grace Hopper | Q11641
+John Bardeen | Q949
+Konrad Zuse | Q60093
+William Shockley | Q163415
+Alan Turing | Q7251
+Claude Shannon | Q92760
+Jack Kilby | Q182031
+Douglas Engelbart | Q92614
+Edsger Dijkstra | Q8556
+Donald Knuth | Q17457
+Dennis Ritchie | Q45575
+Steve Wozniak | Q483382
+Shigeru Miyamoto | Q12382
+Bill Gates | Q5284
+Steve Jobs | Q19837
+Tim Berners-Lee | Q80
+Linus Torvalds | Q34253
+
+== ruimtevaart | Ruimtevaart | Spaceflight
+Spoetnik | Q80811
+Ruimtewedloop | Q1932
+NASA | Q23548
+Apolloprogramma | Q46611
+Vostokprogramma | Q623873
+Maanlanding | Q43653
+The Blue Marble | Q202014
+Europese Ruimtevaartorganisatie | Q42262
+Voyagerprogramma | Q155311
+Mir | Q48604
+Roskosmos | Q190795
+Chinese ruimtevaartorganisatie | Q320644
+Internationaal ruimtestation ISS | Q25271
+James Webb-telescoop | Q186447
+Robert Hutchings Goddard | Q182546
+Sergej Koroljov | Q170842
+Wernher von Braun | Q57384
+Neil Armstrong | Q1615
+Carl Sagan | Q410
+Joeri Gagarin | Q7327
+Valentina Teresjkova | Q44371
+Elon Musk | Q317521
+
+== kunst | Kunst en bouwkunst | Art and architecture
+Oudste tekening | Q884971
+Venus van Hohle Fels | Q312522
+Grot van Chauvet | Q374096
+Prehistorische kunst | Q1842924
+Grot van Lascaux | Q172125
+Göbekli Tepe | Q214944
+Hunebedden | Q101659
+Stonehenge | Q39671
+Piramide van Cheops | Q37200
+Sfinx van Gizeh | Q130958
+Ziggoerat van Ur | Q202927
+Vallei der Koningen | Q133423
+Petra | Q5788
+Chinese Muur | Q12501
+Persepolis | Q129072
+Akropolis van Athene | Q131013
+Parthenon | Q10288
+Terracottaleger | Q47672
+Romeinse kunst | Q3354732
+Venus van Milo | Q151952
+Colosseum | Q10285
+Pantheon | Q99309
+Hagia Sophia | Q12506
+Chichén Itzá | Q5859
+Borobudur | Q42798
+Book of Kells | Q204221
+Romaanse kunst | Q46805
+Tapijt van Bayeux | Q187483
+Langs de rivier tijdens het Qingmingfestival | Q714802
+Angkor Wat | Q43473
+Gotiek | Q46825
+Notre-Dame van Parijs | Q2981
+Toren van Pisa | Q39054
+Alhambra | Q47476
+Moai | Q20350
+Domtoren | Q936545
+Kinkaku-ji | Q270983
+Verboden Stad | Q80290
+Portret van Giovanni Arnolfini en zijn vrouw | Q220859
+Kathedraal van Florence | Q191739
+Machu Picchu | Q676203
+Sixtijnse Kapel | Q2943
+De Geboorte van Venus | Q151047
+De tuin der lusten | Q321303
+Het Laatste Avondmaal | Q128910
+Kremlin | Q133274
+Mona Lisa | Q12418
+David | Q179900
+Vaticaanse Musea | Q182955
+Plafond van de Sixtijnse Kapel | Q844675
+School van Athene | Q186953
+Maniërisme | Q131808
+Uffizi | Q51252
+Harmandir Sahib | Q180422
+Barok | Q37853
+Amsterdamse grachtengordel | Q478707
+Sint-Pietersbasiliek | Q12512
+De Nachtwacht | Q219831
+Rode Fort | Q45957
+Taj Mahal | Q9141
+Las Meninas | Q208758
+Classicisme | Q170292
+Kasteel van Versailles | Q2946
+Ukiyo-e | Q185905
+Rococo | Q122960
+Neoclassicistische architectuur | Q54111
+Neoclassicisme | Q14378
+Hermitage | Q132783
+Louvre | Q19675
+Romantiek | Q37068
+Museo Nacional del Prado | Q160112
+National Gallery | Q180788
+De Vrijheid leidt het volk | Q29530
+De grote golf bij Kanagawa | Q252485
+Fotografie | Q11633
+Prerafaëlieten | Q184814
+Symbolisme | Q164800
+Moderne kunst | Q38166
+Metropolitan Museum of Art | Q160236
+Impressionisme | Q40415
+Arts-and-craftsbeweging | Q330369
+Art nouveau | Q34636
+Sagrada Família | Q48435
+De Denker | Q18003128
+Postimpressionisme | Q166713
+Dimanche d'été à la Grande Jatte | Q1044742
+Vrijheidsbeeld | Q9202
+De sterrennacht | Q45585
+Eiffeltoren | Q243
+De Schreeuw | Q471379
+Tower Bridge | Q83125
+Modernisme | Q878985
+Expressionisme | Q80113
+Kubisme | Q42934
+Les Demoiselles d'Avignon | Q910199
+Futurisme | Q131221
+Art deco | Q173782
+Waterlelies | Q1189907
+Dadaïsme | Q6034
+Fountain | Q1206847
+De Stijl | Q207445
+Surrealisme | Q39427
+Museum of Modern Art New York | Q188740
+De volharding der herinnering | Q25729
+Christus de Verlosser | Q79961
+Empire State Building | Q9188
+Guernica | Q175036
+Golden Gate Bridge | Q44440
+Abstract expressionisme | Q177725
+Postmodernisme | Q47783
+Popart | Q134147
+Conceptuele kunst | Q203209
+Campbell's Soup Cans | Q2697937
+Postmodernisme | Q595448
+Sydney Opera House | Q45178
+Musée d'Orsay | Q23402
+Burj Khalifa | Q12495
+Imhotep | Q131171
+Phidias | Q177302
+Vitruvius | Q47163
+Wang Xizhi | Q378564
+Giotto di Bondone | Q7814
+Filippo Brunelleschi | Q174330
+Donatello | Q37562
+Jan van Eyck | Q102272
+Masaccio | Q5811
+Leon Battista Alberti | Q182046
+Sesshū Tōyō | Q48514
+Sandro Botticelli | Q5669
+Jheronimus Bosch | Q130531
+Leonardo da Vinci | Q762
+Albrecht Durer | Q5580
+Michelangelo | Q5592
+Rafaël Santi | Q5597
+Sinan | Q5600
+Titiaan | Q47551
+Hans Holbein de Jonge | Q48319
+Andrea Palladio | Q177692
+Giorgio Vasari | Q128027
+Pieter Bruegel de Oude | Q43270
+El Greco | Q301
+Caravaggio | Q42207
+Pieter Paul Rubens | Q5599
+Artemisia Gentileschi | Q212657
+Nicolas Poussin | Q41554
+Gian Lorenzo Bernini | Q160538
+Diego Velázquez | Q297
+Rembrandt | Q5598
+Christopher Wren | Q170373
+Johannes Vermeer | Q41264
+Shitao | Q469439
+Antoine Watteau | Q183221
+William Hogarth | Q171344
+Francisco Goya | Q5432
+Jacques-Louis David | Q83155
+Katsushika Hokusai | Q5586
+Joseph Nicéphore Niépce | Q188342
+Caspar David Friedrich | Q104884
+William Turner | Q159758
+John Constable | Q159297
+Jean Auguste Dominique Ingres | Q23380
+Louis Daguerre | Q131405
+Ando Hiroshige | Q200798
+Eugène Delacroix | Q33477
+Georges-Eugène Haussmann | Q191798
+Gustave Courbet | Q34618
+Frederick Law Olmsted | Q364187
+Camille Pissarro | Q134741
+Eadweard Muybridge | Q190568
+Gustave Eiffel | Q20882
+Édouard Manet | Q40599
+Edgar Degas | Q46373
+James McNeill Whistler | Q203643
+Paul Cézanne | Q35548
+Claude Monet | Q296
+Auguste Rodin | Q30755
+Pierre-Auguste Renoir | Q39931
+Henri Rousseau | Q156386
+Ilja Repin | Q172911
+Paul Gauguin | Q37693
+Antoni Gaudí | Q25328
+Vincent van Gogh | Q5582
+John Singer Sargent | Q155626
+Louis Sullivan | Q243240
+Georges Seurat | Q34013
+Gustav Klimt | Q34661
+Edvard Munch | Q41406
+Sergej Prokoedin-Gorski | Q101516
+Henri de Toulouse-Lautrec | Q82445
+Wassily Kandinsky | Q61064
+Frank Lloyd Wright | Q5604
+Henri Matisse | Q5589
+Piet Mondriaan | Q151803
+Constantin Brâncuși | Q153048
+Kazimir Malevitsj | Q130777
+Paul Klee | Q44007
+Pablo Picasso | Q5593
+Edward Hopper | Q203401
+Walter Gropius | Q61071
+Ludwig Mies van der Rohe | Q41508
+Diego Rivera | Q171128
+Marcel Duchamp | Q5912
+Marc Chagall | Q93284
+Le Corbusier | Q4724
+Georgia O'Keeffe | Q46408
+Man Ray | Q46139
+Max Ernst | Q154842
+Raymond Loewy | Q435509
+Joan Miró | Q152384
+Norman Rockwell | Q271884
+Richard Buckminster Fuller | Q102289
+Maurits Cornelis Escher | Q1470
+Alvar Aalto | Q82840
+René Magritte | Q7836
+Henry Moore | Q151097
+Alberto Giacometti | Q157194
+Louis Kahn | Q210134
+Ansel Adams | Q60809
+Mark Rothko | Q160149
+Salvador Dalí | Q5577
+Oscar Niemeyer | Q134165
+Frida Kahlo | Q5588
+Henri Cartier-Bresson | Q156567
+Jackson Pollock | Q37571
+Kenzo Tange | Q151794
+Jane Jacobs | Q234335
+Ieoh Ming Pei | Q46868
+Andy Warhol | Q5603
+Frank Gehry | Q180374
+Gerhard Richter | Q164351
+Zaha Hadid | Q47780
+
+== boeken | Boeken en verhalen | Books and stories
+Gilgamesj-epos | Q8272
+Rigveda | Q727413
+Ilias en Odyssee | Q8275
+Gesprekken van Confucius | Q276015
+Orestie | Q249769
+Historiën | Q746583
+Lysistrata | Q753907
+Geschiedenis van de Peloponnesische Oorlogen | Q639493
+Apologie van Socrates | Q273668
+Staat | Q123397
+Metafysica | Q661655
+Zhuangzi | Q1074987
+Elementen van Euclides | Q172891
+Arthashastra | Q323133
+Pañcatantra | Q233780
+Aeneis | Q60220
+Metamorfosen | Q184742
+De materia medica | Q3704131
+Nieuwe Testament | Q18813
+De gouden ezel | Q1044767
+Vulgaat | Q131175
+Over de vertroosting der wijsbegeerte | Q861927
+Koran | Q428
+Kojiki | Q813031
+Book of Kells | Q204221
+Het beknopte boek over berekening door restauratie en balancering | Q8369
+Diamantsoetra | Q494235
+Sjahnama | Q8279
+Makura no soshi | Q615137
+Genji monogatari | Q8269
+The Book of Healing | Q1030940
+Canon van de geneeskunde | Q466060
+The Incoherence of the Philosophers | Q2736005
+Rubáiyát of Omar Khayyám | Q1059358
+Nibelungenlied | Q131554
+Roelantslied | Q185427
+Poëtische Edda | Q205874
+Summa theologiae | Q653871
+Sonnet | Q80056
+De goddelijke komedie | Q40185
+Roman van de Drie Koninkrijken | Q70806
+The Canterbury Tales | Q191663
+Verhaal van de wateroever | Q70827
+Boekdrukkunst | Q11034
+Gutenbergbijbel | Q158075
+Utopia | Q404158
+De vorst | Q131719
+De humani corporis fabrica | Q1233009
+Popol Vuh | Q220264
+De reis naar het westen | Q70784
+A Midsummer Night's Dream | Q104871
+Romeo en Julia | Q83186
+Hamlet | Q41567
+Kabuki | Q199701
+Othello | Q26833
+Don Quichot | Q480
+King Lear | Q181598
+Macbeth | Q130283
+Sonnetten van Shakespeare | Q662550
+The Tempest | Q86440
+Verhandeling over de methode | Q731224
+Leviathan | Q193034
+Tartuffe | Q205875
+Paradise Lost | Q28754
+Principia van Newton | Q205921
+Robinson Crusoe | Q483034
+Gullivers reizen | Q181488
+Encyclopédie | Q447
+Candide | Q215894
+Encyclopædia Britannica | Q455
+De geschiedenis van de neergang en val van het Romeinse Rijk | Q313030
+The Wealth of Nations | Q233562
+Kritiek van de zuivere rede | Q220002
+Droom van de rode kamer | Q8265
+A Vindication of the Rights of Woman | Q300646
+The Rime of the Ancient Mariner | Q708177
+Faust | Q29478
+Kinder- und Hausmärchen | Q163027
+Frankenstein | Q150827
+De klokkenluider van de Notre Dame | Q191380
+Jevgeni Onegin | Q50948
+A Christmas Carol | Q62879
+De drie musketiers | Q140527
+The Raven | Q22726
+Jane Eyre | Q182961
+Woeste hoogten | Q202975
+Manifest van de Communistische Partij | Q40591
+Moby-Dick | Q174596
+De negerhut van Oom Tom | Q2222
+Leaves of Grass | Q132042
+Madame Bovary | Q193417
+Max Havelaar | Q919067
+Alice's Adventures in Wonderland | Q92640
+Misdaad en straf | Q165318
+Het Kapitaal | Q58784
+Little Women | Q523076
+Oorlog en vrede | Q161531
+Middlemarch | Q313129
+Anna Karenina | Q147787
+Een poppenhuis | Q669694
+De gebroeders Karamazov | Q183157
+De lotgevallen van Huckleberry Finn | Q215410
+Het portret van Dorian Gray | Q82464
+Dracula | Q41542
+The War of the Worlds | Q213019
+Heart of Darkness | Q129778
+Gitanjali | Q2358930
+De Gedaanteverwisseling | Q184222
+The Waste Land | Q581458
+Ulysses | Q6511
+De grote Gatsby | Q214371
+Winnie de Poeh | Q188574
+To the Lighthouse | Q478016
+De avonturen van Kuifje | Q744536
+The Sound and the Fury | Q135515
+Brave New World | Q191949
+The General Theory of Employment, Interest and Money | Q1047156
+Superman | Q79015
+De druiven der gramschap | Q215983
+Wonder Woman | Q338430
+De vreemdeling | Q163297
+Le Petit Prince | Q25338
+Fantastische verhalen | Q2483432
+Het Achterhuis | Q6911
+1984 | Q208460
+Dood van een handelsreiziger | Q820862
+De Kronieken van Narnia | Q483412
+Peanuts | Q7115636
+The Catcher in the Rye | Q183883
+De oude man en de zee | Q26505
+Wachten op Godot | Q19871
+James Bond | Q844
+In de ban van de ring | Q15228
+Lolita | Q127149
+Things Fall Apart | Q622400
+Asterix | Q42490
+To Kill a Mockingbird | Q212340
+Spider-Man | Q79037
+The Structure of Scientific Revolutions | Q951060
+Silent Spring | Q591623
+Citaten van voorzitter Mao Zedong | Q36393
+Duin | Q190192
+De Meester en Margarita | Q188538
+Honderd jaar eenzaamheid | Q178869
+Middernachtskinderen | Q625764
+Dragon Ball | Q2020
+Harry Potter | Q8337
+One Piece | Q28667972
+Enheduanna | Q232505
+Homeros | Q6691
+Hesiodos | Q44233
+Sappho | Q17892
+Aeschylus | Q40939
+Sophocles | Q7235
+Euripides | Q48305
+Aristophanes | Q43353
+Qu Yuan | Q313330
+Titus Maccius Plautus | Q47160
+Publius Terentius Afer | Q172048
+Gaius Valerius Catullus | Q163079
+Vergilius | Q1398
+Horatius | Q6197
+Ovidius | Q7198
+Lucianus van Samosata | Q177847
+Tao Yuanming | Q314210
+Wang Wei | Q313605
+Li Bai | Q7071
+Du Fu | Q33772
+Abu Nuwas | Q5670
+Han Yu | Q318998
+Bai Juyi | Q313324
+Rudaki | Q312954
+Ferdowsi | Q43459
+Murasaki Shikibu | Q81731
+Ouyang Xiu | Q334323
+Su Shi | Q36020
+Omar Khayyám | Q35900
+Chretien de Troyes | Q4302
+Nezami | Q234908
+Snorri Sturluson | Q102323
+Jalal ad-Din Rumi | Q43347
+Saadi | Q170302
+Amir Khusrow | Q207817
+Dante Alighieri | Q1067
+Francesco Petrarca | Q1401
+Giovanni Boccaccio | Q1402
+Khwajeh Shams Al-din Muhammad Hafez-e Shiraz | Q6240
+Jean Froissart | Q315000
+Geoffrey Chaucer | Q5683
+Zeami Motokiyo | Q169352
+Christine de Pizan | Q234816
+Johannes Gutenberg | Q8958
+Dsjami | Q312458
+François Villon | Q849
+Kabir | Q312551
+Thomas More | Q42544
+Fuzûlî | Q178379
+François Rabelais | Q131018
+Mirabai | Q466330
+Nostradamus | Q39978
+Luís de Camões | Q590
+Tulsidas | Q312976
+Michel de Montaigne | Q41568
+Miguel de Cervantes | Q5682
+Edmund Spenser | Q4352055
+Lope de Vega | Q165257
+Christopher Marlowe | Q28975
+William Shakespeare | Q692
+John Donne | Q140412
+Ben Jonson | Q193857
+Pedro Calderòn de la Barca | Q170800
+John Milton | Q79759
+Tukaram | Q468361
+Molière | Q687
+Charles Perrault | Q128460
+John Dryden | Q213355
+Jean Racine | Q742
+Matsuo Basho | Q5676
+Juana Inés de la Cruz | Q183074
+Daniel Defoe | Q40946
+Jonathan Swift | Q41166
+Alexander Pope | Q164047
+Voltaire | Q9068
+Samuel Johnson | Q183266
+Mir Taqi Mir | Q1771132
+Marquis de Sade | Q123867
+Johann Wolfgang von Goethe | Q5879
+William Blake | Q41513
+Friedrich Schiller | Q22670
+Robert Burns | Q81960
+William Wordsworth | Q45546
+Walter Scott | Q79025
+Samuel Taylor Coleridge | Q82409
+Jane Austen | Q36322
+Stendhal | Q502
+Gebroeders Grimm | Q2793
+Lord Byron | Q5679
+Percy Bysshe Shelley | Q93343
+John Keats | Q82083
+Mirza Ghalib | Q107000
+Heinrich Heine | Q44403
+Mary Shelley | Q47152
+Adam Mickiewicz | Q79822
+Aleksandr Poesjkin | Q7200
+Honoré de Balzac | Q9711
+Alexandre Dumas père | Q38337
+Victor Hugo | Q535
+Hans Christian Andersen | Q5673
+Henry Wadsworth Longfellow | Q152513
+Nikolai Gogol | Q43718
+Edgar Allan Poe | Q16867
+Charles Dickens | Q5686
+Michail Lermontov | Q46599
+Taras Sjevtsjenko | Q134958
+Ivan Toergenjev | Q42831
+Walt Whitman | Q81438
+George Eliot | Q131333
+Herman Melville | Q4985
+Fjodor Dostojevski | Q991
+Charles Baudelaire | Q501
+Gustave Flaubert | Q43444
+Sándor Petőfi | Q81219
+Jules Verne | Q33977
+Lev Tolstoj | Q7243
+Henrik Ibsen | Q36661
+Emily Dickinson | Q4441
+Lewis Carroll | Q38082
+Mark Twain | Q7245
+Joaquim Maria Machado de Assis | Q311145
+Émile Zola | Q504
+Thomas Hardy | Q132805
+Stéphane Mallarmé | Q767
+Henry James | Q170509
+Henryk Sienkiewicz | Q41502
+August Strindberg | Q7724
+Guy de Maupassant | Q9327
+Robert Louis Stevenson | Q1512
+José Martí | Q103285
+Oscar Wilde | Q30875
+Arthur Rimbaud | Q493
+George Bernard Shaw | Q19185
+Joseph Conrad | Q82925
+Selma Lagerlöf | Q44519
+Arthur Conan Doyle | Q35610
+Knut Hamsun | Q40826
+Anton Tsjechov | Q5685
+Rabindranath Tagore | Q7241
+Edith Wharton | Q276032
+Konstantínos Kaváfis | Q216980
+Banjo Paterson | Q436699
+William Butler Yeats | Q40213
+Rudyard Kipling | Q34743
+Herbert George Wells | Q42511
+Luigi Pirandello | Q1403
+Natsume Soseki | Q180903
+Maksim Gorki | Q12706
+Winsor McCay | Q207960
+Ivan Boenin | Q46602
+Marcel Proust | Q7199
+Robert Frost | Q168728
+Thomas Mann | Q37030
+Rainer Rilke | Q76483
+Jack London | Q45765
+Hermann Hesse | Q25973
+Mohammed Iqbal | Q484141
+Munshi Premchand | Q174152
+Lu Xun | Q23114
+Virginia Woolf | Q40909
+James Joyce | Q6882
+Khalil Gibran | Q47737
+Franz Kafka | Q905
+Karen Blixen | Q182804
+Ezra Pound | Q163366
+T.S. Eliot | Q37767
+Fernando Pessoa | Q173481
+Raymond Chandler | Q180377
+Anna Akhmatova | Q80440
+Boris Pasternak | Q41223
+Howard Phillips Lovecraft | Q169566
+Agatha Christie | Q35064
+Michail Boelgakov | Q835
+J.R.R. Tolkien | Q892
+Ryunosuke Akutagawa | Q186326
+Vladimir Mayakovsky | Q132964
+F. Scott Fitzgerald | Q93354
+Tristan Tzara | Q16409
+William Faulkner | Q38392
+C.S. Lewis | Q9204
+Federico García Lorca | Q41408
+Bertolt Brecht | Q38757
+Jorge Luis Borges | Q909
+Vladimir Nabokov | Q36591
+Yasunari Kawabata | Q43736
+Ernest Hemingway | Q23434
+Lao She | Q315167
+Langston Hughes | Q188093
+John Steinbeck | Q39212
+George Orwell | Q3335
+Alejo Carpentier | Q216466
+Pablo Neruda | Q34189
+Dr. Seuss | Q298685
+Michail Sjolochov | Q42398
+Samuel Beckett | Q37327
+Astrid Lindgren | Q55767
+Robert Heinlein | Q123078
+Hergé | Q52985
+Nagieb Mahfoez | Q7176
+Tennessee Williams | Q134262
+Jorge Amado | Q184440
+Albert Camus | Q34670
+Octavio Paz | Q46739
+Dylan Thomas | Q191023
+Saul Bellow | Q83059
+Arthur Miller | Q80596
+Roald Dahl | Q25161
+Arthur C. Clarke | Q47087
+Will Eisner | Q309850
+Jack Kirby | Q311607
+Aleksandr Solzjenitsyn | Q34474
+Isaac Asimov | Q34981
+Ray Bradbury | Q40640
+Jack Kerouac | Q160534
+Stan Lee | Q181900
+José Saramago | Q37060
+Kurt Vonnegut | Q49074
+Nadine Gordimer | Q47619
+Jin Yong | Q180626
+Yukio Mishima | Q134456
+Gabriel García Márquez | Q5878
+Elie Wiesel | Q18391
+Maya Angelou | Q19526
+Osamu Tezuka | Q193300
+Tsjyngyz Ajtmatov | Q484292
+Anne Frank | Q4583
+Ursula Le Guin | Q181659
+Chinua Achebe | Q155845
+Toni Morrison | Q72334
+V.S. Naipaul | Q44593
+Sylvia Plath | Q133054
+Umberto Eco | Q12807
+Wole Soyinka | Q41488
+Kenzaburo Oë | Q80095
+Mario Vargas Llosa | Q39803
+Ismail Kadare | Q179695
+Ngũgĩ wa Thiong'o | Q302910
+Margaret Atwood | Q183492
+Joseph Brodsky | Q862
+John Maxwell Coetzee | Q43293
+Stephen King | Q39829
+Salman Rushdie | Q44306
+Haruki Murakami | Q134798
+Orhan Pamuk | Q241248
+Kazuo Ishiguro | Q272855
+Ben Okri | Q315362
+
+== muziek | Muziek | Music
+Lier | Q201129
+Toetsinstrument | Q52954
+Muzieknotatie | Q233861
+Middeleeuwse muziek | Q163775
+Gregoriaans gezang | Q26473
+Carnatische muziek | Q956883
+Renaissancemuziek | Q201405
+Contrabas | Q80019
+Klavecimbel | Q81982
+Symfonie | Q9734
+Barok | Q37853
+Sonate | Q131269
+Barokmuziek | Q8361
+Opera | Q1344
+Piano | Q5994
+Das wohltemperierte Klavier | Q211971
+De vier jaargetijden | Q12016
+Classicisme | Q17723
+Messiah | Q207732
+Flamenco | Q9764
+Le nozze di Figaro | Q201873
+Don Giovanni | Q192039
+Symfonie nr. 41 | Q232367
+Jing-opera | Q335101
+Die Zauberflöte | Q5064
+Symfonie nr. 3 | Q157489
+Symfonie nr. 5 | Q188709
+Mondharmonica | Q51290
+Negende symfonie | Q11989
+Accordeon | Q79838
+Saxofoon | Q9798
+La traviata | Q186162
+Tristan und Isolde | Q1324254
+Carmen | Q185968
+Der Ring des Nibelungen | Q190237
+Tango | Q338450
+Blues | Q9759
+Ragtime | Q185652
+Notenkraker | Q193705
+Symfonie nr. 2 | Q210549
+La bohème | Q188621
+Klassieke muziek uit de 20e eeuw | Q1338153
+Le Sacre du printemps | Q206015
+Jazz | Q8341
+Samba | Q11403
+Countrymuziek | Q83440
+Elektronische muziek | Q9778
+Rhapsody in Blue | Q722599
+The Jazz Singer | Q465087
+Elektrische gitaar | Q78987
+Rhythm-and-blues | Q45981
+Eigentijdse klassieke muziek | Q612024
+Rock | Q11399
+Popmuziek | Q37073
+Rock-'n-roll | Q7749
+Soul | Q131272
+Eurovisiesongfestival | Q276
+Bossanova | Q486263
+Johnny B. Goode | Q931481
+Kind of Blue | Q283221
+Reggae | Q9794
+Garota de Ipanema | Q830576
+Like a Rolling Stone | Q214430
+Funk | Q164444
+The Sound of Music | Q60072
+Sgt. Pepper's Lonely Hearts Club Band | Q169226
+Rap | Q6010
+Heavy metal | Q38848
+Salsa | Q208239
+Disco | Q58339
+Hiphop | Q11401
+Sydney Opera House | Q45178
+Waterloo | Q32503
+Punk | Q3071
+Bohemian Rhapsody | Q187745
+Dance | Q851213
+Alternatieve rock | Q11366
+Thriller | Q44320
+J-pop | Q131578
+K-pop | Q213665
+Gangnam Style | Q890
+Hildegard van Bingen | Q70991
+Guillaume de Machault | Q200580
+Guillaume Dufay | Q207717
+Josquin Des Prez | Q143100
+Giovanni Pierluigi da Palestrina | Q179277
+Claudio Monteverdi | Q53068
+Antonio Stradivari | Q182011
+Henry Purcell | Q9695
+Antonio Vivaldi | Q1340
+Georg Friedrich Händel | Q7302
+Johann Sebastian Bach | Q1339
+Joseph Haydn | Q7349
+Mozart | Q254
+Syama Sastri | Q3519351
+Tyagaraja | Q2044389
+Beethoven | Q255
+Muthuswami Dikshitar | Q1771067
+Niccolò Paganini | Q66075
+Gioachino Rossini | Q9726
+Franz Schubert | Q7312
+Hector Berlioz | Q1151
+Felix Mendelssohn Bartholdy | Q46096
+Frédéric Chopin | Q1268
+Robert Schumann | Q7351
+Franz Liszt | Q41309
+Giuseppe Verdi | Q7317
+Richard Wagner | Q1511
+Clara Schumann | Q132232
+Anton Bruckner | Q81752
+Johann Strauss jr. | Q83309
+Johannes Brahms | Q7294
+Modest Mussorgsky | Q132682
+Pjotr Iljitsj Tsjaikovski | Q7315
+Antonín Dvořák | Q7298
+Nikolaj Rimski-Korsakov | Q93227
+Gabriel Fauré | Q104919
+Emile Berliner | Q71004
+Edward Elgar | Q179631
+Giacomo Puccini | Q7311
+Gustav Mahler | Q7304
+Claude Debussy | Q4700
+Richard Strauss | Q13894
+Jean Sibelius | Q45682
+Arturo Toscanini | Q13003
+Scott Joplin | Q191499
+Ralph Vaughan Williams | Q207947
+Sergej Rachmaninov | Q131861
+Enrico Caruso | Q170726
+Arnold Schoenberg | Q154770
+Maurice Ravel | Q1178
+Pablo Casals | Q208537
+Béla Bartók | Q83326
+Igor Stravinsky | Q7314
+Nadia Boulanger | Q140619
+Arthur Rubinstein | Q183182
+Irving Berlin | Q128746
+Sergei Prokofiev | Q49481
+Umm Kulthum | Q1110560
+George Gershwin | Q123829
+Duke Ellington | Q4030
+Aaron Copland | Q192185
+Louis Armstrong | Q1779
+Bing Crosby | Q72984
+Vladimir Horowitz | Q192506
+Josephine Baker | Q151972
+Dmitri Sjostakovitsj | Q80135
+Herbert von Karajan | Q154895
+Django Reinhardt | Q44122
+Robert Johnson | Q192133
+Woody Guthrie | Q4061
+John Cage | Q180727
+Benjamin Britten | Q150767
+Billie Holiday | Q104358
+Frank Sinatra | Q40912
+Édith Piaf | Q1631
+Svjatoslav Richter | Q124890
+Ella Fitzgerald | Q1768
+Leonard Bernstein | Q152505
+Charlie Parker | Q103767
+Ravi Shankar | Q103774
+Astor Piazzolla | Q172505
+Ali Akbar Khan | Q468356
+Judy Garland | Q11637
+György Ligeti | Q154331
+Maria Callas | Q128297
+Hank Williams sr. | Q206181
+Charles Aznavour | Q1785
+B.B. King | Q188969
+Celia Cruz | Q474045
+Pierre Boulez | Q156193
+Dietrich Fischer-Dieskau | Q77060
+Joan Sutherland | Q207269
+Miles Davis | Q93341
+John Coltrane | Q7346
+Chuck Berry | Q5921
+Antônio Carlos Jobim | Q200131
+Mstislav Rostropovitsj | Q152043
+Serge Gainsbourg | Q1698
+Karlheinz Stockhausen | Q154556
+Lata Mangeshkar | Q156347
+Ray Charles | Q544387
+Johnny Cash | Q42775
+Miriam Makeba | Q146256
+John Williams | Q131285
+Little Richard | Q82222
+Glenn Gould | Q216924
+James Brown | Q5950
+Luciano Pavarotti | Q37615
+Elvis Presley | Q303
+Fairuz | Q3247658
+Buddy Holly | Q5977
+Philip Glass | Q189729
+Vladimir Vysotski | Q512
+Fela Kuti | Q313868
+Marvin Gaye | Q189758
+John Lennon | Q1203
+Mohammad-Reza Shajarian | Q1238247
+Bob Dylan | Q392
+Plácido Domingo | Q130853
+Jimi Hendrix | Q5928
+Aretha Franklin | Q125121
+Paul McCartney | Q2599
+Julio Iglesias | Q122003
+Janis Joplin | Q1514
+Joni Mitchell | Q205721
+Bob Marley | Q409
+Dolly Parton | Q180453
+David Bowie | Q5383
+Paco de Lucía | Q153300
+Andrew Lloyd Webber | Q180975
+Brian Eno | Q569003
+Nusrat Fateh Ali Khan | Q299073
+Stevie Wonder | Q714
+Teresa Teng | Q463945
+Madonna | Q1744
+Prince | Q7542
+The Supremes | Q218837
+Michael Jackson | Q2831
+The Beatles | Q1299
+Kraftwerk | Q44892
+The Beach Boys | Q183048
+The Rolling Stones | Q11036
+Pink Floyd | Q2306
+Black Sabbath | Q47670
+Led Zeppelin | Q2331
+Queen | Q15862
+Tupac Shakur | Q6107
+ABBA | Q18233
+Shakira | Q34424
+Metallica | Q15920
+Run-D.M.C. | Q159351
+N.W.A | Q216856
+Nirvana | Q11649
+Taylor Swift | Q26876
+
+== film | Film en tv | Film and TV
+Animatie | Q11425
+Eerste filmvoorstelling | Q55965
+The Birth of a Nation | Q220394
+Pantserkruiser Potjomkin | Q152350
+The Jazz Singer | Q465087
+Metropolis | Q151599
+Mickey Mouse | Q11934
+Academy Award | Q19020
+Looney Tunes | Q622435
+City Lights | Q238211
+Donald Duck | Q6550
+Sneeuwwitje en de zeven dwergen | Q134430
+Gejaagd door de wind | Q2875
+The Wizard of Oz | Q193695
+Citizen Kane | Q24815
+Casablanca | Q132689
+Filmfestival van Cannes | Q42369
+Ladri di biciclette | Q172837
+Singin' in the Rain | Q309153
+Tokyo Monogatari | Q26060
+James Bond | Q844
+De zeven samoerai | Q189540
+Apu-trilogie | Q622284
+Het zevende zegel | Q217189
+Vertigo | Q202548
+Psycho | Q163038
+À bout de souffle | Q86427
+Lawrence of Arabia | Q228186
+Doctor Who | Q34316
+8½ | Q12018
+The Sound of Music | Q60072
+Star Trek | Q1092
+The Good, the Bad and the Ugly | Q41483
+Sesame Street | Q155629
+The Godfather | Q47703
+Digitale animatie | Q1401416
+Sholay | Q949228
+Jaws | Q189505
+De spiegel | Q838149
+Star Wars | Q462
+The Simpsons | Q886
+Toy Story | Q171048
+The Sopranos | Q23628
+Spirited Away: De reis van Chihiro | Q155653
+Eadweard Muybridge | Q190568
+Sarah Bernhardt | Q4605
+Georges Méliès | Q152272
+Dadasaheb Phalke | Q512431
+David Wark Griffith | Q51123
+Cecil B. DeMille | Q72267
+Samuel Goldwyn | Q72579
+Louis B. Mayer | Q319682
+Friedrich Wilhelm Murnau | Q55412
+John Logie Baird | Q133544
+Jean Cocteau | Q83158
+Carl Theodor Dreyer | Q51127
+Charlie Chaplin | Q882
+Fritz Lang | Q19504
+Jack Warner | Q72614
+Mary Pickford | Q104109
+Mae West | Q202878
+Lillian Gish | Q104183
+John Ford | Q51114
+Jean Renoir | Q50713
+Buster Keaton | Q103949
+Rudolph Valentino | Q188692
+Howard Hawks | Q51581
+Frank Capra | Q51492
+Sergej Eisenstein | Q8003
+Humphrey Bogart | Q16390
+Irving Thalberg | Q438472
+Fred Astaire | Q100937
+Alfred Hitchcock | Q7374
+Luis Buñuel | Q51545
+Clark Gable | Q71243
+Robert Bresson | Q55391
+Vittorio De Sica | Q53004
+Marlene Dietrich | Q4612
+Walt Disney | Q8704
+William Wyler | Q51495
+Leni Riefenstahl | Q55415
+Yasujiro Ozu | Q55402
+Cary Grant | Q83410
+Johnny Weissmuller | Q151284
+John Gielgud | Q204685
+Greta Garbo | Q5443
+Josephine Baker | Q151972
+Billy Wilder | Q51547
+Philo Farnsworth | Q360098
+John Wayne | Q40531
+Katharine Hepburn | Q56016
+Laurence Olivier | Q55245
+James Stewart | Q102462
+David Lean | Q55260
+Bette Davis | Q71206
+Elia Kazan | Q72717
+Akira Kurosawa | Q8006
+Ginger Rogers | Q95089
+Lucille Ball | Q209662
+Michelangelo Antonioni | Q55433
+Sonja Henie | Q204205
+Gene Kelly | Q73089
+Vivien Leigh | Q129429
+Louis de Funès | Q2737
+Ingrid Bergman | Q43247
+Orson Welles | Q24829
+Ingmar Bergman | Q7546
+Ida Lupino | Q148669
+Federico Fellini | Q7371
+Setsuko Hara | Q236129
+Toshiro Mifune | Q37001
+Satyajit Ray | Q8873
+Judy Garland | Q11637
+Ousmane Sembène | Q314966
+Marcello Mastroianni | Q55469
+Marlon Brando | Q34012
+Raj Kapoor | Q55407
+David Attenborough | Q183337
+Marilyn Monroe | Q4616
+Bob Fosse | Q313256
+Sidney Poitier | Q104049
+Fred Rogers | Q1275768
+Jeanne Moreau | Q106099
+Stanley Kubrick | Q2001
+Agnès Varda | Q229990
+Audrey Hepburn | Q42786
+Jean-Luc Godard | Q53001
+Clint Eastwood | Q43203
+Sean Connery | Q4573
+Elizabeth Taylor | Q34851
+François Truffaut | Q53002
+Peter O'Toole | Q103876
+Andrej Tarkovski | Q853
+Roman Polanski | Q51552
+Madhubala | Q36881
+Brigitte Bardot | Q36268
+Sophia Loren | Q43252
+Woody Allen | Q25089
+Alain Delon | Q106529
+Julie Andrews | Q161819
+Jim Henson | Q191037
+Jack Nicholson | Q39792
+George Carlin | Q150651
+Francis Ford Coppola | Q56094
+Abbas Kiarostami | Q55210
+Richard Pryor | Q294912
+Al Pacino | Q41163
+Bruce Lee | Q16397
+Hayao Miyazaki | Q55400
+Martin Scorsese | Q41148
+Amitabh Bachchan | Q9570
+Werner Herzog | Q44131
+Robert De Niro | Q36949
+George Lucas | Q38222
+Steven Spielberg | Q8877
+David Lynch | Q2071
+Arnold Schwarzenegger | Q2685
+Meryl Streep | Q873
+Rajinikanth | Q60068
+Jackie Chan | Q36970
+James Cameron | Q42574
+Oprah Winfrey | Q55800
+Ang Lee | Q160726
+Tom Hanks | Q2263
+Wong Kar-wai | Q55431
+Quentin Tarantino | Q3772
+Monty Python | Q16402
+
+== sport | Sport | Sports
+Eerste Olympische Spelen | Q188468
+Eerste moderne Olympische Spelen | Q8080
+Eerste Elfstedentocht | Q448936
+W. G. Grace | Q616068
+Jigoro Kano | Q190141
+Pierre de Coubertin | Q82984
+Jim Thorpe | Q221482
+Babe Ruth | Q213812
+Paavo Nurmi | Q101942
+Enzo Ferrari | Q181282
+Johnny Weissmuller | Q151284
+Dhyan Chand | Q381138
+Donald Bradman | Q313591
+Mildred 'Babe' Didriksen-Zaharias | Q231983
+Juan Manuel Fangio | Q2069
+Sonja Henie | Q204205
+Jesse Owens | Q52651
+Joe Louis | Q273206
+Fanny Blankers-Koen | Q229046
+Jackie Robinson | Q221048
+Sugar Ray Robinson | Q316706
+Alfredo Di Stéfano | Q164546
+Gordie Howe | Q358519
+Larissa Latynina | Q22102
+Rod Laver | Q105550
+Pelé | Q12897
+Jack Nicklaus | Q9424
+Wilma Rudolph | Q31083
+Bruce Lee | Q16397
+Margaret Smith-Court | Q202342
+Muhammad Ali | Q36107
+Bobby Fischer | Q41314
+Eddy Merckx | Q103756
+Franz Beckenbauer | Q4457
+Kareem Abdul-Jabbar | Q179051
+Johan Cruijff | Q17163
+Arnold Schwarzenegger | Q2685
+Martina Navrátilová | Q54545
+Florence Griffith-Joyner | Q31082
+Diego Maradona | Q17515
+Nadia Comăneci | Q33228
+Carl Lewis | Q131237
+Wayne Gretzky | Q209518
+Garri Kasparov | Q28614
+Michael Jordan | Q41421
+Alexander Karelin | Q187247
+Steffi Graf | Q11662
+Michael Schumacher | Q9671
+Zinédine Zidane | Q1835
+Haile Gebrselassie | Q171500
+Sachin Tendulkar | Q9488
+Tiger Woods | Q10993
+Jonah Lomu | Q363717
+Tom Brady | Q313381
+Serena Williams | Q11459
+Roger Federer | Q1426
+LeBron James | Q36159
+Michael Phelps | Q39562
+Cristiano Ronaldo | Q11571
+Marta Vieira da Silva | Q228616
+Usain Bolt | Q1189
+Novak Djokovic | Q5812
+Lionel Messi | Q615
+Yuzuru Hanyu | Q597023
+Simone Biles | Q7520267

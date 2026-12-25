@@ -205,11 +205,26 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 .info-link { margin: -4px 0 10px; font-size: 13px; overflow-wrap: anywhere; }
 .info-link[hidden] { display: none; }
 
-/* Categories: chips in the info panel, a line in the comparison head, search results. */
-.info-cats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 10px; }
+/* Themes: a button with a menu next to the time jumps; plain links behind the layer name in the info panel. */
+.thema { position: relative; display: flex; flex: none; min-width: 0; }
+#thema-knop { display: inline-flex; align-items: center; gap: 6px; }
+#thema-knop span { overflow: hidden; text-overflow: ellipsis; }
+#thema-knop::after { content: "▾"; font-size: 10px; }
+#thema-knop[aria-pressed="true"] { border-radius: 999px 0 0 999px; border-right: 0; }
+#thema-weg { padding: 3px 9px 3px 6px; border-radius: 0 999px 999px 0; }
+.thema[hidden], #thema-weg[hidden], #thema-menu[hidden] { display: none; }
+#thema-menu { left: 0; top: calc(100% + 6px); z-index: 40; min-width: 220px; max-height: 70vh; }
+#thema-menu button { display: flex; align-items: center; font-family: inherit; white-space: nowrap; }
+#thema-menu i { margin-left: auto; padding-left: 20px; font-style: normal; font-size: 12px; font-variant-numeric: tabular-nums; }
+.info-laag { flex-wrap: wrap; row-gap: 0; }
+#info-themas { display: contents; }
+#info-themas button::before { content: "·"; display: inline-block; margin-right: 7px; }
+
+/* Categories: a quiet line in the info panel, a line in the comparison head, search results. */
+.info-cats { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 10px 0 4px; font-size: 12px; }
 .info-cats[hidden] { display: none; }
-.info-cats-kop { flex-basis: 100%; font-size: 12px; }
-.info-cats button { padding: 3px 10px; border-radius: 999px; font: inherit; font-size: 12px; cursor: pointer; text-align: left; }
+.info-cats button, #info-themas button { padding: 0; border: 0; font: inherit; cursor: pointer; text-align: left; }
+.info-cats button { text-decoration: underline; text-underline-offset: 2px; }
 .vg-titel { min-width: 0; }
 .vg-cat { margin: 1px 0 0; font-size: 12px; }
 .r-cat-teken { width: 9px; text-align: center; font-size: 12px; line-height: 1; }
@@ -282,6 +297,7 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 @media (max-width: 700px) {
     .kaartknop span { display: none; }
     .kaartknop { padding: 5px 9px; }
+    #thema-knop span { max-width: 104px; }
     .w-menu #w-kant { display: none; }
     .deler { height: 17px; }
 }

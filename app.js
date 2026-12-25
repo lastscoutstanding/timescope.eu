@@ -24,6 +24,8 @@
             inBeeld: (n, t) => `${n} van ${t} in beeld ›`,
             vergelijk: '+ Vergelijk', uitVergelijk: '− Uit vergelijking', vergelijkVol: (n) => `Vergelijking vol (${n})`,
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'alle lagen ›',
+            thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
+            themaKies: (naam, n) => `Toon het thema ${naam} (${n})`,
             catSoort: 'categorie', catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
             catMeer: (n, tot) => `de ${n} belangrijkste van ${tot}`, catKop: 'Hoort bij',
             vgKop: (n) => `Vergelijking (${n})`, vgEen: 'Kies nog een item met + Vergelijk om ze naast elkaar te zien.',
@@ -95,6 +97,8 @@
             inBeeld: (n, t) => `${n} of ${t} in view ›`,
             vergelijk: '+ Compare', uitVergelijk: '− Remove from comparison', vergelijkVol: (n) => `Comparison full (${n})`,
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'all layers ›',
+            thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
+            themaKies: (naam, n) => `Show the theme ${naam} (${n})`,
             catSoort: 'category', catKies: (naam, n) => `${naam} (${n}) into the comparison`,
             catMeer: (n, tot) => `the ${n} most important of ${tot}`, catKop: 'Part of',
             vgKop: (n) => `Comparison (${n})`, vgEen: 'Pick another item with + Compare to see them side by side.',
@@ -234,18 +238,26 @@
     const SEL = { id: 'selectie', naam: 'Selectie', naamEn: 'Selection', w: 1.4, hierarchy: false, sel: true };
     const isPicked = (it) => picks.includes(it);
     const visibleLanes = () => [...(picks.length ? [SEL] : []),
-        ...(picks.length && selOnly ? [] : LANES.filter((l) => !hidden.has(l.id)))];
+        ...(picks.length && selOnly ? [] : LANES.filter((l) => !hidden.has(l.id) && inThemaLane(l.id)))];
     // World map (wereld.js); null until the page has started. Zoomed in on the map, the lanes only
     // show what lies in that area. Lanes that are not about places, and own data, stay whole.
     let wereld = null;
     const NO_PLACE = new Set(['tijdvak', 'familie']);
-    let regional = {};       // lane id -> its items within the map's area
+    let regional = {};       // lane id -> its items within the map's area and the theme
     function laneItems(id) {
         if (id === SEL.id) return picks;
         const all = byLane[id] || [], region = wereld && wereld.region();
-        if (!region || NO_PLACE.has(id)) return all;
-        return (regional[id] ??= all.filter((it) => it.eigen || it === selected || region.has(it)));
+        const near = region && !NO_PLACE.has(id);
+        if (!near && !thema) return all;
+        return (regional[id] ??= all.filter((it) => inThema(it) && (!near || it.eigen || it === selected || region.has(it))));
     }
+
+    // Theme (themas.txt): shows only the items of one theme, on the time line and on the map.
+    // Lanes without any of them give way. Kept in the link (#t=), not in localStorage.
+    let THEMAS = [];         // { id, naam, naamEn, members: Set of items }
+    let thema = null;
+    const inThema = (it) => !thema || thema.members.has(it);
+    const inThemaLane = (id) => !thema || thema.lanes.has(id);
 
     const canvas = $('#kaart');
     const ctx = canvas.getContext('2d');
@@ -1016,6 +1028,7 @@
             ps = ps.filter((it) => !inCat.has(it));
         }
         if (ps.length) parts.push(`s=${ps.map((it) => it.slug).join(',')}`);
+        if (thema) parts.push(`t=${thema.id}`);
         parts.push(`j=${edgeYears(view.a, view.b)}`);
         if (wereld) parts.push(...wereld.hash());
         return `#${parts.join('&')}`;
@@ -1083,6 +1096,8 @@
     function applyHash() {
         const want = BY_SLUG.get(slugFromHash()) || null;
         const hv = viewFromHash();
+        const ht = themaFromHash();
+        if (ht !== thema) useThema(ht);
         // Own items in the comparison are not in the link; keep those.
         const hp = [...picks.filter((it) => !linkable(it)), ...picksFromHash()];
         if (hp.length !== picks.length || hp.some((it, i) => it !== picks[i])) {
@@ -1091,7 +1106,7 @@
             setPicks(hp, true, c ? { cat: c, total: c.members.length } : null);
         }
         if (want !== selected && !(selected && selected.eigen && !want)) {
-            if (want) { revealLane(want); revealSel = true; }
+            if (want) { leaveThema(want); revealLane(want); revealSel = true; }
             showInfo(want, true);
         }
         if (wereld) { wereld.stop(); wereld.fromHash(location.hash); }
@@ -1165,6 +1180,15 @@
             il.firstChild.href = it.link;
             il.firstChild.textContent = `${it.link.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '')} ↗`;
         }
+        // Themes: plain links behind the layer name, on a line that is there anyway.
+        $('#info-themas').replaceChildren(...THEMAS.filter((t) => t.members.has(it)).map((t) => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = themaName(t);
+            b.title = tx().themaKies(themaName(t), t.members.size);
+            b.addEventListener('click', () => setThema(t));
+            return b;
+        }));
         // Categories this item belongs to: a click puts the whole group in the comparison.
         const ic = $('#info-cats');
         ic.querySelectorAll('button').forEach((b) => b.remove());
@@ -1173,7 +1197,7 @@
         for (const c of cs) {
             const b = document.createElement('button');
             b.type = 'button';
-            b.textContent = `+ ${catName(c)} (${c.members.length})`;
+            b.textContent = `${catName(c)} (${c.members.length})`;
             b.title = tx().catKies(catName(c), Math.min(c.members.length, MAX_PICKS));
             b.addEventListener('click', () => pickCategory(c));
             ic.append(b);
@@ -1250,6 +1274,88 @@
         setPicks(catPicks(c), false, { cat: c, total: c.members.length });
         zoomToPicks();
     }
+
+    // ------------------------------------------------------------ themes
+    // themas.txt: "== id | naam | naam-en", then one item per line as "naam | Q-id".
+    const themaName = (t) => (taal === 'en' && t.naamEn) || t.naam;
+    function parseThemas(text) {
+        const byName = new Map(), byId = new Map(), out = [], missing = [];
+        for (const it of baseItems) {
+            byName.set(it.naam, byName.has(it.naam) ? null : it);   // null: more than one, needs its Q-id
+            if (it.qid && !byId.has(it.qid)) byId.set(it.qid, it);
+        }
+        for (const raw of text.split(/\r?\n/)) {
+            const line = raw.trim();
+            if (!line || line.startsWith('#')) continue;
+            if (line.startsWith('==')) {
+                const [id, naam, naamEn] = line.replace(/^=+/, '').split('|').map((x) => x.trim());
+                out.push({ id: T.slug(id), naam: naam || id, naamEn, members: new Set(), lanes: new Set() });
+                continue;
+            }
+            const t = out[out.length - 1], [naam, qid] = line.split('|').map((x) => x.trim());
+            const it = (qid && byId.get(qid)) || byName.get(naam);
+            if (!t || !it) { missing.push(line); continue; }
+            t.members.add(it);
+            t.lanes.add(it.laag);
+        }
+        if (missing.length) console.warn('Tijdkaart: niet gevonden in themas.txt\n' + missing.join('\n'));
+        return out.filter((t) => t.members.size);
+    }
+    function themaFromHash() {
+        const m = location.hash.match(/[#&]t=([^&]+)/);
+        return (m && THEMAS.find((t) => t.id === m[1])) || null;
+    }
+    // A theme opens where nearly all of it lies: a few very old items would squeeze the
+    // rest. "Hele tijdlijn" and 0 show it from its very first item.
+    function themaView(t, whole) {
+        const l = [...t.members], s = l.map((it) => it.uS).sort((p, q) => q - p);
+        return clamp(T.fitView(s[whole ? 0 : Math.floor(s.length * 0.05)], Math.min(...l.map((it) => it.uE)), 0.05));
+    }
+    const wholeView = () => (thema ? themaView(thema, true) : presetView(PRESETS[0]));
+    // Switch the filter only; the view and the link are up to the caller.
+    function useThema(t) {
+        thema = t;
+        regional = {};
+        laneScroll = {};
+        // Lanes switched off earlier must not leave the theme without anything to see.
+        if (t && ![...t.lanes].some((id) => !hidden.has(id))) { hidden.clear(); save('tk.lagen', []); }
+        renderChips();
+        renderThema();
+        changed();
+    }
+    function setThema(t) {
+        useThema(t);
+        if (t && selected && !t.members.has(selected)) showInfo(null, true);
+        if (t) animateTo(themaView(t));
+        writeHash(true);
+    }
+    // Going to an item outside the theme turns the theme off.
+    function leaveThema(it) { if (!inThema(it)) useThema(null); }
+    const themaMenu = $('#thema-menu');
+    function openThema(open) {
+        themaMenu.hidden = !open;
+        $('#thema-knop').setAttribute('aria-expanded', String(open));
+    }
+    function renderThema() {
+        const b = $('#thema-knop');
+        b.parentElement.hidden = !THEMAS.length;
+        b.setAttribute('aria-pressed', String(!!thema));
+        b.firstElementChild.textContent = thema ? themaName(thema) : tx().thema;
+        $('#thema-weg').hidden = !thema;
+        themaMenu.replaceChildren(...[null, ...THEMAS].map((t) => {
+            const m = document.createElement('button'), n = document.createElement('i');
+            m.type = 'button';
+            m.setAttribute('aria-pressed', String(t === thema));
+            n.textContent = t ? t.members.size : baseItems.length;
+            m.append(t ? themaName(t) : tx().themaAlles, n);
+            m.addEventListener('click', () => { openThema(false); b.focus(); if (t !== thema) setThema(t); });
+            return m;
+        }));
+        if (items.length) $('#aantal').textContent = thema ? tx().aantalVan(thema.members.size, items.length) : tx().aantal(items.length);
+    }
+    $('#thema-knop').addEventListener('click', () => openThema(themaMenu.hidden));
+    $('#thema-weg').addEventListener('click', () => { openThema(false); setThema(null); });
+    document.addEventListener('pointerdown', (e) => { if (!themaMenu.hidden && !e.target.closest('.thema')) openThema(false); });
 
     function setPicks(list, fromHash, note) {
         // A category stays named while all its members are still picked
@@ -1478,7 +1584,7 @@
         $('#eigen-status').textContent = status;
         $('#eigen-weg').hidden = !eigen;
         renderIk();
-        if (items.length) $('#aantal').textContent = tx().aantal(items.length);
+        renderThema();   // also the number of items
         changed();
     }
     // Marriage names in both languages, so search finds them either way.
@@ -1693,6 +1799,7 @@
     $('#vg-wis').addEventListener('click', () => setPicks([]));
 
     function choose(it) {
+        leaveThema(it);
         revealLane(it);
         revealSel = true;
         showInfo(it);
@@ -1750,6 +1857,7 @@
         a.addEventListener('click', () => setLanes(null));
         box.append(a);
         for (const l of LANES) {
+            if (!inThemaLane(l.id)) continue;
             const on = !hidden.has(l.id);
             const b = document.createElement('button');
             b.type = 'button';
@@ -1778,7 +1886,7 @@
             b.type = 'button';
             b.className = 'sprong';
             b.textContent = (taal === 'en' && p.en) || p.naam;
-            b.addEventListener('click', () => animateTo(presetView(p)));
+            b.addEventListener('click', () => animateTo(p === PRESETS[0] ? wholeView() : presetView(p)));
             box.append(b);
         }
         requestAnimationFrame(fadeRows);
@@ -1805,7 +1913,8 @@
             .map((m) => m.it);
         const cats = CATS.filter((c) => c.members.length > 1
             && (T.normalize(c.naam).includes(q) || T.normalize(c.naamEn || '').includes(q))).slice(0, 3);
-        matches = [...cats.map((cat) => ({ cat })), ...matches].slice(0, 9);
+        const ths = THEMAS.filter((t) => T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, 3);
+        matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches].slice(0, 9);
         active = matches.length ? 0 : -1;
         renderResults();
     }
@@ -1817,11 +1926,12 @@
             const li = document.createElement('li');
             li.setAttribute('role', 'option');
             li.setAttribute('aria-selected', String(i === active));
-            if (it.cat) {
+            if (it.cat || it.th) {
                 li.className = 'r-cat';
-                li.innerHTML = '<span class="r-cat-teken" aria-hidden="true">▦</span><span class="r-naam"></span><span class="r-datum"></span>';
-                li.querySelector('.r-naam').textContent = catName(it.cat);
-                li.querySelector('.r-datum').textContent = `${tx().catSoort} · ${it.cat.members.length}`;
+                li.innerHTML = '<span class="r-cat-teken" aria-hidden="true"></span><span class="r-naam"></span><span class="r-datum"></span>';
+                li.firstChild.textContent = it.th ? '◈' : '▦';
+                li.querySelector('.r-naam').textContent = it.th ? themaName(it.th) : catName(it.cat);
+                li.querySelector('.r-datum').textContent = it.th ? `${tx().themaSoort} · ${it.th.members.size}` : `${tx().catSoort} · ${it.cat.members.length}`;
                 li.addEventListener('mousedown', (e) => { e.preventDefault(); pick(it); });
                 res.append(li);
                 return;
@@ -1839,7 +1949,7 @@
         matches = [];
         renderResults();
         zoek.blur();
-        if (it.cat) pickCategory(it.cat); else choose(it);
+        if (it.th) setThema(it.th); else if (it.cat) pickCategory(it.cat); else choose(it);
     }
     zoek.addEventListener('input', search);
     zoek.addEventListener('keydown', (e) => {
@@ -2074,7 +2184,8 @@
         else if (e.key === '-' || e.key === '_') zoomAt(c, 1 / 0.7);
         else if (e.key === 'ArrowLeft') panBy(W * 0.15);
         else if (e.key === 'ArrowRight') panBy(-W * 0.15);
-        else if (e.key === '0') animateTo(presetView(PRESETS[0]));
+        else if (e.key === '0') animateTo(wholeView());
+        else if (e.key === 'Escape' && !themaMenu.hidden) { openThema(false); $('#thema-knop').focus(); }
         else if (e.key === 'Escape') showInfo(null);
         else if (e.key === '/') { zoek.focus(); e.preventDefault(); return; }
         else return;
@@ -2115,7 +2226,6 @@
         const keuze = $('#taalkeuze');
         keuze.dataset.taal = taal;
         keuze.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.taal === taal)));
-        if (items.length) $('#aantal').textContent = t.aantal(items.length);
     }
     function zetTaal(nieuw) {
         if (nieuw === taal) return;
@@ -2186,7 +2296,7 @@
             t: tx, lang: () => taal, load, save, changed, setView, choose,
             view: () => view, items: () => items, name: nm, colour: (id) => col.laag[id],
             date: (it) => itemRange(it),
-            shown: (it) => it.uS >= view.b && it.uE <= view.a && (picks.length && selOnly ? isPicked(it) : !hidden.has(it.laag) || isPicked(it)),
+            shown: (it) => it.uS >= view.b && it.uE <= view.a && (inThema(it) || isPicked(it)) && (picks.length && selOnly ? isPicked(it) : !hidden.has(it.laag) || isPicked(it)),
             selected: () => selected, select: (it) => { if (it !== selected) showInfo(it); }, picks: () => picks,
             hover: () => hover, setHover: (it) => { if (it !== hover) { hover = it; changed(); } },
             regionChanged: () => { regional = {}; changed(); },
@@ -2224,13 +2334,17 @@
             const [names, members] = await Promise.all([loadText('categorieen.txt', ''), loadText('categorie-leden.txt', '')]);
             CATS = parseCats(names, members);
         } catch { CATS = []; }   // optional
+        try { THEMAS = parseThemas(await loadText('themas.txt', '')); } catch { THEMAS = []; }   // optional
         assignSlugs();
         eigen = load(EIGEN_KEY, null);
         // Also forgets saved hidden lanes that no longer exist; never hides everything.
         applyEigen();
         resize();
         const linked = BY_SLUG.get(slugFromHash());
+        useThema(themaFromHash());
+        if (thema && !fromHash) { const tv = themaView(thema); view.a = tv.a; view.b = tv.b; }
         if (linked) {
+            leaveThema(linked);
             revealLane(linked);
             revealSel = true;
             if (!fromHash) { const iv = itemView(linked); view.a = iv.a; view.b = iv.b; }

@@ -37,6 +37,10 @@
 
     <nav class="balk" aria-label="Navigatie" data-t-aria-label="navLabel">
         <button id="kaartknop" type="button" class="sprong kaartknop" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c4.4 4 4.4 8.4 0 12.4M8 1.8c-4.4 4-4.4 8.4 0 12.4"/></svg><span data-t="wKnop">Wereldkaart</span></button>
+        <span class="thema" hidden>
+            <button id="thema-knop" type="button" class="sprong" aria-pressed="false" aria-expanded="false" aria-controls="thema-menu"><span></span></button><button id="thema-weg" type="button" class="sprong" hidden aria-label="Thema uitzetten" data-t-aria-label="themaUit" data-t-title="themaUit">×</button>
+            <span id="thema-menu" class="w-menu" role="group" aria-label="Thema" data-t-aria-label="thema" hidden></span>
+        </span>
         <div id="sprongen" class="sprongen" aria-label="Spring naar" data-t-aria-label="sprongen"></div>
         <div class="bereik" aria-live="polite"><span id="bereik"></span><span id="schaal" class="schaal"></span></div>
     </nav>
@@ -82,7 +86,7 @@
         </div>
         <aside id="info" class="info paneel" hidden aria-live="polite">
             <div class="paneel-kop sleep">
-                <p class="info-laag"><span class="stip" aria-hidden="true"></span><span id="info-laag"></span></p>
+                <p class="info-laag"><span class="stip" aria-hidden="true"></span><span id="info-laag"></span><span id="info-themas"></span></p>
                 <button id="info-sluit" type="button" aria-label="Sluiten" data-t-aria-label="sluit">×</button>
             </div>
             <div class="paneel-midden">
@@ -91,7 +95,6 @@
             <p id="info-plek" class="info-plek" hidden></p>
             <p id="info-tekst"></p>
             <p id="info-link" class="info-link" hidden><a href="#" target="_blank" rel="noopener"></a></p>
-            <div id="info-cats" class="info-cats" hidden><span class="info-cats-kop" data-t="catKop">Hoort bij</span></div>
             <dl id="info-familie" class="info-familie" hidden></dl>
             <div id="info-wikipedia" class="info-wikipedia" hidden>
                 <img id="info-wiki-img" alt="" hidden>
@@ -100,6 +103,7 @@
                     <p id="info-wiki-tekst"></p>
                 </div>
             </div>
+            <div id="info-cats" class="info-cats" hidden><span class="info-cats-kop" data-t="catKop">Hoort bij</span></div>
             <p id="info-prive" class="info-bron" hidden data-t="prive">Eigen data: alleen in deze browser opgeslagen.</p>
             <p id="info-herkomst" class="info-bron" hidden data-t="herkomst">Gegevens grotendeels uit Wikidata; fouten zijn mogelijk.</p>
             <p id="info-bron" class="info-bron" hidden><span data-t="bron">Samenvatting en afbeelding: Wikipedia,</span> <a id="info-licentie" href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl" target="_blank" rel="noopener">CC BY-SA</a><a id="info-qid" href="#" target="_blank" rel="noopener" hidden></a></p>

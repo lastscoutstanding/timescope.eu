@@ -19,6 +19,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 | `lagen.txt` | De lagen (swimlanes): volgorde, naam NL/EN, gewicht, opties. Formaat bovenin het bestand |
 | `data/<laag>.txt` | De items, één bestand per laag, Nederlands en Engels in dezelfde regel. Met `fetch` geladen, dus testen via `python3 -m http.server` |
 | `data/zelf-toegevoegd.txt` | Items die Bas zelf toevoegt; alle lagen door elkaar |
+| `themas.txt` | Thema's (filter, knop Thema): `== id | naam | naam-en` met daaronder de items als `naam | Q-nummer`. Met de hand bijgehouden, uitleg bovenin het bestand |
 | `categorieen.txt` | Categorieën (groepen om te vergelijken): `naam | naam-en | regel | +Q/-Q`. Uitleg bovenin het bestand |
 | `categorie-leden.txt` | Gegenereerd door `kandidaten.py --categorieen`: de Wikidata-ID's van de leden per categorie |
 
@@ -224,6 +225,18 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - In de link: `#s=albert-einstein,frank-sinatra,marilyn-monroe` (naast `i=` en `j=`). Niet in localStorage: een
   nieuw bezoek begint leeg. Eigen items kunnen in de vergelijking, maar komen niet in de link.
 - Kleine schermen: het kaartje verdwijnt zolang het infopaneel open is.
+
+## Thema's
+
+- `themas.txt`, met de hand bijgehouden: `== id | naam | naam-en` begint een thema, daaronder een item per regel
+  (`naam | Q-nummer`). Het Q-nummer mag weg als de naam maar een keer voorkomt. Een item mag in meer thema's staan.
+  Regels die geen item vinden, staan in de console. Nieuw item in `data/` = zelf ook in `themas.txt` zetten.
+- Een thema is een filter (een categorie is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
+  items van het thema, en lagen zonder zulke items verdwijnen. Vergeleken items blijven altijd zichtbaar.
+- Kiezen via de knop Thema, via zoeken ("◈ Muziek · thema") of via de laagregel in het infopaneel. De tijdlijn opent
+  waar bijna alles ligt (de oudste 5% telt niet mee); "Hele tijdlijn" en `0` tonen het thema vanaf het eerste item.
+- In de link als `t=<id>`, niet in localStorage. Naar een item buiten het thema gaan zet het thema uit.
+- Eigen en familie-items horen nooit bij een thema.
 
 ## Categorieën
 
