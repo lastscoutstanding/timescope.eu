@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Proef: thema's</title>
+<!-- Trial of the theme filter. Loads the real page, patches app.js in memory and adds a
+     Theme button. Nothing of the site itself changes. Labels: thema-data.js (mkthema.py).
+     Open via the local server: http://localhost:8011/_proef/thema.html -->
+</head>
+<body>
+<script src="thema-data.js"></script>
+<script>
+(async () => {
+    const [html, app] = await Promise.all(['../index.html', '../app.js'].map((u) => fetch(u, { cache: 'no-store' }).then((r) => r.text())));
+    // Every patch must match exactly once; otherwise the trial no longer fits app.js.
+    const patch = (s, list) => list.reduce((t, [a, b]) => {
+        if (t.split(a).length !== 2) throw new Error('Patch past niet: ' + a);
+        return t.replace(a, () => b);
+    }, s);
+
+    const js = patch(app, [
+        ['    function laneItems(id) {', `
+    // ---- trial: theme filter
+    const THEMAS = window.PROEF_THEMAS.map((t) => ({ ...t, set: new Set(t.q) }));
+    let thema = null;
+    const thName = (t) => (taal === 'en' ? t.en : t.nl);
+    const thItems = (t) => items.filter((it) => it.qid && t.set.has(it.qid));
+    const inThema = (it) => !thema || it === selected || isPicked(it) || (!!it.qid && thema.set.has(it.qid));
+    // Lanes without items of the theme give way; historical periods stay as a backdrop.
+    const thLane = (id) => !thema || id === 'periode' || (byLane[id] || []).some(inThema);
+    const themasOf = (it) => (it && it.qid ? THEMAS.filter((t) => t.set.has(it.qid)) : []);
+    const thView = (t) => {
+        const l = thItems(t), a = Math.max(...l.map((i) => i.uS)), b = Math.min(...l.map((i) => i.uE));
+        return clamp(T.fitView(a, b, 0.05));
+    };
+    function setThema(t, zoom) {
+        thema = t; laneScroll = {};
+        if (t && selected && !t.set.has(selected.qid)) showInfo(null);
+        renderChips(); thButton();
+        if (t && zoom) animateTo(thView(t));
+        if (wereld) wereld.itemsChanged();
+        writeHash(true); changed();
+    }
+    function thButton() {
+        const b = $('#th-knop'), en = taal === 'en';
+        b.setAttribute('aria-pressed', String(!!thema));
+        b.querySelector('span').textContent = thema ? thName(thema) : en ? 'Theme' : 'Thema';
+        $('#th-weg').hidden = !thema;
+        $('#th-weg').setAttribute('aria-label', en ? 'Clear theme' : 'Thema wissen');
+        const n = items.length;
+        $('#aantal').textContent = thema ? (en ? \`\${thItems(thema).length} of \${n} items\` : \`\${thItems(thema).length} van \${n} items\`) : tx().aantal(n);
+        const m = $('#th-menu'); m.innerHTML = '';
+        for (const t of [null, ...THEMAS]) {
+            const x = document.createElement('button'), c = document.createElement('i');
+            x.type = 'button'; x.setAttribute('aria-pressed', String(t === thema));
+            x.append(t ? thName(t) : en ? 'Everything' : 'Alles');
+            c.textContent = t ? thItems(t).length : n; x.append(c);
+            x.addEventListener('click', () => { thMenu(false); setThema(t, true); });
+            m.append(x);
+        }
+    }
+    function thMenu(open) {
+        const m = $('#th-menu'), b = $('#th-knop'), r = b.getBoundingClientRect();
+        m.hidden = !open; b.setAttribute('aria-expanded', String(open));
+        m.style.left = Math.min(r.left, innerWidth - 230) + 'px'; m.style.top = r.bottom + 6 + 'px';
+    }
+    $('#th-knop').addEventListener('click', () => { thButton(); thMenu($('#th-menu').hidden); });
+    $('#th-weg').addEventListener('click', () => setThema(null));
+    addEventListener('pointerdown', (e) => { if (!e.target.closest('#th-menu, #th-knop')) thMenu(false); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') thMenu(false); });
+    const thFromHash = () => THEMAS.find((t) => t.id === (location.hash.match(/[#&]t=([^&]+)/) || [])[1]) || null;
+
+    function laneItems(id) {
+        const all = laneItemsAll(id);
+        return !thema || id === 'periode' || id === SEL.id ? all : all.filter(inThema);
+    }
+    function laneItemsAll(id) {`],
+        ['LANES.filter((l) => !hidden.has(l.id)))];', 'LANES.filter((l) => !hidden.has(l.id) && thLane(l.id)))];'],
+        // As a backdrop the periods get one row, so the theme itself has the room.
+        ['return n ? l.w *', "return n ? (thema && l.id === 'periode' ? 0.05 : l.w) *"],
+        ['shown: (it) => it.uS', 'shown: (it) => inThema(it) && it.uS'],
+        ['        for (const l of LANES) {\n            const on = !hidden.has(l.id);', '        for (const l of LANES) {\n            if (!thLane(l.id)) continue;\n            const on = !hidden.has(l.id);'],
+        ["        ic.hidden = !cs.length;", `        const ths = themasOf(it);
+        ic.hidden = !cs.length && !ths.length;
+        for (const t of ths) {
+            const b = document.createElement('button');
+            b.type = 'button'; b.textContent = \`◈ \${thName(t)} (\${thItems(t).length})\`;
+            b.addEventListener('click', () => setThema(t, true));
+            ic.append(b);
+        }`],
+        ['matches = [...cats.map((cat) => ({ cat })), ...matches]', `const ths = THEMAS.filter((t) => T.normalize(t.nl).includes(q) || T.normalize(t.en).includes(q));
+        matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches]`],
+        ['            if (it.cat) {\n', `            if (it.th) {
+                li.className = 'r-cat';
+                li.innerHTML = '<span class="r-cat-teken" aria-hidden="true">◈</span><span class="r-naam"></span><span class="r-datum"></span>';
+                li.querySelector('.r-naam').textContent = thName(it.th);
+                li.querySelector('.r-datum').textContent = \`\${taal === 'en' ? 'theme' : 'thema'} · \${thItems(it.th).length}\`;
+                li.addEventListener('mousedown', (e) => { e.preventDefault(); pick(it); });
+                res.append(li);
+                return;
+            }
+            if (it.cat) {\n`],
+        ['if (it.cat) pickCategory(it.cat); else choose(it);', 'if (it.th) setThema(it.th, true); else if (it.cat) pickCategory(it.cat); else { if (!inThema(it)) setThema(null); choose(it); }'],
+        ['parts.push(`j=${edgeYears(view.a, view.b)}`);', 'if (thema) parts.push(`t=${thema.id}`);\n        parts.push(`j=${edgeYears(view.a, view.b)}`);'],
+        // The page has a <base>, so a bare "#…" would leave the trial page.
+        ["history.pushState(null, '', hashFor())", "history.pushState(null, '', location.pathname + location.search + hashFor())"],
+        ["history.replaceState(null, '', hashFor())", "history.replaceState(null, '', location.pathname + location.search + hashFor())"],
+        ['        hashRead = true;\n', '        thema = thFromHash(); renderChips(); thButton();\n        if (thema && !fromHash && !linked) { const w = thView(thema); view.a = w.a; view.b = w.b; }\n        hashRead = true;\n'],
+        ["        window.addEventListener('popstate', applyHash);", "        window.addEventListener('popstate', () => { thema = thFromHash(); laneScroll = {}; renderChips(); wereld.itemsChanged(); changed(); });\n        window.addEventListener('popstate', applyHash);\n        for (const e of ['popstate', 'click']) window.addEventListener(e, (ev) => { if (e === 'popstate' || ev.target.closest('.taalkeuze')) setTimeout(thButton); });"],
+    ]);
+    const app2 = URL.createObjectURL(new Blob([js], { type: 'text/javascript' }));
+
+    const css = `<style>
+        .th { position: relative; display: flex; flex: none; }
+        #th-knop { display: inline-flex; align-items: center; gap: 6px; }
+        #th-knop::after { content: "▾"; font-size: 10px; }
+        #th-knop[aria-pressed="true"] { color: var(--tekst); border-color: var(--accent); border-radius: 999px 0 0 999px; border-right: 0; }
+        #th-weg { color: var(--tekst); border-color: var(--accent); border-radius: 0 999px 999px 0; padding: 3px 9px 3px 6px; }
+        #th-weg[hidden], #th-menu[hidden] { display: none; }
+        #th-menu { position: fixed; z-index: 40; min-width: 210px; max-height: 70vh; }
+        #th-menu button { display: flex; align-items: center; font-family: inherit; }
+        #th-menu i { margin-left: auto; padding-left: 20px; font-style: normal; font-size: 12px; color: var(--gedempt); font-variant-numeric: tabular-nums; }
+    </style>`;
+    const page = patch(html, [
+        ['<meta charset="utf-8">', '<meta charset="utf-8"><base href="../">'],
+        ['</head>', css + '</head>'],
+        ['<div id="sprongen"', '<span class="th"><button id="th-knop" type="button" class="sprong" aria-pressed="false" aria-expanded="false"><span>Thema</span></button><button id="th-weg" type="button" class="sprong" hidden>×</button></span><div id="sprongen"'],
+        ['<main id="werk"', '<div id="th-menu" class="w-menu" role="group" aria-label="Thema" hidden></div><main id="werk"'],
+        ['<script src="app.js">', `<script src="_proef/thema-data.js"><\/script><script src="${app2}">`],
+    ]);
+    document.open(); document.write(page); document.close();
+})().catch((e) => { document.body.textContent = e.message; });
+</script>
+</body>
+</html>
