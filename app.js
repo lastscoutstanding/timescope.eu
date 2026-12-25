@@ -1348,7 +1348,7 @@
             m.setAttribute('aria-pressed', String(t === thema));
             n.textContent = t ? t.members.size : baseItems.length;
             m.append(t ? themaName(t) : tx().themaAlles, n);
-            m.addEventListener('click', () => { openThema(false); b.focus(); if (t !== thema) setThema(t); });
+            m.addEventListener('click', (e) => { openThema(false); if (!e.detail) b.focus(); if (t !== thema) setThema(t); });   // no detail: chosen with the keyboard
             return m;
         }));
         if (items.length) $('#aantal').textContent = thema ? tx().aantalVan(thema.members.size, items.length) : tx().aantal(items.length);
@@ -2175,6 +2175,13 @@
     mini.addEventListener('pointerup', () => { miniDrag = false; });
     mini.addEventListener('pointercancel', () => { miniDrag = false; });
 
+    // A button clicked with the mouse or a finger gives up the focus; otherwise the next
+    // shortcut key (0, +, arrows) draws a focus ring around it. Tab and Enter keep theirs.
+    document.addEventListener('click', (e) => {
+        const b = e.detail && e.target.closest('button');
+        if (b && b === document.activeElement) b.blur();
+    });
+
     // Keyboard
     document.addEventListener('keydown', (e) => {
         if (e.target.closest('input, textarea')) return;
@@ -2185,7 +2192,10 @@
         else if (e.key === 'ArrowLeft') panBy(W * 0.15);
         else if (e.key === 'ArrowRight') panBy(-W * 0.15);
         else if (e.key === '0') animateTo(wholeView());
-        else if (e.key === 'Escape' && !themaMenu.hidden) { openThema(false); $('#thema-knop').focus(); }
+        else if (e.key === 'Escape' && !themaMenu.hidden) {
+            if (document.activeElement.closest('.thema')) $('#thema-knop').focus();
+            openThema(false);
+        }
         else if (e.key === 'Escape') showInfo(null);
         else if (e.key === '/') { zoek.focus(); e.preventDefault(); return; }
         else return;
