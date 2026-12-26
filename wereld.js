@@ -380,29 +380,18 @@
             };
             if (framed) taken.push({ x0: 0, x1: 250, y0: 0, y1: 42 }, { x0: w - 50, x1: w, y0: 0, y1: 42 }, { x0: 0, x1: mo.note ? 230 : 0, y0: h - 30, y1: h });
             const free = (b, q) => b.x0 > 2 && b.x1 < w - 4 && b.y0 > 2 && b.y1 < h - 2 && !taken.some((o) => (!q || o.q !== q) && o.x0 < b.x1 && o.x1 > b.x0 && o.y0 < b.y1 && o.y1 > b.y0);
-            // The item in focus gets its own, bolder name below: keep that place free.
-            const fp = fe && host.shown(focus) && spot(fe, mo);
-            let fb = null;
-            if (fp) {
-                const [x, y] = toPx(m, fp);
-                g.font = `600 12px ${FONT}`;
-                const b = g.measureText(host.name(focus)).width, x0 = x + 15 + b > w ? x - 15 - b : x + 15;
-                fb = { x, y, x0 }; taken.push({ x0: Math.min(x0, x - 10), x1: Math.max(x0 + b, x + 10), y0: y - 10, y1: y + 10 });
-            }
-            const named = new Set();
+            // Names get their place first, whatever has the focus: pointing at a dot never moves a name.
+            const labels = [], names = new Set();
             for (const d of top) {
-                if (fb && d.it === focus) continue;
                 const s = host.name(d.it), font = `500 12px ${FONT}`;
                 g.font = font;
                 const tw = g.measureText(s).width;
-                for (const x0 of [d.x + d.r + 5, d.x - d.r - 5 - tw]) {
-                    const b = { x0, x1: x0 + tw, y0: d.y - 8, y1: d.y + 8 };
+                for (const left of [false, true]) {
+                    const x0 = left ? d.x - d.r - 5 - tw : d.x + d.r + 5, b = { x0, x1: x0 + tw, y0: d.y - 8, y1: d.y + 8 };
                     if (!free(b, d)) continue;
-                    taken.push(b); named.add(s); g.globalAlpha = quiet ? 0.45 : 1; text(x0, d.y, s, font, c('--tekst')); break;
+                    taken.push(b); names.add(s); labels.push({ b, y: d.y, s, font, it: d.it, left, colour: '--tekst', alpha: quiet ? 0.45 : 1 }); break;
                 }
             }
-            g.globalAlpha = 1;
-            const names = named;
             for (const s of mo.realms) {
                 const { main: big } = realmPath(s);
                 if (!big || big.w * k < 40) continue;
@@ -411,13 +400,29 @@
                 g.font = font;
                 const tw = g.measureText(n).width, b = { x0: x - tw / 2, x1: x + tw / 2, y0: y - 7, y1: y + 7 };
                 if (tw > big.w * k * 1.1 || !free(b)) continue;
-                names.add(n); taken.push(b); text(b.x0, y, n, font, c('--tekst-zacht'));
+                names.add(n); taken.push(b); labels.push({ b, y, s: n, font, colour: '--tekst-zacht', alpha: 1 });
             }
+            // The item in focus gets a bolder name on the side where it already was; names under it step aside.
+            const fp = fe && host.shown(focus) && spot(fe, mo);
+            let fb = null;
+            if (fp) {
+                const [x, y] = toPx(m, fp), s = host.name(focus), own = labels.find((l) => l.it === focus);
+                g.font = `600 12px ${FONT}`;
+                const tw = g.measureText(s).width, box = (left) => { const x0 = left ? x - 15 - tw : x + 15; return { x0, x1: x0 + tw, y0: y - 8, y1: y + 8 }; };
+                const dot = dots.find((d) => d.it === focus);
+                const left = own ? own.left : free(box(false), dot) ? false : free(box(true), dot) ? true : x + 15 + tw > w;
+                fb = { x, y, s, x0: box(left).x0, x1: box(left).x1 };
+            }
+            for (const l of labels) {
+                if (fb && (l.it === focus || (l.b.x0 < Math.max(fb.x1, fb.x + 10) && l.b.x1 > Math.min(fb.x0, fb.x - 10) && l.b.y0 < fb.y + 10 && l.b.y1 > fb.y - 10))) continue;
+                g.globalAlpha = l.alpha; text(l.b.x0, l.y, l.s, l.font, c(l.colour));
+            }
+            g.globalAlpha = 1;
             if (fb) {
-                const { x, y, x0 } = fb;
+                const { x, y } = fb;
                 g.beginPath(); g.arc(x, y, 5, 0, 7); g.fillStyle = host.colour(focus.laag); g.fill();
                 g.beginPath(); g.arc(x, y, 9.5, 0, 7); g.strokeStyle = c('--selectie'); g.lineWidth = 1.3; g.stroke();
-                text(x0, y, host.name(focus), `600 12px ${FONT}`, c('--tekst'));
+                text(fb.x0, y, fb.s, `600 12px ${FONT}`, c('--tekst'));
             }
             return dots;
         }
