@@ -36,8 +36,8 @@
             vgTussen: (d) => `${d} ertussen`, vgSamen: (d) => (d ? `${d} tegelijk` : 'tegelijk'),
             vgGeboren: (p, n, q) => `${p} was ${n} toen ${q} werd geboren`,
             vgBij: (p, n, q, j) => `${p} was ${n} bij ${q} (${j})`,
-            vgZoom: 'Zoom op selectie', vgWis: 'Wissen', vgAlleen: 'Alleen selectie', vgAlles: 'Alle lagen',
-            ca: 'ca. ', kort: 'minder dan een jaar', vgVouw: 'Inklappen', vgOpen: 'Uitklappen', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
+            vgZoom: 'Zoom op selectie', vgAlleen: 'Alleen selectie', vgAlles: 'Alle lagen',
+            ca: 'ca. ', kort: 'minder dan een jaar', vgSluit: 'Selectie wissen en sluiten', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'Alle lagen', alleen: 'Alleen deze laag tonen', weg: 'Laag weghalen', erbij: 'Laag toevoegen',
             zoomHier: 'Zoom hierheen', zoekWiki: 'Zoek op Wikipedia ↗', leesWiki: 'Lees verder op Wikipedia ↗',
@@ -110,8 +110,8 @@
             vgTussen: (d) => `${d} in between`, vgSamen: (d) => (d ? `${d} overlap` : 'at the same time'),
             vgGeboren: (p, n, q) => `${p} was ${n} when ${q} was born`,
             vgBij: (p, n, q, j) => `${p} was ${n} at ${q} (${j})`,
-            vgZoom: 'Zoom to selection', vgWis: 'Clear', vgAlleen: 'Selection only', vgAlles: 'All layers',
-            ca: 'c. ', kort: 'less than a year', vgVouw: 'Collapse', vgOpen: 'Expand', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
+            vgZoom: 'Zoom to selection', vgAlleen: 'Selection only', vgAlles: 'All layers',
+            ca: 'c. ', kort: 'less than a year', vgSluit: 'Clear selection and close', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'All layers', alleen: 'Show only this layer', weg: 'Remove layer', erbij: 'Add layer',
             zoomHier: 'Zoom here', zoekWiki: 'Search Wikipedia ↗', leesWiki: 'Read more on Wikipedia ↗',
@@ -1417,7 +1417,6 @@
         return from === to ? from : `${from}–${to}`;
     }
     const cmp = $('#vergelijking');
-    let cmpFolded = false;
     function renderCompare() {
         cmp.hidden = !picks.length;
         if (!picks.length) return;
@@ -1425,15 +1424,9 @@
         const cn = $('#vg-cat');
         cn.hidden = !catNote;
         if (catNote) cn.textContent = catName(catNote.cat) + (catNote.total > picks.length ? ` · ${tx().catMeer(picks.length, catNote.total)}` : '');
-        const fold = $('#vg-vouw');
-        fold.textContent = cmpFolded ? '+' : '−';
-        fold.setAttribute('aria-label', cmpFolded ? tx().vgOpen : tx().vgVouw);
-        fold.setAttribute('aria-expanded', String(!cmpFolded));
-        cmp.classList.toggle('gevouwen', cmpFolded);
         $('#vg-alleen').textContent = selOnly ? tx().vgAlles : tx().vgAlleen;
         $('#vg-alleen').setAttribute('aria-pressed', String(selOnly));
         $('#vg-zoom').textContent = tx().vgZoom;
-        $('#vg-wis').textContent = tx().vgWis;
 
         const box = $('#vg-tekst');
         box.textContent = '';
@@ -1812,10 +1805,9 @@
         new ResizeObserver(() => keepInside(info)).observe(info);
         new ResizeObserver(() => keepInside(cmp)).observe(cmp);
     }
-    $('#vg-vouw').addEventListener('click', () => { cmpFolded = !cmpFolded; renderCompare(); });
     $('#vg-alleen').addEventListener('click', () => setSelOnly(!selOnly));
     $('#vg-zoom').addEventListener('click', zoomToPicks);
-    $('#vg-wis').addEventListener('click', () => setPicks([]));
+    $('#vg-sluit').addEventListener('click', () => setPicks([]));
 
     function choose(it) {
         leaveThema(it);

@@ -221,7 +221,8 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
   "Einstein was 47 toen Marilyn Monroe werd geboren", "… was 26 bij Speciale relativiteitstheorie (1905)". Alleen met
   jaartallen (geen diepe tijd); de data heeft jaarprecisie, dus een leeftijd kan een jaar afwijken. Familie-items
   met volledige datum rekenen exact. De berekening (`Tijd.compare`) staat in `tijd.js`, zonder DOM.
-- Knoppen: Zoom op selectie, Alleen selectie (ook via "alleen selectie ›" in de laagkop), Wissen; × per item.
+- Knoppen: Zoom op selectie, Alleen selectie (ook via "alleen selectie ›" in de laagkop); × per item. De × rechtsboven
+  wist de hele selectie en sluit het kaartje.
 - In de link: `#s=albert-einstein,frank-sinatra,marilyn-monroe` (naast `i=` en `j=`). Niet in localStorage: een
   nieuw bezoek begint leeg. Eigen items kunnen in de vergelijking, maar komen niet in de link.
 - Kleine schermen: het kaartje verdwijnt zolang het infopaneel open is.
@@ -262,7 +263,7 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
 
 ## Panelen (infopaneel, vergelijking)
 
-- Vaste kop (laag of titel, met × of −), een midden dat scrolt en een vaste knoppenbalk (`.paneel-kop`,
+- Vaste kop (laag of titel, met ×), een midden dat scrolt en een vaste knoppenbalk (`.paneel-kop`,
   `.paneel-midden`, `.paneel-voet`).
 - Versleepbaar aan de kop, met muis of vinger, en altijd helemaal binnen de kaart; wat je het laatst pakt ligt
   bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag. De plek geldt zolang de pagina open is; niet bewaard.
