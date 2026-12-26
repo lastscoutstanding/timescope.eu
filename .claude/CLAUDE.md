@@ -41,7 +41,7 @@ localStorage-keys:
 - Ophalen bij Wikidata en Wikipedia (25 december 2026, op verzoek van Bas; we liepen hier vaker tegen HTTP 429 aan). Veilige snelheden uit ervaring, het echte maximum is niet gemeten:
   - Altijd een verzoek tegelijk, nooit parallel. Drie tegelijk met alle gegevens (`claims`) gaf op Wikidata meteen 429.
   - Wikidata: 50 items per verzoek, 1,5 seconde pauze, alleen de velden die nodig zijn. Namen en omschrijvingen: zo'n 450 items in 13 seconden.
-  - Wikipedia: inleidingen per 20 titels met 6 tot 8 seconden pauze; losse hele artikelen met minstens 10 seconden: 2,5 seconde gaf op 25 december 2026 na enkele tientallen artikelen 429, en 6 seconden vlak daarna ook nog een paar keer (10 is een schatting, niet getest).
+  - Wikipedia: inleidingen per 20 titels met 6 tot 8 seconden pauze; losse hele artikelen met minstens 10 seconden: 2,5 seconde gaf op 25 december 2026 na enkele tientallen artikelen 429, en 6 seconden vlak daarna ook nog een paar keer (10 is een schatting, niet getest). Beter: hele artikelen per 20 tegelijk als wikitekst (`prop=revisions`, `rvprop=content`), 8 seconden pauze; 400 artikelen op 26 december 2026 zonder 429.
   - Bij 429: wachten zoals `Retry-After` zegt (anders 30 seconden), daarna alleen het ontbrekende opnieuw. Resultaat steeds tussentijds bewaren en aan het eind tellen of alles binnen is.
 
 ## Open punten
