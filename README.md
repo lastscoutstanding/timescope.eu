@@ -93,7 +93,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - "Regio" springt naar een werelddeel; "Hele wereld" staat er alleen als de kaart is ingezoomd.
 - "Hele tijdvak" staat in de kop van de lijst; is er geen lijst (smal scherm, ingeklapt), dan op de kaart.
 - Vanaf 900 px breed staat bij de kaart de lijst "In deze tijd": de 10 belangrijkste items rond het peiljaar, ook
-  die zonder plek ("Toon meer": tot 80); ingezoomd alleen wat op de kaart in beeld is. Info en Vergelijking komen op
+  die zonder plek ("Toon meer (200+)": tot 80, vanaf 100 een rond aantal); ingezoomd alleen wat op de kaart in beeld is. Info en Vergelijking komen op
   dezelfde plek, sluiten brengt de lijst terug. Inklappen kan alleen liggend en geeft de kaart de hele breedte. Smaller dan 900 px: geen
   lijst, en de panelen zweven zoals zonder kaart.
 - Past niet elke laag onder de kaart, dan vallen eerst lege lagen weg en daarna de dunste, met een melding.

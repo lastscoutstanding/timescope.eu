@@ -523,7 +523,11 @@
             b.item = it;
             return b;
         };
-        const moreButton = (n, on, act) => button('w-meer', on ? host.t().wMinder : host.t().wMeer(n), act);
+        const rough = (n) => n < 100 ? String(n) : `${Math.floor(n / 100) * 100}+`;   // 37, 100+, 200+
+        // Under a list of n items: "Show more", or "Show less" with a note when even the long list is cut off.
+        const moreButton = (n, on, act) => [
+            ...(on && n > LIST_MAX ? [el('p', 'w-zacht', host.t().wRest(LIST_MAX, rough(n - LIST_MAX)))] : []),
+            button('w-meer', on ? host.t().wMinder : host.t().wMeer(rough(n - LIST_TOP)), act)];
         function fillList(items) {
             // Calm while sliding or playing: at most a few refreshes per second.
             const wait = listLast + 350 - performance.now();
@@ -538,7 +542,7 @@
                 m.replaceChildren(...show.map((it) => itemRow(it, () => { host.setHover(null); host.select(it); })));
                 if (!show.length) m.append(el('p', 'w-zacht', host.t().wLeeg));
                 const more = listBox.querySelector('.w-meervak');
-                more.replaceChildren(...(items.length > LIST_TOP ? [moreButton(Math.min(LIST_MAX, items.length) - LIST_TOP, listMore, () => { listMore = !listMore; listLast = 0; update(); })] : []));
+                more.replaceChildren(...(items.length > LIST_TOP ? moreButton(items.length, listMore, () => { listMore = !listMore; listLast = 0; update(); }) : []));
             }
             mark();
         }
@@ -557,7 +561,7 @@
             let more = false;
             const fill = (m) => {
                 for (const it of list.slice(0, more ? LIST_MAX : LIST_TOP)) m.append(itemRow(it, () => { host.setHover(null); host.select(it); showCard(null); }));
-                if (list.length > LIST_TOP) m.append(moreButton(Math.min(LIST_MAX, list.length) - LIST_TOP, more, () => { more = !more; showCard(fill); }));
+                if (list.length > LIST_TOP) m.append(...moreButton(list.length, more, () => { more = !more; showCard(fill); }));
                 return host.t().wPlek(list.length);
             };
             showCard(fill);
