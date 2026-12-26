@@ -39,7 +39,7 @@
             vgZoom: 'Zoom op selectie', vgAlleen: 'Alleen selectie', vgAlles: 'Alle lagen',
             ca: 'ca. ', kort: 'minder dan een jaar', vgSluit: 'Selectie wissen en sluiten', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
-            alleLagen: 'Alle lagen', alleen: 'Alleen deze laag tonen', weg: 'Laag weghalen', erbij: 'Laag toevoegen',
+            alleLagen: 'Alle lagen', alleen: 'Alleen deze laag tonen', behalve: 'Alles behalve deze laag', weg: 'Laag weghalen', erbij: 'Laag toevoegen',
             zoomHier: 'Zoom hierheen', zoekWiki: 'Zoek op Wikipedia ↗', leesWiki: 'Lees verder op Wikipedia ↗',
             wikiLaden: 'Wikipedia laden…', uitWiki: 'Uit Wikipedia', uitWikiAnder: 'Uit Wikipedia (Engels)',
             bron: 'Samenvatting en afbeelding: Wikipedia,', licentie: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl',
@@ -113,7 +113,7 @@
             vgZoom: 'Zoom to selection', vgAlleen: 'Selection only', vgAlles: 'All layers',
             ca: 'c. ', kort: 'less than a year', vgSluit: 'Clear selection and close', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
-            alleLagen: 'All layers', alleen: 'Show only this layer', weg: 'Remove layer', erbij: 'Add layer',
+            alleLagen: 'All layers', alleen: 'Show only this layer', behalve: 'Everything but this layer', weg: 'Remove layer', erbij: 'Add layer',
             zoomHier: 'Zoom here', zoekWiki: 'Search Wikipedia ↗', leesWiki: 'Read more on Wikipedia ↗',
             wikiLaden: 'Loading Wikipedia…', uitWiki: 'From Wikipedia', uitWikiAnder: 'From Wikipedia (Dutch)',
             bron: 'Summary and image: Wikipedia,', licentie: 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
@@ -1821,8 +1821,9 @@
 
     // ------------------------------------------------------------ lanes, presets, search
     // Lane filter. "Alle lagen" shows everything. From there, clicking a lane
-    // shows only that lane; further clicks add or remove lanes. Removing the
-    // last one, or selecting every lane, returns to "Alle lagen".
+    // shows only that lane; further clicks add or remove lanes. Clicking the only
+    // lane left turns the choice around: everything but that lane. So three clicks
+    // on one lane go: only this, all but this, all. Every lane on is "Alle lagen".
     function setLanes(ids) {
         laneScroll = {};
         hidden.clear();
@@ -1831,9 +1832,15 @@
         renderChips();
         changed();
     }
+    // The only lane on, among those with a button (a theme may offer fewer). With a single button there is nothing to turn around.
+    function onlyLane(id) {
+        const offered = LANES.filter((l) => inThemaLane(l.id));
+        return offered.length > 1 && offered.every((l) => hidden.has(l.id) === (l.id !== id));
+    }
     function toggleLane(id) {
         const shown = new Set(LANES.filter((l) => !hidden.has(l.id)).map((l) => l.id));
         if (!hidden.size) setLanes(new Set([id]));
+        else if (onlyLane(id)) setLanes(new Set(LANES.map((l) => l.id).filter((x) => x !== id)));
         else if (shown.has(id)) { shown.delete(id); setLanes(shown.size ? shown : null); }
         else { shown.add(id); setLanes(shown.size === LANES.length ? null : shown); }
     }
@@ -1875,7 +1882,7 @@
             b.className = 'chip';
             b.style.setProperty('--stip', col.laag[l.id]);
             b.setAttribute('aria-pressed', String(on));
-            b.title = all ? tx().alleen : on ? tx().weg : tx().erbij;
+            b.title = all ? tx().alleen : onlyLane(l.id) ? tx().behalve : on ? tx().weg : tx().erbij;
             b.innerHTML = '<span class="stip" aria-hidden="true"></span>';
             b.append(laneName(l));
             b.addEventListener('click', () => toggleLane(l.id));

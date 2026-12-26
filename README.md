@@ -191,7 +191,8 @@ hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
   zodat verticaal scrollen niet ook door de tijd glijdt.
 - Klik = details.
 Laagfilter: "Alle lagen" toont alles. Klik dan een laag = alleen die laag; volgende klikken voegen lagen
-toe of halen ze weg. De laatste weghalen, of alle lagen aanzetten, geeft weer "Alle lagen".
+toe of halen ze weg. Klik op de enige laag die nog aanstaat keert de keuze om: alles behalve die laag. Drie klikken op
+dezelfde laag zijn dus: alleen deze, alles behalve deze, alles. Alle lagen aan geeft weer "Alle lagen".
 Toetsen: `+` `-` `←` `→`, `0` = alles wat nu meedoet in beeld (de vergelijking, anders wat thema, lagen en kaartgebied overlaten, anders de hele tijdlijn; bij een kaartgebied tellen alleen items met een plek mee), `/` = zoeken, `Esc` = paneel sluiten.
 De view staat in de URL als jaartallen van de linker- en rechterrand: `#j=1836,1951` (`-44` = 44 v.Chr.),
 afgerond op wat het zoomniveau nodig heeft (hele jaren bij Einstein, miljoenen bij de dinosaurussen).
