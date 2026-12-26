@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proef: laagknoppen</title>
+<!-- Mockup only: three ways to switch one layer off. Not published (folder starts with _). -->
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="../app.css">
+<style>
+html, body { height: auto; overflow: auto; }
+body { display: block; padding: 20px 0 60px; }
+.uitleg { padding: 0 16px; max-width: 760px; font-size: 14px; line-height: 1.5; color: var(--tekst-zacht); }
+h1 { font-size: 24px; margin: 0; padding: 0 16px; }
+.optie { margin: 28px 0 0; }
+.optie h2 { font-size: 16px; margin: 0 0 4px; padding: 0 16px; }
+.optie .uitleg { margin: 0 0 12px; }
+.vak { border-block: 1px solid var(--paneel-rand); padding-top: 10px; background: var(--kaart-bg); }
+.telefoon .vak { width: 375px; margin-left: 16px; border: 1px solid var(--paneel-rand); }
+.baan { height: 20px; padding: 3px 16px; font-size: 11px; color: var(--stip); border-top: 1px solid color-mix(in srgb, var(--stip) 35%, transparent); background: color-mix(in srgb, var(--stip) 12%, transparent); }
+.stand { padding: 6px 16px; font-size: 12px; color: var(--gedempt); }
+.schakel { display: inline-flex; gap: 8px; align-items: center; margin: 14px 16px 0; font-size: 14px; cursor: pointer; }
+
+/* Both variants: a pill made of two buttons */
+.duo { padding: 0; gap: 0; overflow: hidden; }
+.duo button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; align-self: stretch; }
+.duo button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 999px; }
+.teken { display: grid; place-items: center; line-height: 1; font-weight: 600; }
+
+/* A: the dot is the switch */
+.a .knop { padding: 3px 4px 3px 7px; display: grid; place-items: center; }
+.a .naam { padding: 3px 10px 3px 3px; }
+.a .teken { width: 14px; height: 14px; border-radius: 50%; font-size: 13px; }
+.a .teken::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--stip); }
+.a [data-aan="nee"] .teken::before { background: none; box-shadow: inset 0 0 0 1.5px var(--stip); }
+.a .teken b { display: none; }
+.a .knop:hover .teken, .a .knop:focus-visible .teken, .telefoon .a .teken { background: var(--stip); color: var(--pagina); }
+.a .knop:hover .teken::before, .a .knop:focus-visible .teken::before, .telefoon .a .teken::before { display: none; }
+.a .knop:hover .teken b, .a .knop:focus-visible .teken b, .telefoon .a .teken b { display: block; }
+.telefoon .a [data-aan="nee"] .teken { background: none; color: var(--stip); box-shadow: inset 0 0 0 1.5px var(--stip); }
+.telefoon .a .knop { padding: 6px 6px 6px 9px; }
+.telefoon .a .naam { padding-block: 6px; }
+
+/* B: a separate button on the right */
+.b .naam { padding: 3px 7px 3px 9px; display: inline-flex; align-items: center; gap: 7px; }
+.b .knop { padding: 3px 9px 3px 7px; border-left: 1px solid var(--paneel-rand); color: var(--gedempt); }
+.b .knop:hover { color: var(--tekst); background: var(--paneel-rand); }
+.telefoon .b .naam, .telefoon .b .knop { padding-block: 6px; }
+.telefoon .b .knop { padding-inline: 11px; }
+</style>
+</head>
+<body>
+<h1>Laagknoppen: drie manieren om een laag uit te zetten</h1>
+<p class="uitleg">Klik gerust: alle rijen werken. Eronder zie je welke lagen op de tijdlijn overblijven. Bij A en B werkt een klik op de <b>naam</b> zoals nu: staat alles aan, dan blijft alleen die laag over; daarna zet elke klik een laag aan of uit.</p>
+<label class="schakel"><input type="checkbox" id="tel"> Zoals op de iPhone (smal, zonder muis)</label>
+
+<section class="optie" data-v="c"><h2>C. Drie standen (idee van Bas)</h2>
+<p class="uitleg">Geen extra knopje. Klik een laag: alleen die. Klik hem nog eens: alles behalve die. Derde klik: alles weer aan. Tussendoor zet een klik op een andere laag die erbij of haalt hem weg.</p></section>
+<section class="optie" data-v="a"><h2>A. Het bolletje is de schakelaar</h2>
+<p class="uitleg">Klik op het gekleurde bolletje: alleen die laag gaat uit, of weer aan. Met de muis erop zie je − of +. Op de iPhone staat dat er altijd.</p></section>
+<section class="optie" data-v="b"><h2>B. Een − rechts in de knop</h2>
+<p class="uitleg">Klik op −: alleen die laag gaat uit. Bij een laag die uit staat, wordt het een +.</p></section>
+<section class="optie" data-v="nu"><h2>Ter vergelijking: zoals het nu is</h2>
+<p class="uitleg">Alleen de hele knop.</p></section>
+
+<script>
+const $ = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const all = [];
+async function start() {
+    const lanes = (await (await fetch('../lagen.txt')).text()).split('\n').filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const [id, naam] = l.split('|').map((s) => s.trim()); return { id, naam }; });
+    for (const sec of document.querySelectorAll('.optie')) {
+        const v = sec.dataset.v, box = $('div', 'vak'), row = $('div', 'lagen ' + v), under = $('div'), info = $('div', 'stand');
+        box.append(row, under); sec.append(box, info);
+        let off = new Set();
+        const flip = (id) => { off.has(id) ? off.delete(id) : off.add(id); if (off.size === lanes.length) off.clear(); draw(); };
+        const pick = (id) => { if (!off.size) { off = new Set(lanes.map((l) => l.id)); off.delete(id); draw(); } else flip(id); };
+        // C: a click on the only layer left inverts the selection instead of showing everything
+        const cycle = (id) => { if (off.size === lanes.length - 1 && !off.has(id)) { off = new Set([id]); draw(); } else pick(id); };
+        const draw = () => {
+            const left = row.scrollLeft, any = off.size > 0;
+            row.replaceChildren(); under.replaceChildren(); row.classList.toggle('gefilterd', any);
+            const a = $('button', 'chip chip-alles', 'Alle lagen'); a.setAttribute('aria-pressed', String(!any)); a.onclick = () => { off.clear(); draw(); };
+            row.append(a);
+            for (const l of lanes) {
+                const on = !off.has(l.id), kleur = `var(--laag-${l.id})`, dot = $('span', 'stip');
+                const tip = !any ? 'Alleen deze laag tonen' : v === 'c' && on && off.size === lanes.length - 1 ? 'Alles behalve deze laag' : on ? 'Laag uitzetten' : 'Laag aanzetten';
+                let c;
+                if (v === 'nu' || v === 'c') { c = $('button', 'chip'); c.append(dot, l.naam); c.title = tip; c.onclick = () => (v === 'c' ? cycle : pick)(l.id); }
+                else {
+                    c = $('span', 'chip duo'); c.dataset.aan = on ? 'ja' : 'nee';
+                    const naam = $('button', 'naam'), knop = $('button', 'knop'), t = $('span', 'teken');
+                    t.append($('b', '', on ? '−' : '+')); knop.append(t);
+                    knop.title = on ? 'Laag uitzetten' : 'Laag aanzetten'; knop.setAttribute('aria-label', `${l.naam}: ${knop.title.toLowerCase()}`);
+                    knop.onclick = () => flip(l.id); naam.title = tip; naam.onclick = () => pick(l.id);
+                    if (v === 'a') { naam.append(l.naam); c.append(knop, naam); } else { naam.append(dot, l.naam); c.append(naam, knop); }
+                }
+                c.setAttribute('aria-pressed', String(on)); c.style.setProperty('--stip', kleur); row.append(c);
+                if (on) { const b = $('div', 'baan', l.naam); b.style.setProperty('--stip', kleur); under.append(b); }
+            }
+            row.scrollLeft = left;
+            info.textContent = `De rij knoppen is ${row.scrollWidth} pixels breed` + (row.scrollWidth > row.clientWidth + 1 ? `; hier past ${row.clientWidth}, de rest schuif je opzij.` : ' en past hier helemaal.');
+        };
+        all.push(draw); draw();
+    }
+}
+const again = () => all.forEach((f) => f());
+document.getElementById('tel').onchange = (e) => { document.body.classList.toggle('telefoon', e.target.checked); again(); };
+addEventListener('resize', again);
+start().then(() => document.fonts.ready).then(again);
+</script>
+</body>
+</html>
