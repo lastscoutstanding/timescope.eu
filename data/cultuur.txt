@@ -324,6 +324,7 @@ ca.1920 |  | cultuur | 2 | Elektronische muziek | Muziek gemaakt met elektronisc
 1931 |  | cultuur | 2 | De volharding der herinnering | Schilderij van Salvador Dalí | Q25729 | The Persistence of Memory | Painting by Salvador Dalí
 1931 |  | cultuur | 2 | City Lights | Film uit 1931 van Charlie Chaplin | Q238211 | City Lights | 1931 film directed by Charlie Chaplin
 1931 |  | cultuur | 2 | Christus de Verlosser | Christusbeeld van 30 meter hoog, boven Rio de Janeiro. | Q79961 | Christ the Redeemer | Colossal statue of Jesus in Rio de Janeiro, Brazil
+1931 |  | cultuur | 2 | Abbey Road Studios | Opnamestudio in Londen, wereldberoemd door The Beatles. | Q209651 | Abbey Road Studios | Recording studio in London, world famous thanks to The Beatles.
 1932 |  | cultuur | 2 | Elektrische gitaar | Elektrisch snaarinstrument | Q78987 | Electric guitar | Electrified guitar; fretted stringed instrument with a neck and body that uses a pickup to convert the vibration of its strings into electrical signals
 1932 |  | cultuur | 2 | Brave New World | Roman van Aldous Huxley over een maakbare, gevoelloze toekomst. | Q191949 | Brave New World | 1932 novel by Aldous Huxley
 1934 |  | cultuur | 2 | Donald Duck | Personage uit tekenfilmserie en strips | Q6550 | Donald Duck | Disney cartoon character
@@ -377,6 +378,7 @@ ca.1954 |  | cultuur | 1 | Rock-'n-roll | Rhythm-and-blues en country smelten sa
 1958 |  | cultuur | 1 | Johnny B. Goode | Nummer van Chuck Berry | Q931481 | Johnny B. Goode | 1958 song by Chuck Berry
 1958 |  | cultuur | 1 | Things Fall Apart | Boek van Chinua Achebe | Q622400 | Things Fall Apart | 1958 novel by Chinua Achebe
 1958 |  | cultuur | 2 | Vertigo | Film van Alfred Hitchcock. | Q202548 | Vertigo | Film by Alfred Hitchcock.
+1958 |  | cultuur | 1 | Poème électronique | Klankstuk van Varèse voor honderden luidsprekers in het Philipspaviljoen op de Expo in Brussel. | Q2104151 | Poème électronique | Sound piece by Varèse for hundreds of loudspeakers in the Philips Pavilion at the Brussels Expo.
 1959 |  | cultuur | 1 | Kind of Blue | Muziekalbum van Miles Davis | Q283221 | Kind of Blue | 1959 studio album by Miles Davis
 1959 |  | cultuur | 2 | Asterix | Stripreeks door René Goscinny en Albert Uderzo | Q42490 | Asterix | Series of French comic books
 1960 |  | cultuur | 2 | To Kill a Mockingbird | Boek van Harper Lee | Q212340 | To Kill a Mockingbird | Novel by Harper Lee
@@ -450,6 +452,7 @@ ca.1970 |  | cultuur | 1 | Salsa | Dansmuziek van Cubaanse en Puerto Ricaanse mu
 2001 |  | cultuur | 2 | Spirited Away: De reis van Chihiro | Japanse animatiefilm uit 2001 | Q155653 | Spirited Away | 2001 anime film directed by Hayao Miyazaki
 2003 |  | cultuur | 2 | Nationaal Museum van de Volksrepubliek China | Museum over de Chinese geschiedenis, aan het Tiananmenplein in Peking. | Q1074318 | National Museum of China | Museum in Beijing, China
 2004 |  | cultuur | 1 | Sociale media | Facebook wordt opgericht. | Q202833 | Social media | Facebook is founded.
+2007 |  | cultuur | 1 | Terugkeer van vinyl | De verkoop van platen groeit weer, na jaren van verval. | Q17162024 | Vinyl revival | Record sales grow again after years of decline.
 2010 |  | cultuur | 3 | Burj Khalifa | Wolkenkrabber in Verenigde Arabische Emiraten | Q12495 | Burj Khalifa | Skyscraper in Dubai, United Arab Emirates
 2010 |  | cultuur | 1 | WK voetbal in Zuid-Afrika | Eerste WK in Afrika; Spanje wint de finale van Nederland. | Q176883 | World Cup in South Africa | First World Cup in Africa; Spain beat the Netherlands in the final.
 2012 |  | cultuur | 2 | Gangnam Style | Single van PSY (2012) | Q890 | Gangnam Style | 2012 single by Psy

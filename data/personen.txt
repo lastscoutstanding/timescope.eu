@@ -639,6 +639,7 @@ ca.1680 | 1718 | personen | 1 | Zwartbaard | Zeerover bij de Caraïben en de Ame
 1688 | 1744 | personen | 2 | Alexander Pope | Brits auteur en dichter | Q164047 | Alexander Pope | English poet
 1688 | 1740 | personen | 1 | Frederik Willem I van Pruisen | De Soldatenkoning, die Pruisen een groot en goed getraind leger gaf. | Q105013 | Frederick William I of Prussia | King of Prussia
 1689 | 1755 | personen | 2 | Charles de Montesquieu | Denker van de scheiding der machten: wetgevend, uitvoerend en rechterlijk. | Q15975 | Montesquieu | French philosopher
+1693 | 1776 | personen | 1 | John Harrison | Timmerman die met zijn zeeklokken het probleem van de lengtegraad oploste. | Q314335 | John Harrison | Carpenter whose sea clocks solved the longitude problem.
 1694 | 1778 | personen | 3 | Voltaire | Frans auteur, historicus en filosoof uit de 18e eeuw | Q9068 | Voltaire | French writer, historian and philosopher
 1697 | 1764 | personen | 1 | William Hogarth | Schilder en graveur van satirische series over het Londense leven. | Q171344 | William Hogarth | English painter, printmaker, pictorial satirist, social critic and editorial cartoonist
 1699 | 1782 | personen | 1 | Sebastião de Melo | Markies van Pombal, die Lissabon na de aardbeving van 1755 liet herbouwen. | Q319511 | Sebastião José de Carvalho e Melo, 1st Marquis of Pombal | Portuguese noble and diplomat
@@ -706,6 +707,7 @@ ca.1742 | 1775 | personen | 1 | Jemeljan Poegatsjov | Kozak die een grote opstan
 ca.1745 | 1810 | personen | 1 | Andrianampoinimerina | Koning die de basis legde voor de eenwording van Madagaskar. | Q218622 | Andrianampoinimerina | King of Imerina
 1746 | 1828 | personen | 2 | Francisco Goya | Schilder van het hof en van oorlogsgruwelen, zoals De derde mei 1808. | Q5432 | Francisco Goya | Spanish painter and printmaker
 1746 | 1818 | personen | 1 | Gaspard Monge | Wiskundige die de beschrijvende meetkunde bedacht, de basis van het technisch tekenen. | Q206832 | Gaspard Monge | French mathematician, inventor of descriptive geometry and father of differential geometry
+1747 | 1823 | personen | 1 | Abraham-Louis Breguet | Horlogemaker van koningen en van Napoleon, uitvinder van de tourbillon. | Q123679 | Abraham-Louis Breguet | Watchmaker to kings and to Napoleon, inventor of the tourbillon.
 1748 | 1832 | personen | 2 | Jeremy Bentham | Denker van het utilitarisme: het grootste geluk voor het grootste aantal mensen. | Q60887 | Jeremy Bentham | British philosopher, jurist, and social reformer
 1748 | 1825 | personen | 2 | Jacques-Louis David | Schilder van De dood van Marat en later van Napoleon. | Q83155 | Jacques-Louis David | French painter
 1748 | 1806 | personen | 1 | Willem V van Oranje-Nassau | Laatste stadhouder van de Republiek; vluchtte in 1795 naar Engeland. | Q312215 | William V, Prince of Orange | Prince of Orange, General Stadtholder of the United Provinces
@@ -1199,6 +1201,7 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Stichter en eerste koning
 1881 | 1936 | personen | 2 | Lu Xun | Chinees schrijver, grondlegger van de moderne Chinese literatuur. | Q23114 | Lu Xun | Chinese novelist and essayist
 1881 | 1922 | personen | 1 | Enver Pasja | Ottomaans minister van Oorlog, medeverantwoordelijk voor de Armeense genocide. | Q153899 | Enver Pasha | Ottoman politician and general
 1881 | 1931 | personen | 2 | Anna Pavlova | Russische ballerina, beroemd om De stervende zwaan. | Q151874 | Anna Pavlova | Russian ballet dancer
+1881 | 1960 | personen | 1 | Hans Wilsdorf | Oprichter van Rolex. | Q28901 | Hans Wilsdorf | Founder of Rolex.
 1882 | 1975 | personen | 1 | Éamon de Valera | Iers onafhankelijkheidsstrijder, later premier en president. | Q173347 | Éamon de Valera | Irish statesman
 1882 | 1974 | personen | 1 | Samuel Goldwyn | Filmproducent uit de begintijd van Hollywood, geboren in Polen. | Q72579 | Samuel Goldwyn | Polish-American film producer
 1882 | 1971 | personen | 2 | Igor Stravinsky | Componist van Le Sacre du printemps, geboren in Rusland. | Q7314 | Igor Stravinsky | Russian, French, and American composer
@@ -1231,6 +1234,7 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Stichter en eerste koning
 1885 | 1962 | personen | 2 | Karen Blixen | Schrijfster van Out of Africa, over haar jaren in Kenia. | Q182804 | Karen Blixen | Danish writer
 1885 | 1962 | personen | 2 | Niels Bohr | Natuurkundige die een model van het atoom maakte met elektronen in vaste banen. | Q7085 | Niels Bohr | Danish physicist
 1885 | 1955 | personen | 1 | Hermann Weyl | Duits wiskundige die symmetrie en natuurkunde verbond. | Q71029 | Hermann Weyl | German mathematician
+1885 | 1944 | personen | 1 | Hanso Idzerda | Radiopionier met een van de eerste vaste omroepprogramma's ter wereld; in 1944 doodgeschoten nadat hij een neergestorte V2 ging bekijken. | Q1406520 | Hanso Idzerda | Dutch radio pioneer with one of the world's first regular broadcasts; shot in 1944 after going to look at a crashed V-2.
 1886 | 1988 | personen | 1 | Willem Drees | Premier in de tijd van de wederopbouw; onder hem kwam de AOW. | Q12769 | Willem Drees | Dutch politician
 1886 | 1973 | personen | 2 | David Ben-Gurion | Eerste premier van Israël, die in 1948 de staat uitriep. | Q37610 | David Ben-Gurion | Israeli politician, Zionist leader, prime minister of Israel (1948–1953, 1955–1963)
 1886 | 1969 | personen | 2 | Ludwig Mies van der Rohe | Architect van glas en staal, laatste directeur van het Bauhaus. | Q41508 | Ludwig Mies van der Rohe | German architect
@@ -1408,6 +1412,7 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1903 | 1963 | personen | 1 | Yasujiro Ozu | Regisseur van Tokyo Story, over ouders en kinderen. | Q55402 | Yasujirō Ozu | Japanese film director, screenwriter
 1903 | 1957 | personen | 2 | John von Neumann | Wiskundige die de speltheorie en de moderne computer mede vormgaf. | Q17455 | John von Neumann | Hungarian and American mathematician and physicist
 1903 | 1950 | personen | 2 | George Orwell | Schrijver van 1984 en Animal Farm. | Q3335 | George Orwell | British writer and journalist
+1903 | 1942 | personen | 1 | Alan Blumlein | Uitvinder van stereogeluid; kwam om bij een proefvlucht met geheime radar. | Q724082 | Alan Blumlein | Inventor of stereo sound; died on a test flight with secret radar.
 1904 | 2000 | personen | 1 | John Gielgud | Brits acteur en regisseur | Q204685 | John Gielgud | British actor and theatre director
 1904 | 1997 | personen | 2 | Deng Xiaoping | Leider die China na Mao openstelde voor markt en handel. | Q16977 | Deng Xiaoping | Chinese politician and paramount leader from 1978 to 1989
 1904 | 1996 | personen | 1 | Nnamdi Azikiwe | Leider van de onafhankelijkheid en eerste president van Nigeria. | Q181782 | Nnamdi Azikiwe | First President of Nigeria
@@ -1638,6 +1643,8 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1926 | 1984 | personen | 2 | Michel Foucault | Denker over macht en kennis, schrijver van Discipline, toezicht en straf. | Q44272 | Michel Foucault | French philosopher
 1926 | 1967 | personen | 1 | John Coltrane | Amerikaans jazzsaxofonist, componist en dirigent | Q7346 | John Coltrane | American jazz saxophonist
 1926 | 1962 | personen | 3 | Marilyn Monroe | Amerikaans actrice van Some Like It Hot, icoon van de jaren vijftig. | Q4616 | Marilyn Monroe | American actress and model
+1926 | 2011 | personen | 1 | George Daniels | Horlogemaker die elk onderdeel zelf met de hand maakte; bedacht het coaxiale echappement. | Q446325 | George Daniels | Watchmaker who made every part by hand; invented the co-axial escapement.
+1926 | 2021 | personen | 1 | Lou Ottens | Ingenieur van Philips achter het cassettebandje en de cd. | Q15616513 | Lou Ottens | Dutch Philips engineer behind the compact cassette and the CD.
 1927 | 2022 | personen | 2 | Sidney Poitier | Bahamaans-Amerikaans acteur en filmregisseur | Q104049 | Sidney Poitier | Bahamian and American actor and diplomat
 1927 | 2016 | personen | 2 | Rama IX | Koning Bhumibol, die zeventig jaar regeerde. | Q855252 | Bhumibol Adulyadej | Former King of Thailand
 1927 | 2014 | personen | 2 | Gabriel García Márquez | Schrijver van Honderd jaar eenzaamheid. | Q5878 | Gabriel García Márquez | Colombian writer and Nobel laureate
@@ -1712,6 +1719,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1933 | 2006 | personen | 2 | James Brown | Zanger en vader van de funk. | Q5950 | James Brown | American musician
 1933 | 1986 | personen | 1 | Samora Machel | Leider van de onafhankelijkheidsstrijd en eerste president van Mozambique. | Q219918 | Samora Machel | 1st President of Mozambique
 1933 | 1969 | personen | 1 | Madhubala | Actrice uit Mughal-e-Azam, een klassieker van de Indiase film. | Q36881 | Madhubala | Indian actress
+1933 | 2013 | personen | 1 | Ray Dolby | Uitvinder van de ruisonderdrukking die zijn naam draagt. | Q1354261 | Ray Dolby | Inventor of the noise reduction system that bears his name.
 1934 | nu | personen | 2 | Sophia Loren | Actrice die een Oscar won voor La ciociara. | Q43252 | Sophia Loren | Italian actress
 1934 | nu | personen | 2 | Wole Soyinka | Toneelschrijver, eerste Afrikaan bezuiden de Sahara met de Nobelprijs voor Literatuur. | Q41488 | Wole Soyinka | Nigerian author, playwright, poet, translator, novelist, philosopher, essayist, professor, writer and satirical novelist
 1934 | nu | personen | 1 | Larissa Latynina | Turnster met achttien olympische medailles. | Q22102 | Larisa Latynina | Soviet-Russian artistic gymnast and ballet dancer
@@ -1720,6 +1728,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1934 | 1996 | personen | 2 | Carl Sagan | Amerikaans astronoom, bekend van de televisieserie Cosmos. | Q410 | Carl Sagan | American astrophysicist, cosmologist and author
 1934 | 1968 | personen | 2 | Joeri Gagarin | Eerste mens in de ruimte. | Q7327 | Yuri Gagarin | Soviet pilot and cosmonaut, first human in space
 1934 | 2010 | personen | 1 | Anton Geesink | Judoka uit Utrecht die als eerste niet-Japanner wereldkampioen werd; won goud in Tokio in 1964. | Q536992 | Anton Geesink | Dutch judoka, first non-Japanese world champion; won gold in Tokyo in 1964.
+1934 | 2005 | personen | 1 | Robert Moog | Bouwer van de synthesizer die de popmuziek veranderde. | Q200883 | Robert Moog | Builder of the synthesizer that changed pop music.
 1935 | nu | personen | 2 | Julie Andrews | Actrice uit Mary Poppins en The Sound of Music. | Q161819 | Julie Andrews | British actress, singer and author
 1935 | nu | personen | 1 | Fairuz | Libanese zangeres, een van de beroemdste stemmen van de Arabische wereld. | Q3247658 | Fairuz | Lebanese singer and actress
 1935 | nu | personen | 2 | Woody Allen | Regisseur van Annie Hall en Manhattan. | Q25089 | Woody Allen | American filmmaker, actor and comedian

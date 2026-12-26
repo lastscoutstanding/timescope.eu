@@ -848,6 +848,114 @@ Artemis II | Q16947045
 Wubbo Ockels | Q944386
 Buzz Aldrin | Q2252
 
+== horloges | Horloges en klokken | Watches and clocks
+Mechanisme van Antikythera | Q182324
+Su Song | Q1265657
+Christiaan Huygens | Q39599
+Robert Hooke | Q46830
+Atoomklok | Q227467
+Zonnewijzer | Q80793
+Waterklok | Q194173
+Olifantenklok | Q851797
+Klok van de kathedraal van Salisbury | Q7404840
+Astronomische klok van Praag | Q729370
+Eerste draagbare horloges | Q61218
+Slingeruurwerk | Q41751
+Spiraalveer | Q3107982
+Prijs voor de lengtegraad | Q6673993
+Ankerechappement | Q6535252
+Scheepschronometer | Q2307829
+Planetarium van Eise Eisinga | Q601223
+Vacheron Constantin | Q62341
+Tourbillon | Q1339889
+Patek Philippe | Q659096
+Omega | Q659224
+Seiko | Q322601
+Greenwichtijd wordt de standaard | Q1194993
+Rolex | Q62288
+Cartier Santos | Q39081426
+Loopgravenhorloge | Q4462168
+Automatisch polshorloge | Q15238067
+Rolex Oyster
+Kwartsklok | Q257916
+Rolex Submariner | Q3440353
+Hamilton Electric | Q5357672
+Omega Speedmaster | Q1414495
+Accutron | Q2349824
+Rolex Daytona | Q1645850
+Seiko Astron | Q2868584
+El Primero | Q189601
+Pulsar | Q7259615
+Royal Oak | Q142576993
+Kwartscrisis | Q579673
+Swatch | Q573422
+Casio G-Shock | Q1047701
+Casio F-91W | Q602536
+Apple Watch | Q18010946
+John Harrison | Q314335
+Abraham-Louis Breguet | Q123679
+Hans Wilsdorf | Q28901
+George Daniels | Q446325
+
+== audio | Geluid en audio | Sound and audio
+Radio | Q872
+Radiouitzending | Q273623
+Philips | Q170416
+Elektronenbuis | Q3574371
+Transistor | Q5339
+Elektronische muziek | Q9778
+Elektrische gitaar | Q78987
+The Jazz Singer | Q465087
+Thomas Edison | Q8743
+Emile Berliner | Q71004
+Guglielmo Marconi | Q36488
+Lee De Forest | Q354863
+Karlheinz Stockhausen | Q154556
+Fonautograaf | Q959646
+Fonograaf | Q116434
+Koolmicrofoon | Q1482299
+Grammofoonplaat | Q16629185
+Telegrafoon | Q1412520
+Eerste Nederlandse radio-uitzending | Q1031110
+Theremin | Q207691
+Bang & Olufsen | Q790020
+Moderne luidspreker | Q570
+Stereogeluid | Q34678
+Abbey Road Studios | Q209651
+FM-radio | Q1368380
+Bandrecorder | Q1273610
+Hammondorgel | Q105891
+Langspeelplaat | Q841983
+McIntosh | Q1191073
+Nagra | Q586636
+Marantz | Q1892327
+Transistorradio | Q506260
+Quad ESL | Q17020199
+Poème électronique | Q2104151
+Cassettebandje | Q149757
+Moog-synthesizer | Q426035
+Dolby-ruisonderdrukking | Q2707153
+Gettoblaster | Q1358666
+Revox A77 | Q681104
+Quadrafonie | Q782526
+Technics SL-1200 | Q371601
+LS3/5A | Q3264567
+Walkman | Q622493
+Roland TR-808 | Q1414221
+Compact disc | Q34467
+MIDI | Q80535
+Digital Compact Cassette | Q598944
+Mp3 | Q42591
+Napster | Q275141
+iPod | Q9479
+Terugkeer van vinyl | Q17162024
+Spotify | Q689141
+Hanso Idzerda | Q1406520
+Alan Blumlein | Q724082
+Lou Ottens | Q15616513
+Robert Moog | Q200883
+Ray Dolby | Q1354261
+
 == kunst | Kunst en bouwkunst | Art and architecture
 Oudste tekening | Q884971
 Venus van Hohle Fels | Q312522
