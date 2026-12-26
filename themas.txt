@@ -301,6 +301,7 @@ Võ Nguyên Giáp | Q179910
 Fidel Castro | Q11256
 Che Guevara | Q5809
 Osama bin Laden | Q1317
+V2-raket | Q174640
 
 == rampen | Rampen en epidemieën | Disasters and epidemics
 Pompeï | Q43332
@@ -801,6 +802,51 @@ Carl Sagan | Q410
 Joeri Gagarin | Q7327
 Valentina Teresjkova | Q44371
 Elon Musk | Q317521
+Eerste raket op vloeibare brandstof | Q5576259
+V2-raket | Q174640
+Laika | Q53662
+Explorer 1 | Q49901
+Loena 3 | Q942814
+Eerste mens in de ruimte | Q182524
+Telstar | Q63114705
+Eerste ruimtewandeling | Q722791
+Mariner 4 | Q203805
+Brand in de Apollo 1 | Q194082
+Sojoez | Q579421
+Apollo 8 | Q184201
+Apollo 13 | Q182252
+Venera 7 | Q152800
+Loenochod 1 | Q261052
+Saljoet 1 | Q211761
+Apollo 17 | Q180971
+Skylab | Q190776
+Astronomische Nederlandse Satelliet | Q22674
+Apollo-Sojoez | Q208759
+Viking 1 | Q210199
+Ariane-raket | Q18375
+Spaceshuttle | Q48806
+Wubbo Ockels in de ruimte | Q312022
+Ramp met de Challenger | Q858145
+Giotto bij de komeet Halley | Q660356
+Hubble-telescoop | Q2513
+Mars Pathfinder | Q201771
+Cassini-Huygens | Q165585
+Ramp met de Columbia | Q580867
+Shenzhou 5 | Q378417
+Marswagen Opportunity | Q193538
+Marswagen Curiosity | Q48485
+Rosetta en Philae | Q48572
+New Horizons bij Pluto | Q48461
+Falcon 9 landt rechtop | Q21738197
+Parker Solar Probe | Q899091
+Chang'e 4 | Q723045
+Marswagen Perseverance | Q87749354
+Tiangong | Q5100935
+DART botst op een planetoïde | Q47482008
+Chandrayaan-3 | Q65049774
+Artemis II | Q16947045
+Wubbo Ockels | Q944386
+Buzz Aldrin | Q2252
 
 == kunst | Kunst en bouwkunst | Art and architecture
 Oudste tekening | Q884971
@@ -1903,3 +1949,42 @@ Novak Djokovic | Q5812
 Lionel Messi | Q615
 Yuzuru Hanyu | Q597023
 Simone Biles | Q7520267
+Meso-Amerikaans balspel | Q610098
+Nika-oproer | Q162665
+Eerste golfregels | Q2468638
+Regels van het honkbal | Q1250301
+Regels van het voetbal | Q506630
+Eerste Wimbledon | Q1934049
+Judo | Q1165384
+Basketbal | Q5372
+Eerste WK schaatsen | Q2032283
+Eerste Tour de France | Q506911
+FIFA | Q253414
+Eerste Olympische Winterspelen | Q9583
+Olympische Spelen in Amsterdam | Q8138
+Eerste WK voetbal | Q48432
+Olympische Spelen in Berlijn | Q8150
+Eerste Formule 1-seizoen | Q68926
+Mijl onder de vier minuten | Q11252459
+Eerste Europacup voetbal | Q219384
+Eerste Paralympische Spelen | Q570431
+Eerste Super Bowl | Q847827
+Gebalde vuist op de Spelen | Q1890705
+Aanslag op de Spelen in München | Q229007
+Schaakmatch Fischer-Spasski | Q596416
+Battle of the Sexes | Q1187909
+WK-finale Nederland-West-Duitsland | Q945970
+Boycot van de Spelen in Moskou | Q3239539
+Heizeldrama | Q323888
+Nederland Europees kampioen voetbal | Q151867
+Hillsboroughramp | Q234132
+Eerste WK voetbal voor vrouwen | Q459419
+Dream Team | Q369529
+WK rugby in Zuid-Afrika | Q1130017
+Bosman-arrest | Q465550
+Laatste Elfstedentocht | Q2927434
+WK voetbal in Zuid-Afrika | Q176883
+Dopingzaak Lance Armstrong | Q6483314
+Marathon onder de twee uur | Q139564688
+Anton Geesink | Q536992
+Joop Zoetemelk | Q320010

@@ -129,6 +129,7 @@ ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektr
 ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations beginnen met programma's voor het publiek. | Q273623 | Radio broadcasting | Distribution of audio content to a dispersed audience via any audio mass communications medium
 1922 |  | techniek | 3 | Insuline | Een jongen van 14 in Toronto krijgt als eerste insuline tegen suikerziekte. | Q50265665 | Insulin | A 14-year-old boy in Toronto is the first to receive insulin for diabetes.
 1926 |  | techniek | 2 | Schrödingervergelijking | Beschrijving van een kwantummechanisch systeem | Q165498 | Schrödinger equation | Partial differential equation describing how the quantum state of a non-relativistic physical system changes with time
+1926 |  | techniek | 2 | Eerste raket op vloeibare brandstof | Robert Goddard laat hem in Massachusetts 2,5 seconde vliegen. | Q5576259 | First liquid-fuelled rocket | Robert Goddard makes it fly for 2.5 seconds in Massachusetts.
 1927 |  | techniek | 2 | Kwantumelektrodynamica | Beschrijft hoe licht en geladen deeltjes op elkaar inwerken. | Q234881 | Quantum electrodynamics | Abelian gauge theory describing quantum interactions of the electromagnetic field with matter
 1927 |  | techniek | 2 | Onzekerheidsrelatie van Heisenberg | Fundamenteel principe in de kwantummechanica | Q44746 | Uncertainty principle | Fundamental principle in quantum physics
 1928 |  | techniek | 3 | Penicilline | Alexander Fleming. | Q12190 | Penicillin | Alexander Fleming.
@@ -144,6 +145,7 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1940 |  | techniek | 2 | Magnetron | Buis die microgolven opwekt, eerst voor radar. | Q194154 | Cavity magnetron | Device for generating microwaves
 ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest en irrigatie laten de oogsten sterk stijgen. | Q186050 | Green Revolution | Period of high agricultural technology transfer in the 1950s and 1960s
 1942 | 1946 | techniek | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
+1942 |  | techniek | 2 | V2-raket | Duits oorlogswapen, gebouwd door dwangarbeiders; voorloper van de ruimteraketten. | Q174640 | V-2 rocket | German weapon of war built by forced labourers; forerunner of space rockets.
 1943 |  | techniek | 2 | Kunstnier | Willem Kolff bouwt in Kampen een dialyseapparaat, met onder meer worstvel. | Q202301 | Artificial kidney | In Kampen, Willem Kolff builds a dialysis machine using sausage casing, among other things.
 1945 |  | techniek | 2 | Trinity-test | De eerste kernproef, in juli 1945 in de woestijn van New Mexico. | Q207342 | Trinity test | The first nuclear test, in July 1945 in the desert of New Mexico.
 1945 |  | techniek | 2 | ENIAC | Een van de eerste elektronische computers. | Q169399 | ENIAC | One of the first electronic computers.
@@ -162,46 +164,71 @@ ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest e
 1955 |  | techniek | 2 | Poliovaccin | Jonas Salks vaccin tegen kinderverlamming blijkt te werken. | Q1519099 | Polio vaccine | Jonas Salk's vaccine against polio proves effective.
 1956 |  | techniek | 3 | Harde schijf | Computeronderdeel waarop gegevens bewaard kunnen worden | Q4439 | Hard disk drive | Data storage device using magnetized rigid platters
 1957 |  | techniek | 3 | Spoetnik | De eerste kunstmaan. | Q80811 | Sputnik | The first artificial satellite.
+1957 |  | techniek | 2 | Laika | Hond die als eerste dier rond de aarde vliegt; zij overleeft het niet. | Q53662 | Laika | Dog that is the first animal to orbit the Earth; she does not survive.
 1958 |  | techniek | 3 | Geïntegreerde schakeling | Samenstel van elektronische onderdelen op een enkel stuk halfgeleidermateriaal | Q80831 | Integrated circuit | Electronic circuit formed on a small, flat piece of semiconductor material
 1958 |  | techniek | 3 | NASA | Amerikaanse ruimtevaartorganisatie | Q23548 | NASA | American space and aeronautics agency
 1958 |  | techniek | 1 | Pacemaker | In Zweden krijgt een patiënt de eerste geïmplanteerde pacemaker. | Q372713 | Pacemaker | A patient in Sweden receives the first implanted pacemaker.
+1958 |  | techniek | 1 | Explorer 1 | Eerste Amerikaanse satelliet; ontdekt stralingsgordels rond de aarde. | Q49901 | Explorer 1 | First American satellite; discovers radiation belts around the Earth.
 1959 |  | techniek | 1 | Groningse gasveld | Grootste gasveld van Europa, ontdekt bij Slochteren; de winning veroorzaakt later aardbevingen. | Q2069152 | Groningen gas field | Europe's largest gas field, found near Slochteren; extraction later causes earthquakes.
+1959 |  | techniek | 2 | Loena 3 | Maakt de eerste foto's van de achterkant van de maan. | Q942814 | Luna 3 | Takes the first photographs of the far side of the Moon.
 1960 |  | techniek | 2 | Laser | Theodore Maiman laat de eerste werken. | Q38867 | Laser | Theodore Maiman gets the first one to work.
 ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 | Calculator | Electronic device used for calculations
 1960 |  | techniek | 3 | De pil | De VS keuren de anticonceptiepil goed. | Q817281 | The pill | The US approves the contraceptive pill.
 1961 | 1972 | techniek | 3 | Apolloprogramma | Amerikaans ruimtevaartprogramma | Q46611 | Apollo program | 1961–1972 American human spaceflight program
 1961 | 1963 | techniek | 2 | Vostokprogramma | Brengt Joeri Gagarin als eerste mens in de ruimte. | Q623873 | Vostok programme | Soviet human spaceflight project
+1961 |  | techniek | 3 | Eerste mens in de ruimte | Joeri Gagarin vliegt met de Vostok 1 in 108 minuten rond de aarde. | Q182524 | First human in space | Yuri Gagarin orbits the Earth in 108 minutes aboard Vostok 1.
 1962 |  | techniek | 2 | Hadron | Verzamelnaam voor deeltjes van quarks, zoals protonen en neutronen. | Q101667 | Hadron | Quantum particle: bound system of quark(s) and/or antiquark(s)
+1962 |  | techniek | 1 | Telstar | Satelliet die voor het eerst live televisie over de oceaan stuurt. | Q63114705 | Telstar | Satellite that relays the first live television across the ocean.
 1963 |  | techniek | 3 | Muis | Onderdeel van een computer waarmee men een punt op een computerscherm kan bewegen | Q7987 | Computer mouse | Hand-held device used to move a pointer on a computer display
 1964 |  | techniek | 2 | Shinkansen | Eerste hogesnelheidstrein, tussen Tokio en Osaka. | Q164338 | Shinkansen | Japanese high-speed railway network inaugurated with the Tokaido Shinkansen in 1964
+1965 |  | techniek | 2 | Eerste ruimtewandeling | Aleksej Leonov zweeft twaalf minuten buiten zijn ruimteschip. | Q722791 | First spacewalk | Alexei Leonov floats outside his spacecraft for twelve minutes.
+1965 |  | techniek | 1 | Mariner 4 | Stuurt de eerste foto's van dichtbij van Mars: een kale wereld met kraters. | Q203805 | Mariner 4 | Sends the first close-up pictures of Mars: a barren world with craters.
 1967 |  | techniek | 2 | Eerste harttransplantatie | Christiaan Barnard opereert in Kaapstad; de patiënt leeft nog 18 dagen. | Q643396 | First heart transplant | Christiaan Barnard operates in Cape Town; the patient lives for another 18 days.
+1967 |  | techniek | 1 | Brand in de Apollo 1 | Drie astronauten komen om bij een test op het lanceerplatform. | Q194082 | Apollo 1 fire | Three astronauts die during a test on the launch pad.
+1967 |  | techniek | 2 | Sojoez | Russisch ruimteschip dat nog steeds mensen naar de ruimte brengt. | Q579421 | Soyuz | Russian spacecraft that still carries people into space.
 1968 |  | techniek | 2 | Mauna Kea-observatorium | Groep grote telescopen op een vulkaantop in Hawaï. | Q831790 | Maunakea Observatories | Collaboration of astronomical observatories in Hawaii
+1968 |  | techniek | 2 | Apollo 8 | Eerste mensen rond de maan; zij maken de foto Earthrise, van de opkomende aarde. | Q184201 | Apollo 8 | First people to orbit the Moon; they take the photograph Earthrise.
 1969 |  | techniek | 5 | Maanlanding | Apollo 11. | Q43653 | Moon landing | Apollo 11.
 1969 |  | techniek | 2 | ARPANET | Voorloper van het internet. | Q177524 | ARPANET | Forerunner of the internet.
 1969 |  | techniek | 3 | Unix | Familie van besturingssystemen met multitasking- en multiuser-mogelijkheden voor zeer uiteenlopende typen computers | Q11368 | Unix | Family of computer operating systems that derive from the original AT&T Unix from 1969
 1969 |  | techniek | 3 | Internet | Wereldwijd computernetwerk | Q75 | Internet | Global system of connected computer networks based on IP addressing and routing protocols
 1969 |  | techniek | 2 | CCD-beeldsensor | Zet licht om in elektrische signalen; maakte digitale fotografie mogelijk. | Q189880 | Charge-coupled device | Device for the movement of electrical charge
 1970 |  | techniek | 3 | Aswandam | Zwaartekrachtdam in Aswan, Egypte | Q38891 | Aswan High Dam | Dam in Aswan, Egypt
+1970 |  | techniek | 2 | Apollo 13 | Na een ontploffing onderweg naar de maan komen de drie astronauten toch veilig thuis. | Q182252 | Apollo 13 | After an explosion on the way to the Moon, the three astronauts still get home safely.
+1970 |  | techniek | 1 | Venera 7 | Eerste ruimtesonde die vanaf een andere planeet gegevens stuurt: Venus. | Q152800 | Venera 7 | First probe to send data from the surface of another planet: Venus.
+1970 |  | techniek | 1 | Loenochod 1 | Eerste wagentje op een andere wereld, op afstand bestuurd over de maan. | Q261052 | Lunokhod 1 | First rover on another world, driven across the Moon by remote control.
 1971 |  | techniek | 2 | Microprocessor | Intel 4004. | Q5297 | Microprocessor | Intel 4004.
 1971 |  | techniek | 3 | E-mail | Techniek voor elektronische verzending van berichten | Q9158 | Email | Electronic changing digital messages between a network
 1971 |  | techniek | 2 | CT-scan | Godfrey Hounsfields scanner maakt met röntgenstralen doorsneden van het lichaam. | Q32566 | CT scan | Godfrey Hounsfield's scanner makes cross-sections of the body with X-rays.
+1971 |  | techniek | 2 | Saljoet 1 | Eerste ruimtestation; de eerste bemanning komt om op de terugweg. | Q211761 | Salyut 1 | First space station; its first crew dies on the way back.
 1972 |  | techniek | 3 | C | Programmeertaal van Bell Labs | Q15777 | C | General-purpose programming language
+1972 |  | techniek | 2 | Apollo 17 | Voorlopig de laatste mensen op de maan. | Q180971 | Apollo 17 | The last people on the Moon so far.
 1973 |  | techniek | 2 | Mobiele telefoon | Eerste gesprek met een draagbare telefoon. | Q17517 | Mobile phone | First call on a handheld phone.
+1973 | 1979 | techniek | 1 | Skylab | Eerste Amerikaanse ruimtestation; brokstukken vallen in 1979 op Australië. | Q190776 | Skylab | First American space station; debris falls on Australia in 1979.
 1974 |  | techniek | 3 | Personal computer | Een computer voor individueel gebruik | Q16338 | Personal computer | Computer intended for use by an individual person
+1974 | 1977 | techniek | 1 | Astronomische Nederlandse Satelliet | ANS, de eerste Nederlandse satelliet, onderzoekt röntgen- en ultraviolette straling. | Q22674 | Astronomical Netherlands Satellite | ANS, the first Dutch satellite, studies X-rays and ultraviolet radiation.
 1975 |  | techniek | 2 | TCP/IP | De afspraken waarmee computers op het internet gegevens uitwisselen. | Q81414 | Internet protocol suite | Framework for communication protocols used in IP networking
 1975 |  | techniek | 3 | Europese Ruimtevaartorganisatie | ESA, waarin Europese landen samenwerken, ook Nederland. | Q42262 | European Space Agency | European organisation dedicated to space exploration
+1975 |  | techniek | 2 | Apollo-Sojoez | Amerikanen en Russen schudden elkaar in de ruimte de hand. | Q208759 | Apollo-Soyuz | Americans and Russians shake hands in space.
+1976 |  | techniek | 2 | Viking 1 | Eerste sonde die op Mars landt en daar jarenlang blijft werken. | Q210199 | Viking 1 | First probe to land on Mars and keep working there for years.
 1977 |  | techniek | 2 | Voyagerprogramma | Twee sondes langs de buitenplaneten, nu in de ruimte tussen de sterren. | Q155311 | Voyager program | American scientific program consisting of the probes Voyager 1 and Voyager 2
 1977 |  | techniek | 1 | MRI-scan | Eerste scan van een mens, met magneten en radiogolven in plaats van röntgenstralen. | Q161238 | MRI scan | First scan of a human, using magnets and radio waves instead of X-rays.
 1978 |  | techniek | 2 | Eerste reageerbuisbaby | Louise Brown wordt in Engeland geboren na ivf. | Q234027 | First test-tube baby | Louise Brown is born in England after IVF.
+1979 |  | techniek | 1 | Ariane-raket | Europese raket, gelanceerd vanaf Kourou in Frans-Guyana. | Q18375 | Ariane rocket | European rocket, launched from Kourou in French Guiana.
 1981 |  | techniek | 2 | IBM PC | Zet de standaard voor de personal computer. | Q202712 | IBM PC | Sets the standard for the personal computer.
 1981 |  | techniek | 3 | MS-DOS | Één van de eerste besturingssystemen voor personal computers, ontwikkeld door Microsoft | Q47604 | MS-DOS | Microsoft operating system
+1981 | 2011 | techniek | 3 | Spaceshuttle | Eerste ruimteschip dat steeds opnieuw gebruikt wordt; 135 vluchten. | Q48806 | Space Shuttle | First spacecraft to be used again and again; 135 missions.
 1983 |  | techniek | 2 | W- en Z-bosonen | Dragers van de zwakke kernkracht, ontdekt bij CERN. | Q211922 | W and Z bosons | Massive gauge bosons that mediate the weak nuclear interaction
 1984 |  | techniek | 2 | Itaipudam | Stuwdam in de rivier de Paraná tussen Brazilië en Paraguay | Q244169 | Itaipu Dam | Hydroelectric power plant in Hernandarias District, Alto Paraná Department, Brazil
 1985 |  | techniek | 3 | Windows | Een serie besturingssystemen van Microsoft voor de personal computer | Q1406 | Microsoft Windows | Family of computer operating systems developed by Microsoft
+1985 |  | techniek | 1 | Wubbo Ockels in de ruimte | Eerste Nederlander in de ruimte, aan boord van de shuttle Challenger. | Q312022 | Wubbo Ockels in space | First Dutch citizen in space, aboard the shuttle Challenger.
 1986 | 2001 | techniek | 2 | Mir | Ruimtestation van de Sovjet-Unie, later Rusland; het eerste dat in modules werd gebouwd. | Q48604 | Mir | 1986–2001 modular space station in low Earth orbit
+1986 |  | techniek | 2 | Ramp met de Challenger | De shuttle breekt 73 seconden na de start uiteen; zeven doden. | Q858145 | Challenger disaster | The shuttle breaks apart 73 seconds after launch; seven people die.
+1986 |  | techniek | 1 | Giotto bij de komeet Halley | Europese sonde fotografeert als eerste de kern van een komeet van dichtbij. | Q660356 | Giotto at Halley's Comet | European probe takes the first close-up pictures of the nucleus of a comet.
 1989 |  | techniek | 3 | Hypertext Transfer Protocol | Belangrijkste internetprotocol | Q8777 | HTTP | Application-layer protocol for transferring web resources
 1989 |  | techniek | 3 | HyperText Markup Language | Opmaaktaal van World Wide Web Consortium | Q8811 | HTML | Family of markup languages for displaying content in a web browser
 1990 |  | techniek | 3 | Webbrowser | Computerprogramma om webpagina's te bekijken | Q6368 | Web browser | Software application for retrieving, presenting, and traversing information resources on the World Wide Web
+1990 |  | techniek | 3 | Hubble-telescoop | Telescoop in de ruimte, met scherpe beelden tot diep in het heelal. | Q2513 | Hubble Space Telescope | Telescope in space, with sharp images from deep in the universe.
 1991 |  | techniek | 4 | World Wide Web | Tim Berners-Lee (CERN) maakt het web openbaar. | Q466 | World Wide Web | Tim Berners-Lee (CERN) makes the web public.
 1991 |  | techniek | 3 | Linux | Familie van Unix-achtige besturingssystemen die de Linux-kernel gebruiken en open source zijn | Q388 | Linux | Family of Unix-like operating systems
 1992 |  | techniek | 2 | Roskosmos | Russische ruimtevaartorganisatie, opvolger van het Sovjetprogramma. | Q190795 | Roscosmos | Space agency of Russia
@@ -213,14 +240,30 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1996 |  | techniek | 2 | Schaap Dolly | Eerste zoogdier dat is gekloond uit een cel van een volwassen dier. | Q171433 | Dolly the sheep | First mammal cloned from a cell of an adult animal.
 1997 |  | techniek | 3 | Wi-Fi | Draadloos lokaal netwerk gebaseerd op de IEEE 802.11 standaarden | Q29643 | Wi-Fi | Family of wireless network protocols
 1997 |  | techniek | 3 | Deltawerken | Dammen en stormvloedkeringen na de Watersnoodramp; in 1997 volgt de Maeslantkering. | Q217480 | Delta Works | Dams and storm surge barriers built after the 1953 flood; the Maeslant barrier follows in 1997.
+1997 |  | techniek | 1 | Mars Pathfinder | Brengt het eerste rijdende wagentje op Mars, Sojourner. | Q201771 | Mars Pathfinder | Brings the first rover to drive on Mars, Sojourner.
+1997 | 2017 | techniek | 2 | Cassini-Huygens | Onderzoekt Saturnus; de Europese lander Huygens daalt in 2005 af op de maan Titan. | Q165585 | Cassini-Huygens | Explores Saturn; the European lander Huygens descends to the moon Titan in 2005.
 1998 |  | techniek | 2 | Open source | Vrije toegang tot software, informatie en materialen | Q39162 | Open source | Practice of publishing digital resources publicly alongside their source code or source files
 1998 |  | techniek | 3 | Internationaal ruimtestation ISS | Sinds 2000 onafgebroken bewoond, door astronauten uit vele landen. | Q25271 | International Space Station | Modular space station in low Earth orbit
 2003 |  | techniek | 2 | Menselijk genoom | Het menselijk DNA is in kaart gebracht. | Q192446 | Human genome | Human DNA is mapped.
+2003 |  | techniek | 2 | Ramp met de Columbia | De shuttle valt bij de terugkeer boven Texas uiteen; zeven doden. | Q580867 | Columbia disaster | The shuttle breaks up over Texas on its return; seven people die.
+2003 |  | techniek | 2 | Shenzhou 5 | Yang Liwei is de eerste mens die China zelf de ruimte in brengt. | Q378417 | Shenzhou 5 | Yang Liwei is the first person China itself sends into space.
+2004 | 2018 | techniek | 1 | Marswagen Opportunity | Gebouwd voor negentig dagen, rijdt bijna vijftien jaar rond op Mars. | Q193538 | Mars rover Opportunity | Built for ninety days, drives around on Mars for almost fifteen years.
 2006 |  | techniek | 3 | Drieklovendam | Stuwdam en meer in Volksrepubliek China | Q12514 | Three Gorges Dam | Hydroelectric dam that spans the Yangtze River by the town of Sandouping, China
 2007 |  | techniek | 3 | Smartphone | De iPhone komt uit. | Q621427 | Smartphone | The iPhone is released.
 2008 |  | techniek | 3 | Android | Besturingssysteem voor mobiele apparaten van Google | Q94 | Android | Operating system created by Google for use on mobile devices
 2012 |  | techniek | 2 | Higgs-deeltje | Ontdekt bij CERN. | Q402 | Higgs boson | Discovered at CERN.
 2012 |  | techniek | 2 | CRISPR | De 'genetische schaar' wordt beschreven. | Q17310682 | CRISPR | The 'genetic scissors' are described.
+2012 | nu | techniek | 2 | Marswagen Curiosity | Zoekt in een krater op Mars naar sporen van een leefbaar verleden. | Q48485 | Mars rover Curiosity | Searches a crater on Mars for traces of a habitable past.
+2014 |  | techniek | 2 | Rosetta en Philae | Eerste zachte landing op een komeet, door de Europese ruimtevaartorganisatie ESA. | Q48572 | Rosetta and Philae | First soft landing on a comet, by the European Space Agency ESA.
 2015 |  | techniek | 2 | Zwaartekrachtgolf | Fluctuatie in de kromming van de ruimtetijd | Q190035 | Gravitational wave | Propagating spacetime ripple
+2015 |  | techniek | 2 | New Horizons bij Pluto | Vliegt na negen jaar reizen als eerste sonde langs Pluto. | Q48461 | New Horizons at Pluto | After a journey of nine years, the first probe to fly past Pluto.
+2015 |  | techniek | 2 | Falcon 9 landt rechtop | SpaceX zet voor het eerst een raket na een ruimtevlucht weer heel op de grond; later worden ze hergebruikt. | Q21738197 | Falcon 9 lands upright | SpaceX lands a rocket in one piece after a space launch for the first time; later ones are reused.
+2018 | nu | techniek | 1 | Parker Solar Probe | Sonde die dichter bij de zon komt dan ooit iets voor haar. | Q899091 | Parker Solar Probe | Probe that gets closer to the Sun than anything before it.
+2019 |  | techniek | 1 | Chang'e 4 | Chinese sonde landt als eerste op de achterkant van de maan. | Q723045 | Chang'e 4 | Chinese probe is the first to land on the far side of the Moon.
 2021 |  | techniek | 2 | James Webb-telescoop | Gelanceerd op eerste kerstdag. | Q186447 | James Webb Space Telescope | Launched on Christmas Day.
+2021 | nu | techniek | 2 | Marswagen Perseverance | Verzamelt stenen op Mars; de helikopter Ingenuity maakt de eerste vlucht op een andere planeet. | Q87749354 | Mars rover Perseverance | Collects rocks on Mars; the helicopter Ingenuity makes the first flight on another planet.
+2021 | nu | techniek | 2 | Tiangong | Chinees ruimtestation, sinds 2022 vrijwel steeds bewoond. | Q5100935 | Tiangong | Chinese space station, almost continuously inhabited since 2022.
 2022 |  | techniek | 3 | ChatGPT | Generatieve AI breekt door bij het grote publiek. | Q115564437 | ChatGPT | Generative AI breaks through to the general public.
+2022 |  | techniek | 1 | DART botst op een planetoïde | NASA verandert expres de baan van een rotsblok in de ruimte, als oefening. | Q47482008 | DART hits an asteroid | NASA deliberately changes the orbit of a rock in space, as a rehearsal.
+2023 |  | techniek | 1 | Chandrayaan-3 | India landt als vierde land op de maan, het dichtst bij de zuidpool tot dan toe. | Q65049774 | Chandrayaan-3 | India is the fourth country to land on the Moon, the closest to the south pole until then.
+2026 |  | techniek | 3 | Artemis II | Vier astronauten vliegen om de maan, voor het eerst sinds 1972. | Q16947045 | Artemis II | Four astronauts fly around the Moon, for the first time since 1972.

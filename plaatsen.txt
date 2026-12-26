@@ -357,3 +357,89 @@ Karel de Grote | 50.78,6.08
 Xerxes I | 29.93,52.89
 Plinius de Oudere | 45.81,9.08
 Monty Python | 51.51,-0.13
+
+# ---- themapakketten Sport en Ruimtevaart (26 december 2026)
+Meso-Amerikaans balspel | 14.9,-92.2
+Nika-oproer | 41.01,28.98
+Eerste golfregels | 55.97,-3.17
+Regels van het honkbal | 40.71,-74.01
+Regels van het voetbal | 51.51,-0.12
+Eerste Wimbledon | 51.43,-0.21
+Judo | 35.7075,139.7536
+Basketbal | 42.1,-72.59
+Eerste WK schaatsen | 52.36,4.88
+Eerste Tour de France | 48.7,2.42
+FIFA | 48.86,2.35
+Eerste Olympische Winterspelen | 45.92,6.87
+Olympische Spelen in Amsterdam | 52.34,4.85
+Eerste WK voetbal | -34.89,-56.15
+Olympische Spelen in Berlijn | 52.51,13.24
+Eerste Formule 1-seizoen | 52.07,-1.02
+Mijl onder de vier minuten | 51.75,-1.24
+Eerste Europacup voetbal | 48.84,2.25
+Eerste Paralympische Spelen | 41.93,12.46
+Eerste Super Bowl | 34.01,-118.29
+Gebalde vuist op de Spelen | 19.33,-99.19
+Aanslag op de Spelen in München | 48.18,11.55
+Schaakmatch Fischer-Spasski | 64.14,-21.88
+Battle of the Sexes | 29.69,-95.41
+WK-finale Nederland-West-Duitsland | 48.17,11.55
+Boycot van de Spelen in Moskou | 55.72,37.56
+Heizeldrama | 50.9,4.33
+Nederland Europees kampioen voetbal | 48.17,11.55
+Hillsboroughramp | 53.41,-1.5
+Eerste WK voetbal voor vrouwen | 23.14,113.32
+Dream Team | 41.44,2.24
+WK rugby in Zuid-Afrika | -26.2,28.06
+Bosman-arrest | 49.61,6.14
+Laatste Elfstedentocht | 53.2,5.8
+WK voetbal in Zuid-Afrika | -26.23,27.98
+Dopingzaak Lance Armstrong | 30.27,-97.74
+Marathon onder de twee uur | 51.5,-0.13
+Anton Geesink | 52.09,5.12
+Joop Zoetemelk | 52.08,4.31
+Eerste raket op vloeibare brandstof | 42.22,-71.81
+V2-raket | 54.15,13.8
+Laika | 45.92,63.34
+Explorer 1 | 28.44,-80.57
+Loena 3 | 45.92,63.34
+Eerste mens in de ruimte | 45.92,63.34
+Telstar | 28.49,-80.58
+Eerste ruimtewandeling | 45.92,63.34
+Mariner 4 | 28.49,-80.55
+Brand in de Apollo 1 | 28.52,-80.56
+Sojoez | 45.92,63.34
+Apollo 8 | 28.61,-80.6
+Apollo 13 | 28.61,-80.6
+Venera 7 | 45.92,63.34
+Loenochod 1 | 45.92,63.34
+Saljoet 1 | 45.92,63.34
+Apollo 17 | 28.61,-80.6
+Skylab | 28.61,-80.6
+Astronomische Nederlandse Satelliet | 34.74,-120.57
+Apollo-Sojoez | 45.92,63.34
+Viking 1 | 28.56,-80.58
+Ariane-raket | 5.24,-52.77
+Spaceshuttle | 28.61,-80.6
+Wubbo Ockels in de ruimte | 28.61,-80.6
+Ramp met de Challenger | 28.61,-80.6
+Giotto bij de komeet Halley | 5.24,-52.77
+Hubble-telescoop | 28.61,-80.6
+Mars Pathfinder | 28.45,-80.53
+Cassini-Huygens | 28.49,-80.58
+Ramp met de Columbia | 32,-99
+Shenzhou 5 | 40.96,100.29
+Marswagen Opportunity | 28.49,-80.58
+Marswagen Curiosity | 28.58,-80.58
+Rosetta en Philae | 5.24,-52.77
+New Horizons bij Pluto | 28.58,-80.58
+Falcon 9 landt rechtop | 28.49,-80.54
+Parker Solar Probe | 28.58,-80.58
+Chang'e 4 | 28.25,102.03
+Marswagen Perseverance | 28.58,-80.58
+Tiangong | 19.61,110.95
+DART botst op een planetoïde | 34.63,-120.61
+Chandrayaan-3 | 13.72,80.23
+Artemis II | 28.61,-80.6
+Wubbo Ockels | 52.36,6.66
+Buzz Aldrin | 40.82,-74.23

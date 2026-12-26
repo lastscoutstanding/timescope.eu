@@ -1685,6 +1685,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1930 | 2002 | personen | 2 | Edsger Dijkstra | Nederlands wiskundige en informaticus met name gestructureerd programmeren | Q8556 | Edsger W. Dijkstra | Dutch computer scientist
 1930 | 1997 | personen | 2 | Mobutu Sese Seko | Dictator van Zaïre, nu Congo-Kinshasa. | Q164535 | Mobutu Sese Seko | Congolese politician and military officer, the first and only president of Zaire from 1971 to 1997
 1930 | 1978 | personen | 1 | Harvey Milk | Een van de eerste openlijk homoseksuele politici van de VS, vermoord in San Francisco. | Q17141 | Harvey Milk | American politician and gay rights activist
+1930 | nu | personen | 2 | Buzz Aldrin | Tweede mens op de maan, negentien minuten na Neil Armstrong. | Q2252 | Buzz Aldrin | Second person on the Moon, nineteen minutes after Neil Armstrong.
 1931 | nu | personen | 2 | Rupert Murdoch | Mediamagnaat achter onder meer Fox News en The Times. | Q53944 | Rupert Murdoch | American businessman
 1931 | 2022 | personen | 2 | Michail Gorbatsjov | Laatste leider van de Sovjet-Unie, bekend van glasnost en perestrojka. | Q30487 | Mikhail Gorbachev | Leader of the Soviet Union from 1985 to 1991
 1931 | 2021 | personen | 2 | Desmond Tutu | Politicus en geestelijke, Anglicaans aartsbisschop uit Zuid-Afrika | Q43033 | Desmond Tutu | South African churchman, politician, archbishop, Nobel Prize winner
@@ -1718,6 +1719,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1934 | 2025 | personen | 2 | Jane Goodall | Britse etholoog en milieuactiviste | Q184746 | Jane Goodall | English primatologist and anthropologist
 1934 | 1996 | personen | 2 | Carl Sagan | Amerikaans astronoom, bekend van de televisieserie Cosmos. | Q410 | Carl Sagan | American astrophysicist, cosmologist and author
 1934 | 1968 | personen | 2 | Joeri Gagarin | Eerste mens in de ruimte. | Q7327 | Yuri Gagarin | Soviet pilot and cosmonaut, first human in space
+1934 | 2010 | personen | 1 | Anton Geesink | Judoka uit Utrecht die als eerste niet-Japanner wereldkampioen werd; won goud in Tokio in 1964. | Q536992 | Anton Geesink | Dutch judoka, first non-Japanese world champion; won gold in Tokyo in 1964.
 1935 | nu | personen | 2 | Julie Andrews | Actrice uit Mary Poppins en The Sound of Music. | Q161819 | Julie Andrews | British actress, singer and author
 1935 | nu | personen | 1 | Fairuz | Libanese zangeres, een van de beroemdste stemmen van de Arabische wereld. | Q3247658 | Fairuz | Lebanese singer and actress
 1935 | nu | personen | 2 | Woody Allen | Regisseur van Annie Hall en Manhattan. | Q25089 | Woody Allen | American filmmaker, actor and comedian
@@ -1803,6 +1805,8 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1946 | nu | personen | 3 | George W. Bush | 43e president van de Verenigde Staten | Q207 | George W. Bush | 43rd President of the United States (2001–2009)
 1946 | 2025 | personen | 2 | David Lynch | Regisseur van Twin Peaks en Mulholland Drive. | Q2071 | David Lynch | American filmmaker
 1946 | 1977 | personen | 1 | Steve Biko | Zuid-Afrikaans anti-apartheidsactivist in Zuid-Afrika | Q214473 | Steve Biko | South African anti-apartheid activist
+1946 | nu | personen | 1 | Joop Zoetemelk | Wielrenner die in 1980 de Tour de France won en zestien keer de finish haalde. | Q320010 | Joop Zoetemelk | Dutch cyclist who won the 1980 Tour de France and finished the race sixteen times.
+1946 | 2014 | personen | 1 | Wubbo Ockels | Natuurkundige en eerste Nederlander in de ruimte; later pleitbezorger van duurzame energie. | Q944386 | Wubbo Ockels | Physicist and first Dutch citizen in space; later an advocate of sustainable energy.
 1947 | nu | personen | 2 | Stephen King | Schrijver van griezelverhalen als The Shining en It. | Q39829 | Stephen King | American novelist and writer
 1947 | nu | personen | 2 | Salman Rushdie | Schrijver van Midnight's Children; bedreigd met de dood om The Satanic Verses. | Q44306 | Salman Rushdie | Indian-born English and American novelist
 1947 | nu | personen | 2 | Arnold Schwarzenegger | Bodybuilder, ster van The Terminator en gouverneur van Californië. | Q2685 | Arnold Schwarzenegger | Austrian and American actor, bodybuilder, and politician
