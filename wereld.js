@@ -104,6 +104,7 @@
         let borders = saved.grenzen !== false, showItems = saved.items !== false, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
         const TEMPOS = [0.5, 1, 2, 4], bar = $('#w-speler');
+        let head = null, headS = 0;          // headline while playing: { it, at }, and the place it belongs to
         let player = null, tempo = TEMPOS.includes(saved.tempo) ? saved.tempo : 1;     // player: null, or { from, wasOpen }
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
         const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole, tempo });
@@ -367,7 +368,7 @@
             const g = m.c.getContext('2d');
             g.setTransform(r, 0, 0, r, 0, 0);
             g.fillStyle = c('--zee'); g.fillRect(0, 0, w, h);
-            const focus = host.hover() || host.selected(), picks = host.picks(), fe = focus && hasPlace.get(focus);
+            const news = head && !mo.bare && head.it, focus = host.hover() || host.selected() || news, picks = host.picks(), fe = focus && hasPlace.get(focus);
             const mine = new Set();     // realms of the item in focus
             if (focus) for (const s of mo.realms) if (realmItem(s) === focus) mine.add(s);
             if (realm && mo.realms.includes(realm)) mine.add(realm);
@@ -437,6 +438,7 @@
                 g.fillStyle = colour; g.fillText(s, x, y);
             };
             if (framed) taken.push({ x0: 0, x1: 250, y0: 0, y1: 42 }, { x0: w - 50, x1: w, y0: 0, y1: 42 }, { x0: 0, x1: mo.note ? 230 : 0, y0: h - 30, y1: h });
+            if (framed && player && !$('#w-titel').hidden) { const b = $('#w-titel'); taken.push({ x0: 0, x1: b.offsetLeft + $('#sp-jaar').offsetWidth + 8, y0: b.offsetTop, y1: h }); }
             const free = (b, q) => b.x0 > 2 && b.x1 < w - 4 && b.y0 > 2 && b.y1 < h - 2 && !taken.some((o) => (!q || o.q !== q) && o.x0 < b.x1 && o.x1 > b.x0 && o.y0 < b.y1 && o.y1 > b.y0);
             // Names get their place first, whatever has the focus: pointing at a dot never moves a name.
             const labels = [], names = new Set();
@@ -463,10 +465,11 @@
             }
             // The item in focus gets a bolder name on the side where it already was; names under it step aside.
             const fp = fe && host.shown(focus) && spot(fe, mo);
+            const focusFont = `600 ${focus === news ? 15 : 12}px ${FONT}`;
             let fb = null;
             if (fp) {
                 const [x, y] = toPx(m, fp), s = host.name(focus), own = labels.find((l) => l.it === focus);
-                g.font = `600 12px ${FONT}`;
+                g.font = focusFont;
                 const tw = g.measureText(s).width, box = (left) => { const x0 = left ? x - 15 - tw : x + 15; return { x0, x1: x0 + tw, y0: y - 8, y1: y + 8 }; };
                 const dot = dots.find((d) => d.it === focus);
                 const left = own ? own.left : free(box(false), dot) ? false : free(box(true), dot) ? true : x + 15 + tw > w;
@@ -481,7 +484,10 @@
                 const { x, y } = fb;
                 g.beginPath(); g.arc(x, y, 5, 0, 7); g.fillStyle = host.colour(focus.laag); g.fill();
                 g.beginPath(); g.arc(x, y, 9.5, 0, 7); g.strokeStyle = c('--selectie'); g.lineWidth = 1.3; g.stroke();
-                text(fb.x0, y, fb.s, `600 12px ${FONT}`, c('--tekst'));
+                // A headline comes in with a ring that spreads out once.
+                const f = focus === news && playing && !still.matches ? (performance.now() - head.at) / 900 : 1;
+                if (f < 1) { g.globalAlpha = 1 - Math.max(0, f); g.beginPath(); g.arc(x, y, 9.5 + 34 * Math.max(0, f), 0, 7); g.strokeStyle = host.colour(focus.laag); g.lineWidth = 2.5; g.stroke(); g.globalAlpha = 1; }
+                text(fb.x0, y, fb.s, focusFont, c('--tekst'));
             }
             return dots;
         }
@@ -569,7 +575,7 @@
             if (region !== before) host.regionChanged();
             const cur = current();
             now.bare = !showItems;       // without the items of the time line: room for the names of the realms
-            const focus = host.hover(), list = now.bare ? [] : cur.map((o) => o.e).filter(Boolean);
+            const focus = host.hover() || (head && !now.bare && head.it), list = now.bare ? [] : cur.map((o) => o.e).filter(Boolean);
             if (focus && hasPlace.has(focus) && !list.includes(hasPlace.get(focus))) list.push(hasPlace.get(focus));
             groups = draw(main, list, now, true);
             if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && (o.e || !isPeriod(o.it)) && inView(o, now)).map((o) => o.it));
@@ -833,6 +839,29 @@
             ref = Math.max(0.005, Math.min(0.995, T.axis(v.a, v.b).frac(Math.log10(t))));
             put = { a: v.a, b: v.b, ref, t };
         }
+        // Headlines: what begins while playing lights up on the map and stands under the large year (only there
+        // when the items are off the map), one at a time. The weightiest beginnings choose their moment first;
+        // the others fill the gaps between them.
+        const KOP_RUIMTE = 2.4, KOP_MAX = 3.6;       // seconds between two headlines; seconds on show at most
+        const NO_NEWS = new Set(['personen', 'periode', 'tijdvak']);
+        let plan = [], planned = 0;
+        function planNews() {
+            const all = [], room = KOP_RUIMTE * tempo;
+            for (const it of host.items()) {
+                if (it.eigen || NO_NEWS.has(it.laag) || it.belang < 2 || !host.known(it)) continue;
+                const e = hasPlace.get(it);
+                if (!zoomed() || inView({ it, e }, now)) all.push({ it, s: T.playSeconds(Math.pow(10, it.uS)), score: it.belang + (e ? 0.5 : 0) });
+            }
+            plan = [];
+            for (const n of all.sort((p, q) => q.score - p.score)) if (!plan.some((o) => Math.abs(o.s - n.s) < room)) plan.push(n);
+        }
+        // The moment went from s0 to s (seconds of playing still to go).
+        function news(s0, s, clock) {
+            if (!planned || clock - planned > 1000) { planned = clock; planNews(); }      // layers, theme, map or pace may have changed
+            const n = plan.find((o) => o.s < s0 && o.s >= s);
+            if (n) head = { it: n.it, at: clock };
+            else if (head && clock - head.at > KOP_MAX * 1000) head = null;
+        }
         function play() {
             if (!player || !data) return;
             let t = playT(), last = performance.now();
@@ -841,15 +870,17 @@
             // From the view as it is, gliding to the one that goes with the pace.
             const v = host.view();
             let wide = Math.pow(10, v.a) - Math.pow(10, v.b), f = Math.max(0, Math.min(1, (Math.pow(10, v.a) - t) / wide)), s = T.playSeconds(t);
-            menu('#sp-starts', false);
+            menu('#sp-starts', false); head = null; planned = 0;
             const run = playing = {};      // truthy; a next run replaces it
             label(); host.select(null); showCard(null);
             const step = (clock) => {
                 if (playing !== run) return;
                 const dt = Math.min(0.1, Math.max(0, clock - last) / 1000), ease = 1 - Math.exp(-dt / 0.5); last = clock;
+                const s0 = s;
                 s = Math.max(0, s - dt * tempo); t = T.playMoment(s);
                 wide *= Math.pow(viewWidth(t) / wide, ease); f += (0.5 - f) * ease;
-                putAt(t, wide, f);
+                putAt(t, wide, f); headS = s;
+                news(s0, s, clock);
                 if (!s) { stop(); return; }
                 requestAnimationFrame(step);
             };
@@ -874,12 +905,12 @@
             if (!data) { player = null; return; }
             const t = playT();
             player.from = T.playSeconds(t) < EINDE ? T.T_MIN : t;
-            bar.hidden = false; werk.classList.add('speelt'); document.body.classList.add('speelstand'); listLast = 0;
+            bar.hidden = false; $('#w-titel').hidden = false; werk.classList.add('speelt'); document.body.classList.add('speelstand'); listLast = 0;
             render(); play();
         }
         function closePlayer() {
             const { wasOpen } = player;
-            stop(); player = null; bar.hidden = true; werk.classList.remove('speelt'); document.body.classList.remove('speelstand'); menu('#sp-starts', false);
+            stop(); player = head = null; bar.hidden = true; $('#w-titel').hidden = true; werk.classList.remove('speelt'); document.body.classList.remove('speelstand'); menu('#sp-starts', false);
             if (ref > 0.9) ref = 0.5;      // the line went on to the present: back to the middle
             listLast = 0;
             if (wasOpen) host.changed(); else setOpen(false);
@@ -889,7 +920,12 @@
             let all = T.playSeconds(player.from);
             if (s > all) { player.from = t; all = s; }           // moved to before the beginning
             const slider = $('#sp-schuif'), done = all ? 1 - s / all : 1;
+            // Paused, the headline stays to be read and clicked, until the line moves.
+            if (head && !playing && Math.abs(s - headS) > 0.05) head = null;
+            const kop = $('#sp-kop');
             $('#sp-jaar').textContent = now.label;
+            if (head) { kop.querySelector('span').textContent = host.name(head.it); kop.style.setProperty('--stip', host.colour(head.it.laag)); }
+            kop.classList.toggle('aan', !!head); kop.disabled = !head;
             $('#sp-van').textContent = `${all < EINDE ? x.spKies : x.spVan(yearLabel(player.from))} ▾`;
             slider.value = String(Math.round(done * 1000)); slider.disabled = all < EINDE;
             slider.setAttribute('aria-valuetext', now.label);
@@ -898,6 +934,7 @@
         function yearLabel(t) { const h = Math.floor(T.NOW - t); return t > 1.37e10 ? host.t().spOerknal : t > 12000 ? T.formatAgo(t) : T.formatYear(h < 1 ? h - 1 : h); }
         const startT = (y) => (y === 'oerknal' ? 1.38e10 : T.NOW - (y < 0 ? y + 1 : y) - 0.01);
         $('#sp-speel').addEventListener('click', () => (playing ? stop() : play()));
+        $('#sp-kop').addEventListener('click', () => { if (head) { const { it } = head; stop(); host.select(it); } });
         $('#sp-sluit').addEventListener('click', closePlayer);
         $('#sp-tempo').addEventListener('click', () => { tempo = TEMPOS[(TEMPOS.indexOf(tempo) + 1) % TEMPOS.length]; label(); store(); });
         $('#sp-schuif').addEventListener('input', (e) => { stop(); putAt(T.playMoment(T.playSeconds(player.from) * (1 - e.target.value / 1000))); });

@@ -274,18 +274,26 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 .w-speler { position: relative; flex: none; display: flex; align-items: center; gap: 12px; padding: 7px 12px; }
 .w-speler[hidden], .werk.speelt #w-naast, .werk.speelt #w-alles, .werk.speelt #w-lijst-dicht { display: none; }
 .sp-speel { flex: none; width: 36px; height: 36px; padding: 0; border-radius: 50%; font-size: 13px; line-height: 1; cursor: pointer; }
-.sp-jaar { min-width: 5.2em; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* The year large on the map, with the headline under it. */
+.w-titel { position: absolute; left: 16px; bottom: 30px; max-width: 46%; pointer-events: none; }
+.w-titel[hidden] { display: none; }
+.sp-jaar { display: block; width: max-content; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 64px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sp-kop { display: flex; align-items: center; gap: 8px; min-height: 26px; padding: 0; border: 0; background: none; font-size: 17px; font-weight: 600; text-align: left; opacity: 0; transition: opacity 0.3s; }
+.sp-kop.aan { opacity: 1; pointer-events: auto; cursor: pointer; }
 .w-speler .chip { flex: none; }
 #sp-tempo { min-width: 44px; justify-content: center; font-variant-numeric: tabular-nums; }
 .sp-tot { font-size: 13px; }
 #sp-schuif { flex: 1; width: 0; min-width: 60px; height: 24px; margin: 0; cursor: pointer; }
-#sp-starts { top: auto; bottom: calc(100% + 4px); left: 150px; max-height: 60vh; }
+#sp-starts { top: auto; bottom: calc(100% + 4px); left: 54px; max-height: 60vh; }
 /* While the player is open the title and the foot make room for the map. */
 .speelstand > header, .speelstand > .voet { display: none; }
 .speelstand > .balk { padding-top: 8px; }
 @media (max-width: 700px) {
     .w-speler { flex-wrap: wrap; gap: 6px 10px; padding: 6px 10px; }
-    .sp-jaar { flex: 1; font-size: 22px; }
+    .w-titel { left: 12px; bottom: 26px; max-width: 70%; }
+    .sp-jaar { font-size: 34px; }
+    .sp-kop { font-size: 14px; }
+    #sp-van { margin-left: auto; }
     #sp-schuif { order: 1; flex: 1 1 70%; }
     .sp-tot { order: 2; }
     #sp-starts { left: auto; right: 10px; }

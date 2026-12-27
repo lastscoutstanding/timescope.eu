@@ -2351,6 +2351,7 @@
             view: () => view, items: () => items, name: nm, colour: (id) => col.laag[id],
             date: (it) => itemRange(it),
             shown: (it) => it.uS >= view.b && it.uE <= view.a && (inThema(it) || isPicked(it)) && (picks.length && selOnly ? isPicked(it) : !hidden.has(it.laag) || isPicked(it)),
+            known: (it) => inThema(it) && !hidden.has(it.laag) && !(picks.length && selOnly && !isPicked(it)),
             selected: () => selected, select: (it) => { if (it !== selected) showInfo(it); }, picks: () => picks,
             hover: () => hover, setHover: (it) => { if (it !== hover) { hover = it; changed(); } },
             regionChanged: () => { regional = {}; changed(); },

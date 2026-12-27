@@ -66,6 +66,10 @@
                 <button id="w-kant" type="button" data-t="wKant">Kaart links of rechts</button>
                 <button id="w-bronnen" type="button" data-t="wBronnen">Bronnen</button>
             </div>
+            <div id="w-titel" class="w-titel" hidden>
+                <output id="sp-jaar" class="sp-jaar" aria-live="off"></output>
+                <button id="sp-kop" type="button" class="sp-kop" disabled><i class="stip" aria-hidden="true"></i><span></span></button>
+            </div>
             <p id="w-bron" class="w-bron"></p>
             <p id="w-melding" class="melding" hidden></p>
         </div>
@@ -80,7 +84,6 @@
     <div id="deler" class="deler" role="separator" aria-orientation="horizontal" tabindex="0" hidden aria-label="Verhouding tussen kaart en tijdlijn" data-t-aria-label="wDeler" data-t-title="wDelerTitel"></div>
     <div id="w-speler" class="w-speler" role="group" aria-label="Afspelen" data-t-aria-label="wSpeel" hidden>
         <button id="sp-speel" type="button" class="sp-speel" aria-label="Afspelen">▶</button>
-        <output id="sp-jaar" class="sp-jaar" aria-live="off"></output>
         <button id="sp-van" type="button" class="chip" aria-expanded="false" data-t-title="spBegin"></button>
         <input id="sp-schuif" type="range" min="0" max="1000" value="0" aria-label="Plek in de tijd" data-t-aria-label="spSchuif">
         <span class="sp-tot" data-t="spNu">nu</span>
