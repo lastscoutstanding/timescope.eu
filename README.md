@@ -321,6 +321,11 @@ python3 _kandidaten/kandidaten.py History --max 0     # alle kandidaten, niet al
   dus GitHub Pages publiceert hem niet.
 - Wikipedia en Wikidata remmen af bij veel verzoeken (HTTP 429); het script wacht dan vanzelf.
 
+## Rechten
+
+© 2026 Bas Krom, alle rechten voorbehouden; zie `LICENSE`. Materiaal van anderen (Wikipedia, Wikidata, Cliopatria,
+PaleoMAP, Natural Earth) houdt zijn eigen licentie. Een nieuwe bron ook in `LICENSE` zetten.
+
 ## Ideeën voor later
 
 - Kaartlaag: wereldkaart met tijdschuif (OpenHistoricalMap voor grenzen).

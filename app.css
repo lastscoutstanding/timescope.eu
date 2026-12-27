@@ -183,6 +183,7 @@ button { font: inherit; cursor: pointer; }
 .voet-tips, .voet-as { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .voet-tips { flex: none; max-width: 50%; }
 .voet-aantal { margin-left: auto; flex: none; }
+.voet-recht { flex: none; white-space: pre; }
 kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 
 @media (max-width: 700px) {
@@ -195,6 +196,7 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
     .schaal { display: none; }   /* "vrijwel lineair": no room next to the jumps */
     .voet { padding: 5px 12px 7px; gap: 12px; }
     .voet-tips { display: none; }   /* keyboard tips, no keyboard */
+    .voet-recht-lang { display: none; }
     /* iOS Safari zooms into a field with text under 16px and does not zoom back. */
     #zoek { font-size: 16px; }
     /* Small screens: the info panel and the comparison card would cover the whole map. */
