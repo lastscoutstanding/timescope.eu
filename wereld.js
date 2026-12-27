@@ -185,10 +185,19 @@
 
         // ------------------------------------------------------------ the reference moment
         let lastRealms = [], lastPast = null;
+        // In deep time the numbers race by while playing: a new one a few times per second is enough to read.
+        const REST = 220;      // milliseconds
+        let ago = { at: 0, s: '' };
+        function agoLabel(t) {
+            if (!player) return T.formatAgo(t);
+            const clock = performance.now();
+            if (!playing || ago.run !== playing || clock - ago.at >= REST) ago = { run: playing, at: clock, s: T.formatRunning(t) };
+            return ago.s;
+        }
         function moment() {
             const v = host.view(), t = Math.pow(10, T.axis(v.a, v.b).uAt(ref));
             const h = Math.floor(T.NOW - t), year = h < 1 ? h - 1 : h, x = host.t();
-            const m = { t, year, label: t > 12000 ? T.formatAgo(t) : T.formatYear(year), deep: t > DEEP, realms: [], note: '' };
+            const m = { t, year, label: t > 12000 ? agoLabel(t) : T.formatYear(year), deep: t > DEEP, realms: [], note: '' };
             if (!data) return m;
             if (t > DEEPEST) m.note = x.wTeVer;
             else if (m.deep) {
@@ -886,7 +895,7 @@
             };
             requestAnimationFrame(step);
         }
-        function stop() { if (playing) { playing = false; label(); } }
+        function stop() { if (playing) { playing = false; label(); update(); } }
         // Begin at t: the bar runs from there to now.
         function begins(t) { stop(); player.from = t; putAt(t); play(); }
         // To the next or previous round year; how round depends on the pace.

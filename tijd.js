@@ -39,11 +39,12 @@
         },
     };
     let W = WORDS.nl;
-    let fmt3, fmtInt;
+    let fmt3, fmtInt, fmtOne;
     function setLang(lang) {
         W = WORDS[lang] || WORDS.nl;
         fmt3 = new Intl.NumberFormat(W.locale, { maximumSignificantDigits: 3 });
         fmtInt = new Intl.NumberFormat(W.locale, { maximumFractionDigits: 0 });
+        fmtOne = new Intl.NumberFormat(W.locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     }
     setLang('nl');
 
@@ -62,6 +63,14 @@
         if (t >= 1e6) return `${fmt3.format(t / 1e6)} ${W.agoM}`;
         if (t >= 1) return `${fmt3.format(t)} ${W.agoY}`;
         return `${Math.max(1, Math.round(t * 365))} ${W.agoD}`;
+    }
+
+    // The same for a moment that runs: a fixed number of decimals, so the text keeps its shape.
+    function formatRunning(t) {
+        if (t >= 1e9) return `${fmtOne.format(t / 1e9)} ${W.agoBn}`;
+        if (t >= 9.95e6) return `${fmtInt.format(t / 1e6)} ${W.agoM}`;
+        if (t >= 1e6) return `${fmtOne.format(t / 1e6)} ${W.agoM}`;
+        return formatAgo(t);
     }
 
     // Label for a parsed date token, in the current language.
@@ -668,7 +677,7 @@
         axis, zoomView, dragView, fitView, niceStep,
         pace, playSeconds, playMoment,
         compare, formatSpan,
-        formatYear, formatAgo, label, agoYears, normalize, slug, setLang,
+        formatYear, formatAgo, formatRunning, label, agoYears, normalize, slug, setLang,
         parseGedcomDate, gedcomToken, formatDate, parseGedcom, relatives, kinship, familyItems,
     };
 })(typeof window !== 'undefined' ? window : globalThis);
