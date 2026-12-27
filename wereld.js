@@ -805,19 +805,38 @@
         $('#w-paneel-sluit').addEventListener('click', () => { realm = null; host.setHover(null); showCard(null); });
         $('#w-speel').addEventListener('click', () => (playing ? stop() : play()));
 
-        // Play: time slides past the reference line, a fifth of the view per second.
+        // Play: time slides past the reference line, a fifth of the view per second. Once the time line
+        // reaches the present, the line itself goes on to the right at the same pace, up to now.
+        let went = null;           // the line went on by itself: from where, and to where (void once it is moved otherwise)
         function play() {
-            const v = host.view();
-            let old = Math.pow(10, v.a), wide = Math.max(20, old - Math.pow(10, v.b)), last = performance.now();
-            if (old - wide < 1) { wide = Math.min(wide, 600); old = Math.max(wide, 1200); }    // already at the present: from about 800 on
+            const v = host.view(), lineT = () => { const q = host.view(); return Math.pow(10, T.axis(q.a, q.b).uAt(ref)); };
+            let old = Math.pow(10, v.a), wide = Math.max(20, old - Math.pow(10, v.b)), last = performance.now(), t = null;
+            if (old - wide < 1) {
+                if (lineT() > wide * 0.05) t = lineT();        // the line still has a way to go
+                else {                                         // all at the present: from about 800 on
+                    if (went && went.to === ref) ref = went.from;
+                    wide = Math.min(wide, 600); old = Math.max(wide, 1200);
+                }
+            }
             playing = true; label(); host.select(null); showCard(null);
-            const step = (t) => {
+            const step = (clock) => {
                 if (!playing) return;
-                old -= wide * 0.2 * Math.min(0.1, Math.max(0, t - last) / 1000); last = t;
-                const end = old - wide <= T.T_MIN;
-                if (end) old = wide + T.T_MIN;
-                host.setView({ a: Math.log10(old), b: Math.log10(Math.max(T.T_MIN, old - wide)) });
-                if (end) stop(); else requestAnimationFrame(step);
+                const years = wide * 0.2 * Math.min(0.1, Math.max(0, clock - last) / 1000); last = clock;
+                if (t === null) {
+                    old -= years;
+                    const end = old - wide <= T.T_MIN;
+                    if (end) old = wide + T.T_MIN;
+                    host.setView({ a: Math.log10(old), b: Math.log10(Math.max(T.T_MIN, old - wide)) });
+                    if (end) t = lineT();
+                } else {
+                    const from = went && went.to === ref ? went.from : ref;
+                    t -= years;
+                    const q = host.view(), f = t > T.T_MIN ? T.axis(q.a, q.b).frac(Math.log10(t)) : 1;
+                    ref = Math.max(ref, Math.min(0.995, f)); went = { from, to: ref };
+                    host.changed();
+                    if (ref >= 0.995) { stop(); return; }
+                }
+                requestAnimationFrame(step);
             };
             requestAnimationFrame(step);
         }
