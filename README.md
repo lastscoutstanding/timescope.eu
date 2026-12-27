@@ -323,7 +323,7 @@ python3 _kandidaten/kandidaten.py History --max 0     # alle kandidaten, niet al
 
 ## Rechten
 
-© 2026 Bas Krom, alle rechten voorbehouden; zie `LICENSE`. Materiaal van anderen (Wikipedia, Wikidata, Cliopatria,
+© 2026 timescope.eu, alle rechten voorbehouden; zie `LICENSE`. Materiaal van anderen (Wikipedia, Wikidata, Cliopatria,
 PaleoMAP, Natural Earth) houdt zijn eigen licentie. Een nieuwe bron ook in `LICENSE` zetten.
 
 ## Ideeën voor later
