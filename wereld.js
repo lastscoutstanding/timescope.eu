@@ -947,6 +947,12 @@
         $('#sp-sluit').addEventListener('click', closePlayer);
         $('#sp-tempo').addEventListener('click', () => { tempo = TEMPOS[(TEMPOS.indexOf(tempo) + 1) % TEMPOS.length]; label(); store(); });
         $('#sp-schuif').addEventListener('input', (e) => { stop(); putAt(T.playMoment(T.playSeconds(player.from) * (1 - e.target.value / 1000))); });
+        // Moved with the mouse or a finger, the slider gives up the focus: otherwise the space bar or an arrow
+        // draws a focus ring around it. Reached with Tab it keeps it.
+        $('#sp-schuif').addEventListener('pointerdown', (e) => {
+            const slider = e.currentTarget, done = () => { removeEventListener('pointerup', done); removeEventListener('pointercancel', done); setTimeout(() => slider.blur()); };
+            addEventListener('pointerup', done); addEventListener('pointercancel', done);
+        });
         function label() {
             for (const id of ['#w-speel', '#sp-speel']) { $(id).textContent = playing ? '❚❚' : '▶'; $(id).setAttribute('aria-label', playing ? host.t().wPauze : host.t().wSpeel); }
             $('#sp-tempo').textContent = tempo === 0.5 ? '½×' : `${tempo}×`;
