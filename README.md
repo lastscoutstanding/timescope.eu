@@ -70,10 +70,11 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 ## Wereldkaart
 
 - Knop "Wereldkaart"; bij het eerste bezoek dicht, daarna onthoudt `tk.kaart` (localStorage) open/dicht, de
-  indeling (staand of liggend), verhouding per indeling, links/rechts, grenzen, "Tijdlijn volgt kaart", lijst open/dicht en "Hele tijdvak". Pas bij openen wordt kaartdata geladen.
+  indeling (staand of liggend), verhouding per indeling, links/rechts, grenzen, tijdlijnitems, "Tijdlijn volgt kaart", lijst open/dicht en "Hele tijdvak". Pas bij openen wordt kaartdata geladen.
 - De dunne verticale lijn op de tijdlijn is het peiljaar: de kaart toont dat moment. Hij staat op een vaste plek
   (fractie van de breedte) en is te verslepen aan zijn jaartal; de tijd schuift eronderdoor. Een gekozen item
   haalt de lijn naar zijn eigen tijd. De afspeelknop zit in het jaartal; afspelen schuift de tijdlijn onder de lijn door.
+  Is de tijdlijn bij nu, dan loopt de lijn zelf in hetzelfde tempo door naar rechts, tot nu.
 - Op de kaart staat alleen wat rond het peiljaar speelt (`BAND`: 3% van de tijdlijn aan elke kant), van lagen die
   aan staan. "Hele tijdvak" toont alles wat op de tijdlijn in beeld is; uitgezoomd dan alleen personen met belang 4 of 5.
 - De 25 belangrijkste in beeld (12 op een smal scherm) zijn een stip met naam, als daar plek voor is; de rest is een
@@ -84,7 +85,10 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   een historische periode telt mee zodra haar ruwe gebied (cirkels in `plaatsen.txt`) het beeld raakt, en een periode
   zonder plek geldt overal. Perioden met een plek staan ook in de lijst "In deze tijd".
 - Grenzen: per jaar, 3400 v.Chr. tot 2024, uit `kaart/grenzen/<beginjaar>.txt`; één bestand per tijdvak wordt geladen.
-  Een rijk hoort bij een item via het Wikidata-ID of `gebied` in `plaatsen.txt`.
+  Een rijk hoort bij een item via het Wikidata-ID of `gebied` in `plaatsen.txt`. Lukt laden niet, dan probeert de kaart het nog vier keer.
+- Onder ⋯ staan "Grenzen" en "Tijdlijnitems", los van elkaar. Zonder tijdlijnitems geen bolletjes (alleen het gekozen of
+  aangewezen item) en meer landsnamen (`realmNames`): groter naarmate het rijk breder is, zo nodig over twee regels; een naam
+  die er staat houdt voorrang en vervaagt of schuift rustig mee bij het afspelen. Aanwijzen met de muis toont altijd de naam.
 - Vanaf 3 miljoen jaar terug: kustlijnen van toen (tot 545 miljoen jaar), en vindplaatsen die met het continent
   meeschuiven (`kaart/oer-plekken.txt`). Tussen 3 miljoen jaar en nu altijd de kust van nu; ijstijdkusten ontbreken.
 - Twee indelingen vanaf 900 px breed, te kiezen onder ⋯ ("Kaart naast de tijdlijn"). Staand (standaard): kaart met de lijst
