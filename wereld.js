@@ -162,7 +162,12 @@
                         return { n, q, w, area: Number(area), spans: spans.split(',').map((s) => s.split(':').map(Number)), d };
                     }).sort((p, q) => q.area - p.area);
                     update();
-                }).catch((err) => { console.warn(`Tijdkaart: ${err.message}`); e.list = []; });
+                }).catch((err) => {
+                    console.warn(`Tijdkaart: ${err.message}`);
+                    e.missed = (e.missed || 0) + 1;
+                    if (e.missed > 4) e.list = [];       // give up; before that: again after a while
+                    else setTimeout(() => { e.busy = null; update(); }, 2000 * e.missed);
+                });
             }
             return data.eras[i];
         }
