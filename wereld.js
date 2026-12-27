@@ -14,6 +14,7 @@
     const DEEP = 3e6;        // years ago: from here the past coastlines
     const DEEPEST = 545e6;   // no map before this
     const STAND_NAAST = 0.4; // default share of the map in the width, beside the time line
+    const TWEE_KOLOMMEN = 616; // px: from this width the list below the map has two columns (2 x 270 + gaps, see .w-rijen)
     const STAND = 0.46;      // default share of the map in the height
     const ZIJ_MIN = 900;     // px: from this width there is a side panel
     const LIST_MAX = 80;     // items listed at most
@@ -99,7 +100,7 @@
         const saved = host.load('tk.kaart', null) || {};
         let open = !!saved.open, share = saved.deel > 0.1 && saved.deel < 0.95 ? saved.deel : STAND, right = saved.kant === 'rechts';
         // Upright: the map beside the time line (wide screens). Otherwise above it. Each has its own share.
-        let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 ? saved.deelStaand : STAND_NAAST;
+        let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 && saved.deelStaand !== STAND_NAAST ? saved.deelStaand : null;   // null: the default
         let borders = saved.grenzen !== false, showItems = saved.items !== false, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
@@ -493,7 +494,9 @@
             if (b.nextElementSibling !== next) next.before(b);
         }
         const isTall = () => tall && werk.clientWidth >= ZIJ_MIN;
-        const columnWidth = (W) => Math.round(Math.max(340, Math.min(W - 380, shareTall * W)));
+        // By default wide enough for two columns in the list, as long as the time line keeps half the width.
+        const tallShare = (W) => shareTall ?? (TWEE_KOLOMMEN <= W / 2 ? Math.max(STAND_NAAST, TWEE_KOLOMMEN / W) : STAND_NAAST);
+        const columnWidth = (W) => Math.round(Math.max(340, Math.min(W - 380, tallShare(W) * W)));
         // Map on top in its own shape, the list or the panels below it, over the full height beside the time line.
         function layoutTall() {
             const W = werk.clientWidth - 13, H = werk.clientHeight, col = columnWidth(W);
@@ -758,10 +761,10 @@
             if (close) { share = was; shareTall = wasTall; setOpen(false); } else store();
         };
         divider.addEventListener('pointerup', dropped); divider.addEventListener('pointercancel', dropped);
-        divider.addEventListener('dblclick', () => { if (isTall()) shareTall = STAND_NAAST; else share = STAND; store(); update(); });
+        divider.addEventListener('dblclick', () => { if (isTall()) shareTall = null; else share = STAND; store(); update(); });
         divider.addEventListener('keydown', (e) => {
             const s = isTall() && { ArrowLeft: -0.04, ArrowRight: 0.04 }[e.key];
-            if (s) { e.preventDefault(); e.stopPropagation(); shareTall = Math.max(0.25, Math.min(0.75, shareTall + (right ? -s : s))); store(); update(); return; }
+            if (s) { e.preventDefault(); e.stopPropagation(); shareTall = Math.max(0.25, Math.min(0.75, tallShare(werk.clientWidth - 13) + (right ? -s : s))); store(); update(); return; }
             if (isTall()) return;
             const d = { ArrowUp: -0.04, ArrowDown: 0.04 }[e.key];
             if (!d) return;

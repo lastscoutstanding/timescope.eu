@@ -93,6 +93,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   meeschuiven (`kaart/oer-plekken.txt`). Tussen 3 miljoen jaar en nu altijd de kust van nu; ijstijdkusten ontbreken.
 - Twee indelingen vanaf 900 px breed, te kiezen onder ⋯ ("Kaart naast de tijdlijn"). Staand (standaard): kaart met de lijst
   eronder in een kolom, de tijdlijn ernaast over de volle hoogte; de scheiding maakt de kaart groter en de lijst lager.
+  Standaard 40% van de breedte, of zoveel meer als nodig is voor twee kolommen in de lijst (616 px), mits de tijdlijn minstens de helft houdt:
+  vanaf een venster van zo'n 1245 px. Dubbelklik op de scheiding = terug naar de standaard.
   Liggend: kaart en lijst boven de tijdlijn. Smaller dan 900 px altijd liggend.
 - "Regio" springt naar een werelddeel; "Hele wereld" staat er alleen als de kaart is ingezoomd.
 - "Hele tijdvak" staat in de kop van de lijst; is er geen lijst (smal scherm, ingeklapt), dan op de kaart.
