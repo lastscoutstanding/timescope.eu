@@ -73,8 +73,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   indeling (staand of liggend), verhouding per indeling, links/rechts, grenzen, tijdlijnitems, "Tijdlijn volgt kaart", lijst open/dicht en "Hele tijdvak". Pas bij openen wordt kaartdata geladen.
 - De dunne verticale lijn op de tijdlijn is het peiljaar: de kaart toont dat moment. Hij staat op een vaste plek
   (fractie van de breedte) en is te verslepen aan zijn jaartal; de tijd schuift eronderdoor. Een gekozen item
-  haalt de lijn naar zijn eigen tijd. De afspeelknop zit in het jaartal; afspelen schuift de tijdlijn onder de lijn door.
-  Is de tijdlijn bij nu, dan loopt de lijn zelf in hetzelfde tempo door naar rechts, tot nu.
+  haalt de lijn naar zijn eigen tijd. De afspeelknop zit in het jaartal en opent de tijdspeler (zie hieronder).
 - Op de kaart staat alleen wat rond het peiljaar speelt (`BAND`: 3% van de tijdlijn aan elke kant), van lagen die
   aan staan. "Hele tijdvak" toont alles wat op de tijdlijn in beeld is; uitgezoomd dan alleen personen met belang 4 of 5.
 - De 25 belangrijkste in beeld (12 op een smal scherm) zijn een stip met naam, als daar plek voor is; de rest is een
@@ -105,6 +104,21 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - Past niet elke laag onder de kaart, dan vallen eerst lege lagen weg en daarna de dunste, met een melding.
 - Eigen data (familielaag) komt nooit op de kaart en er wordt niets voor opgezocht.
 - Link: `k=w` (hele wereld) of `k=breedte,lengte,breedte in graden`, `p=` plek van de lijn in %. Een link met `k` opent de kaart.
+
+### Tijdspeler
+
+- Openen: spatie of ▶ in het jaartal. De kaart staat dan groot boven de tijdlijn met een smalle lijst "In deze tijd" (op een smal
+  scherm zonder lijst); kopregel en voetregel zijn weg. Sluiten (× of `Esc`) geeft de eigen indeling terug.
+- Toetsen: spatie = spelen en pauze, `←` `→` = vorig of volgend rond jaar, `Esc` = sluiten, `/` = sluiten en zoeken.
+- Begin: waar je bent; bij nu is dat de oerknal. "van … ▾" kiest een ander begin (`STARTS`). Aan het eind begint hij weer daar.
+- Tempo: jaren per seconde, afhankelijk van hoe ver terug (`PACE` in `tijd.js`): van de oerknal tot nu zo'n 3,5 minuut,
+  vanaf 1900 zo'n 40 seconden. Maal ½, 1, 2 of 4, bewaard in `tk.kaart` (`tempo`). De schuif loopt in speeltijd, niet in jaren.
+- De tijdlijn zoomt mee: er staat steeds zo'n 18 seconden speeltijd in beeld (`IN_BEELD` in `wereld.js`).
+- Groot jaartal op de kaart. Boven 12.000 jaar terug een vast aantal decimalen (`formatRunning`) en tijdens het spelen hooguit elke
+  220 ms een nieuw getal (`REST`), anders flitst de tekst.
+- Koppen: wat begint licht op zijn plek op de kaart op en staat onder het jaartal; klikken pauzeert en opent de uitleg. Alleen belang 2
+  en hoger, geen personen en geen perioden, volgens de lagen, het thema en het kaartgebied. De zwaarste kiezen eerst hun moment, met minstens
+  2,4 seconde ertussen (`planNews`). Zonder tijdlijnitems op de kaart staan ze alleen onder het jaartal.
 
 Data maken (alleen nodig bij nieuwe items of nieuwe brondata):
 
@@ -199,7 +213,7 @@ hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
 Laagfilter: "Alle lagen" toont alles. Klik dan een laag = alleen die laag; volgende klikken voegen lagen
 toe of halen ze weg. Klik op de enige laag die nog aanstaat keert de keuze om: alles behalve die laag. Drie klikken op
 dezelfde laag zijn dus: alleen deze, alles behalve deze, alles. Alle lagen aan geeft weer "Alle lagen".
-Toetsen: `+` `-` `←` `→`, `0` = alles wat nu meedoet in beeld (de vergelijking, anders wat thema, lagen en kaartgebied overlaten, anders de hele tijdlijn; bij een kaartgebied tellen alleen items met een plek mee), `/` = zoeken, `Esc` = paneel sluiten.
+Toetsen: `+` `-` `←` `→`, `0` = alles wat nu meedoet in beeld (de vergelijking, anders wat thema, lagen en kaartgebied overlaten, anders de hele tijdlijn; bij een kaartgebied tellen alleen items met een plek mee), `/` = zoeken, `Esc` = paneel sluiten, spatie = tijdspeler.
 De view staat in de URL als jaartallen van de linker- en rechterrand: `#j=1836,1951` (`-44` = 44 v.Chr.),
 afgerond op wat het zoomniveau nodig heeft (hele jaren bij Einstein, miljoenen bij de dinosaurussen).
 `nu` als rechterrand = de rechterkant van de kaart (~18 dagen geleden), alleen als het beeld daar eindigt.
