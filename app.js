@@ -2194,16 +2194,23 @@
         animateTo(v, 450);
     });
 
-    // Minimap: click or drag to move the view
-    let miniDrag = false;
-    function miniMove(e) {
+    // Minimap: a click glides to that moment, like the period buttons; a drag follows the pointer.
+    let miniDrag = null;
+    const miniView = (x) => T.dragView(anim ? anim.to : view, MU(x), 0.5);   // that moment in the middle, same zoom
+    mini.addEventListener('pointerdown', (e) => {
         const { x } = localXY(e, mini);
-        setView(T.dragView(view, MU(x), 0.5));   // that moment in the middle, same zoom
-    }
-    mini.addEventListener('pointerdown', (e) => { miniDrag = true; mini.setPointerCapture(e.pointerId); miniMove(e); });
-    mini.addEventListener('pointermove', (e) => { if (miniDrag) miniMove(e); });
-    mini.addEventListener('pointerup', () => { miniDrag = false; });
-    mini.addEventListener('pointercancel', () => { miniDrag = false; });
+        miniDrag = { x, on: false }; mini.setPointerCapture(e.pointerId);
+        animateTo(miniView(x));
+    });
+    mini.addEventListener('pointermove', (e) => {
+        if (!miniDrag) return;
+        const { x } = localXY(e, mini);
+        if (!miniDrag.on && Math.abs(x - miniDrag.x) < 4) return;
+        miniDrag.on = true;
+        setView(miniView(x));
+    });
+    mini.addEventListener('pointerup', () => { miniDrag = null; });
+    mini.addEventListener('pointercancel', () => { miniDrag = null; });
 
     // A button clicked with the mouse or a finger gives up the focus; otherwise the next
     // shortcut key (0, +, arrows) draws a focus ring around it. Tab and Enter keep theirs.
