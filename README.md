@@ -277,9 +277,9 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
 
 localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.taal` (taal).
 
-## Infografic (`_infografic/`, niet gepubliceerd)
+## Infografic (`tijdkaart.pdf`)
 
-A4 liggend met uitleg voor nieuwe bezoekers: `tijdkaart-infografic.pdf`. Opnieuw maken: lokale server op poort 8011 starten,
+A4 liggend met uitleg voor nieuwe bezoekers, op timescope.eu/tijdkaart.pdf (geen link op de site). De bron staat in `_infografic/` (niet gepubliceerd). Opnieuw maken: lokale server op poort 8011 starten,
 `mkfoto.sh` (schermafbeeldingen), eventueel teksten aanpassen in `infografic.html`, dan `mkpdf.sh`. Nodig: de headless Chromium van Playwright.
 
 ## Nieuwe items zoeken (`_kandidaten/`)
