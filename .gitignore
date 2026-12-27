@@ -4,3 +4,5 @@ _kandidaten/.cache/
 .DS_Store
 # Data of the first map trial (2 MB), made by _proef/mkproef.py; stays local
 _proef/wereld-data.json
+# Pictures for the infographic, made by _infografic/mkfoto.sh and mkpdf.sh
+_infografic/*.png

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<meta charset="utf-8"><title>foto</title>
+<!-- Opens the site in a frame, clicks a few buttons and stands still for a picture; see mkfoto.sh.
+     foto.html?do=#w-items,#thema-knop#<hash of the site>. Not published (folder starts with _). -->
+<style>html,body,iframe{margin:0;border:0;width:100%;height:100%;display:block;overflow:hidden;background:#0b0c0f}</style>
+<iframe id="f"></iframe>
+<script>
+const f = document.getElementById('f'), steps = (new URLSearchParams(location.search).get('do') || '').split(',').filter(Boolean);
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+f.onload = async () => {
+    await wait(4000);
+    for (const s of steps) { f.contentDocument.querySelector(s).click(); await wait(1500); }
+    document.title = 'klaar';
+};
+f.src = '../index.html' + location.hash;
+</script>

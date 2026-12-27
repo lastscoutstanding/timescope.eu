@@ -275,6 +275,11 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
 
 localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.taal` (taal).
 
+## Infografic (`_infografic/`, niet gepubliceerd)
+
+A4 liggend met uitleg voor nieuwe bezoekers: `tijdkaart-infografic.pdf`. Opnieuw maken: lokale server op poort 8011 starten,
+`mkfoto.sh` (schermafbeeldingen), eventueel teksten aanpassen in `infografic.html`, dan `mkpdf.sh`. Nodig: de headless Chromium van Playwright.
+
 ## Nieuwe items zoeken (`_kandidaten/`)
 
 `_kandidaten/kandidaten.py` maakt een lijst met voorstellen uit Wikipedia's *Vital articles*. Het schrijft nooit in
