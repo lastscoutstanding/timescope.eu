@@ -283,6 +283,33 @@
         return toView(Math.min(tL, T_MAX), tR);
     }
 
+    // ---- Playing ----
+    // Pace in years per second at t years ago: fast where little is known, slow in the busy
+    // last centuries. Straight lines between these points on a double logarithmic scale.
+    const PACE = [[0.01, 3.2], [110, 3.2], [200, 6.5], [300, 12], [500, 22], [1000, 45], [2000, 80], [5400, 180], [1e4, 700], [1e5, 2.5e4], [2e10, 5e9]]
+        .map((p) => p.map(Math.log10));
+    function pace(t) {
+        const u = Math.log10(t), i = Math.max(1, Math.min(PACE.length - 1, PACE.findIndex((p) => p[0] >= u)));
+        const [u0, r0] = PACE[i - 1], [u1, r1] = PACE[i];
+        return Math.pow(10, r0 + (r1 - r0) * (u - u0) / (u1 - u0));
+    }
+    // Table of [t, seconds of playing from t until now], from now back to the left edge.
+    const PLAY = [[T_MIN, 0]];
+    for (let i = 1; i <= 3000; i++) {
+        const t = Math.pow(10, U_MIN + (U_MAX - U_MIN) * i / 3000), [t0, s0] = PLAY[i - 1];
+        PLAY.push([t, s0 + (t - t0) / pace((t + t0) / 2)]);
+    }
+    const lookUp = (x, from, to) => {
+        let lo = 0, hi = PLAY.length - 1;
+        if (x <= PLAY[0][from]) return PLAY[0][to];
+        if (x >= PLAY[hi][from]) return PLAY[hi][to];
+        while (hi - lo > 1) { const m = (lo + hi) >> 1; if (PLAY[m][from] <= x) lo = m; else hi = m; }
+        const p = PLAY[lo], q = PLAY[hi];
+        return p[to] + (q[to] - p[to]) * (x - p[from]) / (q[from] - p[from]);
+    };
+    const playSeconds = (t) => lookUp(t, 0, 1);
+    const playMoment = (s) => lookUp(s, 1, 0);
+
     // Axis ticks for view [a (older, left), b (newer, right)] in u: candidates in
     // order of roundness, each placed only where it keeps its distance.
     function ticks(a, b, px) {
@@ -638,7 +665,8 @@
     global.Tijd = {
         NOW, T_MIN, T_MAX, U_MIN, U_MAX,
         parseToken, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
-        axis, zoomView, dragView, fitView,
+        axis, zoomView, dragView, fitView, niceStep,
+        pace, playSeconds, playMoment,
         compare, formatSpan,
         formatYear, formatAgo, label, agoYears, normalize, slug, setLang,
         parseGedcomDate, gedcomToken, formatDate, parseGedcom, relatives, kinship, familyItems,

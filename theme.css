@@ -139,6 +139,11 @@ kbd { background: var(--paneel); border: 1px solid var(--paneel-rand); color: va
 .w-bron, .w-zacht, .info-plek { color: var(--tekst-zacht); }
 .w-bron { text-shadow: 0 1px 6px var(--kaart-schaduw), 0 0 2px var(--kaart-schaduw); }
 .w-rond, .w-knop, #w-paneel-sluit { background: var(--paneel); color: var(--tekst-zacht); border: 1px solid var(--paneel-rand); }
+.w-speler { background: var(--paneel); border-top: 1px solid var(--paneel-rand); border-bottom: 1px solid var(--paneel-rand); }
+.sp-speel { background: var(--accent); color: var(--pagina); border: 0; }
+.sp-jaar { color: var(--tekst); }
+.sp-tot { color: var(--gedempt); }
+#sp-schuif { accent-color: var(--accent); }
 .w-rond:hover, .w-knop:hover, #w-paneel-sluit:hover { color: var(--tekst); border-color: #3a3f4a; }
 .w-item { color: var(--tekst); }
 .w-item:hover .w-item-naam, .w-item.aan .w-item-naam { text-decoration: underline; text-underline-offset: 2px; }

@@ -103,8 +103,10 @@
         let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 && saved.deelStaand !== STAND_NAAST ? saved.deelStaand : null;   // null: the default
         let borders = saved.grenzen !== false, showItems = saved.items !== false, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
+        const TEMPOS = [0.5, 1, 2, 4], bar = $('#w-speler');
+        let player = null, tempo = TEMPOS.includes(saved.tempo) ? saved.tempo : 1;     // player: null, or { from, wasOpen }
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
-        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole });
+        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole, tempo });
 
         // ------------------------------------------------------------ data
         const get = async (f, fresh) => {
@@ -254,13 +256,13 @@
         // Most important first; something that lasts much longer than the band counts for less.
         function current() {
             const v = host.view(), ax = T.axis(v.a, v.b), old = ax.uAt(ref - BAND), young = ax.uAt(ref + BAND), out = [];
-            const far = !zoomed(), picks = host.picks(), focus = host.selected();
+            const far = !zoomed(), picks = host.picks(), focus = host.selected(), all = whole && !player;
             for (const it of host.items()) {
                 if (it.eigen || !host.shown(it)) continue;
                 const keep = it === focus || picks.includes(it);
-                if (!keep && !whole && !(it.uS >= young && it.uE <= old)) continue;
-                if (!keep && whole && far && it.laag === 'personen' && it.belang < 4) continue;
-                const wide = whole ? 1 : Math.max(1, (ax.frac(it.uE) - ax.frac(it.uS)) / (2 * BAND));
+                if (!keep && !all && !(it.uS >= young && it.uE <= old)) continue;
+                if (!keep && all && far && it.laag === 'personen' && it.belang < 4) continue;
+                const wide = all ? 1 : Math.max(1, (ax.frac(it.uE) - ax.frac(it.uS)) / (2 * BAND));
                 out.push({ it, e: hasPlace.get(it) || null, score: it.belang - 0.3 * Math.log2(wide) });
             }
             return out.sort((p, q) => q.score - p.score);
@@ -493,7 +495,7 @@
             const b = $('#w-alles'), next = $(withList ? '#w-lijst-dicht' : '#w-lijstknop');
             if (b.nextElementSibling !== next) next.before(b);
         }
-        const isTall = () => tall && werk.clientWidth >= ZIJ_MIN;
+        const isTall = () => tall && !player && werk.clientWidth >= ZIJ_MIN;
         // By default wide enough for two columns in the list, as long as the time line keeps half the width.
         const tallShare = (W) => shareTall ?? (TWEE_KOLOMMEN <= W / 2 ? Math.max(STAND_NAAST, TWEE_KOLOMMEN / W) : STAND_NAAST);
         const columnWidth = (W) => Math.round(Math.max(340, Math.min(W - 380, tallShare(W) * W)));
@@ -526,24 +528,25 @@
             divider.setAttribute('aria-orientation', beside ? 'vertical' : 'horizontal');
             if (beside) return layoutTall();
             box.style.width = '';
-            const W = werk.clientWidth, H = werk.clientHeight - 13;
-            const height = Math.round(Math.max(120, Math.min(H - 130, share * H)));
+            const W = werk.clientWidth, H = werk.clientHeight - (player && !bar.hidden ? bar.offsetHeight : 13), shape = (NOW_EDGE[1] - NOW_EDGE[0]) / (2 * Math.PI);
+            const height = Math.round(Math.max(120, !player ? Math.min(H - 130, share * H) : Math.min(H - 130, 0.68 * H, W < ZIJ_MIN ? W * shape : H)));
+            const list = listOpen || !!player;
             const panels = open && W >= ZIJ_MIN ? host.panels.concat(card).filter((p) => !p.hidden).length : 0;
-            const withSide = open && W >= ZIJ_MIN && (listOpen || panels > 0);
-            const width = withSide ? Math.round(Math.min(W - 330, Math.max(420, height * 2 * Math.PI / (NOW_EDGE[1] - NOW_EDGE[0])))) : W;
+            const withSide = open && W >= ZIJ_MIN && (list || panels > 0);
+            const width = withSide ? Math.round(Math.min(W - (player ? 280 : 330), Math.max(420, height / shape))) : W;
             const room = W - width;
-            const key = [open, height, width, withSide, panels, right, room, listOpen].join();
+            const key = [open, height, width, withSide, panels, right, room, list, !!player].join();
             if (key === shapeKey) return withSide;
             shapeKey = key;
-            box.hidden = !open; divider.hidden = !open;
+            box.hidden = !open; divider.hidden = !open || !!player;
             werk.classList.toggle('met-kaart', open);
             box.style.height = `${height}px`; $('#w-vak').style.height = '';
             box.classList.toggle('rechts', right);
             $('#w-vak').style.width = `${width}px`;
             side.hidden = !withSide;
-            listBox.hidden = !listOpen || panels > 0;
-            $('#w-lijstknop').hidden = listOpen || W < ZIJ_MIN;
-            placeWhole(listOpen && W >= ZIJ_MIN);
+            listBox.hidden = !list || panels > 0;
+            $('#w-lijstknop').hidden = list || W < ZIJ_MIN;
+            placeWhole(list && W >= ZIJ_MIN);
             side.classList.toggle('stapel', panels > 1 && room < panels * 270);
             const home = withSide ? side : open ? werk : host.home;
             for (const p of [...host.panels, card]) if (p.parentElement !== home) home.append(p);
@@ -555,6 +558,7 @@
             const withSide = layout();
             if (!open || !data) return;
             now = moment();
+            if (player && !bar.hidden) fillBar();
             const { w, h } = size(main), key = `${w},${h},${now.deep}`;
             // A map that showed the whole world keeps doing so after a resize or a jump to deep time.
             if (key !== main.key) { if (main.whole) main.k = 0; main.key = key; }
@@ -595,14 +599,14 @@
             button('w-meer', on ? host.t().wMinder : host.t().wMeer(rough(n - LIST_TOP)), act)];
         function fillList(items) {
             // Calm while sliding or playing: at most a few refreshes per second.
-            const wait = listLast + 350 - performance.now();
+            const wait = listLast + (playing ? 800 : 350) - performance.now();
             if (wait > 0) { clearTimeout(listTimer); listTimer = setTimeout(update, wait); mark(); return; }
-            const show = items.slice(0, listMore ? LIST_MAX : LIST_TOP), title = whole ? host.t().wAlles : host.t().wRond(now.label);
+            const show = items.slice(0, listMore ? LIST_MAX : LIST_TOP), all = whole && !player, title = all ? host.t().wAlles : host.t().wRond(now.label);
             const key = [host.lang(), title, listMore, items.length, ...show.map((it) => it.id)].join();
             if (key !== listKey) {
                 listKey = key; listLast = performance.now();
                 $('#w-lijst-kop').textContent = title;
-                $('#w-lijst-boven').textContent = whole ? host.t().wBelangrijk : host.t().wInDezeTijd;
+                $('#w-lijst-boven').textContent = all ? host.t().wBelangrijk : host.t().wInDezeTijd;
                 const m = listBox.querySelector('.w-rijen');
                 m.replaceChildren(...show.map((it) => itemRow(it, () => { host.setHover(null); host.select(it); })));
                 if (!show.length) m.append(el('p', 'w-zacht', host.t().wLeeg));
@@ -787,7 +791,7 @@
             }
         }
         const toggle = (id, on) => $(id).setAttribute('aria-pressed', String(on));
-        $('#kaartknop').addEventListener('click', () => setOpen(!open));
+        $('#kaartknop').addEventListener('click', () => { if (player) { player.wasOpen = true; closePlayer(); } setOpen(!open); });
         $('#w-grens').addEventListener('click', () => { borders = !borders; realm = null; toggle('#w-grens', borders); store(); update(); });
         $('#w-items').addEventListener('click', () => { showItems = !showItems; over = null; shownNames.clear(); toggle('#w-items', showItems); store(); update(); });
         $('#w-volg').addEventListener('click', () => { follow = !follow; toggle('#w-volg', follow); store(); moved(); });
@@ -796,7 +800,7 @@
         $('#w-naast').addEventListener('click', () => { tall = !tall; toggle('#w-naast', tall); store(); update(); });
         $('#w-bronnen').addEventListener('click', () => { menu('#w-opties', false); showSources(); });
         // Two small menus instead of rows of buttons.
-        const MENUS = { '#w-regios': '#w-regioknop', '#w-opties': '#w-optieknop' };
+        const MENUS = { '#w-regios': '#w-regioknop', '#w-opties': '#w-optieknop', '#sp-starts': '#sp-van' };
         const menu = (id, on) => { $(id).hidden = !on; $(MENUS[id]).setAttribute('aria-expanded', String(on)); };
         for (const [id, knob] of Object.entries(MENUS)) $(knob).addEventListener('click', () => { const on = $(id).hidden; Object.keys(MENUS).forEach((m) => menu(m, false)); menu(id, on); });
         document.addEventListener('pointerdown', (e) => { for (const [id, knob] of Object.entries(MENUS)) if (!$(id).contains(e.target) && !$(knob).contains(e.target)) menu(id, false); });
@@ -806,49 +810,106 @@
         $('#w-lijstknop').addEventListener('click', () => setList(true));
         $('#w-alles').addEventListener('click', () => { whole = !whole; toggle('#w-alles', whole); listLast = 0; listMore = false; store(); update(); });
         $('#w-paneel-sluit').addEventListener('click', () => { realm = null; host.setHover(null); showCard(null); });
-        $('#w-speel').addEventListener('click', () => (playing ? stop() : play()));
+        $('#w-speel').addEventListener('click', () => (playing ? stop() : player ? play() : openPlayer()));
 
-        // Play: time slides past the reference line, a fifth of the view per second. Once the time line
-        // reaches the present, the line itself goes on to the right at the same pace, up to now.
-        let went = null;           // the line went on by itself: from where, and to where (void once it is moved otherwise)
+        // ------------------------------------------------------------ player
+        // Its own stage: map on top and large, the time line low below it, a bar in between. Time slides
+        // past the reference line at the pace of tijd.js; the view follows that pace, so what passes moves at
+        // the same speed over the screen in every age. Near the present the line itself goes on to the right.
+        const IN_BEELD = 18;       // seconds of playing that fit in the time line
+        const EINDE = 3;           // less than this many seconds left: ask where to begin
+        let put = null;            // what the player last set: { a, b, ref, t }
+        function playT() {
+            const v = host.view();
+            if (put && put.a === v.a && put.b === v.b && put.ref === ref) return put.t;
+            return Math.pow(10, T.axis(v.a, v.b).uAt(ref));
+        }
+        const viewWidth = (t) => Math.min(T.pace(t) * IN_BEELD, Math.max(1.3 * t, 60));
+        // Moment t under the line, in a view of this many years with the line at fraction f of them.
+        function putAt(t, wide = viewWidth(t), f = 0.5) {
+            const young = Math.max(T.T_MIN, t - wide * (1 - f));
+            host.setView({ a: Math.log10(young + wide), b: Math.log10(young) });
+            const v = host.view();
+            ref = Math.max(0.005, Math.min(0.995, T.axis(v.a, v.b).frac(Math.log10(t))));
+            put = { a: v.a, b: v.b, ref, t };
+        }
         function play() {
-            const v = host.view(), lineT = () => { const q = host.view(); return Math.pow(10, T.axis(q.a, q.b).uAt(ref)); };
-            let old = Math.pow(10, v.a), wide = Math.max(20, old - Math.pow(10, v.b)), last = performance.now(), t = null;
-            if (old - wide < 1) {
-                if (lineT() > wide * 0.05) t = lineT();        // the line still has a way to go
-                else {                                         // all at the present: from about 800 on
-                    if (went && went.to === ref) ref = went.from;
-                    wide = Math.min(wide, 600); old = Math.max(wide, 1200);
-                }
-            }
-            playing = true; label(); host.select(null); showCard(null);
+            if (!player || !data) return;
+            let t = playT(), last = performance.now();
+            if (T.playSeconds(t) < 0.05) t = player.from;          // at the end: once more
+            if (T.playSeconds(player.from) < EINDE) { menu('#sp-starts', true); return; }
+            // From the view as it is, gliding to the one that goes with the pace.
+            const v = host.view();
+            let wide = Math.pow(10, v.a) - Math.pow(10, v.b), f = Math.max(0, Math.min(1, (Math.pow(10, v.a) - t) / wide)), s = T.playSeconds(t);
+            menu('#sp-starts', false);
+            const run = playing = {};      // truthy; a next run replaces it
+            label(); host.select(null); showCard(null);
             const step = (clock) => {
-                if (!playing) return;
-                const years = wide * 0.2 * Math.min(0.1, Math.max(0, clock - last) / 1000); last = clock;
-                if (t === null) {
-                    old -= years;
-                    const end = old - wide <= T.T_MIN;
-                    if (end) old = wide + T.T_MIN;
-                    host.setView({ a: Math.log10(old), b: Math.log10(Math.max(T.T_MIN, old - wide)) });
-                    if (end) t = lineT();
-                } else {
-                    const from = went && went.to === ref ? went.from : ref;
-                    t -= years;
-                    const q = host.view(), f = t > T.T_MIN ? T.axis(q.a, q.b).frac(Math.log10(t)) : 1;
-                    ref = Math.max(ref, Math.min(0.995, f)); went = { from, to: ref };
-                    host.changed();
-                    if (ref >= 0.995) { stop(); return; }
-                }
+                if (playing !== run) return;
+                const dt = Math.min(0.1, Math.max(0, clock - last) / 1000), ease = 1 - Math.exp(-dt / 0.5); last = clock;
+                s = Math.max(0, s - dt * tempo); t = T.playMoment(s);
+                wide *= Math.pow(viewWidth(t) / wide, ease); f += (0.5 - f) * ease;
+                putAt(t, wide, f);
+                if (!s) { stop(); return; }
                 requestAnimationFrame(step);
             };
             requestAnimationFrame(step);
         }
         function stop() { if (playing) { playing = false; label(); } }
-        function label() { $('#w-speel').textContent = playing ? '❚❚' : '▶'; $('#w-speel').setAttribute('aria-label', playing ? host.t().wPauze : host.t().wSpeel); }
+        // Begin at t: the bar runs from there to now.
+        function begins(t) { stop(); player.from = t; putAt(t); play(); }
+        // To the next or previous round year; how round depends on the pace.
+        function hop(dir) {
+            stop();
+            const t = playT(), by = T.niceStep(Math.max(1, T.pace(t) * 0.8)), y = T.NOW - t;
+            const to = (dir > 0 ? Math.floor(y / by) + 1 : Math.ceil((y - 0.4) / by) - 1) * by;
+            putAt(Math.max(T.T_MIN, Math.min(1.38e10, T.NOW - to - 0.01)));
+        }
+        async function openPlayer() {
+            if (player) return;
+            const mine = player = { wasOpen: open, from: 0 };
+            if (!open) setOpen(true);
+            if (!data) await loading;
+            if (player !== mine) return;
+            if (!data) { player = null; return; }
+            const t = playT();
+            player.from = T.playSeconds(t) < EINDE ? T.T_MIN : t;
+            bar.hidden = false; werk.classList.add('speelt'); document.body.classList.add('speelstand'); listLast = 0;
+            render(); play();
+        }
+        function closePlayer() {
+            const { wasOpen } = player;
+            stop(); player = null; bar.hidden = true; werk.classList.remove('speelt'); document.body.classList.remove('speelstand'); menu('#sp-starts', false);
+            if (ref > 0.9) ref = 0.5;      // the line went on to the present: back to the middle
+            listLast = 0;
+            if (wasOpen) host.changed(); else setOpen(false);
+        }
+        function fillBar() {
+            const t = playT(), s = T.playSeconds(t), x = host.t();
+            let all = T.playSeconds(player.from);
+            if (s > all) { player.from = t; all = s; }           // moved to before the beginning
+            const slider = $('#sp-schuif'), done = all ? 1 - s / all : 1;
+            $('#sp-jaar').textContent = now.label;
+            $('#sp-van').textContent = `${all < EINDE ? x.spKies : x.spVan(yearLabel(player.from))} ▾`;
+            slider.value = String(Math.round(done * 1000)); slider.disabled = all < EINDE;
+            slider.setAttribute('aria-valuetext', now.label);
+        }
+        const STARTS = ['oerknal', -3400, 1, 1000, 1500, 1800, 1900];
+        function yearLabel(t) { const h = Math.floor(T.NOW - t); return t > 1.37e10 ? host.t().spOerknal : t > 12000 ? T.formatAgo(t) : T.formatYear(h < 1 ? h - 1 : h); }
+        const startT = (y) => (y === 'oerknal' ? 1.38e10 : T.NOW - (y < 0 ? y + 1 : y) - 0.01);
+        $('#sp-speel').addEventListener('click', () => (playing ? stop() : play()));
+        $('#sp-sluit').addEventListener('click', closePlayer);
+        $('#sp-tempo').addEventListener('click', () => { tempo = TEMPOS[(TEMPOS.indexOf(tempo) + 1) % TEMPOS.length]; label(); store(); });
+        $('#sp-schuif').addEventListener('input', (e) => { stop(); putAt(T.playMoment(T.playSeconds(player.from) * (1 - e.target.value / 1000))); });
+        function label() {
+            for (const id of ['#w-speel', '#sp-speel']) { $(id).textContent = playing ? '❚❚' : '▶'; $(id).setAttribute('aria-label', playing ? host.t().wPauze : host.t().wSpeel); }
+            $('#sp-tempo').textContent = tempo === 0.5 ? '½×' : `${tempo}×`;
+        }
         function texts() {
             const x = host.t();
             $('#w-regios').replaceChildren(...REGIOS.map((r, i) => button('', x.wRegios[i], () => { menu('#w-regios', false); fly(regionView(main, r)); })));
             $('#w-regioknop').textContent = `${x.wRegio} ▾`;
+            $('#sp-starts').replaceChildren(button('', x.spHier, () => begins(playT())), ...STARTS.map((y) => button('', yearLabel(startT(y)), () => begins(startT(y)))));
             label();
             if (cardFill) showCard(cardFill);
             update();
@@ -863,6 +924,11 @@
             update, texts, stop,
             itemsChanged() { index(); update(); },
             isOpen: () => open && !!data,
+            // Shortcut keys: space plays and pauses, the arrows hop, Escape leaves the player. False: not for the player.
+            space() { if (playing) stop(); else if (player) play(); else openPlayer(); },
+            playerOpen: () => !!player,
+            hop(dir) { if (!player || bar.hidden) return false; hop(dir); return true; },
+            escape() { if (!player) return false; if (Object.keys(MENUS).every((m) => $(m).hidden)) closePlayer(); return true; },
             // The play button sits inside the year label on the time line; app.js knows where that is.
             placePlay(x) { const b = $('#w-speel'); b.hidden = x === null; if (x !== null) b.style.left = `${Math.round(x)}px`; },
             // Reference line for the time line: null when the map is closed.

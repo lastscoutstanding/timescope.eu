@@ -66,7 +66,7 @@
             wKnop: 'Wereldkaart', wKaart: 'Wereldkaart bij het gekozen moment. Sleep om te schuiven, scroll of knijp om te zoomen.',
             wRegio: 'Regio', wRegios: ['Wereld', 'Europa', 'Middellandse Zee', 'Midden-Oosten', 'Azië', 'Afrika', 'Amerika', 'Nederland'],
             wGrenzen: 'Grenzen', wItems: 'Tijdlijnitems', wItemsTitel: 'Bolletjes met namen; zonder is er meer ruimte voor de landsnamen', wVolg: 'Tijdlijn volgt kaart', wVolgTitel: 'De tijdlijn toont alleen wat er op dit stuk van de kaart ligt',
-            wKant: 'Kaart links of rechts', wBronnen: 'Bronnen', wSpeel: 'Afspelen', wPauze: 'Pauze',
+            wKant: 'Kaart links of rechts', wBronnen: 'Bronnen', wSpeel: 'Afspelen', wPauze: 'Pauze', spVan: (y) => `van ${y}`, spKies: 'Kies een begin', spHier: 'Vanaf hier', spOerknal: 'oerknal', spNu: 'nu', spBegin: 'Waar begint het afspelen', spTempo: 'Tempo', spSchuif: 'Plek in de tijd', spSluit: 'Tijdspeler sluiten',
             wDeler: 'Verhouding tussen kaart en tijdlijn', wDelerTitel: 'Sleep om de verhouding te kiezen; dubbelklik voor de standaard',
             wHeel: 'Hele wereld', wNaast: 'Kaart naast de tijdlijn',
             wInDezeTijd: 'In deze tijd', wRond: (j) => `Rond ${j}`, wAlles: 'Hele tijdvak', wBelangrijk: 'De belangrijkste items',
@@ -79,7 +79,7 @@
             wRijk: (a, b, km) => `Deze omvang: ${a} tot ${b}, ongeveer ${km} km²`, wOpTijdlijn: 'Toon op de tijdlijn', wWiki: 'Wikipedia (Engels) ↗',
             wBronGrens: 'Grenzen', wBronOer: 'Oude kustlijnen', wBronKust: 'Kustlijn van nu', wBronPlek: 'Plekken', wVereenvoudigd: 'vereenvoudigd',
             wBronNoot: 'Oude grenzen en kustlijnen zijn reconstructies: onzeker en soms omstreden.',
-            wLagen: (n) => `${n === 1 ? '1 laag past' : `${n} lagen passen`} niet; sleep de scheiding omhoog`,
+            wLagen: (n, vast) => `${n === 1 ? '1 laag past' : `${n} lagen passen`} niet${vast ? '' : '; sleep de scheiding omhoog'}`,
             wNiet: 'De wereldkaart kon niet worden geladen.',
             wSoort: { geboren: 'Geboren', overleden: 'Overleden', gemaakt: 'Gemaakt', gevonden: 'Gevonden', ontstaan: 'Ontstaan', plek: 'Plek', hoofdstad: 'Hoofdstad', zetel: 'Zetel' },
         },
@@ -140,7 +140,7 @@
             wKnop: 'World map', wKaart: 'World map at the chosen moment. Drag to move, scroll or pinch to zoom.',
             wRegio: 'Region', wRegios: ['World', 'Europe', 'Mediterranean', 'Middle East', 'Asia', 'Africa', 'Americas', 'Netherlands'],
             wGrenzen: 'Borders', wItems: 'Timeline items', wItemsTitel: 'Dots with names; without them there is more room for the names of countries', wVolg: 'Timeline follows map', wVolgTitel: 'The timeline only shows what lies in this part of the map',
-            wKant: 'Map on the left or right', wBronnen: 'Sources', wSpeel: 'Play', wPauze: 'Pause',
+            wKant: 'Map on the left or right', wBronnen: 'Sources', wSpeel: 'Play', wPauze: 'Pause', spVan: (y) => `from ${y}`, spKies: 'Choose a start', spHier: 'From here', spOerknal: 'Big Bang', spNu: 'now', spBegin: 'Where playing begins', spTempo: 'Speed', spSchuif: 'Place in time', spSluit: 'Close the time player',
             wDeler: 'Balance between map and timeline', wDelerTitel: 'Drag to set the balance; double-click for the default',
             wHeel: 'Whole world', wNaast: 'Map beside the timeline',
             wInDezeTijd: 'At this time', wRond: (j) => `Around ${j}`, wAlles: 'Whole period', wBelangrijk: 'The most important items',
@@ -153,7 +153,7 @@
             wRijk: (a, b, km) => `This extent: ${a} to ${b}, about ${km} km²`, wOpTijdlijn: 'Show on the timeline', wWiki: 'Wikipedia ↗',
             wBronGrens: 'Borders', wBronOer: 'Past coastlines', wBronKust: "Today's coastline", wBronPlek: 'Places', wVereenvoudigd: 'simplified',
             wBronNoot: 'Past borders and coastlines are reconstructions: uncertain and sometimes disputed.',
-            wLagen: (n) => `${n === 1 ? '1 layer does' : `${n} layers do`} not fit; drag the divider up`,
+            wLagen: (n, fixed) => `${n === 1 ? '1 layer does' : `${n} layers do`} not fit${fixed ? '' : '; drag the divider up'}`,
             wNiet: 'The world map could not be loaded.',
             wSoort: { geboren: 'Born', overleden: 'Died', gemaakt: 'Made', gevonden: 'Found', ontstaan: 'Formed', plek: 'Place', hoofdstad: 'Capital', zetel: 'Seat' },
         },
@@ -592,7 +592,7 @@
         }
         ctx.textAlign = 'left';
         if (squeezed) {
-            const s = tx().wLagen(squeezed), w = textW(s, F_AXIS) + 16;
+            const s = tx().wLagen(squeezed, wereld.playerOpen()), w = textW(s, F_AXIS) + 16;
             ctx.fillStyle = col.bg; ctx.globalAlpha = 0.85;
             roundRect(W / 2 - w / 2, H - 24, w, 19, 6); ctx.fill();
             ctx.globalAlpha = 1; ctx.fillStyle = col.soft; ctx.fillText(s, W / 2 - w / 2 + 8, H - 10);
@@ -2221,20 +2221,27 @@
 
     // Keyboard
     document.addEventListener('keydown', (e) => {
-        if (e.target.closest('input, textarea')) return;
+        if (e.target.closest('input:not([type="range"]), textarea')) return;
         if (e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === ' ') {
+            if (!wereld || e.target.closest('button, a, select')) return;     // space presses the button in focus
+            if (!e.repeat) wereld.space();
+            e.preventDefault(); return;
+        }
+        if (e.target.closest('input') && e.key.startsWith('Arrow')) return;   // the slider moves itself
         const c = W / 2;
         if (e.key === '+' || e.key === '=') zoomAt(c, 0.7);
         else if (e.key === '-' || e.key === '_') zoomAt(c, 1 / 0.7);
-        else if (e.key === 'ArrowLeft') panBy(W * 0.15);
-        else if (e.key === 'ArrowRight') panBy(-W * 0.15);
+        else if (e.key === 'ArrowLeft') { if (!(wereld && wereld.hop(-1))) panBy(W * 0.15); }
+        else if (e.key === 'ArrowRight') { if (!(wereld && wereld.hop(1))) panBy(-W * 0.15); }
         else if (e.key === '0') animateTo(allView());
         else if (e.key === 'Escape' && !themaMenu.hidden) {
             if (document.activeElement.closest('.thema')) $('#thema-knop').focus();
             openThema(false);
         }
+        else if (e.key === 'Escape' && !selected && wereld && wereld.escape()) { /* the player closes */ }
         else if (e.key === 'Escape') showInfo(null);
-        else if (e.key === '/') { zoek.focus(); e.preventDefault(); return; }
+        else if (e.key === '/') { if (wereld && wereld.playerOpen()) wereld.escape(); zoek.focus(); e.preventDefault(); return; }
         else return;
         e.preventDefault();
     });

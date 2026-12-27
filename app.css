@@ -270,6 +270,26 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 .w-midden { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .w-rijen { columns: 270px; column-gap: 28px; }
 .w-meer { padding: 6px 0; border: 0; background: none; font-size: 13px; cursor: pointer; }
+/* Player: a bar between the large map and the low time line. */
+.w-speler { position: relative; flex: none; display: flex; align-items: center; gap: 12px; padding: 7px 12px; }
+.w-speler[hidden], .werk.speelt #w-naast, .werk.speelt #w-alles, .werk.speelt #w-lijst-dicht { display: none; }
+.sp-speel { flex: none; width: 36px; height: 36px; padding: 0; border-radius: 50%; font-size: 13px; line-height: 1; cursor: pointer; }
+.sp-jaar { min-width: 5.2em; font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.w-speler .chip { flex: none; }
+#sp-tempo { min-width: 44px; justify-content: center; font-variant-numeric: tabular-nums; }
+.sp-tot { font-size: 13px; }
+#sp-schuif { flex: 1; width: 0; min-width: 60px; height: 24px; margin: 0; cursor: pointer; }
+#sp-starts { top: auto; bottom: calc(100% + 4px); left: 150px; max-height: 60vh; }
+/* While the player is open the title and the foot make room for the map. */
+.speelstand > header, .speelstand > .voet { display: none; }
+.speelstand > .balk { padding-top: 8px; }
+@media (max-width: 700px) {
+    .w-speler { flex-wrap: wrap; gap: 6px 10px; padding: 6px 10px; }
+    .sp-jaar { flex: 1; font-size: 22px; }
+    #sp-schuif { order: 1; flex: 1 1 70%; }
+    .sp-tot { order: 2; }
+    #sp-starts { left: auto; right: 10px; }
+}
 /* Play button inside the year label on the time line; the touch area is larger than the sign. */
 .w-speel { position: absolute; top: 5px; z-index: 3; width: 20px; height: 20px; padding: 0; border: 0; background: none; font-size: 9px; line-height: 20px; cursor: pointer; }
 .w-speel::after { content: ""; position: absolute; inset: -8px -8px -8px -2px; }
