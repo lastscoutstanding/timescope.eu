@@ -100,10 +100,10 @@
         let open = !!saved.open, share = saved.deel > 0.1 && saved.deel < 0.95 ? saved.deel : STAND, right = saved.kant === 'rechts';
         // Upright: the map beside the time line (wide screens). Otherwise above it. Each has its own share.
         let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 ? saved.deelStaand : STAND_NAAST;
-        let borders = saved.grenzen !== false, bare = !!saved.kaal, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
+        let borders = saved.grenzen !== false, showItems = saved.items !== false, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
-        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, kaal: bare, volg: follow, lijst: listOpen, alles: whole });
+        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole });
 
         // ------------------------------------------------------------ data
         const get = async (f, fresh) => {
@@ -197,7 +197,6 @@
                 const first = data.eras[0].a, last = data.eras[data.eras.length - 1].b;
                 if (year < first) m.note = x.wGeenGrens(T.formatYear(first));
                 else {
-                    m.years = true;
                     const y = Math.min(year, last), e = era(y);
                     if (year > last) m.note = x.wGrens(last);
                     if (e && e.list) lastRealms = e.list.filter((s) => s.spans.some(([a, b]) => a <= y && b >= y));
@@ -310,7 +309,7 @@
 
         // ------------------------------------------------------------ drawing
         const tint = (s) => { let n = 0; for (const ch of s) n = (n * 31 + ch.charCodeAt(0)) >>> 0; return c(`--rijk-${(n % 6) + 1}`); };
-        // Borders only: the names of the realms, larger for larger ones. A name on the map keeps its place
+        // Without the items: the names of the realms, larger for larger ones. A name on the map keeps its place
         // before new ones, fades in and out and glides along, so playing stays calm.
         const shownNames = new Map();
         let namesAt = 0;
@@ -562,8 +561,7 @@
             refreshRegion();
             if (region !== before) host.regionChanged();
             const cur = current();
-            // Borders only: no dots, in the years that have borders (also while these are still loading).
-            now.bare = bare && now.years;
+            now.bare = !showItems;       // without the items of the time line: room for the names of the realms
             const focus = host.hover(), list = now.bare ? [] : cur.map((o) => o.e).filter(Boolean);
             if (focus && hasPlace.has(focus) && !list.includes(hasPlace.get(focus))) list.push(hasPlace.get(focus));
             groups = draw(main, list, now, true);
@@ -787,8 +785,8 @@
         }
         const toggle = (id, on) => $(id).setAttribute('aria-pressed', String(on));
         $('#kaartknop').addEventListener('click', () => setOpen(!open));
-        $('#w-grens').addEventListener('click', () => { borders = !borders; if (!borders) bare = false; realm = null; toggle('#w-grens', borders); toggle('#w-kaal', bare); store(); update(); });
-        $('#w-kaal').addEventListener('click', () => { bare = !bare; if (bare) borders = true; over = null; shownNames.clear(); toggle('#w-grens', borders); toggle('#w-kaal', bare); store(); update(); });
+        $('#w-grens').addEventListener('click', () => { borders = !borders; realm = null; toggle('#w-grens', borders); store(); update(); });
+        $('#w-items').addEventListener('click', () => { showItems = !showItems; over = null; shownNames.clear(); toggle('#w-items', showItems); store(); update(); });
         $('#w-volg').addEventListener('click', () => { follow = !follow; toggle('#w-volg', follow); store(); moved(); });
         $('#w-kant').addEventListener('click', () => { right = !right; store(); update(); });
         $('#w-heel').addEventListener('click', () => fly({ ...regionView(main, REGIOS[0]), y: main.y }));
@@ -836,7 +834,7 @@
 
         new ResizeObserver(update).observe(main.c);
         new ResizeObserver(update).observe(werk);
-        toggle('#w-grens', borders); toggle('#w-kaal', bare); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
+        toggle('#w-grens', borders); toggle('#w-items', showItems); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
 
         return {
             start() { texts(); if (open) setOpen(true); else { toggle('#kaartknop', false); layout(); } },
