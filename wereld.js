@@ -100,10 +100,10 @@
         let open = !!saved.open, share = saved.deel > 0.1 && saved.deel < 0.95 ? saved.deel : STAND, right = saved.kant === 'rechts';
         // Upright: the map beside the time line (wide screens). Otherwise above it. Each has its own share.
         let tall = saved.staand !== false, shareTall = saved.deelStaand > 0.1 && saved.deelStaand < 0.95 ? saved.deelStaand : STAND_NAAST;
-        let borders = saved.grenzen !== false, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
+        let borders = saved.grenzen !== false, bare = !!saved.kaal, over = null, follow = saved.volg !== false, listOpen = saved.lijst !== false, whole = !!saved.alles;
         let ref = 0.5;             // reference moment: a fixed place on the time line, as a fraction of its width
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
-        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, volg: follow, lijst: listOpen, alles: whole });
+        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, kaal: bare, volg: follow, lijst: listOpen, alles: whole });
 
         // ------------------------------------------------------------ data
         const get = async (f, fresh) => {
@@ -192,6 +192,7 @@
                 const first = data.eras[0].a, last = data.eras[data.eras.length - 1].b;
                 if (year < first) m.note = x.wGeenGrens(T.formatYear(first));
                 else {
+                    m.years = true;
                     const y = Math.min(year, last), e = era(y);
                     if (year > last) m.note = x.wGrens(last);
                     if (e && e.list) lastRealms = e.list.filter((s) => s.spans.some(([a, b]) => a <= y && b >= y));
@@ -304,6 +305,55 @@
 
         // ------------------------------------------------------------ drawing
         const tint = (s) => { let n = 0; for (const ch of s) n = (n * 31 + ch.charCodeAt(0)) >>> 0; return c(`--rijk-${(n % 6) + 1}`); };
+        // Borders only: the names of the realms, larger for larger ones. A name on the map keeps its place
+        // before new ones, fades in and out and glides along, so playing stays calm.
+        const shownNames = new Map();
+        let namesAt = 0;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        function realmNames(g, m, mo, free, taken, text, quiet) {
+            const wide = size(m).w, t = performance.now(), dt = Math.min(100, t - namesAt), ease = still.matches ? 1 : 1 - Math.exp(-dt / 110);
+            namesAt = t;
+            const big = new Map();      // largest part per name
+            for (const s of mo.realms) { const n = realmName(s); if (realmPath(s).main && !big.has(n)) big.set(n, s); }
+            const all = [...big].map(([n, s]) => ({ n, s, w: realmPath(s).main.w * m.k, old: (shownNames.get(n) || {}).on, me: s === over || s === realm }));
+            all.sort((p, q) => q.me - p.me || q.w * (q.old ? 1.6 : 1) - p.w * (p.old ? 1.6 : 1));
+            const want = new Set();
+            for (const o of all) {
+                const { x, y } = realmPath(o.s).main, l = shownNames.get(o.n) || { x, y, a: 0 };
+                const fs = Math.round(Math.max(10, Math.min(15, 8 + Math.sqrt(o.w) * 0.5))), font = `${o.me ? 600 : 500} ${o.me ? Math.max(12, fs) : fs}px ${FONT}`;
+                g.font = font;
+                // Too wide for its land: two lines, split at the space nearest to the middle.
+                let lines = [o.n], tw = g.measureText(o.n).width;
+                if (tw > o.w * 0.9 && o.n.includes(' ')) {
+                    const cut = [...o.n].map((ch, i) => (ch === ' ' ? i : -1)).filter((i) => i > 0).sort((p, q) => Math.abs(p - o.n.length / 2) - Math.abs(q - o.n.length / 2))[0];
+                    lines = [o.n.slice(0, cut), o.n.slice(cut + 1)];
+                    tw = Math.max(...lines.map((q) => g.measureText(q).width));
+                }
+                let [px, py] = toPx(m, [x, y]);
+                const half = fs * 0.58 * lines.length;
+                if (o.me) px = Math.max(tw / 2 + 6, Math.min(wide - tw / 2 - 6, px));
+                const b = { x0: px - tw / 2 - 3, x1: px + tw / 2 + 3, y0: py - half, y1: py + half };
+                if (!o.me && (tw > o.w * (o.old ? 1.6 : 1.3) + 18 || !free(b))) continue;
+                taken.push(b); want.add(o.n);
+                Object.assign(l, { tx: x, ty: y, font, on: true, me: o.me, tw, lines, size: fs }); shownNames.set(o.n, l);
+            }
+            let busy = false;
+            for (const [n, l] of shownNames) {
+                l.on = want.has(n);
+                const goal = l.on ? 1 : 0;
+                l.a += (goal - l.a) * ease; l.x += (l.tx - l.x) * ease; l.y += (l.ty - l.y) * ease;
+                if (Math.abs(goal - l.a) < 0.02) l.a = goal;
+                if (Math.hypot(l.tx - l.x, l.ty - l.y) * m.k < 0.3) { l.x = l.tx; l.y = l.ty; }
+                if (!l.a && !goal) { shownNames.delete(n); continue; }
+                if (l.a !== goal || l.x !== l.tx || l.y !== l.ty) busy = true;
+                const [px, py] = toPx(m, [l.x, l.y]), x = l.me ? Math.max(l.tw / 2 + 6, Math.min(wide - l.tw / 2 - 6, px)) : px;
+                g.globalAlpha = l.a * (quiet && !l.me ? 0.45 : 1); g.textAlign = 'center';
+                l.lines.forEach((q, i) => text(x, py + (i - (l.lines.length - 1) / 2) * l.size * 1.12, q, l.font, c(l.me ? '--selectie' : '--tekst')));
+            }
+            g.globalAlpha = 1; g.textAlign = 'left';
+            if (busy) update();
+        }
+
         function draw(m, list, mo, framed) {
             const { w, h } = size(m), r = window.devicePixelRatio || 1, k = m.k;
             if (m.c.width !== Math.round(w * r) || m.c.height !== Math.round(h * r)) { m.c.width = Math.round(w * r); m.c.height = Math.round(h * r); }
@@ -314,6 +364,7 @@
             const mine = new Set();     // realms of the item in focus
             if (focus) for (const s of mo.realms) if (realmItem(s) === focus) mine.add(s);
             if (realm && mo.realms.includes(realm)) mine.add(realm);
+            if (mo.bare && over && mo.realms.includes(over)) mine.add(over);
             const quiet = (!!host.selected() && focus === host.selected() && !!fe) || (!!realm && mine.has(realm));   // only pointing at something dims nothing
 
             g.setTransform(k * r, 0, 0, k * r, (w / 2 - m.x * k) * r, (h / 2 - m.y * k) * r);
@@ -325,7 +376,7 @@
             }
             for (const s of mo.realms) {
                 const on = mine.has(s), it = realmItem(s), { p } = realmPath(s);
-                g.globalAlpha = on ? 0.6 : quiet ? 0.16 : 0.34;
+                g.globalAlpha = on ? 0.6 : quiet ? 0.16 : mo.bare ? 0.5 : 0.34;
                 g.fillStyle = on && it ? host.colour(it.laag) : tint(s.n); g.fill(p, 'evenodd');
                 g.globalAlpha = on ? 0.9 : 0.5; g.strokeStyle = c(on ? '--selectie' : '--tekst-zacht'); g.lineWidth = (on ? 1.2 : 0.5) / k; g.stroke(p);
             }
@@ -392,7 +443,8 @@
                     taken.push(b); names.add(s); labels.push({ b, y: d.y, s, font, it: d.it, left, colour: '--tekst', alpha: quiet ? 0.45 : 1 }); break;
                 }
             }
-            for (const s of mo.realms) {
+            if (mo.bare) realmNames(g, m, mo, free, taken, text, quiet);
+            else for (const s of mo.realms) {
                 const { main: big } = realmPath(s);
                 if (!big || big.w * k < 40) continue;
                 const n = realmName(s), [x, y] = toPx(m, [big.x, big.y]), font = `italic 11px ${FONT}`;
@@ -505,7 +557,9 @@
             refreshRegion();
             if (region !== before) host.regionChanged();
             const cur = current();
-            const focus = host.hover(), list = cur.map((o) => o.e).filter(Boolean);
+            // Borders only: no dots, in the years that have borders (also while these are still loading).
+            now.bare = bare && now.years;
+            const focus = host.hover(), list = now.bare ? [] : cur.map((o) => o.e).filter(Boolean);
             if (focus && hasPlace.has(focus) && !list.includes(hasPlace.get(focus))) list.push(hasPlace.get(focus));
             groups = draw(main, list, now, true);
             if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && (o.e || !isPeriod(o.it)) && inView(o, now)).map((o) => o.it));
@@ -633,8 +687,9 @@
         main.c.addEventListener('pointermove', (e) => {
             const p = at(e, main.c);
             if (!fingers.has(e.pointerId)) {
-                const r = ringAt(groups, ...p);
-                main.c.style.cursor = r.length ? 'pointer' : 'grab';
+                const r = ringAt(groups, ...p), s = now && now.bare && e.pointerType === 'mouse' ? realmAt(...p) : null;
+                main.c.style.cursor = r.length || s ? 'pointer' : 'grab';
+                if (s !== over) { over = s; update(); }
                 host.setHover(r[0] || null);
                 return;
             }
@@ -663,7 +718,7 @@
         };
         main.c.addEventListener('pointerup', release);
         main.c.addEventListener('pointercancel', release);
-        main.c.addEventListener('pointerleave', () => { if (!fingers.size) host.setHover(null); });
+        main.c.addEventListener('pointerleave', () => { if (!fingers.size) { if (over) { over = null; update(); } host.setHover(null); } });
         main.c.addEventListener('wheel', (e) => {
             e.preventDefault(); stop();
             if (pinch) return;           // Safari sends gesture events as well
@@ -727,7 +782,8 @@
         }
         const toggle = (id, on) => $(id).setAttribute('aria-pressed', String(on));
         $('#kaartknop').addEventListener('click', () => setOpen(!open));
-        $('#w-grens').addEventListener('click', () => { borders = !borders; realm = null; toggle('#w-grens', borders); store(); update(); });
+        $('#w-grens').addEventListener('click', () => { borders = !borders; if (!borders) bare = false; realm = null; toggle('#w-grens', borders); toggle('#w-kaal', bare); store(); update(); });
+        $('#w-kaal').addEventListener('click', () => { bare = !bare; if (bare) borders = true; over = null; shownNames.clear(); toggle('#w-grens', borders); toggle('#w-kaal', bare); store(); update(); });
         $('#w-volg').addEventListener('click', () => { follow = !follow; toggle('#w-volg', follow); store(); moved(); });
         $('#w-kant').addEventListener('click', () => { right = !right; store(); update(); });
         $('#w-heel').addEventListener('click', () => fly({ ...regionView(main, REGIOS[0]), y: main.y }));
@@ -775,7 +831,7 @@
 
         new ResizeObserver(update).observe(main.c);
         new ResizeObserver(update).observe(werk);
-        toggle('#w-grens', borders); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
+        toggle('#w-grens', borders); toggle('#w-kaal', bare); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
 
         return {
             start() { texts(); if (open) setOpen(true); else { toggle('#kaartknop', false); layout(); } },
