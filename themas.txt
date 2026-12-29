@@ -761,6 +761,179 @@ Margaret Sanger | Q285514
 Alexander Fleming | Q37064
 Jonas Salk | Q200101
 
+== uitvindingen | Uitvindingen | Inventions
+Eerste stenen werktuigen | Q19833854
+Beheersing van vuur | Q912205
+Speer | Q44475
+Oven | Q36539
+Aardewerk | Q1377111
+Koper smelten | Q130253
+Het wiel | Q446
+Brons | Q34095
+Schrift | Q8192
+Zonnewijzer | Q80793
+Waterklok | Q194173
+Sikkel | Q42233
+IJzerbewerking | Q964257
+Mechanisme van Antikythera | Q182324
+Papier | Q11472
+Buskruit | Q12861
+Kompas | Q34735
+Bril | Q37501
+Boekdrukkunst | Q11034
+Potlood | Q14674
+Optische microscoop | Q912313
+Telescoop | Q2530956
+Barometer | Q79757
+Slingeruurwerk | Q41751
+Kwikthermometer | Q1428655
+Bliksemafleider | Q7973
+Koeltechniek | Q747713
+Sextant | Q179430
+Scheepschronometer | Q2307829
+Stoommachine van Watt | Q3099902
+Spoeltoilet | Q268534
+Luchtballon | Q183951
+Naaimachine | Q49013
+Gasturbine | Q193470
+Cotton gin | Q1136790
+Eerste vaccin | Q1037810
+Batterij | Q663273
+Stoomlocomotief | Q171043
+Conservenblik | Q2846150
+Stethoscoop | Q162339
+Elektromagneet | Q178032
+Lucifer | Q37507
+Braille | Q79894
+Grasmaaier | Q260521
+Elektrische generator | Q131502
+Transformator | Q11658
+Elektromotor | Q72313
+Relais | Q174053
+Telegraaf | Q721587
+Fotografie | Q11633
+Veiligheidsspeld | Q840333
+Gyroscoop | Q483400
+Luchtschip | Q133585
+Lift | Q132911
+Fonautograaf | Q959646
+Dynamiet | Q80728
+Typemachine | Q46335
+Telefoon | Q13443401
+Viertaktmotor | Q191801
+Fonograaf | Q116434
+Koolmicrofoon | Q1482299
+Gloeilamp | Q47616
+Stoomturbine | Q189859
+Fiets | Q11442
+Automobiel | Q1420
+Vaatwasser | Q186263
+Grammofoonplaat | Q16629185
+Windturbine | Q49833
+Paperclip | Q8353
+Dieselmotor | Q174174
+Radio | Q872
+Kathodestraalbuis | Q83913
+Telegrafoon | Q1412520
+Diode | Q11656
+Stofzuiger | Q101674
+Veiligheidsscheermes | Q3219606
+Airconditioning | Q173725
+Eerste gemotoriseerde vlucht | Q688605
+Elektronenbuis | Q3574371
+Wasmachine | Q124441
+Kettingzaag | Q208040
+Bakeliet | Q146578
+Koelkast | Q37828
+Ritssluiting | Q101761
+Moderne luidspreker | Q570
+Eerste raket op vloeibare brandstof | Q5576259
+Televisie | Q289
+Kwartsklok | Q257916
+Plakband | Q320441
+Elektronenmicroscoop | Q132560
+Bandrecorder | Q1273610
+Radar | Q47528
+Balpen | Q160137
+Magnetron | Q194154
+Computer | Q68
+Magnetron | Q127956
+Holografie | Q527628
+Transistor | Q5339
+Langspeelplaat | Q841983
+Polaroidcamera | Q313695
+Transistorradio | Q506260
+Zonnecel | Q58803
+Atoomklok | Q227467
+Hovercraft | Q185757
+Klittenband | Q15411420
+Harde schijf | Q4439
+Geïntegreerde schakeling | Q80831
+Pacemaker | Q372713
+Veiligheidsgordel | Q200403
+Laser | Q38867
+Rekenmachine | Q31087
+Led | Q25504
+Cassettebandje | Q149757
+Muis | Q7987
+Geldautomaat | Q81235
+CCD-beeldsensor | Q189880
+Internet | Q75
+CT-scan | Q32566
+E-mail | Q9158
+Microprocessor | Q5297
+Mobiele telefoon | Q17517
+Personal computer | Q16338
+Streepjescode | Q856
+Digitale camera | Q62927
+MRI-scan | Q161238
+Gps | Q18822
+Walkman | Q622493
+Post-it | Q181331
+Compact disc | Q34467
+World Wide Web | Q466
+Wi-Fi | Q29643
+Smartphone | Q621427
+Archimedes | Q8739
+Heron van Alexandrië | Q161853
+Cai Lun | Q229235
+Johannes Gutenberg | Q8958
+Leonardo da Vinci | Q762
+Christiaan Huygens | Q39599
+Benjamin Franklin | Q34969
+James Watt | Q9041
+Alessandro Volta | Q680
+Joseph Nicéphore Niépce | Q188342
+Robert Fulton | Q192496
+Humphry Davy | Q131761
+George Stephenson | Q133614
+Louis Daguerre | Q131405
+Charles Babbage | Q46633
+Michael Faraday | Q8750
+Samuel Morse | Q75698
+Louis Braille | Q93182
+Nicolaus Otto | Q75782
+Alfred Nobel | Q23810
+Carl Benz | Q40224
+George Westinghouse | Q262367
+Alexander Graham Bell | Q34286
+Thomas Edison | Q8743
+Emile Berliner | Q71004
+George Eastman | Q189147
+Nikola Tesla | Q9036
+Rudolf Diesel | Q12674
+Leo Baekeland | Q243442
+Lee De Forest | Q354863
+Guglielmo Marconi | Q36488
+John Logie Baird | Q133544
+Alan Blumlein | Q724082
+Philo Farnsworth | Q360098
+William Shockley | Q163415
+Douglas Engelbart | Q92614
+Lou Ottens | Q15616513
+Ray Dolby | Q1354261
+Tim Berners-Lee | Q80
+
 == computers | Computers en internet | Computers and internet
 ENIAC | Q169399
 Computer | Q68

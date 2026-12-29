@@ -573,3 +573,38 @@ Slag om de Ardennen | 50.0,5.72
 Slag om Berlijn | 52.52,13.38
 Slag bij Dien Bien Phu | 21.39,103.02
 Tet-offensief | 10.78,106.70
+
+# ---- thema Uitvindingen (30 december 2026); allemaal geschat
+Kompas | 32.2,119.45
+Potlood | 54.51,-3.16
+Kwikthermometer | 52.37,4.9
+Spoeltoilet | 51.51,-0.14
+Luchtballon | 48.86,2.27
+Conservenblik | 51.51,-0.12
+Lucifer | 54.57,-1.32
+Telegraaf | 51.53,-0.13
+Veiligheidsspeld | 40.71,-74.01
+Lift | 40.75,-73.98
+Typemachine | 43.04,-87.91
+Vaatwasser | 39.41,-88.79
+Paperclip | geen
+Veiligheidsscheermes | 42.36,-71.06
+Airconditioning | 40.69,-73.98
+Wasmachine | geen
+Bakeliet | 40.93,-73.9
+Ritssluiting | 40.74,-74.03
+Televisie | 51.51,-0.13
+Plakband | 44.95,-93.09
+Balpen | 47.5,19.04
+Polaroidcamera | 42.36,-71.06
+Klittenband | 46.32,6.18
+Veiligheidsgordel | 57.71,11.97
+Geldautomaat | 51.65,-0.08
+Streepjescode | 40.04,-84.2
+Post-it | 44.95,-93.09
+Bliksemafleider | 39.95,-75.17
+Braille | 48.85,2.32
+Radar | 52.2,-1.05
+Led | 32.78,-96.8
+Digitale camera | 43.16,-77.61
+Gps | 34.75,-120.52

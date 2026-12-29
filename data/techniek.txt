@@ -31,6 +31,7 @@ ca.60 |  | techniek | 1 | De materia medica | Kruidenboek van de arts Dioscoride
 820 |  | techniek | 1 | Het beknopte boek over berekening door restauratie en balancering | Boek van Al-Chwarizmi | Q8369 | Al-Jabr | Arabic mathematical treatise of algebra
 ca.850 |  | techniek | 2 | Buskruit | Uitgevonden in China. | Q12861 | Gunpowder | Invented in China.
 1025 |  | techniek | 2 | Canon van de geneeskunde | Literair werk van Avicenna | Q466060 | The Canon of Medicine | ~1020 encyclopedia of medicine compiled by Ibn Sīnā/Avicenna
+ca.1088 |  | techniek | 2 | Kompas | Chinese geleerde Shen Kuo beschrijft een magnetische naald die de richting wijst; zeelieden gaan hem gebruiken. | Q34735 | Compass | Chinese scholar Shen Kuo describes a magnetic needle that shows direction; sailors come to rely on it.
 1206 |  | techniek | 1 | Olifantenklok | Al-Jazari beschrijft een klok in de vorm van een olifant, met een waterwerk van binnen. | Q851797 | Elephant clock | Al-Jazari describes a clock shaped like an elephant, driven by water inside.
 1221 |  | techniek | 3 | Bom | Vroege bommen met buskruit, in China. | Q127197 | Bomb | Explosive weapon
 1270 |  | techniek | 3 | Bril | Optisch instrument ter verbetering van het gezichtsvermogen of ter bescherming van de ogen, bestaande uit een of meer lenzen die men voor de ogen plaatst | Q37501 | Glasses | Accessories that improve human vision
@@ -46,6 +47,7 @@ ca.1505 |  | techniek | 2 | Eerste draagbare horloges | Slotenmaker Peter Henlei
 1543 | 1687 | techniek | 2 | Wetenschappelijke revolutie | Van Copernicus tot Newton. | Q214078 | Scientific Revolution | From Copernicus to Newton.
 1543 |  | techniek | 3 | De zon in het midden | Copernicus publiceert zijn heliocentrische wereldbeeld. | Q3984081 | The Sun at the centre | Copernicus publishes his heliocentric model.
 1543 |  | techniek | 2 | De humani corporis fabrica | Vesalius tekent het menselijk lichaam zoals hij het zelf bij het ontleden zag. | Q1233009 | On the Fabric of the Human Body | Vesalius depicts the human body as he saw it himself during dissections.
+ca.1565 |  | techniek | 1 | Potlood | Grafiet uit een Engelse mijn blijkt goed te schrijven; al snel komt er hout omheen. | Q14674 | Pencil | Graphite from an English mine turns out to write well; a wooden casing soon follows.
 1582 |  | techniek | 3 | Gregoriaanse kalender | De in bijna alle landen officiële kalender, genoemd naar paus Gregorius XIII | Q12138 | Gregorian calendar | Internationally accepted civil calendar, first used in 1582
 1595 |  | techniek | 2 | Optische microscoop | Lenzen maken zichtbaar wat te klein is voor het oog. | Q912313 | Optical microscope | Microscope that uses visible light
 1608 |  | techniek | 3 | Telescoop | Hans Lipperhey uit Middelburg vraagt octrooi aan. | Q2530956 | Telescope | Hans Lipperhey of Middelburg applies for a patent.
@@ -58,7 +60,9 @@ ca.1505 |  | techniek | 2 | Eerste draagbare horloges | Slotenmaker Peter Henlei
 1687 |  | techniek | 4 | Principia van Newton | Zwaartekracht en bewegingswetten. | Q205921 | Newton's Principia | Gravity and the laws of motion.
 ca.1700 |  | techniek | 2 | Bajonet | Mes- of dolkvormig gevechtswapen | Q173366 | Bayonet | Bladed weapon designed for attachment to a firearm
 1714 |  | techniek | 1 | Prijs voor de lengtegraad | Het Britse parlement looft een fortuin uit voor wie op zee de lengtegraad kan bepalen. | Q6673993 | Longitude prize | The British parliament offers a fortune to anyone who can determine longitude at sea.
+ca.1714 |  | techniek | 1 | Kwikthermometer | Fahrenheit maakt nauwkeurige thermometers met kwik en geeft zijn naam aan een schaal. | Q1428655 | Mercury thermometer | Fahrenheit makes accurate thermometers with mercury and gives his name to a scale.
 1747 |  | techniek | 2 | Citrusvruchten tegen scheurbuik | Scheepsarts James Lind test zes behandelingen op twaalf zieke matrozen. | Q709525 | Citrus fruit against scurvy | Ship's surgeon James Lind tests six treatments on twelve sick sailors.
+ca.1752 |  | techniek | 1 | Bliksemafleider | Benjamin Franklin bedenkt een metalen punt die de bliksem veilig wegleidt. | Q7973 | Lightning rod | Benjamin Franklin conceives a metal rod that leads lightning safely away.
 ca.1754 |  | techniek | 1 | Ankerechappement | Thomas Mudge bedenkt het mechaniek dat nog in bijna elk mechanisch horloge zit. | Q6535252 | Lever escapement | Thomas Mudge invents the mechanism still found in almost every mechanical watch.
 1755 |  | techniek | 2 | Koeltechniek | William Cullen toont dat je met verdamping kunstmatig kunt koelen. | Q747713 | Refrigeration | Process of moving heat energy from one location to another in controlled conditions
 1755 |  | techniek | 1 | Vacheron Constantin | Horlogemaker uit Genève, een van de oudste die nog bestaan. | Q62341 | Vacheron Constantin | Watchmaker from Geneva, one of the oldest still in existence.
@@ -66,7 +70,9 @@ ca.1754 |  | techniek | 1 | Ankerechappement | Thomas Mudge bedenkt het mechanie
 ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken en steenkool veranderen de wereld. | Q2269 | Industrial Revolution | Machines, factories and coal change the world.
 1761 |  | techniek | 2 | Scheepschronometer | Het zeehorloge H4 van John Harrison loopt op reis naar Jamaica maar enkele seconden achter. | Q2307829 | Marine chronometer | John Harrison's sea watch H4 loses only a few seconds on a voyage to Jamaica.
 1769 |  | techniek | 3 | Stoommachine van Watt | Veel zuiniger dan eerdere stoommachines. | Q3099902 | Watt's steam engine | Far more efficient than earlier steam engines.
+1775 |  | techniek | 1 | Spoeltoilet | Alexander Cumming krijgt patent op de zwanenhals, die de stank van het riool tegenhoudt. | Q268534 | Flush toilet | Alexander Cumming patents the S-trap, which keeps out the smell of the sewer.
 1781 |  | techniek | 1 | Planetarium van Eise Eisinga | Wolkammer uit Franeker bouwt een werkend zonnestelsel aan het plafond van zijn huiskamer. | Q601223 | Eise Eisinga Planetarium | A wool carder in Franeker builds a working solar system on his living room ceiling.
+1783 |  | techniek | 2 | Luchtballon | De ballon van de gebroeders Montgolfier brengt voor het eerst mensen vrij de lucht in. | Q183951 | Hot air balloon | The Montgolfier brothers' balloon carries people in free flight for the first time.
 1785 |  | techniek | 2 | Wet van Coulomb | Kracht tussen elektrische ladingen | Q83152 | Coulomb's law | A physical law that states the electric force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them.
 1790 |  | techniek | 3 | Naaimachine | Apparaat waarmee het naaien van stoffen half-geautomatiseerd kan plaatsvinden | Q49013 | Sewing machine | A machine used to sew fabric and materials together with thread
 1791 |  | techniek | 2 | Gasturbine | Het eerste patent; pas in de 20e eeuw werkte het goed, zoals in straalmotoren. | Q193470 | Gas-turbine engine | Type of internal combustion engine
@@ -75,9 +81,12 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1800 |  | techniek | 2 | Batterij | Alessandro Volta. | Q663273 | Battery | Alessandro Volta.
 1801 |  | techniek | 2 | Tourbillon | Abraham-Louis Breguet laat het hart van het uurwerk ronddraaien, tegen de invloed van de zwaartekracht. | Q1339889 | Tourbillon | Abraham-Louis Breguet makes the heart of the movement rotate, to counter gravity.
 1804 |  | techniek | 2 | Stoomlocomotief | Richard Trevithick laat een locomotief voor het eerst wagons over rails trekken. | Q171043 | Steam locomotive | Railway locomotive which generates its tractive power from a steam engine
+1810 |  | techniek | 1 | Conservenblik | Peter Durand krijgt in Engeland patent op eten bewaren in blik. | Q2846150 | Tin can | Peter Durand is granted an English patent for preserving food in tins.
 1816 |  | techniek | 1 | Stethoscoop | René Laennec luistert met een koker naar hart en longen. | Q162339 | Stethoscope | René Laennec listens to the heart and lungs through a tube.
 1825 |  | techniek | 2 | Eerste openbare spoorlijn | Stockton-Darlington in Engeland. | Q375044 | First public railway | Stockton and Darlington in England.
 1825 |  | techniek | 2 | Elektromagneet | Een magneet die je met stroom aan en uit zet. | Q178032 | Electromagnet | Type of magnet in which the magnetic field is produced by the flow of electric current
+ca.1826 |  | techniek | 1 | Lucifer | Apotheker John Walker verkoopt de eerste strijklucifers. | Q37507 | Match | Chemist John Walker sells the first friction matches.
+1829 |  | techniek | 1 | Braille | Louis Braille publiceert zijn schrift met voelbare punten. | Q79894 | Braille | Louis Braille publishes his script of raised dots.
 1830 |  | techniek | 2 | Grasmaaier | Uitgevonden door Edwin Budding in Engeland. | Q260521 | Lawn mower | Machine that uses one or more revolving blades to cut a lawn to an even height.
 1831 |  | techniek | 3 | Transformator | Apparaat voor het omzetten van elektrische energie door middel van elektromagnetische inductie | Q11658 | Transformer | Electrical device that transfers energy through electromagnetic induction from one circuit to another circuit
 1831 |  | techniek | 2 | Inductie | Opwekken van een elektrische spanning door een veranderd magnetisch veld | Q988780 | Electromagnetic induction | Production of voltage by a varying magnetic field
@@ -85,6 +94,7 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1834 |  | techniek | 2 | Elektromotor | Zet elektriciteit om in beweging. | Q72313 | Electric motor | Turns electricity into motion.
 1835 |  | techniek | 2 | Relais | Schakelaar die door een elektromagneet wordt bediend. | Q174053 | Relay | Electrically operated switch
 1835 |  | techniek | 2 | Corioliseffect | Afbuiging van de baan van een voorwerp dat beweegt in een roterend systeem | Q169973 | Coriolis force | Apparent or fictitious force on objects moving within a reference frame that rotates with respect to an inertial frame
+1837 |  | techniek | 2 | Telegraaf | Cooke en Wheatstone maken de eerste elektrische telegraaf die een commercieel succes wordt; Morse werkt aan de zijne. | Q721587 | Telegraph | Cooke and Wheatstone build the first commercial electrical telegraph, while Morse works on his own.
 1839 |  | techniek | 2 | Fotografie | De daguerreotypie wordt openbaar gemaakt. | Q11633 | Photography | The daguerreotype is made public.
 1839 |  | techniek | 1 | Eerste trein in Nederland | Amsterdam-Haarlem. | Q801843 | First train in the Netherlands | Amsterdam–Haarlem.
 1839 |  | techniek | 1 | Patek Philippe | Horlogemaker uit Genève; zijn horloges halen op veilingen recordbedragen. | Q659096 | Patek Philippe | Watchmaker from Geneva; its watches fetch record prices at auction.
@@ -92,8 +102,10 @@ ca.1760 | ca.1840 | techniek | 5 | Industriële Revolutie | Machines, fabrieken 
 1846 |  | techniek | 3 | Etherverdoving | Tandarts William Morton toont in Boston een operatie zonder pijn. | Q40029 | Ether anaesthesia | Dentist William Morton demonstrates painless surgery in Boston.
 1847 |  | techniek | 2 | Handen wassen tegen kraamvrouwenkoorts | Ignaz Semmelweis brengt de sterfte onder moeders sterk omlaag, maar wordt niet geloofd. | Q1419347 | Hand washing against childbed fever | Ignaz Semmelweis sharply reduces deaths among mothers, but is not believed.
 1848 |  | techniek | 1 | Omega | Horlogemerk uit Biel, begonnen als een kleine werkplaats in La Chaux-de-Fonds. | Q659224 | Omega | Watch brand from Biel, started as a small workshop in La Chaux-de-Fonds.
+1849 |  | techniek | 1 | Veiligheidsspeld | Walter Hunt krijgt patent en verkoopt het meteen door. | Q840333 | Safety pin | Walter Hunt is granted a patent and promptly sells it.
 1852 |  | techniek | 2 | Gyroscoop | Een draaiende schijf die zijn richting houdt; Léon Foucault toonde er de draaiing van de aarde mee. | Q483400 | Gyroscope | Device for measuring or maintaining orientation and direction
 1852 |  | techniek | 2 | Luchtschip | Henri Giffard vliegt met een stoommotor onder een ballon. | Q133585 | Airship | Powered lighter-than-air aircraft
+1854 |  | techniek | 2 | Lift | Elisha Otis laat zien dat zijn lift niet valt als de kabel breekt; wolkenkrabbers worden mogelijk. | Q132911 | Elevator | Elisha Otis shows that his elevator will not fall if the cable breaks, paving the way for skyscrapers.
 1857 |  | techniek | 1 | Fonautograaf | Tekent geluid op papier, maar kan het niet afspelen; dat lukt pas in 2008. | Q959646 | Phonautograph | Draws sound on paper but cannot play it back; that only succeeds in 2008.
 1859 |  | techniek | 4 | Evolutietheorie | Darwin publiceert On the Origin of Species. | Q11640129 | Theory of evolution | Darwin publishes On the Origin of Species.
 ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektriciteit, chemie en massaproductie. | Q217200 | Second Industrial Revolution | Phase of rapid industrialization in the final third of the 19th century and the beginning of the 20th
@@ -102,6 +114,7 @@ ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektr
 1864 |  | techniek | 2 | Pasteuriseren | Korte verhitting ter doding van ziekteverwekkers | Q58148 | Pasteurization | Process in which certain foods are treated with mild heat in order to eliminate pathogens and extend shelf life
 1867 |  | techniek | 3 | Dynamiet | Explosief gebaseerd op nitroglycerine | Q80728 | Dynamite | Explosive preparation of stabilized nitroglycerin
 1867 |  | techniek | 2 | Ontsmetting bij operaties | Joseph Lister doodt bacteriën in wonden met carbolzuur. | Q274493 | Antiseptic surgery | Joseph Lister kills germs in wounds with carbolic acid.
+1868 |  | techniek | 2 | Typemachine | Christopher Sholes en anderen krijgen patent op de eerste typemachine die een succes wordt; later met QWERTY. | Q46335 | Typewriter | Christopher Sholes and others patent the first commercially successful typewriter, later with QWERTY.
 1869 |  | techniek | 2 | Periodiek systeem | Dmitri Mendelejev. | Q10693 | Periodic table | Dmitri Mendeleev.
 1876 |  | techniek | 3 | Telefoon | Alexander Graham Bell krijgt het patent. | Q13443401 | Telephone | Alexander Graham Bell is granted the patent.
 1876 |  | techniek | 2 | Viertaktmotor | Zuigermotor met één arbeidsslag per twee omwentelingen van de krukas | Q191801 | Four-stroke engine | Internal combustion engine type
@@ -116,9 +129,11 @@ ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektr
 1885 |  | techniek | 1 | Vaccin tegen hondsdolheid | Louis Pasteur redt een gebeten jongen. | Q4007169 | Rabies vaccine | Louis Pasteur saves a boy bitten by a rabid dog.
 1886 |  | techniek | 3 | Automobiel | Carl Benz. | Q1420 | Automobile | Carl Benz.
 1886 |  | techniek | 3 | Elektromagnetische straling | Elektrische en magnetische trillingen | Q12969754 | Electromagnetic radiation | Form of energy emitted and absorbed by particles which are charged which shows wave-like behavior as it travels through space
+1886 |  | techniek | 1 | Vaatwasser | Josephine Cochrane bedenkt een machine die haar servies heel laat. | Q186263 | Dishwasher | Josephine Cochrane devises a machine that does not break her china.
 1887 |  | techniek | 2 | Windturbine | Installatie die windenergie omzet in elektrische energie | Q49833 | Wind turbine | Device that converts wind energy into electrical energy
 1887 |  | techniek | 2 | Michelson-Morley-experiment | Vindt geen spoor van de 'ether' waar licht door zou reizen; een opstap naar Einstein. | Q154844 | Michelson–Morley experiment | Attempt to detect the relative motion of matter through the stationary luminiferous aether
 1887 |  | techniek | 2 | Grammofoonplaat | Emile Berliner perst geluid in een platte schijf, die je makkelijk kunt namaken. | Q16629185 | Gramophone record | Emile Berliner puts sound on a flat disc that is easy to copy.
+ca.1890 |  | techniek | 1 | Paperclip | Het bekende model met de dubbele lus, de Gem, komt in gebruik. | Q8353 | Paper clip | The familiar double-loop design, the Gem, comes into use.
 1891 |  | techniek | 2 | Philips | Begint in Eindhoven als gloeilampenfabriek. | Q170416 | Philips | Starts out in Eindhoven as a light bulb factory.
 1893 |  | techniek | 2 | Dieselmotor | Verbrandingsmotor volgens het principe van zelfontbranding | Q174174 | Diesel engine | Internal combustion engine with quality rotational frequency governing, internal mixture formation, lean air-fuel-ratio, diffusion flame and compression ignition
 1894 |  | techniek | 2 | Radio | Eerste proeven met draadloze telegrafie; Marconi volgt in 1895. | Q872 | Radio | First experiments with wireless telegraphy; Marconi follows in 1895.
@@ -134,20 +149,25 @@ ca.1860 | ca.1890 | techniek | 2 | Tweede industriële revolutie | Staal, elektr
 1901 |  | techniek | 3 | Diode | Stroomrichtingsgevoelige halfgeleider | Q11656 | Diode | Abstract electronic component with two terminals that allows current to flow in one direction
 1901 |  | techniek | 3 | Stofzuiger | Apparaat dat stof en kleine deeltjes opzuigt | Q101674 | Vacuum cleaner | Device that uses air to suck up dirt and other substances
 1901 |  | techniek | 2 | Bloedgroepen | Karl Landsteiner ontdekt A, B en O; bloedtransfusie wordt veiliger. | Q188010 | Blood groups | Karl Landsteiner discovers A, B and O; blood transfusion becomes safer.
+1901 |  | techniek | 1 | Veiligheidsscheermes | King Camp Gillette vraagt patent aan op een scheermes met wegwerpmesjes. | Q3219606 | Safety razor | King Camp Gillette applies for a patent on a razor with disposable blades.
+1902 |  | techniek | 2 | Airconditioning | Willis Carrier koelt een drukkerij in New York. | Q173725 | Air conditioning | Willis Carrier cools a printing plant in New York.
 1903 |  | techniek | 4 | Eerste gemotoriseerde vlucht | De gebroeders Wright. | Q688605 | First powered flight | The Wright brothers.
 1903 |  | techniek | 1 | Elektrocardiogram | Willem Einthoven maakt in Leiden de hartslag nauwkeurig zichtbaar. | Q79785 | Electrocardiogram | In Leiden, Willem Einthoven makes the heartbeat precisely visible.
 1904 |  | techniek | 2 | Elektronenbuis | Versterkt en schakelt stroom, in radio's en de eerste computers. | Q3574371 | Vacuum tube | Device that controls electric current between electrodes in an evacuated container
 1904 |  | techniek | 2 | Metro van New York | Een van de grootste metronetten ter wereld. | Q7733 | New York City Subway | Rapid transit system in New York City
 1904 |  | techniek | 1 | Cartier Santos | Polshorloge voor de vliegenier Santos-Dumont, die zijn handen aan het stuur wilde houden. | Q39081426 | Cartier Santos | Wristwatch for the aviator Santos-Dumont, who wanted to keep his hands on the controls.
+ca.1904 |  | techniek | 2 | Wasmachine | De eerste elektrische wasmachines verschijnen in advertenties; de uitvinder is onbekend. | Q124441 | Washing machine | The first electric washing machines appear in advertisements; their inventor is unknown.
 1905 |  | techniek | 3 | Relativiteitstheorie | Einstein publiceert de speciale relativiteitstheorie; de algemene volgt in 1915. | Q43514 | Theory of relativity | Einstein publishes special relativity; general relativity follows in 1915.
 1905 |  | techniek | 2 | Kettingzaag | Draagbare gemotoriseerde machine om mee te zagen | Q208040 | Chainsaw | High-powered handheld saw with a rotating chain
 1905 |  | techniek | 3 | Foton | Einstein stelt dat licht uit losse pakketjes energie bestaat. | Q3198 | Photon | Elementary particle, the carrier and quantum of electromagnetism
 1905 |  | techniek | 2 | Rolex | Hans Wilsdorf begint in Londen een horlogehandel; later verhuist het merk naar Genève. | Q62288 | Rolex | Hans Wilsdorf starts a watch business in London; the brand later moves to Geneva.
+1907 |  | techniek | 1 | Bakeliet | Leo Baekeland maakt de eerste geheel kunstmatige kunststof. | Q146578 | Bakelite | Leo Baekeland makes the first fully synthetic plastic.
 1908 | 1913 | techniek | 2 | Goudfolie-experiment van Rutherford | Toont dat een atoom een kleine, zware kern heeft. | Q1648751 | Rutherford scattering experiments | Series of experiments (1908–1913) by Hans Geiger and Ernest Marsden, directed by Ernest Rutherford, at the University of Manchester, proving the existence of the atomic nucleus through alpha particle scattering on gold foil
 1911 |  | techniek | 2 | Nevelvat | Wetenschappelijk instrument waarmee sporen van kleine deeltjes zichtbaar kunnen worden gemaakt | Q214634 | Cloud chamber | Scientific device
 1912 |  | techniek | 1 | Vitaminen | Casimir Funk bedenkt de naam voor stoffen die ziekten als beriberi voorkomen. | Q34956 | Vitamins | Casimir Funk coins the name for substances that prevent diseases such as beriberi.
 1913 |  | techniek | 2 | Atoommodel van Bohr | Beschrijving van een atoom volgens Bohr | Q172948 | Bohr model | Atomic model introduced by Niels Bohr in 1913
 1913 |  | techniek | 3 | Koelkast | Apparaat voor het gekoeld bewaren van etenswaren | Q37828 | Refrigerator | Household or industrial appliance for preserving food at a low temperature
+1913 |  | techniek | 1 | Ritssluiting | Gideon Sundback verbetert een ouder ontwerp tot de rits van nu. | Q101761 | Zipper | Gideon Sundback improves an older design into the zipper of today.
 1916 |  | techniek | 3 | Tank | Gepantserd militair gevechtsvoertuig | Q12876 | Tank | Armored fighting vehicle intended as a primary killing machine in front-line ground combat
 1916 |  | techniek | 3 | Algemene relativiteitstheorie | Einstein beschrijft zwaartekracht als kromming van ruimte en tijd. | Q11452 | General relativity | Standard and classical physics theory of gravity and space
 ca.1916 |  | techniek | 1 | Loopgravenhorloge | Soldaten in de Eerste Wereldoorlog maken het polshorloge gewoon voor mannen. | Q4462168 | Trench watch | Soldiers in the First World War make the wristwatch normal for men.
@@ -162,10 +182,12 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1926 |  | techniek | 2 | Schrödingervergelijking | Beschrijving van een kwantummechanisch systeem | Q165498 | Schrödinger equation | Partial differential equation describing how the quantum state of a non-relativistic physical system changes with time
 1926 |  | techniek | 2 | Eerste raket op vloeibare brandstof | Robert Goddard laat hem in Massachusetts 2,5 seconde vliegen. | Q5576259 | First liquid-fuelled rocket | Robert Goddard makes it fly for 2.5 seconds in Massachusetts.
 1926 |  | techniek | 1 | Rolex Oyster | Waterdicht polshorloge, een jaar later gedragen door een zwemster in het Kanaal. |  | Rolex Oyster | Waterproof wristwatch, worn a year later by a swimmer in the English Channel.
+1926 |  | techniek | 3 | Televisie | John Logie Baird toont in Londen bewegende beelden van een gezicht. | Q289 | Television | John Logie Baird shows moving images of a face in London.
 1927 |  | techniek | 2 | Kwantumelektrodynamica | Beschrijft hoe licht en geladen deeltjes op elkaar inwerken. | Q234881 | Quantum electrodynamics | Abelian gauge theory describing quantum interactions of the electromagnetic field with matter
 1927 |  | techniek | 2 | Onzekerheidsrelatie van Heisenberg | Fundamenteel principe in de kwantummechanica | Q44746 | Uncertainty principle | Fundamental principle in quantum physics
 1927 |  | techniek | 2 | Kwartsklok | Warren Marrison laat een trillend kristal de tijd bijhouden, bij Bell Labs in New York. | Q257916 | Quartz clock | Warren Marrison lets a vibrating crystal keep time, at Bell Labs in New York.
 1928 |  | techniek | 3 | Penicilline | Alexander Fleming. | Q12190 | Penicillin | Alexander Fleming.
+1930 |  | techniek | 1 | Plakband | Richard Drew van 3M maakt de eerste doorzichtige plakband. | Q320441 | Adhesive tape | Richard Drew of 3M makes the first transparent sticky tape.
 1931 |  | techniek | 2 | Elektronenmicroscoop | Gebruikt elektronen in plaats van licht en vergroot daardoor veel sterker. | Q132560 | Electron microscope | A magnifying system capable of showing the interior or surface of a microscopic object by means of directed electron beams
 1931 |  | techniek | 2 | Stereogeluid | Alan Blumlein vraagt patent aan op geluid uit twee kanalen, na een bezoek aan de bioscoop. | Q34678 | Stereophonic sound | Alan Blumlein applies for a patent on two-channel sound, after a visit to the cinema.
 1932 |  | techniek | 3 | Neutron | Ongeladen subatomair deeltje | Q2348 | Neutron | Nucleon (constituent of the nucleus of the atom) that has neutral electric charge (no charge); symbol n
@@ -175,10 +197,12 @@ ca.1920 |  | techniek | 2 | Radiouitzending | De eerste vaste radiostations begi
 1935 |  | techniek | 1 | Sulfamiddelen | Eerste breed werkende middelen tegen bacteriën, uit Duitsland. | Q411398 | Sulfa drugs | First broadly effective antibacterial drugs, from Germany.
 1935 |  | techniek | 2 | Bandrecorder | AEG toont in Berlijn de Magnetophon, met geluidsband van kunststof. | Q1273610 | Tape recorder | AEG presents the Magnetophon in Berlin, using plastic recording tape.
 1935 |  | techniek | 1 | Hammondorgel | Elektrisch orgel, bedoeld voor kerken maar geliefd in jazz en rock. | Q105891 | Hammond organ | Electric organ meant for churches but loved in jazz and rock.
+1935 |  | techniek | 2 | Radar | Robert Watson-Watt spoort vliegtuigen op met radiogolven. | Q47528 | Radar | Robert Watson-Watt detects aircraft with radio waves.
 1936 |  | techniek | 2 | Muon | Negatief geladen elementair deeltje | Q3151 | Muon | Elementary subatomic particle with negative electric charge
 1936 |  | techniek | 2 | Hoover Dam | Stuwdam in Arizona | Q172822 | Hoover Dam | Hydroelectric dam on the Colorado River, United States
 1937 |  | techniek | 3 | Golden Gate Bridge | Brug in Californië | Q44440 | Golden Gate Bridge | Suspension bridge on the San Francisco Bay
 1938 |  | techniek | 2 | Kernsplijting | Ontdekt door Hahn en Strassmann, verklaard door Meitner en Frisch. | Q11429 | Nuclear fission | Discovered by Hahn and Strassmann, explained by Meitner and Frisch.
+1938 |  | techniek | 1 | Balpen | László Bíró vraagt patent aan op een pen met een kogeltje en sneldrogende inkt. | Q160137 | Ballpoint pen | László Bíró applies for a patent on a pen with a tiny ball and quick-drying ink.
 1940 |  | techniek | 2 | Magnetron | Buis die microgolven opwekt, eerst voor radar. | Q194154 | Cavity magnetron | Device for generating microwaves
 ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest en irrigatie laten de oogsten sterk stijgen. | Q186050 | Green Revolution | Period of high agricultural technology transfer in the 1950s and 1960s
 1942 | 1946 | techniek | 3 | Manhattanproject | Onderzoek en ontwikkeling van de eerste atoombommen | Q127050 | Manhattan Project | World War II American R&D program that produced the first nuclear weapons
@@ -192,6 +216,7 @@ ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest e
 1947 |  | techniek | 3 | AK-47 | Aanvalsgeweer van Michail Kalasjnikov, wereldwijd verspreid. | Q37116 | AK-47 | 1949 Soviet 7.62×39mm assault rifle
 1947 |  | techniek | 2 | Holografie | Techniek om een driedimensionale afbeelding van een object te maken | Q527628 | Holography | Photographic technique using diffraction to produce three-dimensional images
 1948 |  | techniek | 2 | Langspeelplaat | Columbia brengt de lp uit, met ruim twintig minuten muziek per kant. | Q841983 | LP record | Columbia releases the LP, with over twenty minutes of music per side.
+1948 |  | techniek | 1 | Polaroidcamera | Edwin Land brengt een camera uit die de foto meteen afdrukt. | Q313695 | Instant camera | Edwin Land launches a camera that prints the photograph at once.
 1949 |  | techniek | 2 | Assembleertaal | Programmeren met korte woorden in plaats van kale getallen. | Q165436 | Assembly language | Any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions
 1949 |  | techniek | 1 | McIntosh | Amerikaans merk van versterkers, herkenbaar aan de blauwe meters. | Q1191073 | McIntosh | American amplifier brand, recognisable by its blue meters.
 1951 |  | techniek | 1 | Nagra | Draagbare bandrecorder van Stefan Kudelski, jarenlang de standaard bij film en radio. | Q586636 | Nagra | Portable tape recorder by Stefan Kudelski, for years the standard in film and radio.
@@ -205,6 +230,7 @@ ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest e
 1955 |  | techniek | 2 | Atoomklok | De nauwkeurigste klok; onmisbaar voor gps. | Q227467 | Atomic clock | Extremely accurate reference clock used as a standard for timekeeping
 1955 |  | techniek | 2 | Hovercraft | Luchtkussenvoertuig dat zich zowel over land als water kan voortbewegen | Q185757 | Hovercraft | Vehicle capable of movement within ground effect at speed or stationary over all surfaces without contact
 1955 |  | techniek | 2 | Poliovaccin | Jonas Salks vaccin tegen kinderverlamming blijkt te werken. | Q1519099 | Polio vaccine | Jonas Salk's vaccine against polio proves effective.
+1955 |  | techniek | 1 | Klittenband | George de Mestral krijgt patent; het idee kwam van klitten in de vacht van zijn hond. | Q15411420 | Velcro | George de Mestral is granted a patent; the idea came from burrs in his dog's fur.
 1956 |  | techniek | 3 | Harde schijf | Computeronderdeel waarop gegevens bewaard kunnen worden | Q4439 | Hard disk drive | Data storage device using magnetized rigid platters
 1957 |  | techniek | 3 | Spoetnik | De eerste kunstmaan. | Q80811 | Sputnik | The first artificial satellite.
 1957 |  | techniek | 2 | Laika | Hond die als eerste dier rond de aarde vliegt; zij overleeft het niet. | Q53662 | Laika | Dog that is the first animal to orbit the Earth; she does not survive.
@@ -217,6 +243,7 @@ ca.1940 | ca.1960 | techniek | 2 | Groene revolutie | Nieuwe rassen, kunstmest e
 1958 |  | techniek | 1 | Explorer 1 | Eerste Amerikaanse satelliet; ontdekt stralingsgordels rond de aarde. | Q49901 | Explorer 1 | First American satellite; discovers radiation belts around the Earth.
 1959 |  | techniek | 1 | Groningse gasveld | Grootste gasveld van Europa, ontdekt bij Slochteren; de winning veroorzaakt later aardbevingen. | Q2069152 | Groningen gas field | Europe's largest gas field, found near Slochteren; extraction later causes earthquakes.
 1959 |  | techniek | 2 | Loena 3 | Maakt de eerste foto's van de achterkant van de maan. | Q942814 | Luna 3 | Takes the first photographs of the far side of the Moon.
+1959 |  | techniek | 2 | Veiligheidsgordel | Nils Bohlin van Volvo ontwikkelt de driepuntsgordel. | Q200403 | Seat belt | Nils Bohlin of Volvo develops the three-point belt.
 1960 |  | techniek | 2 | Laser | Theodore Maiman laat de eerste werken. | Q38867 | Laser | Theodore Maiman gets the first one to work.
 ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 | Calculator | Electronic device used for calculations
 1960 |  | techniek | 3 | De pil | De VS keuren de anticonceptiepil goed. | Q817281 | The pill | The US approves the contraceptive pill.
@@ -226,6 +253,7 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1961 |  | techniek | 3 | Eerste mens in de ruimte | Joeri Gagarin vliegt met de Vostok 1 in 108 minuten rond de aarde. | Q182524 | First human in space | Yuri Gagarin orbits the Earth in 108 minutes aboard Vostok 1.
 1962 |  | techniek | 2 | Hadron | Verzamelnaam voor deeltjes van quarks, zoals protonen en neutronen. | Q101667 | Hadron | Quantum particle: bound system of quark(s) and/or antiquark(s)
 1962 |  | techniek | 1 | Telstar | Satelliet die voor het eerst live televisie over de oceaan stuurt. | Q63114705 | Telstar | Satellite that relays the first live television across the ocean.
+1962 |  | techniek | 1 | Led | De eerste leds komen op de markt; pas veel later vervangen ze de gloeilamp. | Q25504 | LED | The first LEDs come onto the market; only much later do they replace the light bulb.
 1963 |  | techniek | 3 | Muis | Onderdeel van een computer waarmee men een punt op een computerscherm kan bewegen | Q7987 | Computer mouse | Hand-held device used to move a pointer on a computer display
 1963 |  | techniek | 1 | Rolex Daytona | Chronograaf voor autocoureurs; die van Paul Newman bracht in 2017 17,8 miljoen dollar op. | Q1645850 | Rolex Daytona | Chronograph for racing drivers; Paul Newman's sold for 17.8 million dollars in 2017.
 1963 |  | techniek | 3 | Cassettebandje | Philips toont in Berlijn de compact cassette, bedacht onder leiding van Lou Ottens. | Q149757 | Compact cassette | Philips presents the compact cassette in Berlin, developed under Lou Ottens.
@@ -239,6 +267,7 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1967 |  | techniek | 1 | Brand in de Apollo 1 | Drie astronauten komen om bij een test op het lanceerplatform. | Q194082 | Apollo 1 fire | Three astronauts die during a test on the launch pad.
 1967 |  | techniek | 2 | Sojoez | Russisch ruimteschip dat nog steeds mensen naar de ruimte brengt. | Q579421 | Soyuz | Russian spacecraft that still carries people into space.
 1967 |  | techniek | 1 | Revox A77 | Zwitserse bandrecorder voor thuis van de makers van Studer, met studiokwaliteit. | Q681104 | Revox A77 | Swiss tape recorder for the home by the makers of Studer, with studio quality.
+1967 |  | techniek | 1 | Geldautomaat | Een bank in Londen plaatst de eerste automaat die geld uitgeeft. | Q81235 | Cash machine | A London bank installs the first machine that dispenses cash.
 1968 |  | techniek | 2 | Mauna Kea-observatorium | Groep grote telescopen op een vulkaantop in Hawaï. | Q831790 | Maunakea Observatories | Collaboration of astronomical observatories in Hawaii
 1968 |  | techniek | 2 | Apollo 8 | Eerste mensen rond de maan; zij maken de foto Earthrise, van de opkomende aarde. | Q184201 | Apollo 8 | First people to orbit the Moon; they take the photograph Earthrise.
 1969 |  | techniek | 5 | Maanlanding | Apollo 11. | Q43653 | Moon landing | Apollo 11.
@@ -266,18 +295,22 @@ ca.1960 |  | techniek | 3 | Rekenmachine | Elektronisch rekenapparaat | Q31087 |
 1973 | 1979 | techniek | 1 | Skylab | Eerste Amerikaanse ruimtestation; brokstukken vallen in 1979 op Australië. | Q190776 | Skylab | First American space station; debris falls on Australia in 1979.
 1974 |  | techniek | 3 | Personal computer | Een computer voor individueel gebruik | Q16338 | Personal computer | Computer intended for use by an individual person
 1974 | 1977 | techniek | 1 | Astronomische Nederlandse Satelliet | ANS, de eerste Nederlandse satelliet, onderzoekt röntgen- en ultraviolette straling. | Q22674 | Astronomical Netherlands Satellite | ANS, the first Dutch satellite, studies X-rays and ultraviolet radiation.
+1974 |  | techniek | 1 | Streepjescode | In een supermarkt in Ohio wordt een pakje kauwgom als eerste product gescand. | Q856 | Barcode | A pack of chewing gum in an Ohio supermarket is the first product to be scanned.
 1975 |  | techniek | 2 | TCP/IP | De afspraken waarmee computers op het internet gegevens uitwisselen. | Q81414 | Internet protocol suite | Framework for communication protocols used in IP networking
 1975 |  | techniek | 3 | Europese Ruimtevaartorganisatie | ESA, waarin Europese landen samenwerken, ook Nederland. | Q42262 | European Space Agency | European organisation dedicated to space exploration
 1975 |  | techniek | 2 | Apollo-Sojoez | Amerikanen en Russen schudden elkaar in de ruimte de hand. | Q208759 | Apollo-Soyuz | Americans and Russians shake hands in space.
 1975 | 1985 | techniek | 2 | Kwartscrisis | Goedkope kwartshorloges uit Azië kosten de Zwitserse horlogemakers het grootste deel van hun banen. | Q579673 | Quartz crisis | Cheap quartz watches from Asia cost the Swiss watch industry most of its jobs.
 1975 |  | techniek | 1 | LS3/5A | Kleine luidspreker van de BBC, bedoeld voor reportagewagens en nu gezocht door verzamelaars. | Q3264567 | LS3/5A | Small BBC loudspeaker meant for outside broadcast vans, now sought by collectors.
+1975 |  | techniek | 1 | Digitale camera | Steven Sasson bouwt bij Kodak een camera zonder film. | Q62927 | Digital camera | Steven Sasson builds a camera without film at Kodak.
 1976 |  | techniek | 2 | Viking 1 | Eerste sonde die op Mars landt en daar jarenlang blijft werken. | Q210199 | Viking 1 | First probe to land on Mars and keep working there for years.
 1977 |  | techniek | 2 | Voyagerprogramma | Twee sondes langs de buitenplaneten, nu in de ruimte tussen de sterren. | Q155311 | Voyager program | American scientific program consisting of the probes Voyager 1 and Voyager 2
 1977 |  | techniek | 1 | MRI-scan | Eerste scan van een mens, met magneten en radiogolven in plaats van röntgenstralen. | Q161238 | MRI scan | First scan of a human, using magnets and radio waves instead of X-rays.
 1978 |  | techniek | 2 | Eerste reageerbuisbaby | Louise Brown wordt in Engeland geboren na ivf. | Q234027 | First test-tube baby | Louise Brown is born in England after IVF.
+1978 |  | techniek | 2 | Gps | De eerste testsatelliet gaat omhoog; in 1995 is het systeem compleet. | Q18822 | GPS | The first test satellite is launched; the system is complete in 1995.
 1979 |  | techniek | 1 | Ariane-raket | Europese raket, gelanceerd vanaf Kourou in Frans-Guyana. | Q18375 | Ariane rocket | European rocket, launched from Kourou in French Guiana.
 1979 |  | techniek | 2 | Walkman | Sony maakt muziek voor onderweg: een cassettespeler met koptelefoon. | Q622493 | Walkman | Sony makes music portable: a cassette player with headphones.
 1980 |  | techniek | 1 | Roland TR-808 | Drumcomputer die flopte en daarna de basis werd van hiphop en dance. | Q1414221 | Roland TR-808 | Drum machine that flopped, then became the basis of hip-hop and dance music.
+1980 |  | techniek | 1 | Post-it | 3M brengt de gele plakbriefjes in heel Amerika uit, dankzij een lijm die eigenlijk te zwak was. | Q181331 | Post-it note | 3M launches the yellow sticky notes across the United States, thanks to a glue that was really too weak.
 1981 |  | techniek | 2 | IBM PC | Zet de standaard voor de personal computer. | Q202712 | IBM PC | Sets the standard for the personal computer.
 1981 |  | techniek | 3 | MS-DOS | Één van de eerste besturingssystemen voor personal computers, ontwikkeld door Microsoft | Q47604 | MS-DOS | Microsoft operating system
 1981 | 2011 | techniek | 3 | Spaceshuttle | Eerste ruimteschip dat steeds opnieuw gebruikt wordt; 135 vluchten. | Q48806 | Space Shuttle | First spacecraft to be used again and again; 135 missions.
