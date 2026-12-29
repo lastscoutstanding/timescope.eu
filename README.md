@@ -193,6 +193,8 @@ hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
   daarna de samenvatting via de REST-API (`/api/rest_v1/page/summary/`).
 - Zonder ID: alleen een nl-artikel met precies de naam als titel (redirects mogen). Geen zoekgok,
   zodat het paneel nooit tekst over iets anders toont. Doorverwijspagina's worden overgeslagen.
+- De samenvatting staat er helemaal, naast en onder de afbeelding; past ze niet, dan scrolt het midden van het paneel.
+  Zwevend boven de tijdlijn en onder de wereldkaart werkt dat hetzelfde. Een volgend item begint weer bovenaan.
 - Niets gevonden: het blok blijft weg en de knop zoekt op Wikipedia, zoals voorheen.
 - Resultaten worden per sessie in het geheugen gecachet; niets in localStorage.
 - Let op bij het opzoeken van ID's: een nl-titel kan een doorverwijspagina zijn met een eigen item

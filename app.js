@@ -1152,8 +1152,13 @@
 
     // ------------------------------------------------------------ info panel
     const info = $('#info');
+    // Another item starts at the top of its text.
+    function openInfo(other) {
+        info.hidden = false;
+        if (other) info.querySelector('.paneel-midden').scrollTop = 0;
+    }
     function showInfo(it, fromHash) {
-        const was = linkable(selected) ? selected.slug : '';
+        const was = linkable(selected) ? selected.slug : '', other = it !== selected;
         selected = it;
         const now = linkable(it) ? it.slug : '';
         if (!fromHash && was !== now) writeHash(true);
@@ -1223,7 +1228,7 @@
             // Own data never goes to Wikipedia.
             showWiki(it, null);
             $('#info-qid').hidden = true;
-            info.hidden = false;
+            openInfo(other);
             changed();
             return;
         }
@@ -1231,7 +1236,7 @@
         $('#info-wiki').href = `https://${taal}.wikipedia.org/w/index.php?search=${encodeURIComponent(q)}`;
         $('#info-wiki').textContent = tx().zoekWiki;
         showWiki(it, 'laden');
-        info.hidden = false;
+        openInfo(other);
         changed();
         wikiSummary(it).then((w) => { if (selected === it) showWiki(it, w); });
     }

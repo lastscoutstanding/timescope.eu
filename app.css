@@ -114,16 +114,13 @@ button { font: inherit; cursor: pointer; }
 #info-tekst { margin: 0 0 12px; }
 .info { max-height: calc(100% - 54px); overflow-y: auto; }
 .info.paneel { overflow: hidden; }
-.info-wikipedia { display: flex; gap: 12px; margin: 0 0 12px; padding-top: 12px; }
+/* The whole summary; the text runs on below the picture, the middle of the panel scrolls. */
+.info-wikipedia { display: flow-root; margin: 0 0 12px; padding-top: 12px; }
 .info-wikipedia[hidden] { display: none; }
-#info-wiki-img { flex: 0 0 84px; width: 84px; height: 84px; object-fit: cover; border-radius: 8px; }
+#info-wiki-img { float: left; margin: 3px 12px 6px 0; width: 84px; height: 84px; object-fit: cover; border-radius: 8px; }
 #info-wiki-img[hidden] { display: none; }
-.info-wikipedia > div { min-width: 0; }
 .info-wiki-kop { margin: 0 0 4px; font-size: 12px; }
-#info-wiki-tekst {
-    margin: 0; font-size: 13px; line-height: 1.5;
-    display: -webkit-box; -webkit-line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden;
-}
+#info-wiki-tekst { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: break-word; }
 .info-bron { margin: 10px 0 0; font-size: 11px; }
 #info-qid { margin-left: 6px; }
 .info-acties { display: flex; flex-wrap: wrap; gap: 8px; }
