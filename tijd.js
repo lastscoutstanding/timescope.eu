@@ -118,6 +118,31 @@
         throw new Error(`onbekende datum "${raw.trim()}"`);
     }
 
+    // A moment typed in the search box: "1815", "-44", "44 v.Chr.", "44 BC", "14 AD", "12ka", "66 Ma".
+    // Returns a date like parseDate, or null when it is not one (or lies in the future or before
+    // the Big Bang). short: a bare number of one or two digits, which may well mean something else.
+    function parseMoment(raw) {
+        const s = (raw || '').trim().replace(/^[\u2212\u2013]/, '-');
+        let m, p;
+        if (/^\d+(?:[.,]\d+)?\s*(?:ga|ma|ka)$/i.test(s)) p = parseDate(s);
+        else {
+            let h;
+            if (/^-?\d+$/.test(s)) h = parseInt(s, 10);
+            else if ((m = s.match(/^(\d+|\d{1,3}(?:[. ]\d{3})+)\s*(?:v\.?\s*chr\.?|b\.?c\.?(?:e\.?)?)$/i))) h = -parseInt(m[1].replace(/[. ]/g, ''), 10);
+            else if ((m = s.match(/^(\d+)\s*(?:n\.?\s*chr\.?|a\.?d\.?|c\.?e\.?)$/i) || s.match(/^ad\s*(\d+)$/i))) h = parseInt(m[1], 10);
+            if (!h || h > Math.floor(NOW)) return null;
+            // The middle of the year; early in the current year that is still to come.
+            p = { t: Math.max(T_MIN, NOW - (histToAstro(h) + 0.5)), ca: false, year: h };
+        }
+        if (!(p.t > 0) || p.t > 1.38e10) return null;
+        return { ...p, short: /^\d{1,2}$/.test(s) };
+    }
+    // View around a moment: 25 years on each side of 1815, wider further back.
+    function momentView(t) {
+        const half = Math.max(10, t * 0.12);
+        return fitView(Math.log10(t + half), Math.log10(Math.max(T_MIN, t - half)), 0);
+    }
+
     // Parse lagen.txt: id | naam | naam-en | gewicht | opties.
     // Returns { lanes, errors }, lanes in file order.
     function parseLanes(text) {
@@ -673,7 +698,7 @@
 
     global.Tijd = {
         NOW, T_MIN, T_MAX, U_MIN, U_MAX,
-        parseToken, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
+        parseToken, parseMoment, momentView, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
         axis, zoomView, dragView, fitView, niceStep,
         pace, playSeconds, playMoment,
         compare, formatSpan,

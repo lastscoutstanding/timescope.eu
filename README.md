@@ -210,6 +210,9 @@ hadden ze een eigen knop). Het infopaneel zegt dat er fouten in kunnen staan.
 - Bij scrollen en slepen ligt de richting vast vanaf het begin van de beweging (`wheelLock`, `gesture.dir`),
   zodat verticaal scrollen niet ook door de tijd glijdt.
 - Klik = details.
+- Zoeken op een jaartal: `1815`, `-44`, `44 v.Chr.`, `44 BC`, `12ka` of `66 Ma` geeft bovenaan de regel "Ga naar …" (`parseMoment`
+  in `tijd.js`), dus Enter gaat erheen; gewone treffers staan eronder. Bij een los getal van één of twee cijfers staat de regel
+  onderaan. Jaren in de toekomst geven geen regel. Lagen en thema blijven staan; het peiljaar van de wereldkaart gaat mee.
 Laagfilter: "Alle lagen" toont alles. Klik dan een laag = alleen die laag; volgende klikken voegen lagen
 toe of halen ze weg. Klik op de enige laag die nog aanstaat keert de keuze om: alles behalve die laag. Drie klikken op
 dezelfde laag zijn dus: alleen deze, alles behalve deze, alles. Alle lagen aan geeft weer "Alle lagen".

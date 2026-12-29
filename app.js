@@ -27,7 +27,7 @@
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'alle lagen ›',
             thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
             themaKies: (naam, n) => `Toon het thema ${naam} (${n})`,
-            catSoort: 'groep', catAlle: 'alle groepen ›', catZoek: 'groepen', catDoe: (naam) => `Vergelijk: ${naam}`, themaDoe: (naam) => `Toon alleen: ${naam}`,
+            catSoort: 'groep', catAlle: 'alle groepen ›', catZoek: 'groepen', catDoe: (naam) => `Vergelijk: ${naam}`, themaDoe: (naam) => `Toon alleen: ${naam}`, jaarDoe: (jaar) => `Ga naar ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
             catMeer: (n, tot) => `de ${n} belangrijkste van ${tot}`, catKop: 'Hoort bij',
             vgKop: (n) => `Vergelijking (${n})`, vgEen: 'Kies nog een item met + Vergelijk om ze naast elkaar te zien.',
@@ -102,7 +102,7 @@
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'all layers ›',
             thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
             themaKies: (naam, n) => `Show the theme ${naam} (${n})`,
-            catSoort: 'group', catAlle: 'all groups ›', catZoek: 'groups', catDoe: (naam) => `Compare: ${naam}`, themaDoe: (naam) => `Show only: ${naam}`,
+            catSoort: 'group', catAlle: 'all groups ›', catZoek: 'groups', catDoe: (naam) => `Compare: ${naam}`, themaDoe: (naam) => `Show only: ${naam}`, jaarDoe: (jaar) => `Go to ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) into the comparison`,
             catMeer: (n, tot) => `the ${n} most important of ${tot}`, catKop: 'Part of',
             vgKop: (n) => `Comparison (${n})`, vgEen: 'Pick another item with + Compare to see them side by side.',
@@ -1938,6 +1938,9 @@
             && (allCats || T.normalize(c.naam).includes(q) || T.normalize(c.naamEn || '').includes(q))).slice(0, allCats ? undefined : 3);
         const ths = THEMAS.filter((t) => allThs || T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, allThs ? undefined : 3);
         matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches].slice(0, allCats || allThs ? undefined : 9);
+        // A year goes on top, so Enter goes there; a short number ("12") at the bottom.
+        const when = T.parseMoment(zoek.value);
+        if (when) matches[when.short ? 'push' : 'unshift']({ when });
         active = matches.length ? 0 : -1;
         res.scrollTop = 0;
         renderResults();
@@ -1951,6 +1954,15 @@
             const li = document.createElement('li');
             li.setAttribute('role', 'option');
             li.setAttribute('aria-selected', String(i === active));
+            if (it.when) {
+                li.className = 'r-cat';
+                li.innerHTML = '<span class="r-cat-teken" aria-hidden="true">→</span><span class="r-naam"></span><span class="r-datum"></span>';
+                li.querySelector('.r-naam').textContent = tx().jaarDoe(T.label(it.when));
+                if (it.when.year !== undefined) li.querySelector('.r-datum').textContent = T.agoYears(it.when.t);
+                li.addEventListener('mousedown', (e) => { e.preventDefault(); pick(it); });
+                res.append(li);
+                return;
+            }
             if (it.cat || it.th) {
                 li.className = 'r-cat';
                 li.innerHTML = '<span class="r-cat-teken" aria-hidden="true"></span><span class="r-naam"></span><span class="r-datum"></span>';
@@ -1981,7 +1993,13 @@
         matches = [];
         renderResults();
         zoek.blur();
-        if (it.th) setThema(it.th); else if (it.cat) pickCategory(it.cat); else choose(it);
+        if (it.when) goTo(it.when.t); else if (it.th) setThema(it.th); else if (it.cat) pickCategory(it.cat); else choose(it);
+    }
+    // To a moment in time; lanes, theme and the open item stay as they are.
+    function goTo(t) {
+        const v = T.momentView(t), u = Math.log10(t);
+        animateTo(v);
+        if (wereld) wereld.aim({ uS: u, uE: u }, clamp(v));
     }
     zoek.addEventListener('input', search);
     zoek.addEventListener('keydown', (e) => {
