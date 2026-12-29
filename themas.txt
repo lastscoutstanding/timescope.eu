@@ -7,29 +7,42 @@
 # Staat een item niet op de kaart, dan slaat de pagina de regel over en meldt dat in de console.
 
 == oorlog | Oorlog en revolutie | War and revolution
+Slag bij Kadesh | Q203729
 Trojaanse Oorlog | Q42937
 Perzische Oorlogen | Q76026
 Slag bij Marathon | Q31900
+Slag bij Thermopylae | Q131969
+Slag bij Salamis | Q178850
 Peloponnesische Oorlog | Q33745
 Katapult | Q184393
+Slag bij Gaugamela | Q179670
 Punische oorlogen | Q124988
+Slag bij Cannae | Q179591
 Macedonische Oorlogen | Q75813
 Gallische Oorlog | Q202161
 Romeins-Perzische oorlogen | Q500409
+Beleg van Alesia | Q131386
+Slag bij Actium | Q160387
+Slag bij het Teutoburgerwoud | Q87779
+Beleg van Jeruzalem | Q844886
 Gotische oorlog | Q477973
 Vroege islamitische veroveringen | Q275918
 Byzantijns-Arabische oorlogen | Q29100
 Arabische verovering van Perzië | Q887684
 Reconquista | Q79791
+Slag bij Poitiers | Q173077
 An Lushan-opstand | Q253774
 Buskruit | Q12861
 Normandische verovering van Engeland | Q200485
+Slag bij Hastings | Q83224
 Kruistochten | Q12546
 Tempeliers | Q41300
 Duitse Orde | Q48189
 Bom | Q127197
+Val van Bagdad | Q369560
 Byzantijns-Ottomaanse oorlogen | Q630259
 Landmijn | Q178795
+Guldensporenslag | Q44732
 Kanon | Q81103
 Honderdjarige Oorlog | Q12551
 Hoekse en Kabeljauwse twisten | Q1758572
@@ -37,6 +50,7 @@ Turkenoorlogen | Q698985
 Plaatharnas | Q3391846
 Pools-Litouws-Teutoonse Oorlog | Q937255
 Geweer | Q124072
+Slag bij Azincourt | Q188495
 Hussitische Oorlogen | Q478301
 Val van Constantinopel | Q160077
 Rozenoorlogen | Q127751
@@ -46,9 +60,13 @@ Spaanse verovering van het Incarijk | Q636771
 Lijflandse Oorlog | Q246863
 Hugenotenoorlogen | Q673175
 Tachtigjarige Oorlog | Q164432
+Slag bij Lepanto | Q165425
 Leidens ontzet | Q694619
 Moord op Willem van Oranje | Q537169
+Spaanse Armada | Q179684
 Japanse invasies van Korea | Q576338
+Slag bij Nieuwpoort | Q1392
+Slag bij Sekigahara | Q234188
 Pools-Moskovitische Oorlog | Q1044829
 Dertigjarige Oorlog | Q2487
 Amerikaans-indiaanse oorlogen | Q849680
@@ -71,9 +89,13 @@ Franse Revolutie | Q6534
 Haïtiaanse Revolutie | Q689128
 Franse revolutionaire oorlogen | Q207318
 Napoleontische oorlogen | Q15053704
+Slag bij Trafalgar | Q171416
+Slag bij Austerlitz | Q134114
 Spaans-Amerikaanse onafhankelijkheidsoorlogen | Q1123201
 Mexicaanse Onafhankelijkheidsoorlog | Q68750
 Veldtocht van Napoleon naar Rusland | Q179250
+Slag bij Leipzig | Q151005
+Slag bij Waterloo | Q48314
 Griekse onafhankelijkheidsoorlog | Q182062
 Java-oorlog | Q2045508
 Belgische Revolutie | Q223933
@@ -87,9 +109,11 @@ Tweede Opiumoorlog | Q418151
 Eerste oorlog van de Indiase onafhankelijkheid van 1857 | Q129864
 Amerikaanse Burgeroorlog | Q8676
 Rode Kruis | Q7178
+Slag bij Gettysburg | Q33132
 Oorlog van de Drievoudige Alliantie | Q58947
 Frans-Duitse Oorlog | Q46083
 Commune van Parijs | Q133132
+Slag bij de Little Bighorn | Q205422
 Russisch-Turkse Oorlog | Q174205
 Salpeteroorlog | Q152004
 Zoeloe-oorlog | Q228911
@@ -111,9 +135,13 @@ Westfront | Q152989
 Moord op Frans Ferdinand van Oostenrijk | Q192050
 Eerste Wereldoorlog | Q361
 Oostfront | Q154573
+Eerste Slag bij de Marne | Q190712
 Armeense genocide | Q80034
 Italiaans front | Q659745
+Slag om Gallipoli | Q164983
 Tank | Q12876
+Slag om Verdun | Q130847
+Slag aan de Somme | Q132568
 Russische Burgeroorlog | Q79911
 Russische Revolutie | Q8729
 Pools-Russische Oorlog | Q186284
@@ -130,18 +158,28 @@ Tweede Wereldoorlog | Q362
 Westfront | Q216184
 Bombardement op Rotterdam | Q714349
 Oorlog rond de Middellandse Zee | Q696817
+Evacuatie van Duinkerke | Q911972
+Slag om Engeland | Q154720
 Aanval op Pearl Harbor | Q52418
 Oorlog in de Stille Oceaan | Q184425
 Februaristaking | Q586082
 Oostfront | Q189266
+Beleg van Leningrad | Q151860
 Slag om Stalingrad | Q38789
 Manhattanproject | Q127050
+Slag in de Javazee | Q263142
+Slag bij Midway | Q173034
+Slag bij El Alamein | Q153376
+Slag om Koersk | Q130861
 Hongerwinter | Q2562594
 Operatie Market Garden | Q189930
+D-day | Q16470
+Slag om de Ardennen | Q151018
 Indonesische onafhankelijkheidsstrijd | Q1332160
 Conferentie van Jalta | Q161227
 Atoombommen op Hiroshima en Nagasaki | Q488
 Trinity-test | Q207342
+Slag om Berlijn | Q154182
 Eerste Indochinese Oorlog | Q748780
 Koude Oorlog | Q8683
 AK-47 | Q37116
@@ -151,11 +189,13 @@ Koreaanse Oorlog | Q8663
 Waterstofbom | Q625107
 Cubaanse Revolutie | Q11264
 Algerijnse oorlog | Q200790
+Slag bij Dien Bien Phu | Q604897
 Vietnamoorlog | Q8740
 Warschaupact | Q41644
 Hongaarse Opstand | Q164348
 Cubacrisis | Q128160
 Biafra-oorlog | Q829875
+Tet-offensief | Q82542
 Bengaalse vrijheidsoorlog | Q371394
 Ethiopische Burgeroorlog | Q257724
 Cambodjaanse genocide | Q2885072
