@@ -55,10 +55,12 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   het geselecteerde item niet naar boven, anders verspringt de lijst onder je klik; na zoeken, een deeplink of Zoom hierheen
   schuift de lijst naar het item. Rekentijd per beeld op een Mac: ~10–20 ms, met Personen uitgeklapt ~25–35 ms.
 - Periodes die het hele beeld bedekken (bijv. Fanerozoïcum als je op Rome inzoomt) gaan niet in een rij
-  maar in het kruimelpad naast de laagnaam. Alleen bij Geologische tijd staat er `›` tussen (die nesten echt);
-  bij de andere lagen `·`, want daar zijn het gewoon overlappende periodes.
-  In het kruimelpad (`isContext`): perioden, geologische tijd, belang 4 en 5, en eigen data. De rest valt dan weg.
-- Laag `tijdvak` houdt een vaste hiërarchie: belang 5 = eon (rij 1), 4 = era, 3 = periode, 2 = epoch.
+  maar in het kruimelpad naast de laagnaam. Voor een geologisch tijdvak staat `›` (die nesten echt);
+  verder `·`, want daar zijn het gewoon overlappende periodes. Zo wordt de laag Tijdvakken een adresregel bij het inzoomen.
+  In het kruimelpad (`isContext`): tijdvakken, natuur, belang 4 en 5, en eigen data. De rest valt dan weg. Wat nog
+  doorloopt (eind `nu`) gaat er ook in als het beeld tot nu reikt.
+- Geologische tijdvakken (`geo.` voor het begin, `geo.541Ma`) houden een vaste rij: belang 5 = eon, 4 = era, 3 = periode,
+  2 = epoch; elke rang die in het kruimelpad staat schuift de rest een rij op. Buiten beeld houden ze geen rij bezet.
 - Laaghoogtes schalen mee met wat er in beeld is, maar rustig: het doel verandert pas bij een duidelijke
   verandering (hysterese, `HYSTERESIS`) en de hoogtes glijden er in de tijd naartoe (`EASE_MS`).
 - Elke laag (swimlane) heeft een lichte tint van de laagkleur, de titelstrook een sterkere
@@ -67,8 +69,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - `reg.` voor de begindatum (`reg.-690`, `reg.ca.-943`): een regering in plaats van een leven, voor personen zonder
   bekend geboortejaar. Toont "regeerde 26 jaar" en telt niet mee voor leeftijden in de vergelijking.
 - Leeftijden (`formatAge`): de data kent alleen jaartallen, dus "werd 73 of 74 jaar"; bij een `ca.`-datum "werd ca. 74 jaar".
-- `groep.` voor de begindatum (`groep.1962`): een band. Toont "bestond 47 jaar" of "bestaat 64 jaar", heeft zelf geen
-  leeftijd en is in de vergelijking niet geboren maar begonnen. `paar.` (`paar.1867`): twee mensen in een item (gebroeders
+- `paar.` (`paar.1867`): twee mensen in een item (gebroeders
   Wright, Grimm), eerste geboorte tot laatste overlijden; daar staat geen duur of leeftijd bij.
 
 ## Wereldkaart
@@ -83,10 +84,10 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - De 25 belangrijkste in beeld (12 op een smal scherm) zijn een stip met naam, als daar plek voor is; de rest is een
   klein vaag stipje. Volgorde: belang, met aftrek voor wat veel langer duurt dan de band. Een klik op een plek met
   meer items geeft een lijst. Routes en ruwe gebieden alleen bij het item dat je aanwijst of kiest.
-- Ingezoomd op de kaart toont de tijdlijn alleen de items in dat gebied (uit te zetten). Geologische tijd,
-  eigen data en het gekozen item blijven altijd staan. Bepalend is het punt van het item, niet zijn gebied. Uitzondering:
-  een historische periode telt mee zodra haar ruwe gebied (cirkels in `plaatsen.txt`) het beeld raakt, en een periode
-  zonder plek geldt overal. Perioden met een plek staan ook in de lijst "In deze tijd".
+- Ingezoomd op de kaart toont de tijdlijn alleen de items in dat gebied (uit te zetten). Eigen data
+  en het gekozen item blijven altijd staan. Bepalend is het punt van het item, niet zijn gebied. Uitzondering:
+  een tijdvak telt mee zodra haar ruwe gebied (cirkels in `plaatsen.txt`) het beeld raakt, en een tijdvak
+  zonder plek (alle geologische) geldt overal. Tijdvakken met een plek staan ook in de lijst "In deze tijd".
 - Grenzen: per jaar, 3400 v.Chr. tot 2024, uit `kaart/grenzen/<beginjaar>.txt`; één bestand per tijdvak wordt geladen.
   Een rijk hoort bij een item via het Wikidata-ID of `gebied` in `plaatsen.txt`. Lukt laden niet, dan probeert de kaart het nog vier keer.
 - Onder ⋯ staan "Grenzen" en "Tijdlijnitems", los van elkaar. Zonder tijdlijnitems geen bolletjes (alleen het gekozen of
@@ -121,7 +122,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - Groot jaartal op de kaart. Boven 12.000 jaar terug een vast aantal decimalen (`formatRunning`) en tijdens het spelen hooguit elke
   220 ms een nieuw getal (`REST`), anders flitst de tekst.
 - Koppen: wat begint licht op zijn plek op de kaart op en staat onder het jaartal; klikken pauzeert en opent de uitleg. Alleen belang 2
-  en hoger, geen personen en geen perioden, volgens de lagen, het thema en het kaartgebied. De zwaarste kiezen eerst hun moment, met minstens
+  en hoger, geen personen en geen tijdvakken, volgens de lagen, het thema en het kaartgebied. De zwaarste kiezen eerst hun moment, met minstens
   2,4 seconde ertussen (`planNews`). Zonder tijdlijnitems op de kaart staan ze alleen onder het jaartal.
 
 Data maken (alleen nodig bij nieuwe items of nieuwe brondata):
@@ -134,12 +135,22 @@ Data maken (alleen nodig bij nieuwe items of nieuwe brondata):
 Bronnen (staan ook onder ⋯ op de kaart): Cliopatria (Seshat) en PaleoMAP PaleoCoastlines (Kocsis & Scotese), beide
 CC BY 4.0 en vereenvoudigd; Natural Earth; Wikidata; GPlates.
 
-## Lagen toevoegen
+## Lagen
 
-Een regel in `lagen.txt` (`id | naam | naam-en | gewicht | opties`) en een bestand `data/<id>.txt`, geen codewijziging.
+Zes sinds 30 december 2026 (waren er acht), in overleg met Bas. Het pad naar binnen is laag → thema → groep:
+- Een laag is een vast domein; elk item hoort in precies een laag. Een thema filtert dwars door de lagen, een groep
+  is om te vergelijken. Een nieuw idee is dus bijna altijd een thema of groep, geen laag.
+- **Tijdvakken** (geologische tijd en historische perioden) en **Natuur** (kosmos, aarde, leven en de mensachtigen,
+  ook natuurrampen) lopen de hele tijdlijn door. De andere vier gaan pas open als de mens er is.
+- **Maatschappij**: staten, oorlogen, politiek, epidemieën, rampen door mensen. **Wetenschap & techniek**.
+  **Cultuur & religie**. **Personen**: alleen mensen.
+- Een organisatie staat bij wat zij doet: een band in Cultuur & religie, een horlogemerk in Wetenschap & techniek.
+
+### Een laag toevoegen
+
+Een regel in `lagen.txt` (`id | naam | naam-en | gewicht`) en een bestand `data/<id>.txt`, geen codewijziging.
 Kleur: `--laag-<id>` in `theme.css`; zonder eigen kleur krijgt de laag de eerstvolgende
-reservekleur (`--laag-reserve-1` t/m `-4`). Optie `hierarchie` = vaste rij per belang
-(alleen zinvol voor geologische tijd). Verborgen lagen in `tk.lagen` die niet meer bestaan worden genegeerd.
+reservekleur (`--laag-reserve-1` t/m `-4`). Verborgen lagen in `tk.lagen` die niet meer bestaan worden genegeerd.
 
 ## Data
 
@@ -149,9 +160,10 @@ met de hand te wijzigen; geen script schrijft erin. Eén regel per item:
 `start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link`
 
 - **start, eind**: `1453`, `-44` (v.Chr., er is geen jaar 0), `12ka`, `66Ma`, `4.54Ga`; `ca.` ervoor = onzeker; `reg.` voor
-  het begin = regering, voor personen zonder bekend geboortejaar; `groep.` = band, `paar.` = twee mensen samen. Eind leeg = een moment; `nu` = loopt door.
-- **laag**: een id uit `lagen.txt`. **belang**: 1 t/m 5, een rangorde binnen de laag, geen zoomgrens. In de laag
-  `tijdvak` bepaalt het ook de rij: 5 = eon, 4 = era, 3 = periode, 2 = epoch.
+  het begin = regering, voor personen zonder bekend geboortejaar; `paar.` = twee mensen samen;
+  `geo.` = geologisch tijdvak met een vaste rij. Eind leeg = een moment; `nu` = loopt door.
+- **laag**: een id uit `lagen.txt`. **belang**: 1 t/m 5, een rangorde binnen de laag, geen zoomgrens. Bij
+  `geo.` bepaalt het ook de rij: 5 = eon, 4 = era, 3 = periode, 2 = epoch.
 - **wikidata** (`Q937`): voedt de Wikipedia-samenvatting, de plek op de wereldkaart en de groepen.
 - **name, description**: Engels; leeg = de Nederlandse tekst. **link**: `k2electronics.nl` of `https://…`, in het infopaneel.
 - Verplicht zijn alleen de eerste vijf velden. Een regel van hoogstens 7 velden mag eindigen op een ID of een link.

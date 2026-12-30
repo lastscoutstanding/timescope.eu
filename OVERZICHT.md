@@ -8,7 +8,7 @@ De technische details staan in `README.md`. Bijwerken als er iets verandert. Sta
 Een zoombare tijdlijn van de oerknal tot nu. De tijdas schuift mee met het zoomen: ver uitgezoomd is
 hij logaritmisch (elke stap naar rechts tien keer dichter bij nu), ingezoomd op de laatste paar duizend jaar
 lineair, zodat verhoudingen kloppen (Trump 1946–nu is ruim twee keer zo breed als Monroe 1926–1962). De items staan in lagen
-(Kosmos, Leven, Personen, …). Per laag krijgt het belangrijkste item de ruimte; wat niet past wordt een
+(Tijdvakken, Natuur, Personen, …). Per laag krijgt het belangrijkste item de ruimte; wat niet past wordt een
 streepje onderaan de laag en verschijnt als je verder inzoomt.
 
 ## Belangrijkste features
@@ -65,7 +65,7 @@ Familiedata ("Eigen data") staat alleen in je browser en gaat nooit naar interne
 onzekere datum en een onbekende laag. Dat zijn hints, geen oordelen: Qin- naast Qing-dynastie is terecht.
 
 **In welke laag?** Uit het thema of de sectie van de bronpagina (`LANE_RULES` in het script): History →
-Mens & beschaving, Technology → Wetenschap & techniek, Astronomy → Kosmos, Arts → Cultuur & religie.
+Maatschappij, Technology → Wetenschap & techniek, Astronomy → Natuur, Arts → Cultuur & religie.
 Personen gaan altijd naar Personen.
 
 **Welke datum?** Uit Wikidata, in deze volgorde: geboren–overleden, begin–eind, opgericht–opgeheven,

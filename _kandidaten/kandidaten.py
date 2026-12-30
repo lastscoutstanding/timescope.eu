@@ -49,11 +49,11 @@ STOP = {'oorlog', 'rijk', 'empire', 'revolutie', 'revolution', 'dynastie', 'dyna
 # Theme of the source page -> lane. First match wins; people always go to 'personen'.
 LANE_RULES = [
     ('people', 'personen'), ('biograph', 'personen'),
-    ('earth science', 'kosmos'), ('astronomy', 'kosmos'),
+    ('earth science', 'natuur'), ('astronomy', 'natuur'),
     ('history', 'mens'),
     ('technology', 'techniek'), ('physical sciences', 'techniek'), ('science', 'techniek'), ('mathemat', 'techniek'),
     ('measurement', 'techniek'), ('health', 'techniek'),
-    ('biolog', 'leven'), ('animals', 'leven'), ('plants', 'leven'),
+    ('biolog', 'natuur'), ('animals', 'natuur'), ('plants', 'natuur'),
     ('arts', 'cultuur'), ('philosophy', 'cultuur'), ('religion', 'cultuur'), ('culture', 'cultuur'),
     ('everyday', 'cultuur'), ('sports', 'cultuur'),
     ('society', 'mens'), ('politics', 'mens'), ('geography', 'mens'),

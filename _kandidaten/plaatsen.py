@@ -138,7 +138,7 @@ def review(rows, names):
     for c in K.data_rows():
         n, q = c[4], c[6]
         w, o = wd.get(q), own.get(n)
-        if c[2] in ('tijdvak', 'periode') and not o and not w:
+        if c[2] == 'tijdvak' and not o and not w:
             continue
         if o and w and o[0] in '-0123456789' and km(o, w[0]) > 300:
             out['verschil'].append(f'{n} | hand {o.split(";")[0]} | Wikidata {w[0]} ({w[1]} {w[2]}) | {km(o, w[0]):.0f} km')

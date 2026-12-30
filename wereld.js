@@ -20,7 +20,7 @@
     const LIST_MAX = 80;     // items listed at most
     const LIST_TOP = 10;     // items listed before "more"
     const BAND = 0.03;       // "around the line": this fraction of the time line on either side
-    const NO_PLACE = new Set(['tijdvak', 'familie']);
+    const NO_PLACE = new Set(['familie']);
     const FONT = '"Instrument Sans", "Helvetica Neue", Arial, sans-serif';
 
     // Circle on the globe (lat, lon, km) as a projected ring
@@ -278,7 +278,7 @@
             return out.sort((p, q) => q.score - p.score);
         }
         // A historical period counts wherever its rough area touches the map view, not just at its point.
-        const isPeriod = (it) => it.laag === 'periode';
+        const isPeriod = (it) => it.laag === 'tijdvak';
         function areaInView(e) {
             if (!e.area) return false;
             const { w, h } = size(main);
@@ -852,7 +852,7 @@
         // when the items are off the map), one at a time. The weightiest beginnings choose their moment first;
         // the others fill the gaps between them.
         const KOP_RUIMTE = 2.4, KOP_MAX = 3.6;       // seconds between two headlines; seconds on show at most
-        const NO_NEWS = new Set(['personen', 'periode', 'tijdvak']);
+        const NO_NEWS = new Set(['personen', 'tijdvak']);
         let plan = [], planned = 0;
         function planNews() {
             const all = [], room = KOP_RUIMTE * tempo;

@@ -41,10 +41,8 @@
     --peillijn-actief: rgba(255, 255, 255, 0.6);
 
     /* one colour per layer (crashalot palette where possible) */
-    --laag-kosmos: #b57bf2;
-    --laag-tijdvak: #a7adb7;
-    --laag-periode: #d9b38c;
-    --laag-leven: #5fd38d;
+    --laag-tijdvak: #d9b38c;
+    --laag-natuur: #5fd38d;
     --laag-mens: #ff6a33;
     --laag-techniek: #4fd8f2;
     --laag-cultuur: #f27bb5;

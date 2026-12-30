@@ -384,29 +384,38 @@ ca.1954 |  | cultuur | 1 | Rock-'n-roll | Rhythm-and-blues en country smelten sa
 1959 |  | cultuur | 1 | Kind of Blue | Muziekalbum van Miles Davis | Q283221 | Kind of Blue | 1959 studio album by Miles Davis
 1959 |  | cultuur | 2 | Asterix | Stripreeks door René Goscinny en Albert Uderzo | Q42490 | Asterix | Series of French comic books
 1959 |  | cultuur | 2 | Motown | Berry Gordy begint in Detroit het label van The Supremes, Marvin Gaye en Stevie Wonder. | Q43327 | Motown | Berry Gordy starts the Detroit label of The Supremes, Marvin Gaye and Stevie Wonder.
+1959 | 1977 | cultuur | 1 | The Supremes | Meidengroep van Motown met Diana Ross, bekend van Baby Love. | Q218837 | The Supremes | American female singing group
 1960 |  | cultuur | 2 | To Kill a Mockingbird | Boek van Harper Lee | Q212340 | To Kill a Mockingbird | Novel by Harper Lee
 ca.1960 |  | cultuur | 2 | Conceptuele kunst | Kunstvorm waarbij het idee/concept belangrijker is dan esthetische of materiaal-technische afwegingen | Q203209 | Conceptual art | Contemporary art movement
 1960 |  | cultuur | 2 | À bout de souffle | Film van Jean-Luc Godard | Q86427 | Breathless | 1960 French film by Jean-Luc Godard
 1960 |  | cultuur | 2 | Psycho | Film uit 1960 van Alfred Hitchcock | Q163038 | Psycho | 1960 film directed by Alfred Hitchcock
 1960 |  | cultuur | 2 | Eerste Paralympische Spelen | In Rome, met zo'n 400 sporters in een rolstoel. | Q570431 | First Paralympic Games | In Rome, with about 400 athletes in wheelchairs.
 1960 | 1974 | cultuur | 1 | Radio Veronica | Popmuziek vanaf een schip voor de Nederlandse kust, begonnen door handelaren die radio's wilden verkopen. | Q1433035 | Radio Veronica | Pop music from a ship off the Dutch coast, started by dealers who wanted to sell radios.
+1960 | 1970 | cultuur | 3 | The Beatles | Popgroep uit Liverpool met John, Paul, George en Ringo; de invloedrijkste ooit. | Q1299 | The Beatles | English pop rock band
 1961 |  | cultuur | 2 | Reggae | Muziekgenre uit Jamaica | Q9794 | Reggae | Music genre that originated in Jamaica in the late 1960s
+1961 | 2026 | cultuur | 1 | The Beach Boys | Amerikaanse pop- en rockgroep | Q183048 | The Beach Boys | American rock band
+1961 | 2021 | cultuur | 1 | Golden Earring | Haagse rockband van Radar Love en Twilight Zone. | Q728049 | Golden Earring | Rock band from The Hague, known for Radar Love and Twilight Zone.
 1962 |  | cultuur | 1 | Garota de Ipanema | Lied van Antônio Carlos Jobim | Q830576 | The Girl from Ipanema | Original bossa nova song composed by Antônio Carlos Jobim, lyrics by Vinícius de Moraes
 1962 |  | cultuur | 1 | Silent Spring | Boek van Rachel Carson | Q591623 | Silent Spring | Essay by Rachel Carson
 1962 |  | cultuur | 1 | The Structure of Scientific Revolutions | Boek van Thomas Kuhn | Q951060 | The Structure of Scientific Revolutions | 1962 essay by Thomas Kuhn
 1962 |  | cultuur | 1 | Campbell's Soup Cans | Schilderij van Andy Warhol | Q2697937 | Campbell's Soup Cans | Series of 32 paintings by Andy Warhol
 1962 |  | cultuur | 2 | Lawrence of Arabia | Film uit 1962 van David Lean | Q228186 | Lawrence of Arabia | 1962 film directed by David Lean
 1962 |  | cultuur | 2 | Spider-Man | Fictief personage uit Marvel Comics | Q79037 | Spider-Man | Fictional character in Marvel Comics
+1962 | nu | cultuur | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
 1963 |  | cultuur | 2 | 8½ | Film uit 1963 van Federico Fellini | Q12018 | 8½ | 1963 film directed by Federico Fellini
 1963 |  | cultuur | 2 | Doctor Who | Televisieserie uit Verenigd Koninkrijk | Q34316 | Doctor Who | British science fiction television series
 1964 |  | cultuur | 2 | Citaten van voorzitter Mao Zedong | Boek van Mao Zedong | Q36393 | Quotations from Chairman Mao Tse-tung | Book of selected statements from speeches and writings by Mao Zedong
 1964 |  | cultuur | 2 | The Beatles veroveren Amerika | Ruim 73 miljoen kijkers zien hun eerste optreden in de show van Ed Sullivan. | Q89409349 | The Beatles conquer America | Over 73 million viewers watch their first appearance on The Ed Sullivan Show.
+1964 | nu | cultuur | 1 | The Who | Rockband van My Generation en de rockopera Tommy. | Q93346 | The Who | Rock band of My Generation and the rock opera Tommy.
+1964 | 2011 | cultuur | 1 | Cuby + Blizzards | Drentse bluesband van Harry Muskee, uit Grolloo. | Q638889 | Cuby + Blizzards | Blues band from Drenthe, led by Harry Muskee.
 1965 |  | cultuur | 2 | Funk | Draait om ritme en baslijn; James Brown gaf de toon aan. | Q164444 | Funk | Music genre that emerged in the 1960s, blending soul, jazz, and R&B, known for its syncopated basslines, groovy rhythms, and danceable energy
 1965 |  | cultuur | 1 | Like a Rolling Stone | Nummer van Bob Dylan | Q214430 | Like a Rolling Stone | Original song written, composed, and performed by Bob Dylan
 1965 |  | cultuur | 2 | The Sound of Music | Film uit 1965 van Robert Wise | Q60072 | The Sound of Music | 1965 film by Robert Wise
 1965 |  | cultuur | 2 | Duin | Epische sciencefictionroman van Frank Herbert (1965) | Q190192 | Dune | 1965 science fiction novel by Frank Herbert
 1965 |  | cultuur | 1 | Nederlandse Top 40 | Radio Veronica zendt de eerste uit; I Feel Fine van The Beatles staat op 1. | Q1366358 | Dutch Top 40 | Radio Veronica broadcasts the first one; I Feel Fine by The Beatles is number one.
 1965 |  | cultuur | 1 | Bob Dylan gaat elektrisch | Op het folkfestival van Newport speelt hij met een rockband; een deel van het publiek joelt hem uit. | Q5357365 | Bob Dylan goes electric | He plays the Newport folk festival with a rock band; part of the audience boos.
+1965 | 1994 | cultuur | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
+1965 | 1973 | cultuur | 1 | The Doors | Rockband van Light My Fire, met zanger Jim Morrison. | Q45354 | The Doors | Rock band of Light My Fire, with singer Jim Morrison.
 1966 |  | cultuur | 2 | The Good, the Bad and the Ugly | Film uit 1966 van Sergio Leone | Q41483 | The Good, the Bad and the Ugly | 1966 film directed by Sergio Leone
 1966 |  | cultuur | 2 | Star Trek | Mediafranchise van Gene Roddenberry | Q1092 | Star Trek | Science fiction media franchise
 1966 |  | cultuur | 1 | Pet Sounds | Album van The Beach Boys, met God Only Knows; Brian Wilson gebruikt de studio als instrument. | Q212863 | Pet Sounds | Album by The Beach Boys, with God Only Knows; Brian Wilson uses the studio as an instrument.
@@ -415,17 +424,23 @@ ca.1960 |  | cultuur | 2 | Conceptuele kunst | Kunstvorm waarbij het idee/concep
 1967 |  | cultuur | 2 | De Meester en Margarita | Boek van Michail Boelgakov | Q188538 | The Master and Margarita | Novel by Mikhail Bulgakov
 1967 |  | cultuur | 1 | Eerste Super Bowl | De finale van het American football groeit uit tot een nationaal feest in de VS. | Q847827 | First Super Bowl | The American football final grows into a national celebration in the US.
 1967 |  | cultuur | 1 | Monterey Pop Festival | Eerste grote popfestival, met de Amerikaanse doorbraak van Jimi Hendrix. | Q203159 | Monterey Pop Festival | The first major pop festival, and Jimi Hendrix's American breakthrough.
+1967 | 2022 | cultuur | 1 | Fleetwood Mac | Begon als bluesband en werd wereldberoemd met Rumours. | Q106648 | Fleetwood Mac | Started as a blues band and became world famous with Rumours.
 1968 |  | cultuur | 2 | Gebalde vuist op de Spelen | Tommie Smith en John Carlos protesteren op het erepodium in Mexico-Stad tegen racisme. | Q1890705 | Black Power salute at the Olympics | Tommie Smith and John Carlos protest against racism on the podium in Mexico City.
+1968 | 2017 | cultuur | 2 | Black Sabbath | Grondleggers van de heavy metal, met zanger Ozzy Osbourne. | Q47670 | Black Sabbath | British heavy metal band
+1968 | 1980 | cultuur | 2 | Led Zeppelin | Rockband van Stairway to Heaven. | Q2331 | Led Zeppelin | English rock band
 1969 |  | cultuur | 2 | Sesame Street | Televisieserie uit Verenigde Staten van Amerika | Q155629 | Sesame Street | American children's television program
 1969 |  | cultuur | 2 | Woodstock | Ruim 400.000 mensen komen naar een weiland in de staat New York voor drie dagen vrede en muziek, met Jimi Hendrix als afsluiter. | Q164815 | Woodstock | More than 400,000 people come to a farm in New York State for three days of peace and music, with Jimi Hendrix closing.
 1969 |  | cultuur | 1 | Bed-in in Amsterdam | John Lennon en Yoko Ono blijven een week in bed in het Hilton, voor de vrede. | Q2186383 | Bed-in in Amsterdam | John Lennon and Yoko Ono stay in bed for a week at the Hilton, for peace.
 1969 |  | cultuur | 1 | Abbey Road | Laatste album dat The Beatles opnamen, met de beroemde hoes op het zebrapad. | Q173643 | Abbey Road | The last album The Beatles recorded, with the famous sleeve on the zebra crossing.
+1969 | 2014 | cultuur | 1 | Monty Python | Makers van Monty Python's Flying Circus en Life of Brian. | Q16402 | Monty Python | British surreal comedy group
 ca.1970 |  | cultuur | 2 | Rap | Ritmisch gesproken tekst op een beat, ontstaan in de Bronx. | Q6010 | Rapping | Artistic form of vocal delivery and emotive expression that incorporates "rhyme, rhythmic speech, and [commonly] street vernacular"
 1970 |  | cultuur | 2 | Heavy metal | Harde rock met zware gitaren, van bands als Black Sabbath. | Q38848 | Heavy metal music | Genre of rock music
 ca.1970 |  | cultuur | 1 | Postmodernisme | Architectuur die speelt met kleur, humor en oude stijlen. | Q595448 | Postmodern architecture | Architectural style that emerged in the 1960s
 ca.1970 |  | cultuur | 1 | Salsa | Dansmuziek van Cubaanse en Puerto Ricaanse muzikanten in New York. | Q208239 | Salsa music | Latin American dance music genre
 1970 |  | cultuur | 1 | Pinkpop | Begint met Pinksteren in Geleen; een van de oudste jaarlijkse popfestivals. | Q1151125 | Pinkpop | Starts at Pentecost in Geleen; one of the longest-running annual pop festivals.
 1970 |  | cultuur | 1 | Glastonbury Festival | Boer Michael Eavis ontvangt 1500 mensen; het wordt een van de grootste festivals ter wereld. | Q309066 | Glastonbury Festival | Farmer Michael Eavis hosts 1,500 people; it becomes one of the largest festivals in the world.
+1970 | nu | cultuur | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
+1970 | nu | cultuur | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
 1971 |  | cultuur | 1 | Imagine | Lied van John Lennon over een wereld in vrede. | Q1971 | Imagine | Song by John Lennon about a world at peace.
 1971 |  | cultuur | 1 | Stairway to Heaven | Nummer van Led Zeppelin dat van stille ballade naar harde rock groeit. | Q192023 | Stairway to Heaven | Led Zeppelin song that builds from quiet ballad to hard rock.
 1972 |  | cultuur | 2 | Disco | Dansmuziek uit de clubs, met een strakke beat. | Q58339 | Disco | Genre of dance music and a subculture that emerged in the 1970s from the United States' urban nightlife scene
@@ -433,11 +448,13 @@ ca.1970 |  | cultuur | 1 | Salsa | Dansmuziek van Cubaanse en Puerto Ricaanse mu
 1972 |  | cultuur | 2 | The Godfather | Amerikaanse misdaadfilm uit 1972 van regisseur Francis Ford Coppola. | Q47703 | The Godfather | 1972 film directed by Francis Ford Coppola
 1972 |  | cultuur | 2 | Schaakmatch Fischer-Spasski | De Amerikaan Bobby Fischer verslaat in Reykjavik de Rus Boris Spasski, midden in de Koude Oorlog. | Q596416 | Fischer-Spassky chess match | American Bobby Fischer beats the Russian Boris Spassky in Reykjavik, in the middle of the Cold War.
 1972 |  | cultuur | 1 | Ziggy Stardust | David Bowie speelt op dit album een popster uit de ruimte. | Q682846 | Ziggy Stardust | On this album David Bowie plays a pop star from space.
+1972 | 1982 | cultuur | 2 | ABBA | Popgroep die met Waterloo het Songfestival won. | Q18233 | ABBA | Swedish pop quartet
 1973 |  | cultuur | 2 | Hiphop | Ontstaat op feesten in de Bronx: dj's, rap, breakdance en graffiti. | Q11401 | Hip-hop | Rhythmic music accompanied by rhyming speech
 1973 |  | cultuur | 2 | Sydney Opera House | Bouwwerk in Sydney | Q45178 | Sydney Opera House | Multi-venue performing arts centre in Sydney, New South Wales, Australia
 1973 |  | cultuur | 2 | Digitale animatie | Bewegende beelden uit de computer, later in films als Toy Story. | Q1401416 | Computer animation | Art of creating moving images using computers
 1973 |  | cultuur | 1 | Battle of the Sexes | Tennisster Billie Jean King verslaat Bobby Riggs voor zo'n 90 miljoen tv-kijkers. | Q1187909 | Battle of the Sexes | Tennis player Billie Jean King beats Bobby Riggs before some 90 million TV viewers.
 1973 |  | cultuur | 2 | The Dark Side of the Moon | Album van Pink Floyd, met ruim 45 miljoen verkochte exemplaren; geliefd om geluidsinstallaties mee te testen. | Q150901 | The Dark Side of the Moon | Pink Floyd album that sold over 45 million copies; a favourite for testing hi-fi systems.
+1973 | nu | cultuur | 1 | AC/DC | Australische hardrockband van Highway to Hell en Back in Black. | Q27593 | AC/DC | Australian hard rock band of Highway to Hell and Back in Black.
 1974 |  | cultuur | 1 | Waterloo | ABBA wint het Eurovisiesongfestival. | Q32503 | Waterloo | ABBA wins the Eurovision Song Contest.
 1974 |  | cultuur | 2 | Hello Kitty | Japans katje van het merk Sanrio. | Q191794 | Hello Kitty | Fictional character by Sanrio
 1974 |  | cultuur | 1 | WK-finale Nederland-West-Duitsland | Oranje met Johan Cruijff verliest in München met 2-1, maar het totaalvoetbal wordt beroemd. | Q945970 | 1974 World Cup final | The Netherlands with Johan Cruyff lose 2-1 in Munich, but Total Football becomes famous.
@@ -447,19 +464,25 @@ ca.1970 |  | cultuur | 1 | Salsa | Dansmuziek van Cubaanse en Puerto Ricaanse mu
 1975 |  | cultuur | 2 | Sholay | Film uit 1975 van Ramesh Sippy | Q949228 | Sholay | 1975 Indian Hindi-language action-adventure film directed by Ramesh Sippy
 1975 |  | cultuur | 2 | De spiegel | Film van Andrej Tarkovski, vol jeugdherinneringen. | Q838149 | Mirror | 1975 film by Andrei Tarkovsky
 1975 |  | cultuur | 2 | Jaws | Film uit 1975 van Steven Spielberg | Q189505 | Jaws | 1975 film by Steven Spielberg
+1976 | nu | cultuur | 1 | U2 | Ierse rockband van Sunday Bloody Sunday en One, met zanger Bono. | Q396 | U2 | Irish rock band of Sunday Bloody Sunday and One, with singer Bono.
 1977 |  | cultuur | 2 | Dance | Elektronische dansmuziek, van house tot techno. | Q851213 | Electronic dance music | Broad genre of electronic music
 1977 |  | cultuur | 3 | Star Wars | Epische space-opera-filmserie bedacht door George Lucas | Q462 | Star Wars | Epic space opera multimedia franchise created by George Lucas
 1977 |  | cultuur | 1 | Rumours | Album dat Fleetwood Mac maakte terwijl de relaties in de band stukliepen; ruim 40 miljoen verkocht. | Q695405 | Rumours | Album Fleetwood Mac made while the relationships in the band fell apart; over 40 million sold.
 1977 |  | cultuur | 1 | Never Mind the Bollocks | Enige studioalbum van de Sex Pistols, een mijlpaal van de punk. | Q457275 | Never Mind the Bollocks | The Sex Pistols' only studio album, a landmark of punk.
 1978 |  | cultuur | 2 | Alternatieve rock | Rock buiten de hitlijsten, tot Nirvana er een groot publiek mee bereikte. | Q11366 | Alternative rock | Subgenre of rock music
+1978 | 1984 | cultuur | 1 | Doe Maar | Nederlandse band met ska en reggae. | Q1234527 | Doe Maar | Dutch band playing ska and reggae.
 1980 |  | cultuur | 1 | Boycot van de Spelen in Moskou | Ruim zestig landen doen geheel of deels niet mee vanwege de Sovjetinval in Afghanistan. | Q3239539 | Moscow Olympics boycott | More than sixty countries fully or partly stay away over the Soviet invasion of Afghanistan.
 1981 |  | cultuur | 2 | Middernachtskinderen | Boek van Salman Rushdie | Q625764 | Midnight's Children | 1981 novel by Salman Rushdie
 1981 |  | cultuur | 2 | MTV | De muziekzender begint met Video Killed the Radio Star; de videoclip wordt net zo belangrijk als het nummer. | Q43359 | MTV | The music channel starts with Video Killed the Radio Star; the video becomes as important as the song.
+1981 | nu | cultuur | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
 1982 |  | cultuur | 2 | Thriller | Album uit 1982 van Michael Jackson | Q44320 | Thriller | 1982 studio album by Michael Jackson
+1983 | 2002 | cultuur | 1 | Run-D.M.C. | Rapgroep die met Walk This Way een groot publiek voor hiphop won. | Q159351 | Run-DMC | American hip-hop group
 1984 |  | cultuur | 2 | Dragon Ball | Manga van Akira Toriyama | Q2020 | Dragon Ball | Japanese media franchise
 1984 |  | cultuur | 1 | Purple Rain | Album en film van Prince; zo'n 25 miljoen verkocht. | Q253004 | Purple Rain | Album and film by Prince; some 25 million sold.
 1985 |  | cultuur | 2 | Live Aid | Concerten in Londen en Philadelphia tegen de honger in Ethiopië, wereldwijd op tv. | Q193740 | Live Aid | Concerts in London and Philadelphia against famine in Ethiopia, on TV worldwide.
 1986 |  | cultuur | 2 | Musée d'Orsay | Museum in Parijs | Q23402 | Musée d'Orsay | Art museum in Paris, France
+1986 | 1991 | cultuur | 1 | N.W.A | Rapgroep van Straight Outta Compton, met Dr. Dre en Ice Cube. | Q216856 | N.W.A | American hip hop group
+1987 | 1994 | cultuur | 2 | Nirvana | Grungeband van Smells Like Teen Spirit, met zanger Kurt Cobain. | Q11649 | Nirvana | American rock band
 1988 |  | cultuur | 2 | J-pop | Japanse popmuziek. | Q131578 | J-pop | Japanese popular music genre
 1988 |  | cultuur | 1 | Nederland Europees kampioen voetbal | Oranje wint in München van de Sovjet-Unie, met een beroemde goal van Marco van Basten. | Q151867 | Netherlands win Euro 1988 | The Netherlands beat the Soviet Union in Munich, with a famous goal by Marco van Basten.
 1989 |  | cultuur | 3 | The Simpsons | Televisieserie van Matt Groening | Q886 | The Simpsons | American animated sitcom created by Matt Groening
@@ -468,6 +491,7 @@ ca.1970 |  | cultuur | 1 | Salsa | Dansmuziek van Cubaanse en Puerto Ricaanse mu
 1991 |  | cultuur | 1 | Eerste WK voetbal voor vrouwen | In China; de Verenigde Staten winnen. | Q459419 | First Women's World Cup | In China; the United States win.
 1991 |  | cultuur | 2 | Nevermind | Met dit album en Smells Like Teen Spirit brengt Nirvana de grunge naar het grote publiek. | Q17444 | Nevermind | With this album and Smells Like Teen Spirit, Nirvana takes grunge to a mass audience.
 1992 |  | cultuur | 1 | Dream Team | Amerikaanse basketbalsterren zoals Michael Jordan spelen voor het eerst op de Spelen, in Barcelona. | Q369529 | Dream Team | American basketball stars such as Michael Jordan play at the Olympics for the first time, in Barcelona.
+1993 | 2021 | cultuur | 1 | Daft Punk | Frans dansduo met robothelmen, bekend van One More Time en Get Lucky. | Q185828 | Daft Punk | French dance duo in robot helmets, known for One More Time and Get Lucky.
 1995 |  | cultuur | 2 | Toy Story | Eerste lange film die helemaal met de computer is gemaakt, van Pixar. | Q171048 | Toy Story | 1995 animated film directed by John Lasseter
 1995 |  | cultuur | 2 | WK rugby in Zuid-Afrika | Nelson Mandela reikt de beker uit in een Springbokkenshirt, een beeld van verzoening. | Q1130017 | Rugby World Cup in South Africa | Nelson Mandela presents the cup in a Springbok jersey, an image of reconciliation.
 1995 |  | cultuur | 1 | Bosman-arrest | Voetballers in de EU mogen na afloop van hun contract gratis naar een andere club. | Q465550 | Bosman ruling | Footballers in the EU may move to another club for free when their contract ends.

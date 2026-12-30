@@ -1,0 +1,78 @@
+# Tijdkaart: laag Natuur. Oudste eerst. Gewoon met de hand te wijzigen; geen script schrijft hierin.
+# Uitleg van de velden: README.md, "Data". Regels met # worden overgeslagen.
+# Items met dezelfde naam: de eerste in het bestand houdt de link zonder -2; laat hun volgorde zo.
+#
+# start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link
+
+13.8Ga |  | natuur | 5 | Oerknal | Begin van ruimte, tijd en materie. | Q323 | Big Bang | The beginning of space, time and matter.
+ca.13.6Ga |  | natuur | 3 | Eerste sterren | De eerste sterren ontbranden en maken de zwaardere elementen. |  | First stars | The first stars ignite and forge the heavier elements.
+ca.13.5Ga |  | natuur | 2 | Melkweg ontstaat | De oudste sterren van onze Melkweg vormen zich. | Q321 | Milky Way forms | The oldest stars of our Milky Way take shape.
+4.57Ga |  | natuur | 4 | Zon ontstaat | Het zonnestelsel vormt zich uit een wolk van gas en stof. | Q3535 | Sun forms | The Solar System forms from a cloud of gas and dust.
+4.54Ga |  | natuur | 5 | Aarde ontstaat | De aarde klontert samen uit stof en brokstukken rond de jonge zon. | Q156312 | Earth forms | Earth clumps together from dust and debris around the young Sun.
+ca.4.5Ga |  | natuur | 3 | Maan ontstaat | Waarschijnlijk na een botsing van de jonge aarde met het hemellichaam Theia. | Q723219 | Moon forms | Probably after a collision between the young Earth and the body Theia.
+ca.4.4Ga |  | natuur | 2 | Eerste oceanen | De oudste zirkoonkristallen wijzen al op vloeibaar water. | Q1610127 | First oceans | The oldest zircon crystals already point to liquid water.
+ca.4.1Ga | ca.3.8Ga | natuur | 2 | Laat Groot Bombardement | Mogelijk een periode met veel inslagen op aarde en maan; nog omstreden. | Q591571 | Late Heavy Bombardment | Possibly a period of many impacts on Earth and Moon; still disputed.
+ca.3.7Ga |  | natuur | 5 | Eerste leven | De oudste (omstreden) sporen van eencellig leven. | Q29572919 | First life | The oldest (disputed) traces of single-celled life.
+3.48Ga |  | natuur | 2 | Oudste stromatolieten | Gelaagde bacteriekolonies, gevonden in West-Australië. | Q176739 | Oldest stromatolites | Layered colonies of bacteria, found in Western Australia.
+ca.2.7Ga |  | natuur | 3 | Zuurstofproducerende fotosynthese | Cyanobacteriën maken zuurstof uit zonlicht en water. | Q17012783 | Oxygen-producing photosynthesis | Cyanobacteria make oxygen from sunlight and water.
+2.4Ga | 2.0Ga | natuur | 4 | Grote Oxidatie | Zuurstof uit fotosynthese hoopt zich op in de atmosfeer. | Q837561 | Great Oxidation | Oxygen from photosynthesis builds up in the atmosphere.
+ca.2.0Ga |  | natuur | 3 | Eerste complexe cellen | Eukaryoten: cellen met een celkern. | Q8843724 | First complex cells | Eukaryotes: cells with a nucleus.
+ca.1.0Ga |  | natuur | 2 | Meercellige organismen | Roodwieren behoren tot de oudste bekende. | Q36458 | Multicellular organisms | Red algae are among the oldest known.
+720Ma | 635Ma | natuur | 3 | Sneeuwbalaarde | De aarde is bijna volledig bevroren. | Q214689 | Snowball Earth | Earth is almost entirely frozen.
+575Ma | 538.8Ma | natuur | 3 | Ediacara-fauna | De eerste grote, zachte meercellige dieren. | Q723846 | Ediacaran biota | The first large, soft-bodied multicellular animals.
+538.8Ma | ca.515Ma | natuur | 5 | Cambrische explosie | Vrijwel alle diergroepen verschijnen in korte tijd. | Q32919 | Cambrian explosion | Nearly all animal groups appear within a short time.
+ca.518Ma |  | natuur | 2 | Eerste gewervelden | Kleine visachtige dieren zoals Haikouichthys. | Q25241 | First vertebrates | Small fish-like animals such as Haikouichthys.
+ca.470Ma |  | natuur | 4 | Planten op het land | Mosachtige planten veroveren het land. | Q1369634 | Plants on land | Moss-like plants conquer the land.
+445Ma | 443Ma | natuur | 3 | Massa-extinctie Ordovicium-Siluur | Zo'n 85% van de soorten sterft uit. | Q1065985 | Ordovician–Silurian extinction | About 85% of species die out.
+ca.400Ma |  | natuur | 2 | Eerste insecten | Kleine, vleugelloze dieren op het land; vliegen komt later. | Q2337235 | First insects | Small, wingless animals on land; flight comes later.
+ca.385Ma |  | natuur | 2 | Eerste bossen | Bomen zoals Archaeopteris vormen de eerste bossen. | Q134691 | First forests | Trees such as Archaeopteris form the first forests.
+375Ma |  | natuur | 3 | Tiktaalik | Overgangsvorm tussen vis en viervoetig landdier. | Q131481 | Tiktaalik | A transitional form between fish and four-legged land animals.
+ca.372Ma |  | natuur | 3 | Massa-extinctie Laat-Devoon | Vooral riffen en zeeleven worden getroffen. | Q678023 | Late Devonian extinction | Reefs and marine life are hit hardest.
+ca.335Ma | ca.175Ma | natuur | 3 | Supercontinent Pangea | Vrijwel al het land vormt één groot continent. | Q4398 | Supercontinent Pangaea | Nearly all land forms one large continent.
+ca.312Ma |  | natuur | 3 | Eerste reptielen | Zoals Hylonomus; eieren met een schaal maken leven ver van water mogelijk. | Q10811 | First reptiles | Such as Hylonomus; shelled eggs make life far from water possible.
+251.9Ma |  | natuur | 5 | De Grote Sterfte | Perm-Trias-extinctie: ongeveer 90% van het zeeleven verdwijnt. | Q141118 | The Great Dying | Permian–Triassic extinction: about 90% of marine life disappears.
+ca.233Ma | 66Ma | natuur | 5 | Dinosauriërs | Van de eerste dinosauriërs tot hun uitsterven (vogels uitgezonderd). | Q430 | Dinosaurs | From the first dinosaurs to their extinction (birds excepted).
+ca.225Ma |  | natuur | 3 | Eerste zoogdieren | Kleine, spitsmuisachtige dieren. | Q785301 | First mammals | Small, shrew-like animals.
+201.4Ma |  | natuur | 3 | Massa-extinctie Trias-Jura | Ruimt baan voor de grote dinosauriërs. | Q835034 | Triassic–Jurassic extinction | Clears the way for the large dinosaurs.
+ca.180Ma |  | natuur | 2 | Atlantische Oceaan opent | Pangea breekt open; Amerika en Afrika drijven uit elkaar. |  | Atlantic Ocean opens | Pangaea breaks apart; the Americas and Africa drift away from each other.
+ca.150Ma |  | natuur | 3 | Archaeopteryx | Vroege vogel met veren én tanden. | Q100196 | Archaeopteryx | An early bird with feathers and teeth.
+ca.130Ma |  | natuur | 3 | Eerste bloemplanten | Bloemen en bestuivende insecten ontwikkelen zich samen. | Q25314 | First flowering plants | Flowers and pollinating insects evolve together.
+68Ma | 66Ma | natuur | 2 | Tyrannosaurus rex | Een van de grootste roofdieren op het land, in Noord-Amerika. | Q14332 | Tyrannosaurus rex | One of the largest land predators, in North America.
+66Ma |  | natuur | 5 | Inslag Chicxulub | Een planetoïde van ongeveer 10 km slaat in bij Yucatán, Mexico. | Q55816 | Chicxulub impact | An asteroid about 10 km across strikes near Yucatán, Mexico.
+66Ma |  | natuur | 5 | Einde van de dinosauriërs | Na de inslag sterft ongeveer 75% van alle soorten uit. | Q55811 | End of the dinosaurs | After the impact, about 75% of all species die out.
+ca.55Ma |  | natuur | 2 | Vroege primaten | Kleine boombewoners met grijphanden en naar voren gerichte ogen. | Q3138136 | Early primates | Small tree dwellers with grasping hands and forward-facing eyes.
+ca.50Ma |  | natuur | 2 | Himalaya begint te rijzen | India botst op Azië. | Q5451 | Himalayas begin to rise | India collides with Asia.
+ca.50Ma |  | natuur | 2 | Walvissen terug naar zee | Landdieren zoals Pakicetus zijn de voorouders van walvissen. | Q464493 | Whales return to the sea | Land animals such as Pakicetus are the ancestors of whales.
+ca.25Ma |  | natuur | 2 | Mensapen splitsen af | De lijnen van mensapen en andere apen gaan uiteen. | Q102470 | Great apes split off | The lineages of great apes and other apes diverge.
+ca.7Ma |  | natuur | 3 | Sahelanthropus | Mogelijk de oudste bekende mensachtige. | Q192383 | Sahelanthropus | Possibly the oldest known hominin.
+ca.3.2Ma |  | natuur | 3 | 'Lucy' | Australopithecus afarensis: liep al rechtop. | Q245388 | 'Lucy' | Australopithecus afarensis: already walked upright.
+2.58Ma | nu | natuur | 3 | IJstijden | Koude en warmere periodes wisselen elkaar af. | Q1040770 | Ice ages | Cold and warmer periods alternate.
+ca.2.4Ma | ca.1.4Ma | natuur | 2 | Homo habilis | 'Handige mens': vroege mensachtige uit het oosten en zuiden van Afrika, met stenen werktuigen. | Q101373 | Homo habilis | 'Handy man': an early hominin from eastern and southern Africa, with stone tools.
+ca.1.9Ma | ca.110ka | natuur | 4 | Homo erectus | De eerste mensachtige die Afrika verliet. | Q101362 | Homo erectus | The first hominin to leave Africa.
+ca.400ka | ca.4ka | natuur | 2 | Wolharige mammoet | De laatste populatie leeft nog op Wrangeleiland. | Q3699044 | Woolly mammoth | The last population survives on Wrangel Island.
+ca.400ka | ca.40ka | natuur | 4 | Neanderthalers | Leefden in Europa en West-Azië. | Q40171 | Neanderthals | Lived in Europe and Western Asia.
+ca.300ka | nu | natuur | 5 | Homo sapiens | De oudste fossielen komen uit Jebel Irhoud, Marokko. | Q5 | Homo sapiens | The oldest fossils come from Jebel Irhoud, Morocco.
+ca.74ka |  | natuur | 2 | Uitbarsting Toba | Supervulkaan op Sumatra; een van de grootste uitbarstingen van de laatste miljoenen jaren. | Q65159662 | Toba eruption | Supervolcano on Sumatra; one of the largest eruptions of the last few million years.
+ca.50ka | ca.10ka | natuur | 3 | Uitsterven megafauna | Mammoeten, reuzenluiaards en sabeltandtijgers verdwijnen. | Q1759232 | Megafauna extinction | Mammoths, giant sloths and sabre-toothed cats disappear.
+ca.26ka | ca.19ka | natuur | 3 | Laatste Glaciale Maximum | IJskappen op hun grootst; de zeespiegel staat zo'n 120 meter lager. | Q1979625 | Last Glacial Maximum | Ice sheets at their largest; sea level is about 120 metres lower.
+ca.20ka |  | natuur | 3 | Hond gedomesticeerd | Wolven worden honden: het eerste huisdier. | Q39110 | Dog domesticated | Wolves become dogs: the first domestic animal.
+ca.12.9ka | ca.11.7ka | natuur | 1 | Jonge Dryas | Plotselinge terugkeer van de kou aan het eind van de laatste ijstijd. | Q944279 | Younger Dryas | A sudden return of the cold at the end of the last ice age.
+ca.8.2ka |  | natuur | 2 | Doggerland verdwijnt | Het land tussen Nederland en Engeland loopt onder water. | Q1138308 | Doggerland disappears | The land between the Netherlands and England is flooded.
+79 |  | natuur | 2 | Vesuvius begraaft Pompeii | De uitbarsting bedekt Pompeii en Herculaneum onder as. | Q2411998 | Vesuvius buries Pompeii | The eruption covers Pompeii and Herculaneum in ash.
+1287 |  | natuur | 1 | Sint-Luciavloed | Zware stormvloed in Friesland en Groningen, met volgens een kroniek tienduizenden doden. | Q493534 | St. Lucia's flood | Severe storm surge in Friesland and Groningen; a chronicle reports tens of thousands of deaths.
+1303 | 1850 | natuur | 2 | Kleine IJstijd | Koelere eeuwen, met strenge winters en bevroren rivieren. | Q190530 | Little Ice Age | Period of cooling that occurred after the Medieval Warm Period, usually defined as between the 14th (or the 16th) to the 19th centuries
+1421 |  | natuur | 2 | Sint-Elisabethsvloed | De Grote Waard bij Dordrecht overstroomt; daar ligt nu de Biesbosch. | Q524797 | St. Elizabeth's flood | The Grote Waard near Dordrecht is flooded; the Biesbosch lies there today.
+1556 |  | natuur | 2 | Aardbeving Shaanxi 1556 | Een van de dodelijkste aardbevingen ooit: zo'n 100.000 directe doden, en veel meer door honger en ziekte. | Q191293 | 1556 Shaanxi earthquake | One of the deadliest earthquakes ever: about 100,000 killed directly, and many more by famine and disease.
+1662 |  | natuur | 2 | Dodo uitgestorven | Laatste betrouwbare waarneming op Mauritius. | Q43502 | Dodo extinct | Last reliable sighting on Mauritius.
+1755 |  | natuur | 2 | Aardbeving Lissabon 1755 | Beving, vloedgolf en brand verwoesten de stad en schokken het denken in Europa. | Q191055 | 1755 Lisbon earthquake | Earthquake in 1755
+1815 |  | natuur | 2 | Uitbarsting Tambora | Gevolg: 1816 wordt 'het jaar zonder zomer'. | Q3591483 | Tambora eruption | As a result, 1816 becomes 'the year without a summer'.
+1883 |  | natuur | 1 | Uitbarsting Krakatau | De knal is duizenden kilometers ver te horen. | Q8094772 | Krakatoa eruption | The blast is heard thousands of kilometres away.
+1914 |  | natuur | 1 | Laatste trekduif | 'Martha' sterft in de dierentuin van Cincinnati. | Q1536726 | Last passenger pigeon | 'Martha' dies in Cincinnati Zoo.
+1931 |  | natuur | 2 | Overstroming in Centraal-China 1931 | Ergste natuurramp van de 20e eeuw en veroorzaakt door zware regenval | Q1150973 | 1931 China floods | Series of devastating floods
+1936 |  | natuur | 1 | Buidelwolf uitgestorven | Het laatste bekende exemplaar sterft in een dierentuin in Tasmanië. | Q123102 | Thylacine extinct | The last known animal dies in a zoo in Tasmania.
+1950 | nu | natuur | 3 | Grote Versnelling | Snelle stijging van CO2, bevolking en grondstoffengebruik. | Q12903986 | Great Acceleration | Rapid rise in CO2, population and resource use.
+1953 |  | natuur | 2 | Watersnoodramp | 1836 doden in Zeeland, Zuid-Holland en Noord-Brabant. | Q504934 | North Sea flood of 1953 | 1,836 dead in Zeeland, South Holland and North Brabant.
+1970 | 1970 | natuur | 2 | Cycloon Bhola | Dodelijkste cycloon ooit gemeten, met honderdduizenden doden in Oost-Pakistan. | Q245551 | 1970 Bhola cyclone | North Indian cyclone in 1970
+1970 | nu | natuur | 2 | Biodiversiteitsverlies | Populaties wilde dieren nemen wereldwijd sterk af. | Q18466271 | Biodiversity loss | Wildlife populations decline sharply worldwide.
+1976 |  | natuur | 2 | Aardbeving Tangshan 1976 | Een van de dodelijkste aardbevingen van de 20e eeuw; officieel ruim 240.000 doden. | Q462195 | 1976 Tangshan earthquake | Earthquake that occurred in 1976 Tangshan, Hebei, China
+2004 |  | natuur | 3 | Zeebeving Indische Oceaan 2004 | Een tsunami op tweede kerstdag doodt ongeveer 230.000 mensen rond de oceaan. | Q130754 | 2004 Indian Ocean earthquake and tsunami | Megathrust underwater earthquake and subsequent tsunami in the Indian Ocean

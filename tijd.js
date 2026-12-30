@@ -28,14 +28,14 @@
             agoBn: 'miljard jaar geleden', agoM: 'miljoen jaar geleden', agoY: 'jaar geleden', agoD: 'dagen geleden',
             bn: 'miljard jaar', m: 'miljoen jaar', y: 'jaar', d: 'dagen',
             shortBn: 'mld jaar', shortM: 'mln jaar', era: 'jaartelling',
-            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, reg: 'reg. ', reigned: (n) => `regeerde ${n} jaar`, age: (n) => `${n} jaar`, or: 'of', existed: (n) => `bestond ${n} jaar`, exists: (n) => `bestaat ${n} jaar`,
+            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, reg: 'reg. ', reigned: (n) => `regeerde ${n} jaar`, age: (n) => `${n} jaar`, or: 'of',
         },
         en: {
             locale: 'en-GB', bc: 'BC', ad: 'AD', ca: 'c. ', now: 'now', bigBang: 'Big Bang',
             agoBn: 'billion years ago', agoM: 'million years ago', agoY: 'years ago', agoD: 'days ago',
             bn: 'billion years', m: 'million years', y: 'years', d: 'days',
             shortBn: 'billion yrs', shortM: 'million yrs', era: 'AD 1',
-            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, reg: 'r. ', reigned: (n) => `reigned ${n} years`, age: (n) => `aged ${n}`, or: 'or', existed: (n) => `existed for ${n} years`, exists: (n) => `has existed for ${n} years`,
+            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, reg: 'r. ', reigned: (n) => `reigned ${n} years`, age: (n) => `aged ${n}`, or: 'or',
         },
     };
     let W = WORDS.nl;
@@ -88,12 +88,12 @@
 
     // Parse one date token from data/*.txt.
     // "reg." in front: the start of a reign, for a person whose birth is unknown.
-    // "groep." the start of a band: it has no age. "paar." two people in one item (the brothers
-    // Grimm): the first birth and the last death, so no age and no duration either.
-    const PREFIX = { reg: 'reign', groep: 'group', paar: 'pair' };
+    // "paar." two people in one item (the brothers Grimm): the first birth and the last death, so
+    // no age and no duration. "geo." a unit of geological time: it keeps the row of its rank.
+    const PREFIX = { reg: 'reign', paar: 'pair', geo: 'geo' };
     function parseToken(raw) {
         const s = (raw || '').trim();
-        const m = s.match(/^(reg|groep|paar)\./i);
+        const m = s.match(/^(reg|paar|geo)\./i);
         if (!m) return parseDate(s);
         const p = parseDate(s.slice(m[0].length));
         return p && { ...p, [PREFIX[m[1].toLowerCase()]]: true };
@@ -147,7 +147,7 @@
         return fitView(Math.log10(t + half), Math.log10(Math.max(T_MIN, t - half)), 0);
     }
 
-    // Parse lagen.txt: id | naam | naam-en | gewicht | opties.
+    // Parse lagen.txt: id | naam | naam-en | gewicht.
     // Returns { lanes, errors }, lanes in file order.
     function parseLanes(text) {
         const lanes = [];
@@ -163,9 +163,8 @@
             if (!f[1]) { errors.push(`regel ${i + 1}: naam ontbreekt`); return; }
             const w = f[3] ? parseFloat(f[3].replace(',', '.')) : 1;
             if (!(w > 0)) { errors.push(`regel ${i + 1}: gewicht moet een getal boven 0 zijn`); return; }
-            const opties = (f[4] || '').toLowerCase().split(/[\s,]+/).filter(Boolean);
             seen.add(id);
-            lanes.push({ id, naam: f[1], naamEn: f[2] || '', w, hierarchy: opties.includes('hierarchie') });
+            lanes.push({ id, naam: f[1], naamEn: f[2] || '', w });
         });
         return { lanes, errors };
     }
@@ -457,7 +456,6 @@
         if (item.start.reign) return W.reigned(fmtInt.format(Math.round(d)));
         // People: "lived to" once dead, plain age while still alive (end "nu").
         if (item.start.pair) return null;
-        if (item.start.group) { const n = fmtInt.format(Math.round(d)); return item.end.now ? W.exists(n) : W.existed(n); }
         if (item.laag === 'personen') {
             const n = formatAge(Math.round(d), item.start.ca || item.end.ca);
             return item.end.now ? W.age(n) : W.aged(n);
@@ -682,7 +680,7 @@
         if (d >= 1e6) return `${fmt3.format(d / 1e6)} ${W.m}`;
         return `${fmtInt.format(Math.round(d))} ${W.y}`;
     }
-    const isPerson = (it) => (it.laag === 'personen' && !it.start.group && !it.start.pair) || !!(it.fam && it.fam.soort === 'persoon');
+    const isPerson = (it) => (it.laag === 'personen' && !it.start.pair) || !!(it.fam && it.fam.soort === 'persoon');
     // Relations between selected items (no text, the page words them).
     //   order:  items oldest first, with the relation to the next one
     //           ({ over: years at the same time } or { gap: years in between })
@@ -721,7 +719,7 @@
                 if (!exact && (p.it.start.year === undefined || q.it.start.year === undefined)) continue;
                 const age = exact ? Math.floor(p.a - q.a) : Math.round(p.a - q.a);
                 if (q.it === p.it || age < 0) continue;
-                ages.push({ person: p.it, other: q.it, age, exact: !!exact, born: isPerson(q.it), began: !!q.it.start.group, ca: !!(p.it.start.ca || q.it.start.ca) });
+                ages.push({ person: p.it, other: q.it, age, exact: !!exact, born: isPerson(q.it), began: !!q.it.end, ca: !!(p.it.start.ca || q.it.start.ca) });
             }
         }
         ages.sort((x, y) => y.other.start.t - x.other.start.t);   // in time order

@@ -2480,3 +2480,44 @@ Dopingzaak Lance Armstrong | Q6483314
 Marathon onder de twee uur | Q139564688
 Anton Geesink | Q536992
 Joop Zoetemelk | Q320010
+
+== evolutie | Evolutie | Evolution
+Eerste leven | Q29572919
+Oudste stromatolieten | Q176739
+Zuurstofproducerende fotosynthese | Q17012783
+Eerste complexe cellen | Q8843724
+Meercellige organismen | Q36458
+Ediacara-fauna | Q723846
+Cambrische explosie | Q32919
+Eerste gewervelden | Q25241
+Planten op het land | Q1369634
+Massa-extinctie Ordovicium-Siluur | Q1065985
+Eerste insecten | Q2337235
+Eerste bossen | Q134691
+Tiktaalik | Q131481
+Massa-extinctie Laat-Devoon | Q678023
+Eerste reptielen | Q10811
+De Grote Sterfte | Q141118
+Dinosauriërs | Q430
+Eerste zoogdieren | Q785301
+Massa-extinctie Trias-Jura | Q835034
+Archaeopteryx | Q100196
+Eerste bloemplanten | Q25314
+Tyrannosaurus rex | Q14332
+Einde van de dinosauriërs | Q55811
+Vroege primaten | Q3138136
+Walvissen terug naar zee | Q464493
+Mensapen splitsen af | Q102470
+Sahelanthropus | Q192383
+'Lucy' | Q245388
+Homo habilis | Q101373
+Homo erectus | Q101362
+Wolharige mammoet | Q3699044
+Neanderthalers | Q40171
+Homo sapiens | Q5
+Uitsterven megafauna | Q1759232
+Hond gedomesticeerd | Q39110
+Dodo uitgestorven | Q43502
+Laatste trekduif | Q1536726
+Buidelwolf uitgestorven | Q123102
+Biodiversiteitsverlies | Q18466271

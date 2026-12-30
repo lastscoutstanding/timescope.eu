@@ -242,14 +242,14 @@
     const MAX_PICKS = 300;   // a safety limit; the largest category has about 240
     let picks = [];
     let selOnly = false;     // show only the selection lane
-    const SEL = { id: 'selectie', naam: 'Selectie', naamEn: 'Selection', w: 1.4, hierarchy: false, sel: true };
+    const SEL = { id: 'selectie', naam: 'Selectie', naamEn: 'Selection', w: 1.4, sel: true };
     const isPicked = (it) => picks.includes(it);
     const visibleLanes = () => [...(picks.length ? [SEL] : []),
         ...(picks.length && selOnly ? [] : LANES.filter((l) => !hidden.has(l.id) && inThemaLane(l.id)))];
     // World map (wereld.js); null until the page has started. Zoomed in on the map, the lanes only
     // show what lies in that area. Lanes that are not about places, and own data, stay whole.
     let wereld = null;
-    const NO_PLACE = new Set(['tijdvak', 'familie']);
+    const NO_PLACE = new Set(['familie']);
     let regional = {};       // lane id -> its items within the map's area and the theme
     function laneItems(id) {
         if (id === SEL.id) return picks;
@@ -532,7 +532,7 @@
             for (const it of L.crumbs) {
                 // '›' only where crumbs really nest (geological time); elsewhere they
                 // are just overlapping periods, so a neutral separator.
-                const sep = parts.length && L.lane.hierarchy ? '›  ' : '·  ';
+                const sep = parts.length && it.start.geo ? '›  ' : '·  ';
                 const s = sep + nm(it);
                 const sw = textW(s, F_ITEM);
                 if (x + 10 + sw > W - 60 - cw) break;
@@ -644,8 +644,8 @@
         };
     }
 
-    // What may stand in the breadcrumb: periods, the weightiest items, and a visitor's own data.
-    const isContext = (it) => it.eigen || it.belang >= 4 || it.laag === 'tijdvak' || it.laag === 'periode';
+    // What may stand in the breadcrumb: periods, nature, the weightiest items, and a visitor's own data.
+    const isContext = (it) => it.eigen || it.belang >= 4 || it.laag === 'tijdvak' || it.laag === 'natuur';
     function drawLane(L) {
         const color = col.laag[L.lane.id];
         const overflow = [];
@@ -654,15 +654,20 @@
         const cand = [];
         for (const it of laneItems(L.lane.id)) {
             const x1 = X(it.uS), x2 = X(it.uE);
-            if (x2 < -40 || x1 > W + 40) continue;
+            // Geological time joins up without gaps: a unit just outside the view would only push the next one down.
+            const edge = it.start.geo && it !== selected ? -8 : 40;
+            if (x2 < -edge || x1 > W + edge) continue;
             // Covers the whole view: context, not content. Goes in the breadcrumb.
-            if (it.end && x1 < -W * 0.25 && x2 > W * 1.25 && (isContext(it) || it !== selected)) {
+            // What still goes on covers the view as well once the view reaches the present.
+            const past = x2 > W * 1.25 || (it.end && it.end.now && x2 > W * 0.9 && isContext(it));
+            if (it.end && x1 < -W * 0.25 && past && (isContext(it) || it !== selected)) {
                 if (isContext(it)) crumbs.push(it);
                 continue;
             }
             cand.push({ it, x1, x2 });
         }
         crumbs.sort((p, q) => (q.uS - q.uE) - (p.uS - p.uE));
+        const geoAbove = crumbs.filter((it) => it.start.geo).length;   // ranks that already moved to the title
         // The selected item always gets a place (first). Then importance,
         // then the widest.
         // (Not when one lane scrolls: everything gets a place there, and moving the
@@ -706,7 +711,7 @@
                 else tries.push({ o0: x - 9 - lw, o1: x + 6, mode: 'ptl' });
             }
             // Geological time keeps its hierarchy: eons, eras, periods, epochs.
-            const minRow = L.lane.hierarchy ? Math.min(rows - 1, Math.max(0, 5 - it.belang)) : 0;
+            const minRow = it.start.geo ? Math.min(rows - 1, Math.max(0, 5 - it.belang - geoAbove)) : 0;
             let done = false;
             for (const tr of tries) {
                 for (let r = minRow; r < rows && !done; r++) {
@@ -1531,7 +1536,7 @@
 
     // ------------------------------------------------------------ own data (family lane)
     // Loaded from a local file, kept in localStorage (tk.eigen), never sent anywhere.
-    const FAM_LANE = { id: 'familie', naam: 'Familie', naamEn: 'Family', w: 1.2, hierarchy: false, eigen: true };
+    const FAM_LANE = { id: 'familie', naam: 'Familie', naamEn: 'Family', w: 1.2, eigen: true };
     const EIGEN_KEY = 'tk.eigen';
     const person = (id) => fam && fam.people.get(id);
     function famName(it) {
@@ -2447,6 +2452,8 @@
         }
         if (!pl.lanes.length) { warn('lagen.txt bevat geen geldige lagen.'); return; }
         baseLanes = pl.lanes.filter((l) => l.id !== FAM_LANE.id);
+        // Hidden lanes from before that no longer exist.
+        for (const id of [...hidden]) if (id !== FAM_LANE.id && !baseLanes.some((l) => l.id === id)) hidden.delete(id);
         baseItems = await loadItems();
         if (!baseItems.length) { warn(tx().niet); return; }
         try { localStorage.removeItem('tk.extra'); } catch { /* private mode */ }   // setting of the former Extra button
