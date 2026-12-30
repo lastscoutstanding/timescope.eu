@@ -100,6 +100,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   Standaard 40% van de breedte, of zoveel meer als nodig is voor twee kolommen in de lijst (616 px), mits de tijdlijn minstens de helft houdt:
   vanaf een venster van zo'n 1245 px. Dubbelklik op de scheiding = terug naar de standaard.
   Liggend: kaart en lijst boven de tijdlijn. Smaller dan 900 px altijd liggend.
+- Het menu ⋯ sluit na elke keuze, net als Regio. Het vinkje "Kaart links van tijdlijn" heet "Kaart links van lijst" als de
+  kaart boven de tijdlijn ligt.
 - "Regio" springt naar een werelddeel; "Hele wereld" staat er alleen als de kaart is ingezoomd.
 - "Hele tijdvak" staat in de kop van de lijst; is er geen lijst (smal scherm, ingeklapt), dan op de kaart.
 - Vanaf 900 px breed staat bij de kaart de lijst "In deze tijd": de 10 belangrijkste items rond het peiljaar, ook

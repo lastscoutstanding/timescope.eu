@@ -592,6 +592,8 @@
             $('#w-regioknop').hidden = now.deep; if (now.deep) $('#w-regios').hidden = true;
             $('#w-heel').hidden = main.whole;
             $('#w-volg').hidden = !zoomed();
+            // Beside the time line, or above it with the list next to the map.
+            $('#w-kant').textContent = isTall() ? host.t().wKant : host.t().wKantLijst;
         }
         function update() { if (!dirty) { dirty = true; requestAnimationFrame(() => { dirty = false; render(); }); } }
 
@@ -810,14 +812,16 @@
         $('#w-grens').addEventListener('click', () => { borders = !borders; realm = null; toggle('#w-grens', borders); store(); update(); });
         $('#w-items').addEventListener('click', () => { showItems = !showItems; over = null; shownNames.clear(); toggle('#w-items', showItems); store(); update(); });
         $('#w-volg').addEventListener('click', () => { follow = !follow; toggle('#w-volg', follow); store(); moved(); });
-        $('#w-kant').addEventListener('click', () => { right = !right; store(); update(); });
+        $('#w-kant').addEventListener('click', () => { right = !right; toggle('#w-kant', !right); store(); update(); });
         $('#w-heel').addEventListener('click', () => fly({ ...regionView(main, REGIOS[0]), y: main.y }));
         $('#w-naast').addEventListener('click', () => { tall = !tall; toggle('#w-naast', tall); store(); update(); });
-        $('#w-bronnen').addEventListener('click', () => { menu('#w-opties', false); showSources(); });
+        $('#w-bronnen').addEventListener('click', showSources);
         // Two small menus instead of rows of buttons.
         const MENUS = { '#w-regios': '#w-regioknop', '#w-opties': '#w-optieknop', '#sp-starts': '#sp-van' };
         const menu = (id, on) => { $(id).hidden = !on; $(MENUS[id]).setAttribute('aria-expanded', String(on)); };
         for (const [id, knob] of Object.entries(MENUS)) $(knob).addEventListener('click', () => { const on = $(id).hidden; Object.keys(MENUS).forEach((m) => menu(m, false)); menu(id, on); });
+        // Every choice closes the menu; chosen with the keyboard (no detail), the focus goes back to its button.
+        $('#w-opties').addEventListener('click', (e) => { if (!e.target.closest('button')) return; menu('#w-opties', false); if (!e.detail) $('#w-optieknop').focus(); });
         document.addEventListener('pointerdown', (e) => { for (const [id, knob] of Object.entries(MENUS)) if (!$(id).contains(e.target) && !$(knob).contains(e.target)) menu(id, false); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') Object.keys(MENUS).forEach((m) => menu(m, false)); });
         const setList = (on) => { listOpen = on; listLast = 0; store(); update(); };
@@ -969,7 +973,7 @@
 
         new ResizeObserver(update).observe(main.c);
         new ResizeObserver(update).observe(werk);
-        toggle('#w-grens', borders); toggle('#w-items', showItems); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-alles', whole);
+        toggle('#w-grens', borders); toggle('#w-items', showItems); toggle('#w-volg', follow); toggle('#w-naast', tall); toggle('#w-kant', !right); toggle('#w-alles', whole);
 
         return {
             start() { texts(); if (open) setOpen(true); else { toggle('#kaartknop', false); layout(); } },

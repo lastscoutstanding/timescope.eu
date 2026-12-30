@@ -322,7 +322,7 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
 .werk.staand .deler::before { width: 3px; height: 40px; }
 .w-lijst #w-alles { margin-left: auto; }
 .werk.staand #w-lijst-dicht { display: none; }
-@media (max-width: 899px) { .w-menu #w-naast { display: none; } }
+@media (max-width: 899px) { .w-menu #w-naast, .w-menu #w-kant { display: none; } }
 .info-plek { margin: -4px 0 8px; font-size: 13px; }
 .info-plek[hidden] { display: none; }
 #werk > .w-paneel, .kaart-wrap > .w-paneel { z-index: 12; }
@@ -337,6 +337,5 @@ kbd { font: inherit; font-size: 11px; padding: 0 4px; border-radius: 4px; }
     .kaartknop span { display: none; }
     .kaartknop { padding: 5px 9px; }
     #thema-knop span { max-width: 104px; }
-    .w-menu #w-kant { display: none; }
     .deler { height: 17px; }
 }
