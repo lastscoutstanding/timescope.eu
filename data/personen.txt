@@ -785,7 +785,7 @@ ca.1775 | 1851 | personen | 2 | William Turner | Schilder van licht, zee en stor
 1782 | 1840 | personen | 2 | Niccolò Paganini | Beroemdste violist van zijn tijd, componist van 24 caprices. | Q66075 | Niccolò Paganini | Italian violinist and composer
 1783 | 1842 | personen | 2 | Stendhal | Schrijver van Het rood en het zwart en De kartuize van Parma. | Q502 | Stendhal | French writer
 1783 | 1830 | personen | 2 | Simón Bolívar | Bevrijder van een groot deel van Zuid-Amerika. | Q8605 | Simón Bolívar | Liberator of much of South America.
-1785 | 1863 | personen | 2 | Gebroeders Grimm | Duitse broers en taalkundigen | Q2793 | Brothers Grimm | Two German academics, philologists, cultural researchers, lexicographers, folklorists and authors
+paar.1785 | 1863 | personen | 2 | Gebroeders Grimm | Duitse broers en taalkundigen | Q2793 | Brothers Grimm | Two German academics, philologists, cultural researchers, lexicographers, folklorists and authors
 1785 | 1855 | personen | 1 | Diponegoro | Javaanse prins die tegen het koloniaal regime vocht tijdens de Java Oorlog (1825–1830) | Q28899 | Diponegoro | Javanese prince who opposed Dutch colonialism during the Java War (1825-1830)
 1785 | 1851 | personen | 1 | John James Audubon | Schilder van de vogels van Noord-Amerika, op ware grootte. | Q182882 | John James Audubon | French-American ornithologist, naturalist, and painter
 1785 | 1839 | personen | 1 | Mahmut II | Ottomaanse sultan die de janitsaren ophief en het rijk hervormde. | Q174791 | Mahmud II | 30th Sultan of the Ottoman Empire (1808–1839)
@@ -1119,7 +1119,7 @@ ca.1864 | 1943 | personen | 1 | George Washington Carver | Amerikaans landbouw-w
 1867 | 1935 | personen | 2 | Józef Piłsudski | Leider van het onafhankelijke Polen na de Eerste Wereldoorlog. | Q885 | Józef Piłsudski | Polish politician, First Marshall, and Prime Minister
 1867 | 1934 | personen | 3 | Marie Curie | Onderzoeker van radioactiviteit, won twee Nobelprijzen. | Q7186 | Marie Curie | Researcher of radioactivity, winner of two Nobel Prizes.
 1867 | 1916 | personen | 1 | Natsume Soseki | Schrijver van Ik ben een kat en Kokoro. | Q180903 | Natsume Sōseki | Japanese novelist
-1867 | 1948 | personen | 2 | Gebroeders Wright | Wilbur en Orville maakten in 1903 de eerste gemotoriseerde vlucht. | Q35820 | Wright brothers | Wilbur and Orville made the first powered flight in 1903.
+paar.1867 | 1948 | personen | 2 | Gebroeders Wright | Wilbur en Orville maakten in 1903 de eerste gemotoriseerde vlucht. | Q35820 | Wright brothers | Wilbur and Orville made the first powered flight in 1903.
 1868 | 1963 | personen | 1 | William Edward Burghardt Du Bois | Afro-Amerikaanse mensenrechtenactivist en academicus | Q158060 | W. E. B. Du Bois | American sociologist and activist
 1868 | 1953 | personen | 2 | Robert Millikan | Mat de elektrische lading van het elektron. | Q130975 | Robert Millikan | American physicist
 1868 | 1936 | personen | 2 | Maksim Gorki | Russisch schrijver van De moeder en Nachtasiel. | Q12706 | Maxim Gorky | Russian and Soviet writer
@@ -1892,67 +1892,67 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1958 | nu | personen | 1 | Kate Bush | Zangeres van Wuthering Heights. | Q636 | Kate Bush | Singer of Wuthering Heights.
 1959 | nu | personen | 1 | Ben Okri | Nigeriaans-Brits schrijver van The Famished Road, winnaar van de Booker Prize. | Q315362 | Ben Okri | Nigerian-born British poet and novelist
 1959 | 1998 | personen | 1 | Florence Griffith-Joyner | Sprintster met de wereldrecords op de 100 en 200 meter uit 1988. | Q31082 | Florence Griffith Joyner | American track and field athlete
-1959 | 1977 | personen | 1 | The Supremes | Meidengroep van Motown met Diana Ross, bekend van Baby Love. | Q218837 | The Supremes | American female singing group
+groep.1959 | 1977 | personen | 1 | The Supremes | Meidengroep van Motown met Diana Ross, bekend van Baby Love. | Q218837 | The Supremes | American female singing group
 1960 | 2020 | personen | 2 | Diego Maradona | Argentijns voetballer en voetbaltrainer | Q17515 | Diego Maradona | Argentine football player and manager
-1960 | 1970 | personen | 3 | The Beatles | Popgroep uit Liverpool met John, Paul, George en Ringo; de invloedrijkste ooit. | Q1299 | The Beatles | English pop rock band
-1961 | 2026 | personen | 1 | The Beach Boys | Amerikaanse pop- en rockgroep | Q183048 | The Beach Boys | American rock band
+groep.1960 | 1970 | personen | 3 | The Beatles | Popgroep uit Liverpool met John, Paul, George en Ringo; de invloedrijkste ooit. | Q1299 | The Beatles | English pop rock band
+groep.1961 | 2026 | personen | 1 | The Beach Boys | Amerikaanse pop- en rockgroep | Q183048 | The Beach Boys | American rock band
 1961 | nu | personen | 3 | Barack Obama | 44e president van de Verenigde Staten | Q76 | Barack Obama | 44th President of the United States (2009–2017)
 1961 | nu | personen | 1 | Carl Lewis | Atleet met negen gouden olympische medailles, op de sprint en bij het verspringen. | Q131237 | Carl Lewis | US track & field athlete
 1961 | nu | personen | 2 | Nadia Comăneci | Turnster die in 1976 als eerste op de Spelen een 10 kreeg. | Q33228 | Nadia Comăneci | Romanian gymnast and five-time Olympic gold medalist
 1961 | nu | personen | 1 | Wayne Gretzky | IJshockeyer met de meeste punten in de geschiedenis van de NHL. | Q209518 | Wayne Gretzky | Canadian ice hockey player and coach
-1961 | 2021 | personen | 1 | Golden Earring | Haagse rockband van Radar Love en Twilight Zone. | Q728049 | Golden Earring | Rock band from The Hague, known for Radar Love and Twilight Zone.
-1962 | nu | personen | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
+groep.1961 | 2021 | personen | 1 | Golden Earring | Haagse rockband van Radar Love en Twilight Zone. | Q728049 | Golden Earring | Rock band from The Hague, known for Radar Love and Twilight Zone.
+groep.1962 | nu | personen | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
 1963 | nu | personen | 2 | Quentin Tarantino | Amerikaans filmregisseur, acteur en scenarioschrijver | Q3772 | Quentin Tarantino | American filmmaker and actor
 1963 | nu | personen | 2 | Garri Kasparov | Wereldkampioen schaken die in 1997 verloor van de computer Deep Blue. | Q28614 | Garry Kasparov | Russian chess grandmaster and activist
 1963 | nu | personen | 2 | Michael Jordan | Basketballer die met de Chicago Bulls zes keer de NBA-titel won. | Q41421 | Michael Jordan | American basketball player and businessman
 1963 | 2012 | personen | 1 | Whitney Houston | Zangeres van I Will Always Love You. | Q34389 | Whitney Houston | Singer of I Will Always Love You.
-1964 | nu | personen | 1 | The Who | Rockband van My Generation en de rockopera Tommy. | Q93346 | The Who | Rock band of My Generation and the rock opera Tommy.
-1964 | 2011 | personen | 1 | Cuby + Blizzards | Drentse bluesband van Harry Muskee, uit Grolloo. | Q638889 | Cuby + Blizzards | Blues band from Drenthe, led by Harry Muskee.
-1965 | 1994 | personen | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
-1965 | 1973 | personen | 1 | The Doors | Rockband van Light My Fire, met zanger Jim Morrison. | Q45354 | The Doors | Rock band of Light My Fire, with singer Jim Morrison.
+groep.1964 | nu | personen | 1 | The Who | Rockband van My Generation en de rockopera Tommy. | Q93346 | The Who | Rock band of My Generation and the rock opera Tommy.
+groep.1964 | 2011 | personen | 1 | Cuby + Blizzards | Drentse bluesband van Harry Muskee, uit Grolloo. | Q638889 | Cuby + Blizzards | Blues band from Drenthe, led by Harry Muskee.
+groep.1965 | 1994 | personen | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
+groep.1965 | 1973 | personen | 1 | The Doors | Rockband van Light My Fire, met zanger Jim Morrison. | Q45354 | The Doors | Rock band of Light My Fire, with singer Jim Morrison.
 1967 | nu | personen | 2 | Willem-Alexander | Koning der Nederlanden sinds 2013. | Q154952 | Willem-Alexander | King of the Netherlands since 2013.
 1967 | nu | personen | 1 | Alexander Karelin | Worstelaar die drie keer olympisch goud won en dertien jaar ongeslagen bleef. | Q187247 | Aleksandr Karelin | Soviet-Russian wrestler
 1967 | nu | personen | 2 | Mark Rutte | Secretaris-generaal van de NAVO (2024–heden), minister-president van Nederland (2010–2024) | Q57792 | Mark Rutte | Secretary General of NATO since 2024 and former Prime Minister of the Netherlands (2010–2024)
-1967 | 2022 | personen | 1 | Fleetwood Mac | Begon als bluesband en werd wereldberoemd met Rumours. | Q106648 | Fleetwood Mac | Started as a blues band and became world famous with Rumours.
-1968 | 2017 | personen | 2 | Black Sabbath | Grondleggers van de heavy metal, met zanger Ozzy Osbourne. | Q47670 | Black Sabbath | British heavy metal band
-1968 | 1980 | personen | 2 | Led Zeppelin | Rockband van Stairway to Heaven. | Q2331 | Led Zeppelin | English rock band
+groep.1967 | 2022 | personen | 1 | Fleetwood Mac | Begon als bluesband en werd wereldberoemd met Rumours. | Q106648 | Fleetwood Mac | Started as a blues band and became world famous with Rumours.
+groep.1968 | 2017 | personen | 2 | Black Sabbath | Grondleggers van de heavy metal, met zanger Ozzy Osbourne. | Q47670 | Black Sabbath | British heavy metal band
+groep.1968 | 1980 | personen | 2 | Led Zeppelin | Rockband van Stairway to Heaven. | Q2331 | Led Zeppelin | English rock band
 1969 | nu | personen | 2 | Linus Torvalds | Maker van het besturingssysteem Linux. | Q34253 | Linus Torvalds | Finnish software engineer
 1969 | nu | personen | 2 | Michael Schumacher | Coureur die zeven keer wereldkampioen werd in de Formule 1. | Q9671 | Michael Schumacher | German racing driver
 1969 | nu | personen | 2 | Steffi Graf | Duitse tennisster met 22 grandslamtitels in het enkelspel. | Q11662 | Steffi Graf | German tennis player
-1969 | 2014 | personen | 1 | Monty Python | Makers van Monty Python's Flying Circus en Life of Brian. | Q16402 | Monty Python | British surreal comedy group
+groep.1969 | 2014 | personen | 1 | Monty Python | Makers van Monty Python's Flying Circus en Life of Brian. | Q16402 | Monty Python | British surreal comedy group
 1969 | nu | personen | 1 | Tiësto | Nederlandse dj van wereldformaat. | Q183508 | Tiësto | World-class Dutch DJ.
-1970 | nu | personen | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
-1970 | nu | personen | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
+groep.1970 | nu | personen | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
+groep.1970 | nu | personen | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
 1971 | nu | personen | 2 | Elon Musk | Ondernemer achter Tesla en SpaceX. | Q317521 | Elon Musk | Businessman
 1971 | 1996 | personen | 2 | Tupac Shakur | Rapper van California Love, doodgeschoten in Las Vegas. | Q6107 | Tupac Shakur | American rapper and actor
 1972 | nu | personen | 2 | Zinédine Zidane | Frans voetballer en voetbaltrainer | Q1835 | Zinedine Zidane | French association football player and coach
-1972 | 1982 | personen | 2 | ABBA | Popgroep die met Waterloo het Songfestival won. | Q18233 | ABBA | Swedish pop quartet
+groep.1972 | 1982 | personen | 2 | ABBA | Popgroep die met Waterloo het Songfestival won. | Q18233 | ABBA | Swedish pop quartet
 1972 | nu | personen | 1 | Eminem | Rapper van Lose Yourself. | Q5608 | Eminem | Rapper of Lose Yourself.
 1973 | nu | personen | 1 | Haile Gebrselassie | Ethiopisch hardloper, tweevoudig olympisch kampioen op de 10.000 meter. | Q171500 | Haile Gebrselassie | Ethiopian long-distance runner and businessman
 1973 | nu | personen | 2 | Sachin Tendulkar | Cricketer met de meeste runs uit de geschiedenis. | Q9488 | Sachin Tendulkar | Indian cricket player
-1973 | nu | personen | 1 | AC/DC | Australische hardrockband van Highway to Hell en Back in Black. | Q27593 | AC/DC | Australian hard rock band of Highway to Hell and Back in Black.
+groep.1973 | nu | personen | 1 | AC/DC | Australische hardrockband van Highway to Hell en Back in Black. | Q27593 | AC/DC | Australian hard rock band of Highway to Hell and Back in Black.
 1975 | nu | personen | 2 | Tiger Woods | Golfer met vijftien majortitels. | Q10993 | Tiger Woods | American golfer
 1975 | 2015 | personen | 1 | Jonah Lomu | Nieuw-Zeelandse rugbyspeler, ster van de All Blacks. | Q363717 | Jonah Lomu | New Zealand rugby union player
-1976 | nu | personen | 1 | U2 | Ierse rockband van Sunday Bloody Sunday en One, met zanger Bono. | Q396 | U2 | Irish rock band of Sunday Bloody Sunday and One, with singer Bono.
+groep.1976 | nu | personen | 1 | U2 | Ierse rockband van Sunday Bloody Sunday en One, met zanger Bono. | Q396 | U2 | Irish rock band of Sunday Bloody Sunday and One, with singer Bono.
 1977 | nu | personen | 3 | Shakira | Colombiaanse zangeres van wereldhits als Hips Don't Lie. | Q34424 | Shakira | Colombian singer-songwriter
 1977 | nu | personen | 1 | Tom Brady | Quarterback die zeven keer de Super Bowl won. | Q313381 | Tom Brady | American football player
-1978 | 1984 | personen | 1 | Doe Maar | Nederlandse band met ska en reggae. | Q1234527 | Doe Maar | Dutch band playing ska and reggae.
+groep.1978 | 1984 | personen | 1 | Doe Maar | Nederlandse band met ska en reggae. | Q1234527 | Doe Maar | Dutch band playing ska and reggae.
 1981 | nu | personen | 2 | Roger Federer | Voormalig professioneel tennisspeler uit Zwitserland | Q1426 | Roger Federer | Swiss tennis player
 1981 | nu | personen | 2 | Serena Williams | Tennisster met 23 grandslamtitels in het enkelspel. | Q11459 | Serena Williams | American tennis player
-1981 | nu | personen | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
+groep.1981 | nu | personen | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
 1981 | nu | personen | 1 | Beyoncé | Zangeres van Crazy in Love en Single Ladies; begon bij Destiny's Child. | Q36153 | Beyoncé | Singer of Crazy in Love and Single Ladies; started in Destiny's Child.
-1983 | 2002 | personen | 1 | Run-D.M.C. | Rapgroep die met Walk This Way een groot publiek voor hiphop won. | Q159351 | Run-DMC | American hip-hop group
+groep.1983 | 2002 | personen | 1 | Run-D.M.C. | Rapgroep die met Walk This Way een groot publiek voor hiphop won. | Q159351 | Run-DMC | American hip-hop group
 1983 | 2011 | personen | 1 | Amy Winehouse | Zangeres van Back to Black, met een stem vol soul en jazz. | Q15897 | Amy Winehouse | Singer of Back to Black, with a voice full of soul and jazz.
 1984 | nu | personen | 2 | LeBron James | Basketballer met de meeste punten in de geschiedenis van de NBA. | Q36159 | LeBron James | American basketball player
 1985 | nu | personen | 2 | Michael Phelps | Zwemmer met 28 olympische medailles, meer dan wie ook. | Q39562 | Michael Phelps | American swimmer
 1985 | nu | personen | 2 | Cristiano Ronaldo | Voetballer die vijf keer de Champions League en vijf keer de Gouden Bal won. | Q11571 | Cristiano Ronaldo | Portuguese association football player
 1986 | nu | personen | 2 | Usain Bolt | Snelste man ooit gemeten op de 100 en 200 meter. | Q1189 | Usain Bolt | Jamaican athletics competitor
 1986 | nu | personen | 1 | Marta Vieira da Silva | Voetbalster die zes keer tot de beste van de wereld werd gekozen. | Q228616 | Marta | Brazilian footballer
-1986 | 1991 | personen | 1 | N.W.A | Rapgroep van Straight Outta Compton, met Dr. Dre en Ice Cube. | Q216856 | N.W.A | American hip hop group
+groep.1986 | 1991 | personen | 1 | N.W.A | Rapgroep van Straight Outta Compton, met Dr. Dre en Ice Cube. | Q216856 | N.W.A | American hip hop group
 1987 | nu | personen | 2 | Novak Djokovic | Tennisser met de meeste grandslamtitels bij de mannen. | Q5812 | Novak Djokovic | Serbian tennis player
 1987 | nu | personen | 3 | Lionel Messi | Argentijns voetballer, wereldkampioen in 2022. | Q615 | Lionel Messi | Argentine association football player
-1987 | 1994 | personen | 2 | Nirvana | Grungeband van Smells Like Teen Spirit, met zanger Kurt Cobain. | Q11649 | Nirvana | American rock band
+groep.1987 | 1994 | personen | 2 | Nirvana | Grungeband van Smells Like Teen Spirit, met zanger Kurt Cobain. | Q11649 | Nirvana | American rock band
 1989 | nu | personen | 2 | Taylor Swift | Zangeres van Shake It Off en Love Story. | Q26876 | Taylor Swift | American singer-songwriter
-1993 | 2021 | personen | 1 | Daft Punk | Frans dansduo met robothelmen, bekend van One More Time en Get Lucky. | Q185828 | Daft Punk | French dance duo in robot helmets, known for One More Time and Get Lucky.
+groep.1993 | 2021 | personen | 1 | Daft Punk | Frans dansduo met robothelmen, bekend van One More Time en Get Lucky. | Q185828 | Daft Punk | French dance duo in robot helmets, known for One More Time and Get Lucky.
 1994 | nu | personen | 1 | Yuzuru Hanyu | Kunstschaatser die twee keer olympisch goud won. | Q597023 | Yuzuru Hanyu | Japanese figure skater
 1997 | nu | personen | 1 | Simone Biles | Turnster met de meeste medailles in de geschiedenis van haar sport. | Q7520267 | Simone Biles | American artistic gymnast

@@ -66,6 +66,10 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - `ca.`-datums: gestippelde rand (periodes) of open rondje (momenten).
 - `reg.` voor de begindatum (`reg.-690`, `reg.ca.-943`): een regering in plaats van een leven, voor personen zonder
   bekend geboortejaar. Toont "regeerde 26 jaar" en telt niet mee voor leeftijden in de vergelijking.
+- Leeftijden (`formatAge`): de data kent alleen jaartallen, dus "werd 73 of 74 jaar"; bij een `ca.`-datum "werd ca. 74 jaar".
+- `groep.` voor de begindatum (`groep.1962`): een band. Toont "bestond 47 jaar" of "bestaat 64 jaar", heeft zelf geen
+  leeftijd en is in de vergelijking niet geboren maar begonnen. `paar.` (`paar.1867`): twee mensen in een item (gebroeders
+  Wright, Grimm), eerste geboorte tot laatste overlijden; daar staat geen duur of leeftijd bij.
 
 ## Wereldkaart
 
@@ -145,7 +149,7 @@ met de hand te wijzigen; geen script schrijft erin. Eén regel per item:
 `start | eind | laag | belang | naam | beschrijving | wikidata | name | description | link`
 
 - **start, eind**: `1453`, `-44` (v.Chr., er is geen jaar 0), `12ka`, `66Ma`, `4.54Ga`; `ca.` ervoor = onzeker; `reg.` voor
-  het begin = regering, voor personen zonder bekend geboortejaar. Eind leeg = een moment; `nu` = loopt door.
+  het begin = regering, voor personen zonder bekend geboortejaar; `groep.` = band, `paar.` = twee mensen samen. Eind leeg = een moment; `nu` = loopt door.
 - **laag**: een id uit `lagen.txt`. **belang**: 1 t/m 5, een rangorde binnen de laag, geen zoomgrens. In de laag
   `tijdvak` bepaalt het ook de rij: 5 = eon, 4 = era, 3 = periode, 2 = epoch.
 - **wikidata** (`Q937`): voedt de Wikipedia-samenvatting, de plek op de wereldkaart en de groepen.
@@ -244,8 +248,8 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
   Items buiten beeld krijgen een pijltje aan de rand ("‹ Napoleon").
 - Kaartje linksonder (`renderCompare`): gezamenlijke periode en de paren met de langste overlap, of anders de
   volgorde met wat er tussen elk item en het volgende zit ("58 jaar ertussen", "29 jaar tegelijk"). Plus leeftijden:
-  "Einstein was 47 toen Marilyn Monroe werd geboren", "… was 26 bij Speciale relativiteitstheorie (1905)". Alleen met
-  jaartallen (geen diepe tijd); de data heeft jaarprecisie, dus een leeftijd kan een jaar afwijken. Familie-items
+  "Einstein was 46 of 47 toen Marilyn Monroe werd geboren", "… was 25 of 26 bij Speciale relativiteitstheorie (1905)". Alleen met
+  jaartallen (geen diepe tijd); de data heeft jaarprecisie, vandaar de twee leeftijden. Familie-items
   met volledige datum rekenen exact. De berekening (`Tijd.compare`) staat in `tijd.js`, zonder DOM.
 - Knoppen: Zoom op selectie, Alleen selectie (ook via "alleen selectie ›" in de laagkop; terug met "selectie + lagen",
   dat alleen de actieve lagen terugzet); × per item. De × rechtsboven

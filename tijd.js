@@ -28,14 +28,14 @@
             agoBn: 'miljard jaar geleden', agoM: 'miljoen jaar geleden', agoY: 'jaar geleden', agoD: 'dagen geleden',
             bn: 'miljard jaar', m: 'miljoen jaar', y: 'jaar', d: 'dagen',
             shortBn: 'mld jaar', shortM: 'mln jaar', era: 'jaartelling',
-            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, reg: 'reg. ', reigned: (n) => `regeerde ${n} jaar`, age: (n) => `${n} jaar`,
+            log: 'logaritmisch', semi: 'half-logaritmisch', linear: 'vrijwel lineair', aged: (n) => `werd ${n} jaar`, reg: 'reg. ', reigned: (n) => `regeerde ${n} jaar`, age: (n) => `${n} jaar`, or: 'of', existed: (n) => `bestond ${n} jaar`, exists: (n) => `bestaat ${n} jaar`,
         },
         en: {
             locale: 'en-GB', bc: 'BC', ad: 'AD', ca: 'c. ', now: 'now', bigBang: 'Big Bang',
             agoBn: 'billion years ago', agoM: 'million years ago', agoY: 'years ago', agoD: 'days ago',
             bn: 'billion years', m: 'million years', y: 'years', d: 'days',
             shortBn: 'billion yrs', shortM: 'million yrs', era: 'AD 1',
-            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, reg: 'r. ', reigned: (n) => `reigned ${n} years`, age: (n) => `aged ${n}`,
+            log: 'logarithmic', semi: 'semi-logarithmic', linear: 'nearly linear', aged: (n) => `lived to ${n}`, reg: 'r. ', reigned: (n) => `reigned ${n} years`, age: (n) => `aged ${n}`, or: 'or', existed: (n) => `existed for ${n} years`, exists: (n) => `has existed for ${n} years`,
         },
     };
     let W = WORDS.nl;
@@ -88,11 +88,15 @@
 
     // Parse one date token from data/*.txt.
     // "reg." in front: the start of a reign, for a person whose birth is unknown.
+    // "groep." the start of a band: it has no age. "paar." two people in one item (the brothers
+    // Grimm): the first birth and the last death, so no age and no duration either.
+    const PREFIX = { reg: 'reign', groep: 'group', paar: 'pair' };
     function parseToken(raw) {
         const s = (raw || '').trim();
-        if (!/^reg\./i.test(s)) return parseDate(s);
-        const p = parseDate(s.slice(4));
-        return p && { ...p, reign: true };
+        const m = s.match(/^(reg|groep|paar)\./i);
+        if (!m) return parseDate(s);
+        const p = parseDate(s.slice(m[0].length));
+        return p && { ...p, [PREFIX[m[1].toLowerCase()]]: true };
     }
     function parseDate(raw) {
         let s = (raw || '').trim();
@@ -438,13 +442,26 @@
         return { text: `${end(tOld)} → ${end(tNew)}`, kind };
     }
 
+    // An age from calendar years only: born in 1946 and died in 2020 is 73 or 74.
+    // exact: whole dates were known. An uncertain date gives "ca. 74".
+    function formatAge(n, ca, exact) {
+        const s = fmtInt.format(n);
+        if (ca) return W.ca + s;
+        return exact || n < 1 ? s : `${fmtInt.format(n - 1)} ${W.or} ${s}`;
+    }
+
     function duration(item) {
         if (!item.end) return null;
         const d = item.start.t - (item.end.now ? 0 : item.end.t);
         if (d < 1.5) return null;
         if (item.start.reign) return W.reigned(fmtInt.format(Math.round(d)));
         // People: "lived to" once dead, plain age while still alive (end "nu").
-        if (item.laag === 'personen') { const n = fmtInt.format(Math.round(d)); return item.end.now ? W.age(n) : W.aged(n); }
+        if (item.start.pair) return null;
+        if (item.start.group) { const n = fmtInt.format(Math.round(d)); return item.end.now ? W.exists(n) : W.existed(n); }
+        if (item.laag === 'personen') {
+            const n = formatAge(Math.round(d), item.start.ca || item.end.ca);
+            return item.end.now ? W.age(n) : W.aged(n);
+        }
         // Own (family) people: completed years, "aged" while still alive.
         if (item.fam && item.fam.soort === 'persoon') {
             const n = fmtInt.format(Math.floor(d));
@@ -665,7 +682,7 @@
         if (d >= 1e6) return `${fmt3.format(d / 1e6)} ${W.m}`;
         return `${fmtInt.format(Math.round(d))} ${W.y}`;
     }
-    const isPerson = (it) => it.laag === 'personen' || !!(it.fam && it.fam.soort === 'persoon');
+    const isPerson = (it) => (it.laag === 'personen' && !it.start.group && !it.start.pair) || !!(it.fam && it.fam.soort === 'persoon');
     // Relations between selected items (no text, the page words them).
     //   order:  items oldest first, with the relation to the next one
     //           ({ over: years at the same time } or { gap: years in between })
@@ -698,13 +715,13 @@
         for (const p of s) {
             if (!isPerson(p.it) || p.it.start.reign) continue;   // a reign says nothing about age
             for (const q of s) {
-                if (q === p || q.it.start.reign || q.a > p.a || q.a < p.b) continue;
+                if (q === p || q.it.start.reign || q.it.start.pair || q.a > p.a || q.a < p.b) continue;
                 // Calendar years only: ages in deep time mean nothing.
                 const exact = p.it.fam && q.it.fam;
                 if (!exact && (p.it.start.year === undefined || q.it.start.year === undefined)) continue;
                 const age = exact ? Math.floor(p.a - q.a) : Math.round(p.a - q.a);
                 if (q.it === p.it || age < 0) continue;
-                ages.push({ person: p.it, other: q.it, age, born: isPerson(q.it), ca: !!(p.it.start.ca || q.it.start.ca) });
+                ages.push({ person: p.it, other: q.it, age, exact: !!exact, born: isPerson(q.it), began: !!q.it.start.group, ca: !!(p.it.start.ca || q.it.start.ca) });
             }
         }
         ages.sort((x, y) => y.other.start.t - x.other.start.t);   // in time order
@@ -721,7 +738,7 @@
         parseToken, parseMoment, momentView, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
         axis, zoomView, dragView, fitView, crowdSpan, niceStep,
         pace, playSeconds, playMoment,
-        compare, formatSpan,
+        compare, formatSpan, formatAge,
         formatYear, formatAgo, formatRunning, label, agoYears, normalize, slug, setLang,
         parseGedcomDate, gedcomToken, formatDate, parseGedcom, relatives, kinship, familyItems,
     };

@@ -36,9 +36,10 @@
             vgPaar: (a, b, d) => `${a} en ${b}: ${d ? `${d} ` : ''}tegelijk`,
             vgTussen: (d) => `${d} ertussen`, vgSamen: (d) => (d ? `${d} tegelijk` : 'tegelijk'),
             vgGeboren: (p, n, q) => `${p} was ${n} toen ${q} werd geboren`,
+            vgBegon: (p, n, q) => `${p} was ${n} toen ${q} begon`,
             vgBij: (p, n, q, j) => `${p} was ${n} bij ${q} (${j})`,
             vgZoom: 'Zoom op selectie', vgAlleen: 'Alleen selectie', vgAlles: 'Selectie + lagen',
-            ca: 'ca. ', kort: 'minder dan een jaar', vgSluit: 'Selectie wissen en sluiten', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
+            kort: 'minder dan een jaar', vgSluit: 'Selectie wissen en sluiten', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'Alle lagen', alleen: 'Alleen deze laag tonen', behalve: 'Alles behalve deze laag', weg: 'Laag weghalen', erbij: 'Laag toevoegen',
             zoomHier: 'Zoom hierheen', zoekWiki: 'Zoek op Wikipedia ↗', leesWiki: 'Lees verder op Wikipedia ↗',
@@ -111,9 +112,10 @@
             vgPaar: (a, b, d) => (d ? `${a} and ${b}: ${d} overlap` : `${a} and ${b}: at the same time`),
             vgTussen: (d) => `${d} in between`, vgSamen: (d) => (d ? `${d} overlap` : 'at the same time'),
             vgGeboren: (p, n, q) => `${p} was ${n} when ${q} was born`,
+            vgBegon: (p, n, q) => `${p} was ${n} when ${q} started`,
             vgBij: (p, n, q, j) => `${p} was ${n} at ${q} (${j})`,
             vgZoom: 'Zoom to selection', vgAlleen: 'Selection only', vgAlles: 'Selection + layers',
-            ca: 'c. ', kort: 'less than a year', vgSluit: 'Clear selection and close', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
+            kort: 'less than a year', vgSluit: 'Clear selection and close', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'All layers', alleen: 'Show only this layer', behalve: 'Everything but this layer', weg: 'Remove layer', erbij: 'Add layer',
             zoomHier: 'Zoom here', zoekWiki: 'Search Wikipedia ↗', leesWiki: 'Read more on Wikipedia ↗',
@@ -1521,8 +1523,8 @@
             for (const pr of r.pairs.slice(0, 3)) line(tx().vgPaar(nm(pr.p), nm(pr.q), T.formatSpan(pr.years)), 'vg-regel');
         }
         for (const a of r.ages.slice(0, 3)) {
-            const age = `${a.ca ? tx().ca : ''}${a.age}`;
-            line(a.born ? tx().vgGeboren(nm(a.person), age, nm(a.other))
+            const age = T.formatAge(a.age, a.ca, a.exact);
+            line(a.born || a.began ? tx()[a.born ? 'vgGeboren' : 'vgBegon'](nm(a.person), age, nm(a.other))
                 : tx().vgBij(nm(a.person), age, nm(a.other), dlFor(a.other)(a.other.start)), 'vg-regel');
         }
     }
