@@ -2155,8 +2155,10 @@ Julio Iglesias | Q122003
 Janis Joplin | Q1514
 Joni Mitchell | Q205721
 Bob Marley | Q409
+Eric Clapton | Q48187
 Dolly Parton | Q180453
 Freddie Mercury | Q15869
+Peter Green | Q315408
 David Bowie | Q5383
 Paco de Lucía | Q153300
 Elton John | Q2808

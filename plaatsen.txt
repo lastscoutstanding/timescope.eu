@@ -713,3 +713,5 @@ Etta James | 34.05,-118.24
 Rory Gallagher | 54.5,-8.19
 Stevie Ray Vaughan | 32.78,-96.8
 Cuby + Blizzards | 52.93,6.67
+Eric Clapton | 51.3,-0.49
+Peter Green | 51.53,-0.06

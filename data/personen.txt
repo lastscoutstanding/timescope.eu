@@ -1825,6 +1825,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1945 | nu | personen | 1 | Eddy Merckx | Wielrenner die vijf keer de Tour de France won, bijgenaamd de Kannibaal. | Q103756 | Eddy Merckx | Belgian cyclist
 1945 | 2024 | personen | 2 | Franz Beckenbauer | Voetballer die wereldkampioen werd als aanvoerder en later als bondscoach. | Q4457 | Franz Beckenbauer | German sports official and association football player
 1945 | 1981 | personen | 2 | Bob Marley | Reggaezanger van No Woman, No Cry en One Love. | Q409 | Bob Marley | Jamaican reggae musician
+1945 | nu | personen | 1 | Eric Clapton | Gitarist van Layla en Tears in Heaven. | Q48187 | Eric Clapton | Guitarist of Layla and Tears in Heaven.
 1946 | 2026 | personen | 2 | Dolly Parton | Amerikaans zangeres en actrice | Q180453 | Dolly Parton | American singer-songwriter
 1946 | nu | personen | 2 | Steven Spielberg | Regisseur van Jaws, E.T. en Schindler's List. | Q8877 | Steven Spielberg | American filmmaker
 1946 | nu | personen | 3 | Donald Trump | President van de Verenigde Staten | Q22686 | Donald Trump | President of the United States (2017–2021; since 2025)
@@ -1834,6 +1835,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1946 | nu | personen | 1 | Joop Zoetemelk | Wielrenner die in 1980 de Tour de France won en zestien keer de finish haalde. | Q320010 | Joop Zoetemelk | Dutch cyclist who won the 1980 Tour de France and finished the race sixteen times.
 1946 | 2014 | personen | 1 | Wubbo Ockels | Natuurkundige en eerste Nederlander in de ruimte; later pleitbezorger van duurzame energie. | Q944386 | Wubbo Ockels | Physicist and first Dutch citizen in space; later an advocate of sustainable energy.
 1946 | 1991 | personen | 1 | Freddie Mercury | Zanger van Queen en schrijver van Bohemian Rhapsody. | Q15869 | Freddie Mercury | Singer of Queen and writer of Bohemian Rhapsody.
+1946 | 2020 | personen | 1 | Peter Green | Gitarist die Fleetwood Mac oprichtte. | Q315408 | Peter Green | Guitarist who founded Fleetwood Mac.
 1947 | nu | personen | 2 | Stephen King | Schrijver van griezelverhalen als The Shining en It. | Q39829 | Stephen King | American novelist and writer
 1947 | nu | personen | 2 | Salman Rushdie | Schrijver van Midnight's Children; bedreigd met de dood om The Satanic Verses. | Q44306 | Salman Rushdie | Indian-born English and American novelist
 1947 | nu | personen | 2 | Arnold Schwarzenegger | Bodybuilder, ster van The Terminator en gouverneur van Californië. | Q2685 | Arnold Schwarzenegger | Austrian and American actor, bodybuilder, and politician

@@ -26,4 +26,4 @@ Denkers | Thinkers | va=People:Philosophers, historians, political and social sc
 Wetenschappers en uitvinders | Scientists and inventors | va=People:Scientists, inventors and mathematicians
 Ontdekkingsreizigers | Explorers | va=People:Explorers
 Nobelprijswinnaars | Nobel laureates | P166=Q38104,Q44585,Q80061,Q37922,Q35637,Q47170,Q7191 | -Q102034   # incl. economie (Rijksbankprijs); de malaria-ontdekking hoort bij Ronald Ross
-Bluesmuzikanten | Blues musicians | hand | +Q239533 +Q93349 +Q358538 +Q44780 +Q192133 +Q44570 +Q220707 +Q204092 +Q44809 +Q188969 +Q741119 +Q316282 +Q436209 +Q314208 +Q182725 +Q331922 +Q202937 +Q638889
+Bluesmuzikanten | Blues musicians | hand | +Q239533 +Q93349 +Q358538 +Q44780 +Q192133 +Q44570 +Q220707 +Q204092 +Q44809 +Q188969 +Q741119 +Q316282 +Q436209 +Q314208 +Q182725 +Q331922 +Q202937 +Q638889 +Q48187 +Q315408
