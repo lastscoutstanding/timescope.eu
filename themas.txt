@@ -375,6 +375,25 @@ Bijlmerramp | Q1323799
 Zeebeving Indische Oceaan 2004 | Q130754
 Ebola-epidemie in West-Afrika | Q15989108
 COVID-19-pandemie | Q81068910
+Uitbarsting Laacher See | Q549267
+Storegga-tsunami | Q1288535
+Uitbarsting Mount Mazama | Q1201788
+Uitbarsting Kikai | Q1475670
+Grote Vloed in China | Q993582
+Uitbarsting van Santorini | Q1144693
+Aardbeving Sparta | Q3555032
+Helike verdwijnt in zee | Q1432654
+Aardbeving Rhodos | Q2060017
+Aardbeving Antiochië 115 | Q4547511
+Uitbarsting Taupo | Q4198391
+Aardbeving Kreta 365 | Q1348954
+Aardbeving Antiochië 526 | Q541723
+Uitbarsting Eldgjá | Q388641
+Uitbarsting Paektu | Q23578835
+Allerheiligenvloed | Q688380
+Uitbarsting Samalas | Q2535354
+Jaar zonder zon | Q581103
+Sint-Marcellusvloed | Q6752
 
 == rechten | Rechten en vrijheid | Rights and freedom
 Democratie in Athene | Q223767
@@ -2521,3 +2540,11 @@ Dodo uitgestorven | Q43502
 Laatste trekduif | Q1536726
 Buidelwolf uitgestorven | Q123102
 Biodiversiteitsverlies | Q18466271
+Rund gedomesticeerd | Q830
+Kat gedomesticeerd | Q146
+Groot Barrièrerif | Q7343
+Paard gedomesticeerd | Q468739
+Silphium verdwijnt | Q1570745
+Olifantsvogel uitgestorven | Q214508
+Moa uitgestorven | Q452969
+Oeros uitgestorven | Q168903

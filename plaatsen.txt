@@ -715,3 +715,37 @@ Stevie Ray Vaughan | 32.78,-96.8
 Cuby + Blizzards | 52.93,6.67
 Eric Clapton | 51.3,-0.49
 Peter Green | 51.53,-0.06
+
+# ---- natuur vanaf het einde van de ijstijd (uit Wikidata of geschat)
+Uitbarsting Laacher See | 50.41,7.27
+Storegga-tsunami | 63.7,0.1
+Uitbarsting Mount Mazama | 42.92,-122.08
+Uitbarsting Kikai | 30.79,130.31
+Grote Vloed in China | 35.85,102.8
+Uitbarsting van Santorini | 36.41,25.4
+Aardbeving Sparta | 37.08,22.43
+Helike verdwijnt in zee | 38.22,22.13
+Aardbeving Rhodos | 36.43,28.21
+Aardbeving Antiochië 115 | 36.2,36.16
+Uitbarsting Taupo | -38.82,175.92
+Aardbeving Kreta 365 | 35,23
+Aardbeving Antiochië 526 | 36.2,36.16
+Uitbarsting Eldgjá | 63.97,-18.61
+Uitbarsting Paektu | 41.99,128.08
+Allerheiligenvloed | 52.95,5.1
+Uitbarsting Samalas | -8.41,116.41
+Groene Sahara | 22,10
+Beringlandbrug verdwijnt | 65,-170
+Rund gedomesticeerd | 37.5,38.5
+Kat gedomesticeerd | 34.7,33.1
+Groot Barrièrerif | -16.4,145.8
+Paard gedomesticeerd | 48.5,44
+Silphium verdwijnt | 32.82,21.86
+Olifantsvogel uitgestorven | -22,45
+Meteorieten van Campo del Cielo | -27.63,-61.7
+Inslag Kaali | 58.37,22.67
+Zonsverduistering van Thales | 39.5,34.5
+Komeet Halley | 34.3,108.9
+Sint-Marcellusvloed | 54.5,8.6
+Moa uitgestorven | -44,170.5
+Oeros uitgestorven | 52.08,20.55
