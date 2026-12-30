@@ -608,3 +608,43 @@ Radar | 52.2,-1.05
 Led | 32.78,-96.8
 Digitale camera | 43.16,-77.61
 Gps | 34.75,-120.52
+
+# ---- thema Vervoer en reizen (30 december 2026); allemaal geschat. De Zuidpool valt buiten de kaart
+Via Appia | 41.85,12.53
+Trekschuit | 52.38,4.8
+Stoomboot | 40.71,-74.01
+Loopfiets | 49.49,8.47
+Eerste groepsreis van Thomas Cook | 52.63,-1.13
+Verkeerslicht | 51.5,-0.13
+Suezkanaal | 30.6,32.3
+Spoorlijn dwars door Amerika | 41.62,-112.55
+Elektrische tram | 52.43,13.31
+Oriënt-Express | 48.88,2.36
+ANWB | 52.09,5.12
+Motorfiets | 48.81,9.21
+Luchtband | 54.6,-5.93
+Trans-Siberische spoorlijn | 55.03,82.9
+T-Ford | 42.38,-83.07
+Zuidpool bereikt | geen
+Panamakanaal | 9.1,-79.7
+Schiphol | 52.31,4.76
+KLM | 52.08,4.31
+Route 66 | 35.2,-101.8
+Lindbergh vliegt over de oceaan | 48.97,2.44
+Ramp met de Hindenburg | 40.03,-74.33
+Volkswagen Kever | 52.43,10.79
+Helikopter | 41.2,-73.13
+Vespa | 43.66,10.63
+Kon-Tiki | -12.05,-77.15
+Citroën 2CV | 48.86,2.29
+Eerste straalvliegtuig voor passagiers | 51.47,-0.45
+Mount Everest beklommen | 27.99,86.93
+Zeecontainer | 40.68,-74.15
+Mini | 51.72,-1.22
+Boeing 747 | 47.92,-122.28
+Concorde | 43.63,1.37
+Interrail | geen
+TGV | 48.84,2.37
+Bertha Benz | 48.89,8.7
+Gebroeders Wright | 39.76,-84.19
+Anthony Fokker | -8.1,112.16

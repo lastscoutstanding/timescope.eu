@@ -934,6 +934,112 @@ Lou Ottens | Q15616513
 Ray Dolby | Q1354261
 Tim Berners-Lee | Q80
 
+== vervoer | Vervoer en reizen | Transport and travel
+Uit Afrika | Q7478419
+Mensen bereiken Amerika | Q13925462
+Het wiel | Q446
+Via Appia | Q189417
+Zijderoute | Q36288
+Kompas | Q34735
+Columbus bereikt Amerika | Q18578423
+Vasco da Gama bereikt India | Q951383
+Eerste reis rond de wereld | Q1225170
+Trekschuit | Q649925
+Sextant | Q179430
+Scheepschronometer | Q2307829
+Luchtballon | Q183951
+Expeditie van Lewis en Clark | Q505802
+Stoomlocomotief | Q171043
+Stoomboot | Q178193
+Loopfiets | Q1255515
+Eerste openbare spoorlijn | Q375044
+Eerste trein in Nederland | Q801843
+Eerste groepsreis van Thomas Cook | Q328725
+Luchtschip | Q133585
+Metro van Londen | Q20075
+Verkeerslicht | Q8004
+Suezkanaal | Q899
+Spoorlijn dwars door Amerika | Q1753108
+Viertaktmotor | Q191801
+Elektrische tram | Q3407658
+Oriënt-Express | Q191985
+ANWB | Q2646455
+Motorfiets | Q34493
+Fiets | Q11442
+Automobiel | Q1420
+Luchtband | Q169545
+Trans-Siberische spoorlijn | Q58767
+Dieselmotor | Q174174
+Eerste gemotoriseerde vlucht | Q688605
+Metro van New York | Q7733
+T-Ford | Q182323
+Zuidpool bereikt | Q8414
+Ondergang van de Titanic | Q2577588
+Panamakanaal | Q7350
+Schiphol | Q9694
+KLM | Q181912
+Route 66 | Q79934
+Lindbergh vliegt over de oceaan | Q939784
+Ramp met de Hindenburg | Q3182723
+Golden Gate Bridge | Q44440
+Volkswagen Kever | Q152946
+Helikopter | Q34486
+Vespa | Q217673
+Kon-Tiki | Q66666935
+Citroën 2CV | Q326015
+Eerste straalvliegtuig voor passagiers | Q26159
+Mount Everest beklommen | Q4567715
+Hovercraft | Q185757
+Zeecontainer | Q187956
+Mini | Q36024
+Veiligheidsgordel | Q200403
+Shinkansen | Q164338
+Boeing 747 | Q179
+Concorde | Q6505
+Interrail | Q632247
+Gps | Q18822
+TGV | Q129337
+Kanaaltunnel | Q10257
+Hanno | Q296478
+Leif Eriksson | Q42838
+Marco Polo | Q6101
+Ibn Battuta | Q7331
+Zheng He | Q7333
+Hendrik de Zeevaarder | Q182897
+Christoffel Columbus | Q7322
+Amerigo Vespucci | Q47674
+Pedro Álvares Cabral | Q174432
+Vasco da Gama | Q7328
+Ferdinand Magellaan | Q1496
+Jacques Cartier | Q7321
+Francis Drake | Q36517
+Willem Barentsz | Q133060
+Abel Tasman | Q42188
+Vitus Bering | Q127641
+James Cook | Q7324
+Robert Fulton | Q192496
+Alexander von Humboldt | Q6694
+George Stephenson | Q133614
+Cornelius Vanderbilt | Q313721
+Isambard Kingdom Brunel | Q207380
+David Livingstone | Q48373
+Carl Benz | Q40224
+Bertha Benz | Q77117
+Fridtjof Nansen | Q72292
+Henry Ford | Q8768
+Nellie Bly | Q230299
+Gebroeders Wright | Q35820
+Robert Falcon Scott | Q102527
+Roald Amundsen | Q926
+Ernest Shackleton | Q957543
+Anthony Fokker | Q76703
+Amelia Earhart | Q3355
+Enzo Ferrari | Q181282
+Charles Lindbergh | Q1618
+Howard Hughes | Q189081
+Tenzing Norgay | Q80732
+Edmund Hillary | Q33817
+
 == computers | Computers en internet | Computers and internet
 ENIAC | Q169399
 Computer | Q68

@@ -1018,6 +1018,7 @@ ca.1831 | 1890 | personen | 2 | Sitting Bull | Leider van de Lakota in het verze
 1848 | 1903 | personen | 2 | Paul Gauguin | Schilder die naar Tahiti trok en daar kleurrijke taferelen maakte. | Q37693 | Paul Gauguin | French painter and printmaker
 1849 | 1936 | personen | 2 | Ivan Pavlov | Ontdekte bij honden hoe je een reflex kunt aanleren. | Q42985 | Ivan Pavlov | Russian physiologist
 1849 | 1912 | personen | 2 | August Strindberg | Toneelschrijver van Freule Julie. | Q7724 | August Strindberg | Swedish writer and painter
+1849 | 1944 | personen | 1 | Bertha Benz | Maakte in 1888 stiekem de eerste lange autorit, 105 kilometer met haar twee zoons. | Q77117 | Bertha Benz | Secretly made the first long car journey in 1888, 105 kilometres with her two sons.
 1850 | 1932 | personen | 1 | Eduard Bernstein | Socialist die hervorming verkoos boven revolutie. | Q75786 | Eduard Bernstein | German politician and theorist
 1850 | 1894 | personen | 2 | Robert Louis Stevenson | Schrijver van Schateiland en Dr Jekyll en Mr Hyde. | Q1512 | Robert Louis Stevenson | Scottish novelist and poet
 1850 | 1893 | personen | 2 | Guy de Maupassant | Meester van het korte verhaal, schrijver van Bel-Ami. | Q9327 | Guy de Maupassant | French writer
@@ -1118,6 +1119,7 @@ ca.1864 | 1943 | personen | 1 | George Washington Carver | Amerikaans landbouw-w
 1867 | 1935 | personen | 2 | Józef Piłsudski | Leider van het onafhankelijke Polen na de Eerste Wereldoorlog. | Q885 | Józef Piłsudski | Polish politician, First Marshall, and Prime Minister
 1867 | 1934 | personen | 3 | Marie Curie | Onderzoeker van radioactiviteit, won twee Nobelprijzen. | Q7186 | Marie Curie | Researcher of radioactivity, winner of two Nobel Prizes.
 1867 | 1916 | personen | 1 | Natsume Soseki | Schrijver van Ik ben een kat en Kokoro. | Q180903 | Natsume Sōseki | Japanese novelist
+1867 | 1948 | personen | 2 | Gebroeders Wright | Wilbur en Orville maakten in 1903 de eerste gemotoriseerde vlucht. | Q35820 | Wright brothers | Wilbur and Orville made the first powered flight in 1903.
 1868 | 1963 | personen | 1 | William Edward Burghardt Du Bois | Afro-Amerikaanse mensenrechtenactivist en academicus | Q158060 | W. E. B. Du Bois | American sociologist and activist
 1868 | 1953 | personen | 2 | Robert Millikan | Mat de elektrische lading van het elektron. | Q130975 | Robert Millikan | American physicist
 1868 | 1936 | personen | 2 | Maksim Gorki | Russisch schrijver van De moeder en Nachtasiel. | Q12706 | Maxim Gorky | Russian and Soviet writer
@@ -1284,6 +1286,7 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Stichter en eerste koning
 1890 | 1947 | personen | 1 | Kurt Lewin | Psycholoog die onderzocht hoe groepen het gedrag van mensen bepalen. | Q77106 | Kurt Lewin | German-American psychologist
 1890 | 1937 | personen | 2 | Howard Phillips Lovecraft | Schrijver van griezelverhalen, bedenker van het monster Cthulhu. | Q169566 | H. P. Lovecraft | American writer and editor
 1890 | 1922 | personen | 1 | Michael Collins | Iers politicus voor Sinn Féin | Q173196 | Michael Collins | Irish revolutionary and politician
+1890 | 1939 | personen | 1 | Anthony Fokker | Nederlandse vliegtuigbouwer; zijn toestellen vlogen in de Eerste Wereldoorlog en daarna als verkeersvliegtuig. | Q76703 | Anthony Fokker | Dutch aircraft builder; his planes flew in the First World War and later as airliners.
 1891 | 1976 | personen | 1 | Max Ernst | Schilder en pionier van dada en surrealisme, met droomachtige collages. | Q154842 | Max Ernst | German artist
 1891 | 1974 | personen | 2 | James Chadwick | Ontdekker van het neutron. | Q80884 | James Chadwick | English physicist, who discovered the neutron in 1932
 1891 | 1961 | personen | 1 | Rafael Trujillo | Dictator van de Dominicaanse Republiek, vermoord in 1961. | Q152474 | Rafael Trujillo | President of the Dominican Republic
