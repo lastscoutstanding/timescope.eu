@@ -1251,6 +1251,7 @@ Marantz | Q1892327
 Transistorradio | Q506260
 Quad ESL | Q17020199
 Poème électronique | Q2104151
+Radio Veronica | Q1433035
 Cassettebandje | Q149757
 Moog-synthesizer | Q426035
 Dolby-ruisonderdrukking | Q2707153
@@ -1258,6 +1259,7 @@ Gettoblaster | Q1358666
 Revox A77 | Q681104
 Quadrafonie | Q782526
 Technics SL-1200 | Q371601
+The Dark Side of the Moon | Q150901
 LS3/5A | Q3264567
 Walkman | Q622493
 Roland TR-808 | Q1414221
@@ -1952,6 +1954,7 @@ Jazz | Q8341
 Samba | Q11403
 Countrymuziek | Q83440
 Elektronische muziek | Q9778
+Crazy Blues | Q5183118
 Rhapsody in Blue | Q722599
 The Jazz Singer | Q465087
 Elektrische gitaar | Q78987
@@ -1959,33 +1962,58 @@ Rhythm-and-blues | Q45981
 Eigentijdse klassieke muziek | Q612024
 Rock | Q11399
 Popmuziek | Q37073
+Chess Records | Q772494
 Rock-'n-roll | Q7749
 Soul | Q131272
 Eurovisiesongfestival | Q276
 Bossanova | Q486263
 Johnny B. Goode | Q931481
 Kind of Blue | Q283221
+Motown | Q43327
+Radio Veronica | Q1433035
 Reggae | Q9794
 Garota de Ipanema | Q830576
+The Beatles veroveren Amerika | Q89409349
 Like a Rolling Stone | Q214430
 Funk | Q164444
 The Sound of Music | Q60072
+Nederlandse Top 40 | Q1366358
+Bob Dylan gaat elektrisch | Q5357365
+Pet Sounds | Q212863
 Sgt. Pepper's Lonely Hearts Club Band | Q169226
+Monterey Pop Festival | Q203159
 Woodstock | Q164815
+Bed-in in Amsterdam | Q2186383
+Abbey Road | Q173643
 Rap | Q6010
 Heavy metal | Q38848
 Salsa | Q208239
+Pinkpop | Q1151125
+Glastonbury Festival | Q309066
+Imagine | Q1971
+Stairway to Heaven | Q192023
 Disco | Q58339
+Ziggy Stardust | Q682846
 Hiphop | Q11401
 Sydney Opera House | Q45178
+The Dark Side of the Moon | Q150901
 Waterloo | Q32503
+Autobahn (album) | Q544099
 Punk | Q3071
 Bohemian Rhapsody | Q187745
 Dance | Q851213
+Rumours | Q695405
+Never Mind the Bollocks | Q457275
 Alternatieve rock | Q11366
+Moord op John Lennon | Q2341090
+MTV | Q43359
 Thriller | Q44320
+Purple Rain | Q253004
+Live Aid | Q193740
 J-pop | Q131578
+Love Parade | Q153998
 K-pop | Q213665
+Nevermind | Q17444
 Gangnam Style | Q890
 Hildegard van Bingen | Q70991
 Guillaume de Machault | Q200580
@@ -2040,10 +2068,12 @@ Maurice Ravel | Q1178
 Pablo Casals | Q208537
 Béla Bartók | Q83326
 Igor Stravinsky | Q7314
+Ma Rainey | Q239533
 Nadia Boulanger | Q140619
 Arthur Rubinstein | Q183182
 Irving Berlin | Q128746
 Sergei Prokofiev | Q49481
+Bessie Smith | Q93349
 Umm Kulthum | Q1110560
 George Gershwin | Q123829
 Duke Ellington | Q4030
@@ -2055,14 +2085,19 @@ Josephine Baker | Q151972
 Dmitri Sjostakovitsj | Q80135
 Herbert von Karajan | Q154895
 Django Reinhardt | Q44122
+T-Bone Walker | Q358538
+Howlin' Wolf | Q44780
 Robert Johnson | Q192133
 Woody Guthrie | Q4061
 John Cage | Q180727
+John Lee Hooker | Q44570
 Benjamin Britten | Q150767
+Muddy Waters | Q220707
 Billie Holiday | Q104358
 Frank Sinatra | Q40912
 Édith Piaf | Q1631
 Svjatoslav Richter | Q124890
+Willie Dixon | Q204092
 Ella Fitzgerald | Q1768
 Leonard Bernstein | Q152505
 Charlie Parker | Q103767
@@ -2073,6 +2108,7 @@ Judy Garland | Q11637
 György Ligeti | Q154331
 Maria Callas | Q128297
 Hank Williams sr. | Q206181
+Albert King | Q44809
 Charles Aznavour | Q1785
 B.B. King | Q188969
 Celia Cruz | Q474045
@@ -2093,15 +2129,21 @@ Miriam Makeba | Q146256
 John Williams | Q131285
 Little Richard | Q82222
 Glenn Gould | Q216924
+Albert Collins | Q741119
 James Brown | Q5950
+John Mayall | Q316282
+Freddie King | Q436209
 Luciano Pavarotti | Q37615
 Elvis Presley | Q303
 Fairuz | Q3247658
 Buddy Holly | Q5977
+Buddy Guy | Q314208
 Philip Glass | Q189729
 Vladimir Vysotski | Q512
 Fela Kuti | Q313868
+Etta James | Q182725
 Marvin Gaye | Q189758
+Tina Turner | Q131814
 John Lennon | Q1203
 Mohammad-Reza Shajarian | Q1238247
 Bob Dylan | Q392
@@ -2114,33 +2156,53 @@ Janis Joplin | Q1514
 Joni Mitchell | Q205721
 Bob Marley | Q409
 Dolly Parton | Q180453
+Freddie Mercury | Q15869
 David Bowie | Q5383
 Paco de Lucía | Q153300
+Elton John | Q2808
 Andrew Lloyd Webber | Q180975
 Brian Eno | Q569003
 Nusrat Fateh Ali Khan | Q299073
+Rory Gallagher | Q331922
+Bruce Springsteen | Q1225
 Stevie Wonder | Q714
 Teresa Teng | Q463945
+Stevie Ray Vaughan | Q202937
 Madonna | Q1744
 Prince | Q7542
 The Supremes | Q218837
 Michael Jackson | Q2831
+Kate Bush | Q636
 The Beatles | Q1299
 Kraftwerk | Q44892
 The Beach Boys | Q183048
+Golden Earring | Q728049
 The Rolling Stones | Q11036
+Whitney Houston | Q34389
+The Who | Q93346
+Cuby + Blizzards | Q638889
 Pink Floyd | Q2306
+The Doors | Q45354
+Fleetwood Mac | Q106648
 Black Sabbath | Q47670
 Led Zeppelin | Q2331
+Tiësto | Q183508
 Queen | Q15862
 Tupac Shakur | Q6107
 ABBA | Q18233
+Eminem | Q5608
+AC/DC | Q27593
+U2 | Q396
 Shakira | Q34424
+Doe Maar | Q1234527
 Metallica | Q15920
+Beyoncé | Q36153
 Run-D.M.C. | Q159351
+Amy Winehouse | Q15897
 N.W.A | Q216856
 Nirvana | Q11649
 Taylor Swift | Q26876
+Daft Punk | Q185828
 
 == film | Film en tv | Film and TV
 Animatie | Q11425

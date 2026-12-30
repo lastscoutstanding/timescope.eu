@@ -1242,6 +1242,7 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Stichter en eerste koning
 1886 | 1969 | personen | 2 | Ludwig Mies van der Rohe | Architect van glas en staal, laatste directeur van het Bauhaus. | Q41508 | Ludwig Mies van der Rohe | German architect
 1886 | 1968 | personen | 1 | Karl Barth | Theoloog die zich verzette tegen de greep van de nazi's op de kerk. | Q107473 | Karl Barth | Swiss Protestant theologian
 1886 | 1957 | personen | 2 | Diego Rivera | Schilder van grote muurschilderingen over Mexico; getrouwd met Frida Kahlo. | Q171128 | Diego Rivera | Mexican muralist
+1886 | 1939 | personen | 1 | Ma Rainey | Zangeres die de 'moeder van de blues' werd genoemd. | Q239533 | Ma Rainey | Singer known as the 'Mother of the Blues'.
 1887 | 1986 | personen | 2 | Georgia O'Keeffe | Schilderes van uitvergrote bloemen en de woestijn van New Mexico. | Q46408 | Georgia O'Keeffe | American modernist artist
 1887 | 1985 | personen | 2 | Marc Chagall | Frans kunstschilder van Joods-Russische afkomst | Q93284 | Marc Chagall | Belarusian-French artist
 1887 | 1982 | personen | 1 | Arthur Rubinstein | Pianist, beroemd om zijn Chopin. | Q183182 | Arthur Rubinstein | Polish-American classical pianist
@@ -1304,6 +1305,7 @@ ca.1876 | 1953 | personen | 2 | Abdoel Aziz al Saoed | Stichter en eerste koning
 1892 | 1973 | personen | 2 | J.R.R. Tolkien | Schrijver van In de ban van de ring en De hobbit. | Q892 | J. R. R. Tolkien | English writer and philologist
 1892 | 1945 | personen | 1 | Stefan Banach | Wiskundige van de functionaalanalyse, uit de school van Lwów. | Q180217 | Stefan Banach | Polish mathematician
 1892 | 1927 | personen | 2 | Ryunosuke Akutagawa | Schrijver van korte verhalen als Rashomon. | Q186326 | Ryūnosuke Akutagawa | Japanese writer
+1892 | 1937 | personen | 1 | Bessie Smith | Populairste blueszangeres van haar tijd, de 'keizerin van de blues'. | Q93349 | Bessie Smith | The most popular blues singer of her time, the 'Empress of the Blues'.
 1893 | 1993 | personen | 2 | Lillian Gish | Ster van de stomme film, bekend van haar rollen bij regisseur D.W. Griffith. | Q104183 | Lillian Gish | American actor, actress, motion picture producers and director, screenwriter
 1893 | 1986 | personen | 1 | Raymond Loewy | Industrieel ontwerper van treinen, auto's en het Lucky Strike-pakje. | Q435509 | Raymond Loewy | French-born American industrial designer
 1893 | 1983 | personen | 2 | Joan Miró | Schilder van speelse vormen en tekens in heldere kleuren. | Q152384 | Joan Miró | Spanish painter, sculptor, and ceramicist
@@ -1486,6 +1488,8 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1910 | 1994 | personen | 2 | Dorothy Crowfoot Hodgkin | Onderzocht de bouw van penicilline, vitamine B12 en insuline met röntgenstraling. | Q7487 | Dorothy Hodgkin | British chemist
 1910 | 1989 | personen | 2 | William Shockley | Leider van de groep die de transistor uitvond; later omstreden om zijn ideeën over ras. | Q163415 | William Shockley | American physicist and inventor
 1910 | 1953 | personen | 1 | Django Reinhardt | Gitarist van de gypsy jazz, die met een verminkte hand speelde. | Q44122 | Django Reinhardt | Romani-Belgian /French jazz musician
+1910 | 1975 | personen | 1 | T-Bone Walker | Pionier van de elektrische bluesgitaar, bekend van Stormy Monday. | Q358538 | T-Bone Walker | Pioneer of the electric blues guitar, known for Stormy Monday.
+1910 | 1976 | personen | 1 | Howlin' Wolf | Blueszanger met een rauwe stem, bekend van Smokestack Lightning. | Q44780 | Howlin' Wolf | Blues singer with a raw voice, known for Smokestack Lightning.
 1911 | 2013 | personen | 2 | Võ Nguyên Giáp | Vietnamese generaal die de Fransen bij Dien Bien Phu versloeg. | Q179910 | Võ Nguyên Giáp | Vietnamese general and communist politician
 1911 | 2006 | personen | 2 | Nagieb Mahfoez | Schrijver van de Caïro-trilogie; eerste Arabische schrijver met de Nobelprijs. | Q7176 | Naguib Mahfouz | Egyptian writer
 1911 | 2004 | personen | 3 | Ronald Reagan | Amerikaans politicus, president van de Verenigde Staten van 1981 tot 1989 en acteur | Q9960 | Ronald Reagan | President of the United States from 1981 to 1989 and actor
@@ -1511,6 +1515,7 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1912 | 1967 | personen | 1 | Woody Guthrie | Volkszanger van This Land Is Your Land. | Q4061 | Woody Guthrie | American singer-songwriter
 1912 | 1956 | personen | 2 | Jackson Pollock | Schilder die verf over het doek liet druipen. | Q37571 | Jackson Pollock | American painter
 1912 | 1954 | personen | 2 | Alan Turing | Brits wiskundige, grondlegger van de informatica en codekraker. | Q7251 | Alan Turing | British mathematician, founder of computer science and codebreaker.
+ca.1912 | 2001 | personen | 1 | John Lee Hooker | Bluesman met een stampend ritme, bekend van Boom Boom. | Q44570 | John Lee Hooker | Bluesman with a stomping beat, known for Boom Boom.
 1913 | 2007 | personen | 1 | Albert Ellis | Psycholoog die mensen leerde onredelijke gedachten bij te sturen. | Q313931 | Albert Ellis | American psychologist
 1913 | 2005 | personen | 1 | Kenzo Tange | Architect van het Vredespark in Hiroshima. | Q151794 | Kenzō Tange | Japanese architect
 1913 | 2005 | personen | 2 | Rosa Parks | Weigerde haar plaats in de bus af te staan aan een blanke; dat leidde tot een busboycot. | Q41921 | Rosa Parks | American civil rights activist
@@ -1520,6 +1525,7 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1913 | 1976 | personen | 1 | Benjamin Britten | Componist van Peter Grimes en War Requiem. | Q150767 | Benjamin Britten | English composer, conductor, and pianist
 1913 | 1967 | personen | 2 | Vivien Leigh | Scarlett O'Hara in Gone with the Wind. | Q129429 | Vivien Leigh | British actress
 1913 | 1960 | personen | 2 | Albert Camus | Frans schrijver, filosoof en journalist | Q34670 | Albert Camus | French philosopher, author, and journalist
+1913 | 1983 | personen | 2 | Muddy Waters | Bracht de elektrische blues naar Chicago; The Rolling Stones noemden zich naar een van zijn nummers. | Q220707 | Muddy Waters | Took electric blues to Chicago; The Rolling Stones named themselves after one of his songs.
 1914 | 2009 | personen | 1 | Norman Borlaug | Landbouwkundige van de Groene Revolutie, die honger bestreed met betere tarwe. | Q154824 | Norman Borlaug | American biologist
 1914 | 2007 | personen | 1 | Mohammed Zahir Sjah | Laatste koning van Afghanistan. | Q152265 | Mohammad Zahir Shah | King of Afghanistan (1933-1973)
 1914 | 1998 | personen | 2 | Octavio Paz | Dichter en essayist, schrijver van Het labyrint der eenzaamheid; kreeg de Nobelprijs. | Q46739 | Octavio Paz | Mexican writer, poet an diplomat
@@ -1540,6 +1546,7 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1915 | 1963 | personen | 2 | Édith Piaf | Zangeres van La vie en rose en Non, je ne regrette rien. | Q1631 | Édith Piaf | French singer
 1915 | 1959 | personen | 2 | Billie Holiday | Jazzzangeres van Strange Fruit, over de lynchpartijen in het zuiden van de VS. | Q104358 | Billie Holiday | American jazz singer
 1915 | 1947 | personen | 1 | Aung San | Leider van de Birmese onafhankelijkheidsstrijd, vermoord in 1947. | Q194161 | Aung San | Burmese revolutionary leader
+1915 | 1992 | personen | 1 | Willie Dixon | Schreef bluesklassiekers als Hoochie Coochie Man en Little Red Rooster. | Q204092 | Willie Dixon | Wrote blues classics such as Hoochie Coochie Man and Little Red Rooster.
 1916 | 2009 | personen | 1 | Walter Cronkite | Nieuwslezer van CBS, de betrouwbaarste man van Amerika genoemd. | Q31073 | Walter Cronkite | American broadcast journalist
 1916 | 2006 | personen | 1 | Jane Jacobs | Schrijfster die opkwam voor levendige buurten in de stad. | Q234335 | Jane Jacobs | American–Canadian journalist, author, and activist
 1916 | 2004 | personen | 2 | Francis Crick | Ontdekte met James Watson de dubbele helix van het DNA. | Q123280 | Francis Crick | British molecular biologist, biophysicist, neuroscientist; co-discoverer of the structure of DNA
@@ -1611,6 +1618,7 @@ ca.1898 | 1997 | personen | 1 | Hastings Kamuzu Banda | Leider die Malawi dertig
 1923 | 2005 | personen | 1 | Jack Kilby | Bouwer van de eerste geïntegreerde schakeling, de chip. | Q182031 | Jack Kilby | American electrical engineer
 1923 | 1977 | personen | 2 | Maria Callas | Een van de beroemdste operazangeressen van de twintigste eeuw. | Q128297 | Maria Callas | American-Greek operatic soprano
 1923 | 1953 | personen | 1 | Hank Williams sr. | Countryzanger van Your Cheatin' Heart. | Q206181 | Hank Williams | American singer-songwriter
+1923 | 1992 | personen | 1 | Albert King | Linkshandige bluesgitarist van Born Under a Bad Sign. | Q44809 | Albert King | Left-handed blues guitarist of Born Under a Bad Sign.
 1924 | 2021 | personen | 1 | Kenneth Kaunda | President van Zambia van 1964 tot 1991 | Q105480 | Kenneth Kaunda | First president of Zambia
 1924 | 2019 | personen | 2 | Robert Mugabe | Zimbabwaans politicus, tweede president van Zimbabwe | Q10707 | Robert Mugabe | 2nd President of Zimbabwe from 1987 to 2017
 1924 | 2018 | personen | 1 | Jin Yong | Schrijver uit Hongkong van populaire Chinese ridderromans. | Q180626 | Jin Yong | Hong Kong writer and journalist
@@ -1715,6 +1723,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1932 | 1984 | personen | 2 | François Truffaut | Regisseur van Les Quatre Cents Coups en Jules et Jim. | Q53002 | François Truffaut | French film director
 1932 | 1982 | personen | 1 | Glenn Gould | Pianist, beroemd om zijn Goldbergvariaties van Bach. | Q216924 | Glenn Gould | Canadian composer and pianist
 1932 | 1963 | personen | 2 | Sylvia Plath | Schrijfster van The Bell Jar en de gedichten van Ariel. | Q133054 | Sylvia Plath | American poet and writer
+1932 | 1993 | personen | 1 | Albert Collins | Texaanse bluesgitarist met een ijzige klank op zijn Telecaster, bijgenaamd The Iceman. | Q741119 | Albert Collins | Texan blues guitarist with an icy Telecaster sound, nicknamed The Iceman.
 1933 | nu | personen | 2 | Roman Polanski | Pools filmregisseur en veroordeeld pedofiel | Q51552 | Roman Polanski | French-Polish filmmaker
 1933 | nu | personen | 1 | Paul Biya | President van Kameroen sinds 1982. | Q57272 | Paul Biya | Cameroonian politician
 1933 | 2018 | personen | 1 | Charles Kao | Natuurkundige die liet zien dat glasvezel signalen ver kan dragen. | Q16389 | Charles K. Kao | Hong Kong-British-American physicist
@@ -1723,6 +1732,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1933 | 1986 | personen | 1 | Samora Machel | Leider van de onafhankelijkheidsstrijd en eerste president van Mozambique. | Q219918 | Samora Machel | 1st President of Mozambique
 1933 | 1969 | personen | 1 | Madhubala | Actrice uit Mughal-e-Azam, een klassieker van de Indiase film. | Q36881 | Madhubala | Indian actress
 1933 | 2013 | personen | 1 | Ray Dolby | Uitvinder van de ruisonderdrukking die zijn naam draagt. | Q1354261 | Ray Dolby | Inventor of the noise reduction system that bears his name.
+1933 | 2024 | personen | 1 | John Mayall | Leider van de Bluesbreakers, leerschool van Eric Clapton en Peter Green. | Q316282 | John Mayall | Leader of the Bluesbreakers, a school for Eric Clapton and Peter Green.
 1934 | nu | personen | 2 | Sophia Loren | Actrice die een Oscar won voor La ciociara. | Q43252 | Sophia Loren | Italian actress
 1934 | nu | personen | 2 | Wole Soyinka | Toneelschrijver, eerste Afrikaan bezuiden de Sahara met de Nobelprijs voor Literatuur. | Q41488 | Wole Soyinka | Nigerian author, playwright, poet, translator, novelist, philosopher, essayist, professor, writer and satirical novelist
 1934 | nu | personen | 1 | Larissa Latynina | Turnster met achttien olympische medailles. | Q22102 | Larisa Latynina | Soviet-Russian artistic gymnast and ballet dancer
@@ -1732,6 +1742,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1934 | 1968 | personen | 2 | Joeri Gagarin | Eerste mens in de ruimte. | Q7327 | Yuri Gagarin | Soviet pilot and cosmonaut, first human in space
 1934 | 2010 | personen | 1 | Anton Geesink | Judoka uit Utrecht die als eerste niet-Japanner wereldkampioen werd; won goud in Tokio in 1964. | Q536992 | Anton Geesink | Dutch judoka, first non-Japanese world champion; won gold in Tokyo in 1964.
 1934 | 2005 | personen | 1 | Robert Moog | Bouwer van de synthesizer die de popmuziek veranderde. | Q200883 | Robert Moog | Builder of the synthesizer that changed pop music.
+1934 | 1976 | personen | 1 | Freddie King | Bluesgitarist van Hide Away; met B.B. en Albert een van de 'drie Kings'. | Q436209 | Freddie King | Blues guitarist of Hide Away; with B.B. and Albert one of the 'Three Kings'.
 1935 | nu | personen | 2 | Julie Andrews | Actrice uit Mary Poppins en The Sound of Music. | Q161819 | Julie Andrews | British actress, singer and author
 1935 | nu | personen | 1 | Fairuz | Libanese zangeres, een van de beroemdste stemmen van de Arabische wereld. | Q3247658 | Fairuz | Lebanese singer and actress
 1935 | nu | personen | 2 | Woody Allen | Regisseur van Annie Hall en Manhattan. | Q25089 | Woody Allen | American filmmaker, actor and comedian
@@ -1747,6 +1758,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1936 | 2008 | personen | 1 | Yves Saint Laurent | Ontwerper die het damessmokingpak in de mode bracht. | Q171556 | Yves Saint Laurent | French fashion designer
 1936 | 1990 | personen | 1 | Jim Henson | Bedenker van de Muppets. | Q191037 | Jim Henson | American puppeteer
 1936 | 1959 | personen | 1 | Buddy Holly | Zanger van Peggy Sue en That'll Be the Day; stierf jong bij een vliegtuigongeluk. | Q5977 | Buddy Holly | American rock and roll singer
+1936 | nu | personen | 1 | Buddy Guy | Bluesgitarist uit Chicago, voorbeeld voor Hendrix en Clapton. | Q314208 | Buddy Guy | Chicago blues guitarist who inspired Hendrix and Clapton.
 1937 | nu | personen | 2 | Jack Nicholson | Acteur uit One Flew Over the Cuckoo's Nest en The Shining. | Q39792 | Jack Nicholson | American actor and filmmaker
 1937 | nu | personen | 1 | Philip Glass | Componist van muziek met steeds herhaalde patronen, zoals Einstein on the Beach. | Q189729 | Philip Glass | American composer
 1937 | nu | personen | 2 | Valentina Teresjkova | Eerste vrouw in de ruimte. | Q44371 | Valentina Tereshkova | Russian cosmonaut and pilot, first woman to have flown in space
@@ -1765,10 +1777,12 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1938 | 1997 | personen | 1 | Fela Kuti | Nigeriaans muzikant en activist, grondlegger van de afrobeat. | Q313868 | Fela Kuti | Nigerian musician and activist
 1938 | 1993 | personen | 1 | Rudolf Noerejev | Balletdanser die in 1961 in Parijs overliep naar het Westen. | Q84217 | Rudolf Nureyev | Soviet ballet dancer and choreographer
 1938 | 1980 | personen | 2 | Vladimir Vysotski | Zanger, dichter en acteur, razend populair in de Sovjet-Unie. | Q512 | Vladimir Vysotsky | Soviet singer-songwriter and actor
+1938 | 2012 | personen | 1 | Etta James | Zangeres van At Last en I'd Rather Go Blind. | Q182725 | Etta James | Singer of At Last and I'd Rather Go Blind.
 1939 | nu | personen | 2 | Margaret Atwood | Schrijfster van The Handmaid's Tale. | Q183492 | Margaret Atwood | Canadian poet, novelist, literary critic, essayist, teacher, environmental activist, pépiniériste and inventor
 1939 | nu | personen | 2 | Francis Ford Coppola | Regisseur van The Godfather en Apocalypse Now. | Q56094 | Francis Ford Coppola | American filmmaker
 1939 | 2018 | personen | 1 | Ruud Lubbers | Minister-president van Nederland (1982-1994) | Q159840 | Ruud Lubbers | Prime Minister of the Netherlands from 1982 to 1994
 1939 | 1984 | personen | 1 | Marvin Gaye | Soulzanger van What's Going On en I Heard It Through the Grapevine. | Q189758 | Marvin Gaye | American R&B and soul singer
+1939 | 2023 | personen | 1 | Tina Turner | Zangeres van Proud Mary en What's Love Got to Do with It. | Q131814 | Tina Turner | Singer of Proud Mary and What's Love Got to Do with It.
 1940 | nu | personen | 2 | Al Pacino | Acteur uit The Godfather en Scarface. | Q41163 | Al Pacino | American actor
 1940 | nu | personen | 2 | John Maxwell Coetzee | Schrijver van Disgrace (In ongenade); kreeg de Nobelprijs. | Q43293 | J. M. Coetzee | South African and Australian writer and scholar
 1940 | nu | personen | 1 | Carlos Slim | Telecommagnaat, enkele jaren de rijkste mens ter wereld. | Q170419 | Carlos Slim | Mexican business magnate and investor
@@ -1819,6 +1833,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1946 | 1977 | personen | 1 | Steve Biko | Zuid-Afrikaans anti-apartheidsactivist in Zuid-Afrika | Q214473 | Steve Biko | South African anti-apartheid activist
 1946 | nu | personen | 1 | Joop Zoetemelk | Wielrenner die in 1980 de Tour de France won en zestien keer de finish haalde. | Q320010 | Joop Zoetemelk | Dutch cyclist who won the 1980 Tour de France and finished the race sixteen times.
 1946 | 2014 | personen | 1 | Wubbo Ockels | Natuurkundige en eerste Nederlander in de ruimte; later pleitbezorger van duurzame energie. | Q944386 | Wubbo Ockels | Physicist and first Dutch citizen in space; later an advocate of sustainable energy.
+1946 | 1991 | personen | 1 | Freddie Mercury | Zanger van Queen en schrijver van Bohemian Rhapsody. | Q15869 | Freddie Mercury | Singer of Queen and writer of Bohemian Rhapsody.
 1947 | nu | personen | 2 | Stephen King | Schrijver van griezelverhalen als The Shining en It. | Q39829 | Stephen King | American novelist and writer
 1947 | nu | personen | 2 | Salman Rushdie | Schrijver van Midnight's Children; bedreigd met de dood om The Satanic Verses. | Q44306 | Salman Rushdie | Indian-born English and American novelist
 1947 | nu | personen | 2 | Arnold Schwarzenegger | Bodybuilder, ster van The Terminator en gouverneur van Californië. | Q2685 | Arnold Schwarzenegger | Austrian and American actor, bodybuilder, and politician
@@ -1827,16 +1842,19 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1947 | 2016 | personen | 1 | Johan Cruijff | Nederlands voetballer en trainer van Ajax en Barcelona. | Q17163 | Johan Cruyff | Dutch footballer and coach of Ajax and Barcelona.
 1947 | 2016 | personen | 2 | David Bowie | Brits zanger, musicus en acteur | Q5383 | David Bowie | English musician and actor
 1947 | 2014 | personen | 1 | Paco de Lucía | Gitarist die de flamenco verbond met jazz. | Q153300 | Paco de Lucía | Spanish flamenco, classical, jazz guitarist & musician
+1947 | nu | personen | 1 | Elton John | Zanger en pianist van Your Song en Rocket Man. | Q2808 | Elton John | Singer and pianist of Your Song and Rocket Man.
 1948 | nu | personen | 1 | Mikhail Baryshnikov | Balletdanser die in 1974 overliep naar het Westen. | Q295420 | Mikhail Baryshnikov | Latvian-American dancer, choreographer and actor
 1948 | nu | personen | 2 | Svetlana Alexievich | Schrijfster van boeken vol getuigenissen, onder meer over Tsjernobyl; kreeg de Nobelprijs. | Q274334 | Svetlana Alexievich | Belarusian investigative journalist and non-fiction prose writer
 1948 | nu | personen | 1 | Brian Eno | Britse muzikant, muziekproducent, muziektheoreticus en beeldend kunstenaar | Q569003 | Brian Eno | British musician, music producer, music theorist and visual artist
 1948 | nu | personen | 1 | Andrew Lloyd Webber | Brits componist, schrijver en theater-toneel producent en regisseur | Q180975 | Andrew Lloyd Webber | British theatre composer
 1948 | 1997 | personen | 1 | Nusrat Fateh Ali Khan | Pakistaanse muzikant, vooral zanger van Qawwali | Q299073 | Nusrat Fateh Ali Khan | Pakistani musician, primarily a singer of qawwali
+1948 | 1995 | personen | 1 | Rory Gallagher | Ierse bluesrockgitarist met een kaalgesleten Stratocaster. | Q331922 | Rory Gallagher | Irish blues rock guitarist with a worn-out Stratocaster.
 1949 | nu | personen | 2 | Meryl Streep | Actrice met drie Oscars, onder meer voor Sophie's Choice. | Q873 | Meryl Streep | American actress
 1949 | nu | personen | 2 | Haruki Murakami | Japans auteur en vertaler | Q134798 | Haruki Murakami | Japanese writer
 1949 | nu | personen | 2 | Benjamin Netanyahu | Langst regerende premier van Israël. | Q43723 | Benjamin Netanyahu | Israeli politician and diplomat
 1949 | 1993 | personen | 2 | Pablo Escobar | Leider van het drugskartel van Medellín. | Q187447 | Pablo Escobar | Colombian politician and drug lord
 1949 | 1987 | personen | 2 | Thomas Sankara | Revolutionaire president van Burkina Faso, vermoord in 1987. | Q202155 | Thomas Sankara | President of Burkina Faso from 1983 to 1987
+1949 | nu | personen | 1 | Bruce Springsteen | Zanger van Born to Run en Born in the U.S.A., bijgenaamd The Boss. | Q1225 | Bruce Springsteen | Singer of Born to Run and Born in the U.S.A., nicknamed The Boss.
 1950 | nu | personen | 1 | Rajinikanth | Superster van de Tamilfilm. | Q60068 | Rajinikanth | Indian actor
 1950 | nu | personen | 2 | Stevie Wonder | Amerikaans zanger en muzikant | Q714 | Stevie Wonder | American and Ghanaian singer-songwriter, composer and record producer
 1950 | nu | personen | 2 | Narendra Modi | Premier van India sinds 2014, hindoenationalist. | Q1058 | Narendra Modi | Prime Minister of India since 2014
@@ -1857,6 +1875,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1954 | nu | personen | 3 | Angela Merkel | Duits politica, bondskanselier van 2005 tot 2021 | Q567 | Angela Merkel | German stateswoman and retired politician
 1954 | 2022 | personen | 2 | Shinzo Abe | Japans politicus en premier van Japan | Q132345 | Shinzo Abe | Prime Minister of Japan from 2006–2007 and 2012–2020
 1954 | 2013 | personen | 2 | Hugo Chávez | President van Venezuela (1999–2013); revolutionair en militair officier | Q8440 | Hugo Chávez | 30th and 33rd President of Venezuela
+1954 | 1990 | personen | 1 | Stevie Ray Vaughan | Texaanse gitarist die de blues in de jaren tachtig nieuw leven inblies; stierf bij een helikopterongeluk. | Q202937 | Stevie Ray Vaughan | Texan guitarist who revived the blues in the 1980s; died in a helicopter crash.
 1955 | nu | personen | 3 | Bill Gates | Amerikaans ondernemer en filantroop | Q5284 | Bill Gates | American businessman, investor, and philanthropist
 1955 | nu | personen | 2 | Tim Berners-Lee | Uitvinder van het World Wide Web. | Q80 | Tim Berners-Lee | English computer scientist
 1955 | 2011 | personen | 3 | Steve Jobs | Amerikaans ondernemer, mede-oprichter van Apple Inc. | Q19837 | Steve Jobs | American entrepreneur; co-founder of Apple Inc.
@@ -1868,6 +1887,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1958 | nu | personen | 1 | Wong Kar-wai | Regisseur uit Hongkong van In the Mood for Love. | Q55431 | Wong Kar-wai | Chinese-born Hong Kong filmmaker
 1958 | 2016 | personen | 2 | Prince | Zanger en muzikant van Purple Rain. | Q7542 | Prince | American musician
 1958 | 2009 | personen | 2 | Michael Jackson | King of Pop, zanger van Thriller en Billie Jean. | Q2831 | Michael Jackson | "King of Pop".
+1958 | nu | personen | 1 | Kate Bush | Zangeres van Wuthering Heights. | Q636 | Kate Bush | Singer of Wuthering Heights.
 1959 | nu | personen | 1 | Ben Okri | Nigeriaans-Brits schrijver van The Famished Road, winnaar van de Booker Prize. | Q315362 | Ben Okri | Nigerian-born British poet and novelist
 1959 | 1998 | personen | 1 | Florence Griffith-Joyner | Sprintster met de wereldrecords op de 100 en 200 meter uit 1988. | Q31082 | Florence Griffith Joyner | American track and field athlete
 1959 | 1977 | personen | 1 | The Supremes | Meidengroep van Motown met Diana Ross, bekend van Baby Love. | Q218837 | The Supremes | American female singing group
@@ -1878,36 +1898,49 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1961 | nu | personen | 1 | Carl Lewis | Atleet met negen gouden olympische medailles, op de sprint en bij het verspringen. | Q131237 | Carl Lewis | US track & field athlete
 1961 | nu | personen | 2 | Nadia Comăneci | Turnster die in 1976 als eerste op de Spelen een 10 kreeg. | Q33228 | Nadia Comăneci | Romanian gymnast and five-time Olympic gold medalist
 1961 | nu | personen | 1 | Wayne Gretzky | IJshockeyer met de meeste punten in de geschiedenis van de NHL. | Q209518 | Wayne Gretzky | Canadian ice hockey player and coach
+1961 | 2021 | personen | 1 | Golden Earring | Haagse rockband van Radar Love en Twilight Zone. | Q728049 | Golden Earring | Rock band from The Hague, known for Radar Love and Twilight Zone.
 1962 | nu | personen | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
 1963 | nu | personen | 2 | Quentin Tarantino | Amerikaans filmregisseur, acteur en scenarioschrijver | Q3772 | Quentin Tarantino | American filmmaker and actor
 1963 | nu | personen | 2 | Garri Kasparov | Wereldkampioen schaken die in 1997 verloor van de computer Deep Blue. | Q28614 | Garry Kasparov | Russian chess grandmaster and activist
 1963 | nu | personen | 2 | Michael Jordan | Basketballer die met de Chicago Bulls zes keer de NBA-titel won. | Q41421 | Michael Jordan | American basketball player and businessman
+1963 | 2012 | personen | 1 | Whitney Houston | Zangeres van I Will Always Love You. | Q34389 | Whitney Houston | Singer of I Will Always Love You.
+1964 | nu | personen | 1 | The Who | Rockband van My Generation en de rockopera Tommy. | Q93346 | The Who | Rock band of My Generation and the rock opera Tommy.
+1964 | 2011 | personen | 1 | Cuby + Blizzards | Drentse bluesband van Harry Muskee, uit Grolloo. | Q638889 | Cuby + Blizzards | Blues band from Drenthe, led by Harry Muskee.
 1965 | 1994 | personen | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
+1965 | 1973 | personen | 1 | The Doors | Rockband van Light My Fire, met zanger Jim Morrison. | Q45354 | The Doors | Rock band of Light My Fire, with singer Jim Morrison.
 1967 | nu | personen | 2 | Willem-Alexander | Koning der Nederlanden sinds 2013. | Q154952 | Willem-Alexander | King of the Netherlands since 2013.
 1967 | nu | personen | 1 | Alexander Karelin | Worstelaar die drie keer olympisch goud won en dertien jaar ongeslagen bleef. | Q187247 | Aleksandr Karelin | Soviet-Russian wrestler
 1967 | nu | personen | 2 | Mark Rutte | Secretaris-generaal van de NAVO (2024–heden), minister-president van Nederland (2010–2024) | Q57792 | Mark Rutte | Secretary General of NATO since 2024 and former Prime Minister of the Netherlands (2010–2024)
+1967 | 2022 | personen | 1 | Fleetwood Mac | Begon als bluesband en werd wereldberoemd met Rumours. | Q106648 | Fleetwood Mac | Started as a blues band and became world famous with Rumours.
 1968 | 2017 | personen | 2 | Black Sabbath | Grondleggers van de heavy metal, met zanger Ozzy Osbourne. | Q47670 | Black Sabbath | British heavy metal band
 1968 | 1980 | personen | 2 | Led Zeppelin | Rockband van Stairway to Heaven. | Q2331 | Led Zeppelin | English rock band
 1969 | nu | personen | 2 | Linus Torvalds | Maker van het besturingssysteem Linux. | Q34253 | Linus Torvalds | Finnish software engineer
 1969 | nu | personen | 2 | Michael Schumacher | Coureur die zeven keer wereldkampioen werd in de Formule 1. | Q9671 | Michael Schumacher | German racing driver
 1969 | nu | personen | 2 | Steffi Graf | Duitse tennisster met 22 grandslamtitels in het enkelspel. | Q11662 | Steffi Graf | German tennis player
 1969 | 2014 | personen | 1 | Monty Python | Makers van Monty Python's Flying Circus en Life of Brian. | Q16402 | Monty Python | British surreal comedy group
+1969 | nu | personen | 1 | Tiësto | Nederlandse dj van wereldformaat. | Q183508 | Tiësto | World-class Dutch DJ.
 1970 | nu | personen | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
 1970 | nu | personen | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
 1971 | nu | personen | 2 | Elon Musk | Ondernemer achter Tesla en SpaceX. | Q317521 | Elon Musk | Businessman
 1971 | 1996 | personen | 2 | Tupac Shakur | Rapper van California Love, doodgeschoten in Las Vegas. | Q6107 | Tupac Shakur | American rapper and actor
 1972 | nu | personen | 2 | Zinédine Zidane | Frans voetballer en voetbaltrainer | Q1835 | Zinedine Zidane | French association football player and coach
 1972 | 1982 | personen | 2 | ABBA | Popgroep die met Waterloo het Songfestival won. | Q18233 | ABBA | Swedish pop quartet
+1972 | nu | personen | 1 | Eminem | Rapper van Lose Yourself. | Q5608 | Eminem | Rapper of Lose Yourself.
 1973 | nu | personen | 1 | Haile Gebrselassie | Ethiopisch hardloper, tweevoudig olympisch kampioen op de 10.000 meter. | Q171500 | Haile Gebrselassie | Ethiopian long-distance runner and businessman
 1973 | nu | personen | 2 | Sachin Tendulkar | Cricketer met de meeste runs uit de geschiedenis. | Q9488 | Sachin Tendulkar | Indian cricket player
+1973 | nu | personen | 1 | AC/DC | Australische hardrockband van Highway to Hell en Back in Black. | Q27593 | AC/DC | Australian hard rock band of Highway to Hell and Back in Black.
 1975 | nu | personen | 2 | Tiger Woods | Golfer met vijftien majortitels. | Q10993 | Tiger Woods | American golfer
 1975 | 2015 | personen | 1 | Jonah Lomu | Nieuw-Zeelandse rugbyspeler, ster van de All Blacks. | Q363717 | Jonah Lomu | New Zealand rugby union player
+1976 | nu | personen | 1 | U2 | Ierse rockband van Sunday Bloody Sunday en One, met zanger Bono. | Q396 | U2 | Irish rock band of Sunday Bloody Sunday and One, with singer Bono.
 1977 | nu | personen | 3 | Shakira | Colombiaanse zangeres van wereldhits als Hips Don't Lie. | Q34424 | Shakira | Colombian singer-songwriter
 1977 | nu | personen | 1 | Tom Brady | Quarterback die zeven keer de Super Bowl won. | Q313381 | Tom Brady | American football player
+1978 | 1984 | personen | 1 | Doe Maar | Nederlandse band met ska en reggae. | Q1234527 | Doe Maar | Dutch band playing ska and reggae.
 1981 | nu | personen | 2 | Roger Federer | Voormalig professioneel tennisspeler uit Zwitserland | Q1426 | Roger Federer | Swiss tennis player
 1981 | nu | personen | 2 | Serena Williams | Tennisster met 23 grandslamtitels in het enkelspel. | Q11459 | Serena Williams | American tennis player
 1981 | nu | personen | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
+1981 | nu | personen | 1 | Beyoncé | Zangeres van Crazy in Love en Single Ladies; begon bij Destiny's Child. | Q36153 | Beyoncé | Singer of Crazy in Love and Single Ladies; started in Destiny's Child.
 1983 | 2002 | personen | 1 | Run-D.M.C. | Rapgroep die met Walk This Way een groot publiek voor hiphop won. | Q159351 | Run-DMC | American hip-hop group
+1983 | 2011 | personen | 1 | Amy Winehouse | Zangeres van Back to Black, met een stem vol soul en jazz. | Q15897 | Amy Winehouse | Singer of Back to Black, with a voice full of soul and jazz.
 1984 | nu | personen | 2 | LeBron James | Basketballer met de meeste punten in de geschiedenis van de NBA. | Q36159 | LeBron James | American basketball player
 1985 | nu | personen | 2 | Michael Phelps | Zwemmer met 28 olympische medailles, meer dan wie ook. | Q39562 | Michael Phelps | American swimmer
 1985 | nu | personen | 2 | Cristiano Ronaldo | Voetballer die vijf keer de Champions League en vijf keer de Gouden Bal won. | Q11571 | Cristiano Ronaldo | Portuguese association football player
@@ -1918,5 +1951,6 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1987 | nu | personen | 3 | Lionel Messi | Argentijns voetballer, wereldkampioen in 2022. | Q615 | Lionel Messi | Argentine association football player
 1987 | 1994 | personen | 2 | Nirvana | Grungeband van Smells Like Teen Spirit, met zanger Kurt Cobain. | Q11649 | Nirvana | American rock band
 1989 | nu | personen | 2 | Taylor Swift | Zangeres van Shake It Off en Love Story. | Q26876 | Taylor Swift | American singer-songwriter
+1993 | 2021 | personen | 1 | Daft Punk | Frans dansduo met robothelmen, bekend van One More Time en Get Lucky. | Q185828 | Daft Punk | French dance duo in robot helmets, known for One More Time and Get Lucky.
 1994 | nu | personen | 1 | Yuzuru Hanyu | Kunstschaatser die twee keer olympisch goud won. | Q597023 | Yuzuru Hanyu | Japanese figure skater
 1997 | nu | personen | 1 | Simone Biles | Turnster met de meeste medailles in de geschiedenis van haar sport. | Q7520267 | Simone Biles | American artistic gymnast
