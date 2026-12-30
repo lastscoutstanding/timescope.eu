@@ -273,7 +273,7 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 ## Thema's
 
 - `themas.txt`, met de hand bijgehouden: `== id | naam | naam-en` begint een thema, daaronder een item per regel
-  (`naam | Q-nummer`). Het Q-nummer mag weg als de naam maar een keer voorkomt. Een item mag in meer thema's staan.
+  (`naam | Q-nummer`). Het menu, het infopaneel en zoeken tonen de thema's op alfabet, per taal (`themasAZ`). Het Q-nummer mag weg als de naam maar een keer voorkomt. Een item mag in meer thema's staan.
   Regels die geen item vinden, staan in de console. Nieuw item in `data/` = zelf ook in `themas.txt` zetten.
 - Een thema is een filter (een groep is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
   items van het thema, en lagen zonder zulke items verdwijnen. Vergeleken items blijven altijd zichtbaar.

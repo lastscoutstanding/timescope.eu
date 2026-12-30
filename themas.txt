@@ -3,7 +3,7 @@
 #   == id | naam | naam-en        begint een thema; het id staat in de link (t=muziek)
 #   Naam van het item | Q-nummer  hoort bij dat thema; het Q-nummer (Wikidata) mag weg als de naam maar een keer voorkomt
 #
-# Een item mag in meer dan een thema staan. Weghalen = de regel wissen. Volgorde maakt niet uit.
+# Een item mag in meer dan een thema staan. Weghalen = de regel wissen. Volgorde maakt niet uit: het menu staat op alfabet.
 # Staat een item niet op de kaart, dan slaat de pagina de regel over en meldt dat in de console.
 
 == oorlog | Oorlog en revolutie | War and revolution

@@ -1226,7 +1226,7 @@
             il.firstChild.textContent = `${it.link.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '')} ↗`;
         }
         // Themes: plain links behind the layer name, on a line that is there anyway.
-        $('#info-themas').replaceChildren(...THEMAS.filter((t) => t.members.has(it)).map((t) => {
+        $('#info-themas').replaceChildren(...themasAZ().filter((t) => t.members.has(it)).map((t) => {
             const b = document.createElement('button');
             b.type = 'button';
             b.textContent = themaName(t);
@@ -1329,6 +1329,8 @@
     // ------------------------------------------------------------ themes
     // themas.txt: "== id | naam | naam-en", then one item per line as "naam | Q-id".
     const themaName = (t) => (taal === 'en' && t.naamEn) || t.naam;
+    // Shown in alphabetical order, in the language of the page; the order in the file does not matter.
+    const themasAZ = () => [...THEMAS].sort((a, b) => themaName(a).localeCompare(themaName(b), taal));
     function parseThemas(text) {
         const byName = new Map(), byId = new Map(), out = [], missing = [];
         for (const it of baseItems) {
@@ -1411,7 +1413,7 @@
         b.setAttribute('aria-pressed', String(!!thema));
         b.firstElementChild.textContent = thema ? themaName(thema) : tx().thema;
         $('#thema-weg').hidden = !thema;
-        themaMenu.replaceChildren(...[null, ...THEMAS].map((t) => {
+        themaMenu.replaceChildren(...[null, ...themasAZ()].map((t) => {
             const m = document.createElement('button'), n = document.createElement('i');
             m.type = 'button';
             m.setAttribute('aria-pressed', String(t === thema));
@@ -1986,7 +1988,7 @@
         const allCats = isWord(q, 'groepen', 'groups'), allThs = isWord(q, "thema's", 'themas', 'themes');
         const cats = CATS.filter((c) => c.members.length > 1
             && (allCats || T.normalize(c.naam).includes(q) || T.normalize(c.naamEn || '').includes(q))).slice(0, allCats ? undefined : 3);
-        const ths = THEMAS.filter((t) => allThs || T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, allThs ? undefined : 3);
+        const ths = themasAZ().filter((t) => allThs || T.normalize(t.naam).includes(q) || T.normalize(t.naamEn || '').includes(q)).slice(0, allThs ? undefined : 3);
         matches = [...ths.map((th) => ({ th })), ...cats.map((cat) => ({ cat })), ...matches].slice(0, allCats || allThs ? undefined : 9);
         // A year goes on top, so Enter goes there; a short number ("12") at the bottom.
         const when = T.parseMoment(zoek.value);
