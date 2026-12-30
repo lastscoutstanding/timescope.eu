@@ -281,7 +281,7 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
   (`P39=Q11696` functie, `P27=Q170072,Q29999` nationaliteit met een komma voor "of", `&` voor "en", bijv.
   `P27=… & P106=Q1028181` voor Nederlandse schilders) of een kopje van Vital articles (`va=People:Explorers`).
   Beroepen liever via Vital articles: Wikidata's P106 telt bijberoepen mee (Goethe en Leonardo als componist).
-  `+Q…` en `-Q…` aan het eind zetten een item erbij of eraf.
+  `+Q…` en `-Q…` aan het eind zetten een item erbij of eraf. Met `hand` als regel telt alleen die lijst (Bluesmuzikanten).
 - `python3 _kandidaten/kandidaten.py --categorieen` zoekt de leden op en schrijft `categorie-leden.txt`
   (leden met de meeste Wikipedia-taalversies eerst) plus een leesbare controlelijst
   `_kandidaten/categorieen-controle.txt` (lokaal). Cache in `_kandidaten/.cache/`, 30 dagen.

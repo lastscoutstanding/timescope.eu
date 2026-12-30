@@ -545,7 +545,8 @@ def read_categories():
             errors.append(f'regel {n}: verwacht naam | naam-en | regel [| +Q.. -Q..]')
             continue
         terms = []
-        for t in f[2].split('&'):
+        hand_only = f[2] == 'hand'   # no rule: only the ids in the fourth field
+        for t in [] if hand_only else f[2].split('&'):
             t = t.strip()
             m = re.fullmatch(r'(P\d+)=((?:Q\d+,?)+)', t.replace(' ', ''))
             v = re.fullmatch(r'va=([^:]+):(.+)', t)
@@ -556,7 +557,7 @@ def read_categories():
             else:
                 errors.append(f'regel {n}: onbekende regel "{t}"')
         hand = f[3].split() if len(f) > 3 else []
-        cats.append({'naam': f[0], 'en': f[1], 'terms': terms,
+        cats.append({'naam': f[0], 'en': f[1], 'terms': terms, 'hand': hand_only,
                      'plus': {h[1:] for h in hand if h.startswith('+')}, 'min': {h[1:] for h in hand if h.startswith('-')}})
     return cats, errors
 
@@ -613,7 +614,7 @@ def categories():
     review = ['Categorieën: leden op de kaart (ter controle; niet gepubliceerd)', '']
     found = []
     for c in cats:
-        members = set(on_map)
+        members = set() if c['hand'] else set(on_map)
         for t in c['terms']:
             if t[0] == 'p':
                 members = {q for q in members if t[2] & set(claims.get(q, {}).get(t[1], []))}
