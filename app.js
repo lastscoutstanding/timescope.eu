@@ -26,7 +26,7 @@
             vergelijk: '+ Vergelijk', uitVergelijk: '− Uit vergelijking', vergelijkVol: (n) => `Vergelijking vol (${n})`,
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'alle lagen ›',
             thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
-            themaKies: (naam, n) => `Toon het thema ${naam} (${n})`, eerder: (n) => `‹ ${n} eerder`, later: (n) => `${n} later ›`, heelThema: 'Toon het hele thema (toets 0)',
+            themaKies: (naam, n) => `Toon het thema ${naam} (${n})`, eerder: (n) => `‹ ${n} eerder`, later: (n) => `${n} later ›`, heelThema: 'Toon het hele thema (toets 0)', themaZoom: 'themazoom', themaZoomTitel: 'Zoom naar waar de meeste items liggen (toets 0)',
             catSoort: 'groep', catAlle: 'alle groepen ›', catZoek: 'groepen', catDoe: (naam) => `Vergelijk: ${naam}`, themaDoe: (naam) => `Toon alleen: ${naam}`, jaarDoe: (jaar) => `Ga naar ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
             catMeer: (n, tot) => `de ${n} belangrijkste van ${tot}`, catKop: 'Hoort bij',
@@ -101,7 +101,7 @@
             vergelijk: '+ Compare', uitVergelijk: '− Remove from comparison', vergelijkVol: (n) => `Comparison full (${n})`,
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'all layers ›',
             thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
-            themaKies: (naam, n) => `Show the theme ${naam} (${n})`, eerder: (n) => `‹ ${n} earlier`, later: (n) => `${n} later ›`, heelThema: 'Show the whole theme (0 key)',
+            themaKies: (naam, n) => `Show the theme ${naam} (${n})`, eerder: (n) => `‹ ${n} earlier`, later: (n) => `${n} later ›`, heelThema: 'Show the whole theme (0 key)', themaZoom: 'theme zoom', themaZoomTitel: 'Zoom to where most items are (0 key)',
             catSoort: 'group', catAlle: 'all groups ›', catZoek: 'groups', catDoe: (naam) => `Compare: ${naam}`, themaDoe: (naam) => `Show only: ${naam}`, jaarDoe: (jaar) => `Go to ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) into the comparison`,
             catMeer: (n, tot) => `the ${n} most important of ${tot}`, catKop: 'Part of',
@@ -614,21 +614,31 @@
         drawMini(layout);
     }
 
-    // Items of the theme before and after the view, as a button at each end of the axis.
-    // Returns the room they take there.
-    function drawOutside() {
+    // How many items of the theme lie wholly before and after view v.
+    function outside(v) {
         let before = 0, after = 0;
         if (thema) for (const l of visibleLanes()) if (!l.sel) for (const it of laneItems(l.id)) {
-            if (it.uE > view.a) before++; else if (it.uS < view.b) after++;
+            if (it.uE > v.a) before++; else if (it.uS < v.b) after++;
         }
-        const show = (id, n, text) => {
+        return { before, after };
+    }
+    // Those numbers as a button at each end of the axis. With everything in view the way back
+    // to the theme zoom takes their place, if that zoom leaves anything out.
+    // Returns the room the buttons take.
+    function drawOutside() {
+        const { before, after } = outside(view), all = !before && !after;
+        const z = thema && all ? outside(themaView(thema)) : { before: 0, after: 0 }, name = tx().themaZoom;
+        const show = (id, text) => {
             const b = $(id);
-            b.hidden = !n;
-            if (!n) return 0;
-            if (b.textContent !== text) b.textContent = text;
+            b.hidden = !text;
+            if (!text) return 0;
+            if (b.textContent !== text) { b.textContent = text; b.title = all ? tx().themaZoomTitel : tx().heelThema; }
             return textW(text, F_ITEM) + 28;
         };
-        return { l: show('#eerder', before, tx().eerder(before)), r: show('#later', after, tx().later(after)) };
+        return {
+            l: show('#eerder', before ? tx().eerder(before) : z.before ? `› ${name}` : ''),
+            r: show('#later', after ? tx().later(after) : z.after && !z.before ? `${name} ‹` : ''),
+        };
     }
 
     // What may stand in the breadcrumb: periods, the weightiest items, and a visitor's own data.
@@ -1341,8 +1351,13 @@
     // A theme opens where most of it lies: a few very old (or recent) items would squeeze
     // the rest. The 0 key and the buttons at the ends of the axis show all of it.
     function themaView(t) {
-        const s = T.crowdSpan([...t.members]);
+        const s = (t.crowd ??= T.crowdSpan([...t.members]));
         return clamp(T.fitView(s.uOld, s.uNew, 0.05));
+    }
+    // Back and forth between the whole theme and the theme zoom (0 key, buttons on the axis).
+    function toggleThemaView() {
+        const now = anim ? anim.to : view, o = outside(now), z = outside(themaView(thema));
+        animateTo(!o.before && !o.after && (z.before || z.after) ? themaView(thema) : filterView());
     }
     // The 0 key: everything that takes part now. The comparison if there is one, otherwise what
     // the theme, the chosen lanes and the map's area leave; without any of those the whole time line.
@@ -1394,13 +1409,13 @@
             m.setAttribute('aria-pressed', String(t === thema));
             n.textContent = t ? t.members.size : baseItems.length;
             m.append(t ? themaName(t) : tx().themaAlles, n);
-            m.addEventListener('click', (e) => { openThema(false); if (!e.detail) b.focus(); if (t !== thema) setThema(t); });   // no detail: chosen with the keyboard
+            m.addEventListener('click', (e) => { openThema(false); if (!e.detail) b.focus(); if (t || thema) setThema(t); });   // no detail: chosen with the keyboard
             return m;
         }));
         if (items.length) $('#aantal').textContent = thema ? tx().aantalVan(thema.members.size, items.length) : tx().aantal(items.length);
     }
     $('#thema-knop').addEventListener('click', () => openThema(themaMenu.hidden));
-    for (const id of ['#eerder', '#later']) $(id).addEventListener('click', () => animateTo(filterView()));
+    for (const id of ['#eerder', '#later']) $(id).addEventListener('click', toggleThemaView);
     $('#thema-weg').addEventListener('click', () => { openThema(false); setThema(null); });
     document.addEventListener('pointerdown', (e) => { if (!themaMenu.hidden && !e.target.closest('.thema')) openThema(false); });
 
@@ -2280,7 +2295,7 @@
         else if (e.key === '-' || e.key === '_') zoomAt(c, 1 / 0.7);
         else if (e.key === 'ArrowLeft') { if (!(wereld && wereld.hop(-1))) panBy(W * 0.15); }
         else if (e.key === 'ArrowRight') { if (!(wereld && wereld.hop(1))) panBy(-W * 0.15); }
-        else if (e.key === '0') animateTo(allView());
+        else if (e.key === '0') { if (thema && !picks.length) toggleThemaView(); else animateTo(allView()); }
         else if (e.key === 'Escape' && !themaMenu.hidden) {
             if (document.activeElement.closest('.thema')) $('#thema-knop').focus();
             openThema(false);

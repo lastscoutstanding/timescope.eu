@@ -265,7 +265,8 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
   items, dan valt aan die kant het buitenste item af, samen hooguit een kwart. Alleen als het beeld er minstens een
   vijfde korter van wordt, zodat er niet net een item buiten valt. De drie getallen staan in `CROWD`.
 - Liggen er items buiten beeld, dan staat aan die kant van de as een knop met het aantal ("‹ 19 eerder", "3 later ›").
-  Een klik toont het hele thema, net als `0`.
+  Een klik toont het hele thema. Daarna staat op die plek "› themazoom" voor de weg terug, behalve als de themazoom
+  niets weglaat. `0` wisselt net zo, en hetzelfde thema opnieuw kiezen gaat altijd naar de themazoom.
 - In de link als `t=<id>`, niet in localStorage. Naar een item buiten het thema gaan zet het thema uit.
 - Eigen en familie-items horen nooit bij een thema.
 
