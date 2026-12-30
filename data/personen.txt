@@ -1878,11 +1878,11 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1961 | nu | personen | 1 | Carl Lewis | Atleet met negen gouden olympische medailles, op de sprint en bij het verspringen. | Q131237 | Carl Lewis | US track & field athlete
 1961 | nu | personen | 2 | Nadia Comăneci | Turnster die in 1976 als eerste op de Spelen een 10 kreeg. | Q33228 | Nadia Comăneci | Romanian gymnast and five-time Olympic gold medalist
 1961 | nu | personen | 1 | Wayne Gretzky | IJshockeyer met de meeste punten in de geschiedenis van de NHL. | Q209518 | Wayne Gretzky | Canadian ice hockey player and coach
-1962 |  | personen | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
+1962 | nu | personen | 2 | The Rolling Stones | Rockband van Mick Jagger en Keith Richards, bekend van Satisfaction. | Q11036 | The Rolling Stones | British rock band
 1963 | nu | personen | 2 | Quentin Tarantino | Amerikaans filmregisseur, acteur en scenarioschrijver | Q3772 | Quentin Tarantino | American filmmaker and actor
 1963 | nu | personen | 2 | Garri Kasparov | Wereldkampioen schaken die in 1997 verloor van de computer Deep Blue. | Q28614 | Garry Kasparov | Russian chess grandmaster and activist
 1963 | nu | personen | 2 | Michael Jordan | Basketballer die met de Chicago Bulls zes keer de NBA-titel won. | Q41421 | Michael Jordan | American basketball player and businessman
-1965 |  | personen | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
+1965 | 1994 | personen | 2 | Pink Floyd | Rockband van The Dark Side of the Moon en The Wall. | Q2306 | Pink Floyd | English rock band
 1967 | nu | personen | 2 | Willem-Alexander | Koning der Nederlanden sinds 2013. | Q154952 | Willem-Alexander | King of the Netherlands since 2013.
 1967 | nu | personen | 1 | Alexander Karelin | Worstelaar die drie keer olympisch goud won en dertien jaar ongeslagen bleef. | Q187247 | Aleksandr Karelin | Soviet-Russian wrestler
 1967 | nu | personen | 2 | Mark Rutte | Secretaris-generaal van de NAVO (2024–heden), minister-president van Nederland (2010–2024) | Q57792 | Mark Rutte | Secretary General of NATO since 2024 and former Prime Minister of the Netherlands (2010–2024)
@@ -1892,8 +1892,8 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1969 | nu | personen | 2 | Michael Schumacher | Coureur die zeven keer wereldkampioen werd in de Formule 1. | Q9671 | Michael Schumacher | German racing driver
 1969 | nu | personen | 2 | Steffi Graf | Duitse tennisster met 22 grandslamtitels in het enkelspel. | Q11662 | Steffi Graf | German tennis player
 1969 | 2014 | personen | 1 | Monty Python | Makers van Monty Python's Flying Circus en Life of Brian. | Q16402 | Monty Python | British surreal comedy group
-1970 |  | personen | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
-1970 |  | personen | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
+1970 | nu | personen | 2 | Queen | Rockband van Bohemian Rhapsody, met zanger Freddie Mercury. | Q15862 | Queen | British musical group; rock band
+1970 | nu | personen | 1 | Kraftwerk | Pioniers van de elektronische popmuziek, bekend van Autobahn. | Q44892 | Kraftwerk | German music band
 1971 | nu | personen | 2 | Elon Musk | Ondernemer achter Tesla en SpaceX. | Q317521 | Elon Musk | Businessman
 1971 | 1996 | personen | 2 | Tupac Shakur | Rapper van California Love, doodgeschoten in Las Vegas. | Q6107 | Tupac Shakur | American rapper and actor
 1972 | nu | personen | 2 | Zinédine Zidane | Frans voetballer en voetbaltrainer | Q1835 | Zinedine Zidane | French association football player and coach
@@ -1906,7 +1906,7 @@ ca.1925 | 2003 | personen | 2 | Idi Amin | Dictator onder wie naar schatting hon
 1977 | nu | personen | 1 | Tom Brady | Quarterback die zeven keer de Super Bowl won. | Q313381 | Tom Brady | American football player
 1981 | nu | personen | 2 | Roger Federer | Voormalig professioneel tennisspeler uit Zwitserland | Q1426 | Roger Federer | Swiss tennis player
 1981 | nu | personen | 2 | Serena Williams | Tennisster met 23 grandslamtitels in het enkelspel. | Q11459 | Serena Williams | American tennis player
-1981 |  | personen | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
+1981 | nu | personen | 2 | Metallica | Metalband van Master of Puppets en Enter Sandman. | Q15920 | Metallica | American heavy metal band
 1983 | 2002 | personen | 1 | Run-D.M.C. | Rapgroep die met Walk This Way een groot publiek voor hiphop won. | Q159351 | Run-DMC | American hip-hop group
 1984 | nu | personen | 2 | LeBron James | Basketballer met de meeste punten in de geschiedenis van de NBA. | Q36159 | LeBron James | American basketball player
 1985 | nu | personen | 2 | Michael Phelps | Zwemmer met 28 olympische medailles, meer dan wie ook. | Q39562 | Michael Phelps | American swimmer
