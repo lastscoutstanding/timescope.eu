@@ -24,4 +24,4 @@ Nederlandse kunstschilders | Dutch painters | P27=Q170072,Q29999 & P106=Q1028181
 Denkers | Thinkers | va=People:Philosophers, historians, political and social scientists
 Wetenschappers en uitvinders | Scientists and inventors | va=People:Scientists, inventors and mathematicians
 Ontdekkingsreizigers | Explorers | va=People:Explorers
-Nobelprijswinnaars | Nobel laureates | P166=Q38104,Q44585,Q80061,Q37922,Q35637,Q47170,Q7191   # incl. economie (Rijksbankprijs)
+Nobelprijswinnaars | Nobel laureates | P166=Q38104,Q44585,Q80061,Q37922,Q35637,Q47170,Q7191 | -Q102034   # incl. economie (Rijksbankprijs); de malaria-ontdekking hoort bij Ronald Ross
