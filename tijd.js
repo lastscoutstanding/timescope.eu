@@ -317,6 +317,26 @@
         return toView(Math.min(tL, T_MAX), tR);
     }
 
+    // Edges that show where most items lie. While one half of the view holds less than a
+    // fifth of them, the outermost item on that side is left out, up to a quarter in all.
+    // A side is only cut when that makes the view clearly shorter: no item falls just
+    // outside for a little extra room. Items have uS (start) and uE (end).
+    const CROWD = { half: 0.2, most: 0.25, gain: 0.2 };
+    function crowdSpan(items) {
+        const s = items.map((it) => it.uS).sort((p, q) => q - p), n = s.length;
+        const end = items.reduce((m, it) => Math.min(m, it.uE), Infinity);
+        const right = (j) => (j === n ? end : s[j - 1]);
+        let i = 0, j = n;
+        for (let left = Math.floor(n * CROWD.most); left > 0 && s[i] > right(j); left--) {
+            const ax = axis(s[i], right(j)), k = s.slice(i, j).filter((u) => ax.frac(u) < 0.5).length / (j - i);
+            if (Math.min(k, 1 - k) >= CROWD.half) break;
+            if (k < 0.5) i++; else j--;
+        }
+        if (i && axis(s[0], right(j)).frac(s[i]) < CROWD.gain) i = 0;
+        if (j < n && s[i] > end && 1 - axis(s[i], end).frac(s[j - 1]) < CROWD.gain) j = n;
+        return { uOld: s[i], uNew: right(j) };
+    }
+
     // ---- Playing ----
     // Pace in years per second at t years ago: fast where little is known, slow in the busy
     // last centuries. Straight lines between these points on a double logarithmic scale.
@@ -699,7 +719,7 @@
     global.Tijd = {
         NOW, T_MIN, T_MAX, U_MIN, U_MAX,
         parseToken, parseMoment, momentView, parseLanes, parseData, ticks, describeRange, duration, tokenToU,
-        axis, zoomView, dragView, fitView, niceStep,
+        axis, zoomView, dragView, fitView, crowdSpan, niceStep,
         pace, playSeconds, playMoment,
         compare, formatSpan,
         formatYear, formatAgo, formatRunning, label, agoYears, normalize, slug, setLang,

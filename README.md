@@ -261,7 +261,11 @@ maakt een stap in de geschiedenis, zodat Terug werkt; schuiven en zoomen niet. E
 - Een thema is een filter (een groep is een vergelijking): tijdlijn, wereldkaart, lijst en minimap tonen alleen de
   items van het thema, en lagen zonder zulke items verdwijnen. Vergeleken items blijven altijd zichtbaar.
 - Kiezen via de knop Thema, via zoeken ("◈ Toon alleen: Muziek · thema"; "thema" typen toont ze allemaal) of via de laagregel in het infopaneel. De tijdlijn opent
-  waar bijna alles ligt (de oudste 5% telt niet mee); `0` toont het thema vanaf het eerste item.
+  waar de meeste items liggen (`crowdSpan` in `tijd.js`): bevat een helft van het beeld minder dan een vijfde van de
+  items, dan valt aan die kant het buitenste item af, samen hooguit een kwart. Alleen als het beeld er minstens een
+  vijfde korter van wordt, zodat er niet net een item buiten valt. De drie getallen staan in `CROWD`.
+- Liggen er items buiten beeld, dan staat aan die kant van de as een knop met het aantal ("‹ 19 eerder", "3 later ›").
+  Een klik toont het hele thema, net als `0`.
 - In de link als `t=<id>`, niet in localStorage. Naar een item buiten het thema gaan zet het thema uit.
 - Eigen en familie-items horen nooit bij een thema.
 

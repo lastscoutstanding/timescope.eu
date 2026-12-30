@@ -26,7 +26,7 @@
             vergelijk: '+ Vergelijk', uitVergelijk: '− Uit vergelijking', vergelijkVol: (n) => `Vergelijking vol (${n})`,
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'alle lagen ›',
             thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
-            themaKies: (naam, n) => `Toon het thema ${naam} (${n})`,
+            themaKies: (naam, n) => `Toon het thema ${naam} (${n})`, eerder: (n) => `‹ ${n} eerder`, later: (n) => `${n} later ›`, heelThema: 'Toon het hele thema (toets 0)',
             catSoort: 'groep', catAlle: 'alle groepen ›', catZoek: 'groepen', catDoe: (naam) => `Vergelijk: ${naam}`, themaDoe: (naam) => `Toon alleen: ${naam}`, jaarDoe: (jaar) => `Ga naar ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) in de vergelijking`,
             catMeer: (n, tot) => `de ${n} belangrijkste van ${tot}`, catKop: 'Hoort bij',
@@ -101,7 +101,7 @@
             vergelijk: '+ Compare', uitVergelijk: '− Remove from comparison', vergelijkVol: (n) => `Comparison full (${n})`,
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'all layers ›',
             thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
-            themaKies: (naam, n) => `Show the theme ${naam} (${n})`,
+            themaKies: (naam, n) => `Show the theme ${naam} (${n})`, eerder: (n) => `‹ ${n} earlier`, later: (n) => `${n} later ›`, heelThema: 'Show the whole theme (0 key)',
             catSoort: 'group', catAlle: 'all groups ›', catZoek: 'groups', catDoe: (naam) => `Compare: ${naam}`, themaDoe: (naam) => `Show only: ${naam}`, jaarDoe: (jaar) => `Go to ${jaar}`,
              catKies: (naam, n) => `${naam} (${n}) into the comparison`,
             catMeer: (n, tot) => `the ${n} most important of ${tot}`, catKop: 'Part of',
@@ -570,12 +570,13 @@
         ctx.font = F_AXIS;
         ctx.textAlign = 'center';
         let lastRight = -Infinity;
+        const edge = drawOutside();
         // Reference line of the world map: the year the map shows. Quiet on purpose.
         const ref = wereld && wereld.line();
         refBox = null;
         if (ref) {
             const x = Math.round(ref.f * W) + 0.5;
-            const w = textW(ref.label, F_AXIS) + 16 + PLAY_W, x0 = Math.max(3, Math.min(W - w - 3, x - w / 2));
+            const w = textW(ref.label, F_AXIS) + 16 + PLAY_W, x0 = Math.max(edge.l + 3, Math.min(W - edge.r - w - 3, x - w / 2));
             refBox = { x, x0, x1: x0 + w };
         }
         if (wereld) wereld.placePlay(refBox && refBox.x1 - PLAY_W - 5);
@@ -585,7 +586,7 @@
             const x = X(t.u);
             const w = textW(t.label, F_AXIS);
             const x0 = x - w / 2 - 8, x1 = x + w / 2 + 8;
-            if (x0 < 2 || x1 > W - 2) continue;
+            if (x0 < edge.l + 2 || x1 > W - edge.r - 2) continue;
             if (placed.some(([p, q]) => !(x1 < p || x0 > q))) continue;
             placed.push([x0, x1]);
             ctx.fillStyle = t.minor ? col.muted : col.soft;
@@ -611,6 +612,23 @@
         }
 
         drawMini(layout);
+    }
+
+    // Items of the theme before and after the view, as a button at each end of the axis.
+    // Returns the room they take there.
+    function drawOutside() {
+        let before = 0, after = 0;
+        if (thema) for (const l of visibleLanes()) if (!l.sel) for (const it of laneItems(l.id)) {
+            if (it.uE > view.a) before++; else if (it.uS < view.b) after++;
+        }
+        const show = (id, n, text) => {
+            const b = $(id);
+            b.hidden = !n;
+            if (!n) return 0;
+            if (b.textContent !== text) b.textContent = text;
+            return textW(text, F_ITEM) + 28;
+        };
+        return { l: show('#eerder', before, tx().eerder(before)), r: show('#later', after, tx().later(after)) };
     }
 
     // What may stand in the breadcrumb: periods, the weightiest items, and a visitor's own data.
@@ -1320,20 +1338,22 @@
         const m = location.hash.match(/[#&]t=([^&]+)/);
         return (m && THEMAS.find((t) => t.id === m[1])) || null;
     }
-    // A theme opens where nearly all of it lies: a few very old items would squeeze the
-    // rest. The 0 key shows it from its very first item.
+    // A theme opens where most of it lies: a few very old (or recent) items would squeeze
+    // the rest. The 0 key and the buttons at the ends of the axis show all of it.
     function themaView(t) {
-        const l = [...t.members], s = l.map((it) => it.uS).sort((p, q) => q - p);
-        return clamp(T.fitView(s[Math.floor(s.length * 0.05)], Math.min(...l.map((it) => it.uE)), 0.05));
+        const s = T.crowdSpan([...t.members]);
+        return clamp(T.fitView(s.uOld, s.uNew, 0.05));
     }
     // The 0 key: everything that takes part now. The comparison if there is one, otherwise what
     // the theme, the chosen lanes and the map's area leave; without any of those the whole time line.
     function allView() {
-        if (picks.length) return picksView();
+        return picks.length ? picksView() : filterView();
+    }
+    function filterView() {
         const region = wereld && wereld.region();
         if (!thema && !hidden.size && !region) return presetView(PRESETS[0]);
         // Geological time and periods without a place are everywhere; they would make any area very wide.
-        const all = visibleLanes().flatMap((l) => laneItems(l.id)), local = region ? all.filter((it) => !NO_PLACE.has(it.laag) && wereld.placeOf(it)) : all;
+        const all = visibleLanes().filter((l) => !l.sel).flatMap((l) => laneItems(l.id)), local = region ? all.filter((it) => !NO_PLACE.has(it.laag) && wereld.placeOf(it)) : all;
         let a = -Infinity, b = Infinity;
         for (const it of local.length ? local : all) { a = Math.max(a, it.uS); b = Math.min(b, it.uE); }
         return a > b ? clamp(T.fitView(a, b, 0.05)) : a === b ? clamp({ a: a + 0.08, b: b - 0.08 }) : presetView(PRESETS[0]);
@@ -1380,6 +1400,7 @@
         if (items.length) $('#aantal').textContent = thema ? tx().aantalVan(thema.members.size, items.length) : tx().aantal(items.length);
     }
     $('#thema-knop').addEventListener('click', () => openThema(themaMenu.hidden));
+    for (const id of ['#eerder', '#later']) $(id).addEventListener('click', () => animateTo(filterView()));
     $('#thema-weg').addEventListener('click', () => { openThema(false); setThema(null); });
     document.addEventListener('pointerdown', (e) => { if (!themaMenu.hidden && !e.target.closest('.thema')) openThema(false); });
 
