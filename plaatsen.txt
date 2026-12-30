@@ -648,3 +648,6 @@ TGV | 48.84,2.37
 Bertha Benz | 48.89,8.7
 Gebroeders Wright | 39.76,-84.19
 Anthony Fokker | -8.1,112.16
+
+# ---- losse aanvullingen
+Woodstock | 41.7,-74.88
