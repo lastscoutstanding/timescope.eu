@@ -9,7 +9,7 @@ const f = document.getElementById('f'), steps = (new URLSearchParams(location.se
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 f.onload = async () => {
     await wait(4000);
-    for (const s of steps) { f.contentDocument.querySelector(s).click(); await wait(1500); }
+    for (const s of steps) { f.contentDocument.querySelector(s).click(); f.contentDocument.activeElement.blur(); await wait(1500); }   // blur: no focus ring in the picture
     document.title = 'klaar';
 };
 f.src = '../index.html' + location.hash;
