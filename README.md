@@ -52,7 +52,7 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
   van de andere (`laneScroll`). Past alles al, dan scrolt hij niet. De laagkop toont "312 items ↕" en rechts een
   schuifbalk. Tot 21 december 2026 scrolden alleen lagen met ruimte voor 4 rijen; Bas vond het frustrerend dat
   een lage laag helemaal niet kon. In een scrollende laag gaat
-  het geselecteerde item niet naar boven, anders verspringt de lijst onder je klik; na zoeken of een deeplink
+  het geselecteerde item niet naar boven, anders verspringt de lijst onder je klik; na zoeken, een deeplink of Zoom hierheen
   schuift de lijst naar het item. Rekentijd per beeld op een Mac: ~10–20 ms, met Personen uitgeklapt ~25–35 ms.
 - Periodes die het hele beeld bedekken (bijv. Fanerozoïcum als je op Rome inzoomt) gaan niet in een rij
   maar in het kruimelpad naast de laagnaam. Alleen bij Geologische tijd staat er `›` tussen (die nesten echt);

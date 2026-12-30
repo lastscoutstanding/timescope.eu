@@ -230,10 +230,11 @@
     const laneAt = (y) => { const L = curLayout.find((l) => y >= l.top && y < l.top + l.h); return L ? L.lane.id : null; };
     function scrollLane(id, dy) {
         if (!id) return;
+        revealSel = false;   // scrolling by hand wins
         laneScroll[id] = (laneScroll[id] || 0) + dy;
         changed();
     }
-    let revealSel = false;   // scroll the selected item into view (after search or a link)
+    let revealSel = false;   // scroll the selected item into view (after search, a link or Zoom here)
     // Comparison: items picked with "+ Vergelijk", shown together in their own lane on top.
     // Kept in the link (#s=), not in localStorage.
     const MAX_PICKS = 300;   // a safety limit; the largest category has about 240
@@ -854,7 +855,7 @@
         inSelLane = false;
         if (rel) drawGaps(rel, placed);
         ctx.restore();
-        const scrollable = settleScroll(L, top0, viewH, list.length * ROW_H, col.laag[SEL.id], -1);
+        const scrollable = settleScroll(L, top0, viewH, list.length * ROW_H, col.laag[SEL.id], revealSel ? list.indexOf(selected) * ROW_H : -1);
         return { crumbs: [], shown, total: list.length, scrollable };
     }
 
@@ -1791,6 +1792,7 @@
     $('#info-zoom').addEventListener('click', () => {
         if (!selected) return;
         const v = itemView(selected);
+        revealSel = true;
         animateTo(v);
         if (wereld) { wereld.aim(selected, clamp(v)); wereld.zoomTo(selected); }
     });
