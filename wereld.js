@@ -18,6 +18,7 @@
     const STAND = 0.46;      // default share of the map in the height
     const ZIJ_MIN = 900;     // px: from this width there is a side panel
     const LIST_MAX = 80;     // items listed at most
+    const NAAST_LIJST = 230, NAAST_PANEEL = 300; // px: least width of the list and of each panel beside it
     const LIST_TOP = 10;     // items listed before "more"
     const BAND = 0.03;       // "around the line": this fraction of the time line on either side
     const NO_PLACE = new Set(['familie']);
@@ -106,8 +107,10 @@
         const TEMPOS = [0.5, 1, 2, 4], bar = $('#w-speler');
         let head = null, headS = 0;          // headline while playing: { it, at }, and the place it belongs to
         let player = null, tempo = TEMPOS.includes(saved.tempo) ? saved.tempo : 1;     // player: null, or { from, wasOpen }
+        const loose = new Set(Array.isArray(saved.zweef) ? saved.zweef : []);   // ids of the panels that float over the time line
+        let steady = false;        // choosing from the list: the line, and so the list, stays where it is
         let data = null, loading = null, playing = false, dirty = false, now = null, groups = [], realm = null, cardFill = null;
-        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole, tempo });
+        const store = () => host.save('tk.kaart', { open, deel: share, staand: tall, deelStaand: shareTall, kant: right ? 'rechts' : 'links', grenzen: borders, items: showItems, volg: follow, lijst: listOpen, alles: whole, tempo, zweef: [...loose] });
 
         // ------------------------------------------------------------ data
         const get = async (f, fresh) => {
@@ -222,7 +225,7 @@
         // Bring the reference moment into the life of an item, so the map shows its time.
         function refTo(it, v = host.view()) {
             const ax = T.axis(v.a, v.b), a = ax.frac(it.uS), b = ax.frac(it.uE);
-            if (b < 0 || a > 1 || (ref >= a && ref <= b)) return;
+            if (steady || b < 0 || a > 1 || (ref >= a && ref <= b)) return;
             ref = Math.max(0.01, Math.min(0.99, it.end ? (Math.max(0, a) + Math.min(1, b)) / 2 : a));
         }
 
@@ -272,8 +275,9 @@
                 const keep = it === focus || picks.includes(it);
                 if (!keep && !all && !(it.uS >= young && it.uE <= old)) continue;
                 if (!keep && all && far && it.laag === 'personen' && it.belang < 4) continue;
+                const near = all || (it.uS >= young && it.uE <= old);      // not only here because it is chosen
                 const wide = all ? 1 : Math.max(1, (ax.frac(it.uE) - ax.frac(it.uS)) / (2 * BAND));
-                out.push({ it, e: hasPlace.get(it) || null, score: it.belang - 0.3 * Math.log2(wide) });
+                out.push({ it, e: hasPlace.get(it) || null, near, score: it.belang - 0.3 * Math.log2(wide) });
             }
             return out.sort((p, q) => q.score - p.score);
         }
@@ -510,6 +514,20 @@
             const b = $('#w-alles'), next = $(withList ? '#w-lijst-dicht' : '#w-lijstknop');
             if (b.nextElementSibling !== next) next.before(b);
         }
+        const floats = (p) => loose.has(p.id) && !player;
+        const docked = () => host.panels.concat(card).filter((p) => !p.hidden && !floats(p)).length;
+        const besideList = (n, room) => n === 0 || room >= NAAST_LIJST + n * NAAST_PANEEL + 20 + n * 10;
+        // Where the panels are: with the map, or over the time line. The button in their head switches.
+        function housePanels(home, side) {
+            for (const p of [...host.panels, card]) {
+                const to = side && floats(p) ? host.home : home, b = p.querySelector('.zweef');
+                if (p.parentElement !== to) to.append(p);
+                if (!b) continue;
+                b.hidden = !side || !!player;
+                b.classList.toggle('los', floats(p));
+                b.title = floats(p) ? host.t().wVast : host.t().wZweef; b.setAttribute('aria-label', b.title);
+            }
+        }
         const isTall = () => tall && !player && werk.clientWidth >= ZIJ_MIN;
         // By default wide enough for two columns in the list, as long as the time line keeps half the width.
         const tallShare = (W) => shareTall ?? (TWEE_KOLOMMEN <= W / 2 ? Math.max(STAND_NAAST, TWEE_KOLOMMEN / W) : STAND_NAAST);
@@ -517,9 +535,9 @@
         // Map on top in its own shape, the list or the panels below it, over the full height beside the time line.
         function layoutTall() {
             const W = werk.clientWidth - 13, H = werk.clientHeight, col = columnWidth(W);
-            const panels = open ? host.panels.concat(card).filter((p) => !p.hidden).length : 0;
+            const panels = open ? docked() : 0, withList = besideList(panels, col);
             const height = Math.round(Math.min(H - 170, col / (2 * Math.PI) * (NOW_EDGE[1] - NOW_EDGE[0])));
-            const key = ['staand', open, col, height, H, panels, right].join();
+            const key = ['staand', open, col, height, H, panels, right, withList, [...loose], host.lang()].join();
             if (key === shapeKey) return open;
             shapeKey = key;
             placeWhole(true);
@@ -529,11 +547,11 @@
             box.classList.remove('rechts');
             $('#w-vak').style.width = `${col}px`; $('#w-vak').style.height = `${height}px`;
             side.hidden = !open;
-            listBox.hidden = panels > 0;      // cannot be folded: that would free no useful room
+            listBox.hidden = !withList;      // cannot be folded: that would free no useful room
+            side.classList.toggle('naast', panels > 0 && withList);
             $('#w-lijstknop').hidden = true;
             side.classList.toggle('stapel', panels > 1 && col < panels * 270);
-            const home = open ? side : host.home;
-            for (const p of [...host.panels, card]) if (p.parentElement !== home) home.append(p);
+            housePanels(open ? side : host.home, open);
             host.layoutChanged();
             return open;
         }
@@ -546,11 +564,11 @@
             const W = werk.clientWidth, H = werk.clientHeight - (player && !bar.hidden ? bar.offsetHeight : 13), shape = (NOW_EDGE[1] - NOW_EDGE[0]) / (2 * Math.PI);
             const height = Math.round(Math.max(120, !player ? Math.min(H - 130, share * H) : Math.min(H - 130, 0.68 * H, W < ZIJ_MIN ? W * shape : H)));
             const list = listOpen || !!player;
-            const panels = open && W >= ZIJ_MIN ? host.panels.concat(card).filter((p) => !p.hidden).length : 0;
+            const panels = open && W >= ZIJ_MIN ? docked() : 0;
             const withSide = open && W >= ZIJ_MIN && (list || panels > 0);
             const width = withSide ? Math.round(Math.min(W - (player ? 280 : 330), Math.max(420, height / shape))) : W;
-            const room = W - width;
-            const key = [open, height, width, withSide, panels, right, room, list, !!player].join();
+            const room = W - width, withList = list && besideList(panels, room);
+            const key = [open, height, width, withSide, panels, right, room, list, !!player, withList, [...loose], host.lang()].join();
             if (key === shapeKey) return withSide;
             shapeKey = key;
             box.hidden = !open; divider.hidden = !open || !!player;
@@ -559,12 +577,12 @@
             box.classList.toggle('rechts', right);
             $('#w-vak').style.width = `${width}px`;
             side.hidden = !withSide;
-            listBox.hidden = !list || panels > 0;
+            listBox.hidden = !withList;
+            side.classList.toggle('naast', panels > 0 && withList);
             $('#w-lijstknop').hidden = list || W < ZIJ_MIN;
             placeWhole(list && W >= ZIJ_MIN);
             side.classList.toggle('stapel', panels > 1 && room < panels * 270);
-            const home = withSide ? side : open ? werk : host.home;
-            for (const p of [...host.panels, card]) if (p.parentElement !== home) home.append(p);
+            housePanels(withSide ? side : open ? werk : host.home, open && W >= ZIJ_MIN);
             host.layoutChanged();
             return withSide;
         }
@@ -587,7 +605,7 @@
             const focus = host.hover() || (head && !now.bare && head.it), list = now.bare ? [] : cur.map((o) => o.e).filter(Boolean);
             if (focus && hasPlace.has(focus) && !list.includes(hasPlace.get(focus))) list.push(hasPlace.get(focus));
             groups = draw(main, list, now, true);
-            if (withSide && !listBox.hidden) fillList(cur.filter((o) => !NO_PLACE.has(o.it.laag) && (o.e || !isPeriod(o.it)) && inView(o, now)).map((o) => o.it));
+            if (withSide && !listBox.hidden) fillList(cur.filter((o) => o.near && !NO_PLACE.has(o.it.laag) && (o.e || !isPeriod(o.it)) && inView(o, now)).map((o) => o.it));
             $('#w-bron').textContent = now.note;
             $('#w-regioknop').hidden = now.deep; if (now.deep) $('#w-regios').hidden = true;
             $('#w-heel').hidden = main.whole;
@@ -625,7 +643,7 @@
                 $('#w-lijst-kop').textContent = title;
                 $('#w-lijst-boven').textContent = all ? host.t().wBelangrijk : host.t().wInDezeTijd;
                 const m = listBox.querySelector('.w-rijen');
-                m.replaceChildren(...show.map((it) => itemRow(it, () => { host.setHover(null); host.select(it); })));
+                m.replaceChildren(...show.map((it) => itemRow(it, () => { host.setHover(null); steady = true; host.select(it); steady = false; })));
                 if (!show.length) m.append(el('p', 'w-zacht', host.t().wLeeg));
                 const more = listBox.querySelector('.w-meervak');
                 more.replaceChildren(...(items.length > LIST_TOP ? moreButton(items.length, listMore, () => { listMore = !listMore; listLast = 0; update(); }) : []));
@@ -633,7 +651,7 @@
             mark();
         }
         // Pointing at a dot on the map lights up its line in the list.
-        function mark() { const h = host.hover(); for (const b of listBox.querySelectorAll('.w-item')) b.classList.toggle('aan', b.item === h); }
+        function mark() { const h = host.hover(), s = host.selected(); for (const b of listBox.querySelectorAll('.w-item')) { b.classList.toggle('aan', b.item === h); b.classList.toggle('gekozen', b.item === s); if (b.item === s) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); } }
         // ------------------------------------------------------------ card: a full ring, a realm, the sources
         function showCard(fill) {
             cardFill = fill;
@@ -828,6 +846,7 @@
         $('#w-lijst-dicht').addEventListener('click', () => { host.setHover(null); setList(false); });
         $('#w-lijstknop').addEventListener('click', () => setList(true));
         $('#w-alles').addEventListener('click', () => { whole = !whole; toggle('#w-alles', whole); listLast = 0; listMore = false; store(); update(); });
+        for (const p of host.panels) p.querySelector('.zweef').addEventListener('click', () => { if (!loose.delete(p.id)) loose.add(p.id); store(); update(); });
         $('#w-paneel-sluit').addEventListener('click', () => { realm = null; host.setHover(null); showCard(null); });
         $('#w-speel').addEventListener('click', () => (playing ? stop() : player ? play() : openPlayer()));
 

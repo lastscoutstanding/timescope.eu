@@ -105,8 +105,8 @@ Overzicht in gewone taal (wie doet wat, hoe items gekozen worden): `OVERZICHT.md
 - "Regio" springt naar een werelddeel; "Hele wereld" staat er alleen als de kaart is ingezoomd.
 - "Hele tijdvak" staat in de kop van de lijst; is er geen lijst (smal scherm, ingeklapt), dan op de kaart.
 - Vanaf 900 px breed staat bij de kaart de lijst "In deze tijd": de 10 belangrijkste items rond het peiljaar, ook
-  die zonder plek ("Toon meer (200+)": tot 80, vanaf 100 een rond aantal); ingezoomd alleen wat op de kaart in beeld is. Info en Vergelijking komen op
-  dezelfde plek, sluiten brengt de lijst terug. Inklappen kan alleen liggend en geeft de kaart de hele breedte. Smaller dan 900 px: geen
+  die zonder plek ("Toon meer (200+)": tot 80, vanaf 100 een rond aantal); ingezoomd alleen wat op de kaart in beeld is. Info en Vergelijking komen
+  ernaast (zie Panelen). Inklappen kan alleen liggend en geeft de kaart de hele breedte. Smaller dan 900 px: geen
   lijst, en de panelen zweven zoals zonder kaart.
 - Past niet elke laag onder de kaart, dan vallen eerst lege lagen weg en daarna de dunste, met een melding.
 - Eigen data (familielaag) komt nooit op de kaart en er wordt niets voor opgezocht.
@@ -316,9 +316,17 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
 - Vaste kop (laag of titel, met ×), een midden dat scrolt en een vaste knoppenbalk (`.paneel-kop`,
   `.paneel-midden`, `.paneel-voet`).
 - Versleepbaar aan de kop, met muis of vinger, en altijd helemaal binnen de kaart; wat je het laatst pakt ligt
-  bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag. De plek geldt zolang de pagina open is; niet bewaard.
+  bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag.
+- Schaalbaar aan elke rand en hoek (`resizable`), boven 700 px; dubbelklik op een rand zet maat en plek terug op standaard.
+- Maat en plek worden bewaard in `tk.venster`: één maat overal, de plek apart voor de tijdlijn naast de kaart (`kaart`) en de
+  tijdlijn alleen (`tijdlijn`), gerekend vanaf de dichtstbijzijnde zijkant. Past het niet in een kleiner venster, dan schuift het
+  paneel tijdelijk op; het bewaarde blijft.
+- Met de kaart open (vanaf 900 px) staan de panelen bij de kaart, naast de lijst "In deze tijd" (`besideList` in `wereld.js`).
+  Is de kolom daarvoor te smal, dan wijkt de lijst. De knop naast × laat een paneel boven de tijdlijn zweven (`zweef` in
+  `tk.kaart`); in de tijdspeler geldt dat niet.
+- Kiezen uit de lijst laat het peiljaar staan, zodat de lijst niet verandert; het gekozen item is erin gemarkeerd.
 
-localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.taal` (taal).
+localStorage: `tk.lagen` (verborgen lagen), `tk.eigen` (eigen data), `tk.taal` (taal), `tk.kaart` (wereldkaart), `tk.venster` (maat en plek van de panelen).
 
 ## Infografic (`tijdkaart.pdf`)
 

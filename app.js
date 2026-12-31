@@ -68,7 +68,7 @@
             wKnop: 'Wereldkaart', wKaart: 'Wereldkaart bij het gekozen moment. Sleep om te schuiven, scroll of knijp om te zoomen.',
             wRegio: 'Regio', wRegios: ['Wereld', 'Europa', 'Middellandse Zee', 'Midden-Oosten', 'Azië', 'Afrika', 'Amerika', 'Nederland'],
             wGrenzen: 'Grenzen', wItems: 'Tijdlijnitems', wItemsTitel: 'Bolletjes met namen; zonder is er meer ruimte voor de landsnamen', wVolg: 'Tijdlijn volgt kaart', wVolgTitel: 'De tijdlijn toont alleen wat er op dit stuk van de kaart ligt',
-            wKant: 'Kaart links van tijdlijn', wKantLijst: 'Kaart links van lijst', wBronnen: 'Bronnen', wSpeel: 'Afspelen', wPauze: 'Pauze', spVan: (y) => `van ${y}`, spKies: 'Kies een begin', spHier: 'Vanaf hier', spOerknal: 'oerknal', spNu: 'nu', spBegin: 'Waar begint het afspelen', spTempo: 'Tempo', spSchuif: 'Plek in de tijd', spSluit: 'Tijdspeler sluiten',
+            wKant: 'Kaart links van tijdlijn', wKantLijst: 'Kaart links van lijst', wZweef: 'Laat zweven boven de tijdlijn', wVast: 'Zet terug bij de kaart', wBronnen: 'Bronnen', wSpeel: 'Afspelen', wPauze: 'Pauze', spVan: (y) => `van ${y}`, spKies: 'Kies een begin', spHier: 'Vanaf hier', spOerknal: 'oerknal', spNu: 'nu', spBegin: 'Waar begint het afspelen', spTempo: 'Tempo', spSchuif: 'Plek in de tijd', spSluit: 'Tijdspeler sluiten',
             wDeler: 'Verhouding tussen kaart en tijdlijn', wDelerTitel: 'Sleep om de verhouding te kiezen; dubbelklik voor de standaard',
             wHeel: 'Hele wereld', wNaast: 'Kaart naast de tijdlijn',
             wInDezeTijd: 'In deze tijd', wRond: (j) => `Rond ${j}`, wAlles: 'Hele tijdvak', wBelangrijk: 'De belangrijkste items',
@@ -144,7 +144,7 @@
             wKnop: 'World map', wKaart: 'World map at the chosen moment. Drag to move, scroll or pinch to zoom.',
             wRegio: 'Region', wRegios: ['World', 'Europe', 'Mediterranean', 'Middle East', 'Asia', 'Africa', 'Americas', 'Netherlands'],
             wGrenzen: 'Borders', wItems: 'Timeline items', wItemsTitel: 'Dots with names; without them there is more room for the names of countries', wVolg: 'Timeline follows map', wVolgTitel: 'The timeline only shows what lies in this part of the map',
-            wKant: 'Map left of timeline', wKantLijst: 'Map left of list', wBronnen: 'Sources', wSpeel: 'Play', wPauze: 'Pause', spVan: (y) => `from ${y}`, spKies: 'Choose a start', spHier: 'From here', spOerknal: 'Big Bang', spNu: 'now', spBegin: 'Where playing begins', spTempo: 'Speed', spSchuif: 'Place in time', spSluit: 'Close the time player',
+            wKant: 'Map left of timeline', wKantLijst: 'Map left of list', wZweef: 'Float over the timeline', wVast: 'Put back with the map', wBronnen: 'Sources', wSpeel: 'Play', wPauze: 'Pause', spVan: (y) => `from ${y}`, spKies: 'Choose a start', spHier: 'From here', spOerknal: 'Big Bang', spNu: 'now', spBegin: 'Where playing begins', spTempo: 'Speed', spSchuif: 'Place in time', spSluit: 'Close the time player',
             wDeler: 'Balance between map and timeline', wDelerTitel: 'Drag to set the balance; double-click for the default',
             wHeel: 'Whole world', wNaast: 'Map beside the timeline',
             wInDezeTijd: 'At this time', wRond: (j) => `Around ${j}`, wAlles: 'Whole period', wBelangrijk: 'The most important items',
@@ -1812,6 +1812,18 @@
     // while the page is open, not stored.
     const narrow = () => matchMedia('(max-width: 700px)').matches;
     const inSide = (panel) => panel.parentElement.id === 'w-zij';   // the side panel of the world map lays them out
+    // Size and place of the floating panels, remembered in tk.venster: { info: { w, h, kaart: { r, y } } }.
+    // One size everywhere, a place per kind of room; x counts from the nearest side (l or r).
+    // On a narrow screen a panel has a fixed size and only moves up and down; that is not remembered.
+    const VENSTER_KEY = 'tk.venster';
+    const vensters = load(VENSTER_KEY, null) || {};
+    const venster = (panel) => (vensters[panel.id] ??= {});
+    const roomOf = (panel) => panel.parentElement.id === 'werk' ? 'boven' : $('#werk').classList.contains('met-kaart') ? 'kaart' : 'tijdlijn';
+    function setPlace(panel, l, y, w) {
+        const r = panel.parentElement.clientWidth - l - w;
+        venster(panel)[roomOf(panel)] = r < l ? { r: Math.round(r), y: Math.round(y) } : { l: Math.round(l), y: Math.round(y) };
+    }
+    // The whole panel stays inside the map.
     function placePanel(panel, x, y) {
         const wrap = panel.parentElement;
         const W0 = wrap.clientWidth, H0 = wrap.clientHeight;
@@ -1819,16 +1831,57 @@
             x = Math.max(0, Math.min(x, W0 - panel.offsetWidth));
             panel.style.left = `${x}px`; panel.style.right = 'auto';
         }
-        // The whole panel stays inside the map.
         y = Math.max(0, Math.min(y, H0 - Math.min(panel.offsetHeight, H0)));
         panel.style.top = `${y}px`; panel.style.bottom = 'auto';
-        panel.dataset.moved = '1';
     }
-    // After new content (a taller panel) or a resize: back inside if it was moved.
+    // Puts a panel where it was left, inside the room there is now: when it opens, gets other
+    // content, moves to another room, or the window changes.
     function keepInside(panel) {
-        if (panel.hidden || panel.dataset.moved !== '1' || inSide(panel)) return;
-        if (narrow()) { panel.style.left = ''; panel.style.right = ''; }
-        placePanel(panel, narrow() ? null : panel.offsetLeft, panel.offsetTop);
+        if (panel.hidden || inSide(panel)) return;
+        const s = panel.style, v = venster(panel), p = v[roomOf(panel)];
+        if (narrow()) {
+            s.width = s.height = s.maxHeight = s.left = s.right = '';
+            if (panel.dataset.moved === '1') placePanel(panel, null, panel.offsetTop); else s.top = s.bottom = '';
+            return;
+        }
+        delete panel.dataset.moved;
+        s.width = v.w ? `${v.w}px` : ''; s.height = v.h ? `${v.h}px` : ''; s.maxHeight = v.h ? '100%' : '';
+        if (p) placePanel(panel, p.r === undefined ? p.l : panel.parentElement.clientWidth - p.r - panel.offsetWidth, p.y);
+        else s.left = s.right = s.top = s.bottom = '';
+    }
+    // Resizing at any edge or corner; double-click on an edge gives the default size and place back.
+    const MIN_W = 260, MIN_H = 150;
+    function resizable(panel) {
+        for (const side of ['n', 'e', 's', 'w', 'ne', 'nw', 'se', 'sw']) {
+            const grip = document.createElement('i');
+            grip.className = `rand-${side} greep`;
+            let d = null;
+            grip.addEventListener('pointerdown', (e) => {
+                if (e.button || inSide(panel) || narrow()) return;
+                d = { id: e.pointerId, x: e.clientX, y: e.clientY, l: panel.offsetLeft, t: panel.offsetTop, w: panel.offsetWidth, h: panel.offsetHeight };
+                panel.style.zIndex = String(zTop++);
+                grip.setPointerCapture(e.pointerId);
+                e.preventDefault(); e.stopPropagation();
+            });
+            grip.addEventListener('pointermove', (e) => {
+                if (!d || e.pointerId !== d.id) return;
+                const wrap = panel.parentElement, dx = e.clientX - d.x, dy = e.clientY - d.y, v = venster(panel);
+                const right = d.l + d.w, bottom = d.t + d.h, most = wrap.clientWidth - 24;
+                let { l, t, w, h } = d;
+                if (side.includes('e')) w = Math.max(MIN_W, Math.min(wrap.clientWidth - l, most, w + dx));
+                if (side.includes('w')) { w = Math.max(MIN_W, Math.min(right, most, w - dx)); l = right - w; }
+                if (side.includes('s')) h = Math.max(MIN_H, Math.min(wrap.clientHeight - t, h + dy));
+                if (side.includes('n')) { h = Math.max(MIN_H, Math.min(bottom, h - dy)); t = bottom - h; }
+                if (/[ew]/.test(side)) v.w = Math.round(w);
+                if (/[ns]/.test(side)) v.h = Math.round(h);
+                setPlace(panel, l, t, w);
+                keepInside(panel);
+            });
+            const end = (e) => { if (d && e.pointerId === d.id) { d = null; save(VENSTER_KEY, vensters); } };
+            grip.addEventListener('pointerup', end); grip.addEventListener('pointercancel', end);
+            grip.addEventListener('dblclick', () => { delete vensters[panel.id]; save(VENSTER_KEY, vensters); keepInside(panel); });
+            panel.append(grip);
+        }
     }
     let zTop = 11;   // the panel picked up last lies on top
     function draggable(panel) {
@@ -1847,13 +1900,16 @@
             if (!d || e.pointerId !== d.id) return;
             const wr = panel.parentElement.getBoundingClientRect();
             placePanel(panel, narrow() ? null : e.clientX - d.dx - wr.left, e.clientY - d.dy - wr.top);
+            if (narrow()) panel.dataset.moved = '1'; else setPlace(panel, panel.offsetLeft, panel.offsetTop, panel.offsetWidth);
         });
-        const end = (e) => { if (d && e.pointerId === d.id) { d = null; head.classList.remove('sleept'); } };
+        const end = (e) => { if (d && e.pointerId === d.id) { d = null; head.classList.remove('sleept'); save(VENSTER_KEY, vensters); } };
         head.addEventListener('pointerup', end);
         head.addEventListener('pointercancel', end);
     }
     draggable(info);
     draggable(cmp);
+    resizable(info);
+    resizable(cmp);
     window.addEventListener('resize', () => { keepInside(info); keepInside(cmp); });
     if (window.ResizeObserver) {
         new ResizeObserver(() => keepInside(info)).observe(info);
