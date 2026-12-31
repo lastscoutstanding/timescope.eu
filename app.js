@@ -23,7 +23,7 @@
             rechten: ' · alle rechten voorbehouden',
             aantal: (n) => `${n} items`,
             inBeeld: (n, t) => `${n} van ${t} in beeld ›`,
-            vergelijk: '+ Vergelijk', uitVergelijk: '− Uit vergelijking', vergelijkVol: (n) => `Vergelijking vol (${n})`,
+            vergelijk: '+ Vergelijk', uitVergelijk: '− Vergelijk', vergelijkVol: (n) => `Vergelijking vol (${n})`,
             selLaag: (n) => `Selectie (${n})`, alleenSel: 'alleen selectie ›', alleLagenTerug: 'selectie + lagen ›',
             thema: 'Thema', themaAlles: 'Alles', themaUit: 'Thema uitzetten', themaSoort: 'thema', aantalVan: (n, t) => `${n} van ${t} items`,
             themaKies: (naam, n) => `Toon het thema ${naam} (${n})`, eerder: (n) => `‹ ${n} eerder`, later: (n) => `${n} later ›`, heelThema: 'Toon het hele thema (toets 0)', themaZoom: 'themazoom', themaZoomTitel: 'Zoom naar waar de meeste items liggen (toets 0)',
@@ -42,7 +42,7 @@
             kort: 'minder dan een jaar', vgSluit: 'Selectie wissen en sluiten', vgWeg: 'Uit vergelijking halen', tegelijkBand: (r) => `tegelijk ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'Alle lagen', alleen: 'Alleen deze laag tonen', behalve: 'Alles behalve deze laag', weg: 'Laag weghalen', erbij: 'Laag toevoegen',
-            zoomHier: 'Zoom hierheen', zoekWiki: 'Zoek op Wikipedia ↗', leesWiki: 'Lees verder op Wikipedia ↗',
+            zoomHier: 'Zoom hierheen', zoekWiki: 'Zoek op Wikipedia', leesWiki: 'Lees verder op Wikipedia',
             wikiLaden: 'Wikipedia laden…', uitWiki: 'Uit Wikipedia', uitWikiAnder: 'Uit Wikipedia (Engels)',
             bron: 'Samenvatting en afbeelding: Wikipedia,', licentie: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl',
             niet: 'De gegevens (lagen.txt of data/) konden niet worden geladen. Open de pagina via een webserver, niet als los bestand.',
@@ -99,7 +99,7 @@
             rechten: ' · all rights reserved',
             aantal: (n) => `${n} items`,
             inBeeld: (n, t) => `${n} of ${t} in view ›`,
-            vergelijk: '+ Compare', uitVergelijk: '− Remove from comparison', vergelijkVol: (n) => `Comparison full (${n})`,
+            vergelijk: '+ Compare', uitVergelijk: '− Compare', vergelijkVol: (n) => `Comparison full (${n})`,
             selLaag: (n) => `Selection (${n})`, alleenSel: 'selection only ›', alleLagenTerug: 'selection + layers ›',
             thema: 'Theme', themaAlles: 'Everything', themaUit: 'Turn off the theme', themaSoort: 'theme', aantalVan: (n, t) => `${n} of ${t} items`,
             themaKies: (naam, n) => `Show the theme ${naam} (${n})`, eerder: (n) => `‹ ${n} earlier`, later: (n) => `${n} later ›`, heelThema: 'Show the whole theme (0 key)', themaZoom: 'theme zoom', themaZoomTitel: 'Zoom to where most items are (0 key)',
@@ -118,7 +118,7 @@
             kort: 'less than a year', vgSluit: 'Clear selection and close', vgWeg: 'Remove from comparison', tegelijkBand: (r) => `together ${r}`,
             schuif: (t) => (t === 1 ? '1 item ↕' : `${t} items ↕`),
             alleLagen: 'All layers', alleen: 'Show only this layer', behalve: 'Everything but this layer', weg: 'Remove layer', erbij: 'Add layer',
-            zoomHier: 'Zoom here', zoekWiki: 'Search Wikipedia ↗', leesWiki: 'Read more on Wikipedia ↗',
+            zoomHier: 'Zoom here', zoekWiki: 'Search Wikipedia', leesWiki: 'Read more on Wikipedia',
             wikiLaden: 'Loading Wikipedia…', uitWiki: 'From Wikipedia', uitWikiAnder: 'From Wikipedia (Dutch)',
             bron: 'Summary and image: Wikipedia,', licentie: 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
             niet: 'The data (lagen.txt or data/) could not be loaded. Open the page through a web server, not as a local file.',
@@ -1270,7 +1270,7 @@
         }
         const q = nm(it).replace(/^'|'$/g, '');
         $('#info-wiki').href = `https://${taal}.wikipedia.org/w/index.php?search=${encodeURIComponent(q)}`;
-        $('#info-wiki').textContent = tx().zoekWiki;
+        $('#info-wiki').title = tx().zoekWiki;
         showWiki(it, 'laden');
         openInfo(other);
         changed();
@@ -1291,6 +1291,7 @@
         if (!selected) return;
         const inIt = isPicked(selected);
         b.textContent = inIt ? tx().uitVergelijk : picks.length >= MAX_PICKS ? tx().vergelijkVol(MAX_PICKS) : tx().vergelijk;
+        b.title = inIt ? tx().vgWeg : '';
         b.setAttribute('aria-pressed', String(inIt));
     }
     // ------------------------------------------------------------ groups (called "cat" in the code)
@@ -1789,7 +1790,7 @@
         if (w.img) { img.src = w.img; img.alt = ''; } else img.removeAttribute('src');
         if (w.url) {
             $('#info-wiki').href = w.url;
-            $('#info-wiki').textContent = tx().leesWiki;
+            $('#info-wiki').title = tx().leesWiki;
         }
         $('#info-qid').hidden = !it.qid;
         if (it.qid) {

@@ -315,6 +315,8 @@ schrijvers, filmmakers, beeldend kunstenaars, legeraanvoerders), dan is er geen 
 
 - Vaste kop (laag of titel, met ×), een midden dat scrolt en een vaste knoppenbalk (`.paneel-kop`,
   `.paneel-midden`, `.paneel-voet`).
+- De knoppenbalk is één lage rij met korte teksten, zodat er meer tekst in beeld past; de volledige uitleg staat in `title`.
+  Krap als info en vergelijking samen bij de kaart staan: een langere knoptekst loopt dan over naar een tweede rij.
 - Versleepbaar aan de kop, met muis of vinger, en altijd helemaal binnen de kaart; wat je het laatst pakt ligt
   bovenop. Op kleine schermen (≤ 700 px) alleen omhoog en omlaag.
 - Schaalbaar aan elke rand en hoek (`resizable`), boven 700 px; dubbelklik op een rand zet maat en plek terug op standaard.
